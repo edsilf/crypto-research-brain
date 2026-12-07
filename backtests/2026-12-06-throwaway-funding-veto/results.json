@@ -1,0 +1,645 @@
+{
+ "method": "Throwaway funding-chain veto v2 (F1, F2 at launch, VETO)",
+ "category": "experimental",
+ "status": "backtested",
+ "test_window": {
+  "start": "2024-12-09",
+  "end": "2025-02-28"
+ },
+ "trade_count": null,
+ "win_rate": null,
+ "total_return_pct": null,
+ "max_drawdown_pct": null,
+ "sharpe": null,
+ "t_stat": null,
+ "baseline_return_pct": null,
+ "holdout_pass": null,
+ "equity_curve": {
+  "strategy": [],
+  "baseline": []
+ },
+ "venue": "DEX (Solana pump.fun, MELT migrated tokens)",
+ "cost_model": "not measured",
+ "dsr": null,
+ "pbo": null,
+ "dsr_pbo_null_reason": "classification study: no strategy return series",
+ "n_trials": 3,
+ "n_cum_at_launch": 3348,
+ "holm_m": 3,
+ "controls": "placebo (label permutation within mint-week, 2,000), MH OR by top10 terciles, funder-cluster removal, leave-one-funder-out, CEX dead-end and invisibility shares",
+ "verdict": "INSUFFICIENT SAMPLE (flagged < 100 or unflagged < 100 in the measured sample or the holdout for at least one hypothesis); no verdict, no risk ratio as a claim",
+ "classification_verdict": "INSUFFICIENT SAMPLE (flagged < 100 or unflagged < 100 in the measured sample or the holdout for at least one hypothesis); no verdict, no risk ratio as a claim",
+ "label": "CLASSIFICATION SCREEN, DEX tokens, NOT EXECUTABLE BY the Owner, money verdict BLOCKED",
+ "blocked_reasons": [
+  "money verdict BLOCKED: DEX cost components not measured; no net figure"
+ ],
+ "rugs_caught": 130,
+ "good_tokens_wrongly_flagged": 22,
+ "totals": {
+  "devs_traced": 565,
+  "F1_known": 543,
+  "F2_chain_evaluable": 137,
+  "unknown_for_F1": 22,
+  "F1_flagged": 147,
+  "F2_at_launch_flagged": 9,
+  "VETO_flagged": 152,
+  "F2_HIND_descriptive": 1,
+  "helius_traced_devs": 85
+ },
+ "results": {
+  "hyp": {
+   "F1": {
+    "full": {
+     "n": 540,
+     "flagged": 147,
+     "unflagged": 393,
+     "base_rate": 0.8518518518518519,
+     "flag_share": 0.2722222222222222,
+     "confusion": {
+      "tp": 125,
+      "fp": 22,
+      "fn": 335,
+      "tn": 58,
+      "precision": 0.8503401360544217,
+      "recall": 0.2717391304347826,
+      "fpr": 0.275,
+      "base_rate": 0.8518518518518519,
+      "flagged": 147
+     },
+     "risk_ratio": 0.997563204386232,
+     "rr_ci": [
+      0.9214921218355869,
+      1.07991411230196
+     ],
+     "mh_or": 0.8923076923076922,
+     "mh_ci": [
+      0.512329122044231,
+      1.5541045462622358
+     ],
+     "placebo_p": 0.6441779110444777
+    },
+    "holdout": {
+     "n": 162,
+     "flagged": 42,
+     "unflagged": 120,
+     "base_rate": 0.8888888888888888,
+     "flag_share": 0.25925925925925924,
+     "confusion": {
+      "tp": 40,
+      "fp": 2,
+      "fn": 104,
+      "tn": 16,
+      "precision": 0.9523809523809523,
+      "recall": 0.2777777777777778,
+      "fpr": 0.1111111111111111,
+      "base_rate": 0.8888888888888888,
+      "flagged": 42
+     },
+     "risk_ratio": 1.0989010989010988,
+     "rr_ci": [
+      0.9968555825522419,
+      1.211392749664174
+     ],
+     "mh_or": 2.5507246376811596,
+     "mh_ci": [
+      0.5475424028784557,
+      11.882543056154754
+     ],
+     "placebo_p": 0.11044477761119441
+    },
+    "first70": {
+     "n": 378,
+     "flagged": 105,
+     "unflagged": 273,
+     "base_rate": 0.8359788359788359,
+     "flag_share": 0.2777777777777778,
+     "confusion": {
+      "tp": 85,
+      "fp": 20,
+      "fn": 231,
+      "tn": 42,
+      "precision": 0.8095238095238095,
+      "recall": 0.2689873417721519,
+      "fpr": 0.3225806451612903,
+      "base_rate": 0.8359788359788359,
+      "flagged": 105
+     },
+     "risk_ratio": 0.9567099567099567,
+     "rr_ci": [
+      0.8607685054954857,
+      1.0633450636545945
+     ],
+     "mh_or": 0.7631399317406146,
+     "mh_ci": [
+      0.41686457458284626,
+      1.3970545614240701
+     ]
+    },
+    "unknown_row": {
+     "count": 22,
+     "share": 0.03893805309734513,
+     "high_rate_after_join": 0.8636363636363636
+    },
+    "insufficient": true,
+    "holm_adj_p": 1.0,
+    "gates": {
+     "by_segment": {
+      "full": {
+       "G1": true,
+       "G2": false,
+       "G3": false,
+       "G4": false
+      },
+      "holdout": {
+       "G1": false,
+       "G2": false,
+       "G3": null,
+       "G4": false
+      }
+     },
+     "G5_same_direction": false
+    },
+    "gates_all_met": null
+   },
+   "F2": {
+    "full": {
+     "n": 136,
+     "flagged": 9,
+     "unflagged": 127,
+     "base_rate": 0.8676470588235294,
+     "flag_share": 0.0661764705882353,
+     "confusion": {
+      "tp": 7,
+      "fp": 2,
+      "fn": 111,
+      "tn": 16,
+      "precision": 0.7777777777777778,
+      "recall": 0.059322033898305086,
+      "fpr": 0.1111111111111111,
+      "base_rate": 0.8676470588235294,
+      "flagged": 9
+     },
+     "risk_ratio": 0.8898898898898899,
+     "rr_ci": [
+      0.6237118424843027,
+      1.2696632678546114
+     ],
+     "mh_or": 0.22793434499845155,
+     "mh_ci": [
+      0.02927131866715095,
+      1.7749137379375177
+     ],
+     "placebo_p": 0.9610194902548725
+    },
+    "holdout": {
+     "n": 42,
+     "flagged": 6,
+     "unflagged": 36,
+     "base_rate": 0.8809523809523809,
+     "flag_share": 0.14285714285714285,
+     "confusion": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 32,
+      "tn": 4,
+      "precision": 0.8333333333333334,
+      "recall": 0.13513513513513514,
+      "fpr": 0.2,
+      "base_rate": 0.8809523809523809,
+      "flagged": 6
+     },
+     "risk_ratio": 0.9375000000000001,
+     "rr_ci": [
+      0.6436758020343389,
+      1.3654486423479257
+     ],
+     "mh_or": 0.75,
+     "mh_ci": [
+      0.04829075436488926,
+      11.64819244176017
+     ],
+     "placebo_p": 0.8960519740129935
+    },
+    "first70": {
+     "n": 94,
+     "flagged": 3,
+     "unflagged": 91,
+     "base_rate": 0.8617021276595744,
+     "flag_share": 0.031914893617021274,
+     "confusion": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 79,
+      "tn": 12,
+      "precision": 0.6666666666666666,
+      "recall": 0.024691358024691357,
+      "fpr": 0.07692307692307693,
+      "base_rate": 0.8617021276595744,
+      "flagged": 3
+     },
+     "risk_ratio": 0.7679324894514767,
+     "rr_ci": [
+      0.34362062119152714,
+      1.7161959206937243
+     ],
+     "mh_or": 0.24774193548387097,
+     "mh_ci": [
+      0.014635749413536297,
+      4.1935718399584685
+     ]
+    },
+    "unknown_row": {
+     "count": 428,
+     "share": 0.7575221238938054,
+     "high_rate_after_join": 0.8434579439252337
+    },
+    "insufficient": true,
+    "holm_adj_p": 1.0,
+    "gates": {
+     "by_segment": {
+      "full": {
+       "G1": false,
+       "G2": false,
+       "G3": false,
+       "G4": false
+      },
+      "holdout": {
+       "G1": false,
+       "G2": false,
+       "G3": null,
+       "G4": false
+      }
+     },
+     "G5_same_direction": false
+    },
+    "gates_all_met": null
+   },
+   "VETO": {
+    "full": {
+     "n": 245,
+     "flagged": 152,
+     "unflagged": 93,
+     "base_rate": 0.8734693877551021,
+     "flag_share": 0.6204081632653061,
+     "confusion": {
+      "tp": 130,
+      "fp": 22,
+      "fn": 84,
+      "tn": 9,
+      "precision": 0.8552631578947368,
+      "recall": 0.6074766355140186,
+      "fpr": 0.7096774193548387,
+      "base_rate": 0.8734693877551021,
+      "flagged": 152
+     },
+     "risk_ratio": 0.9468984962406015,
+     "rr_ci": [
+      0.862558190384384,
+      1.0394855352114283
+     ],
+     "mh_or": 0.5193761814744802,
+     "mh_ci": [
+      0.2197833129970962,
+      1.2273525874395028
+     ],
+     "placebo_p": 0.879560219890055
+    },
+    "holdout": {
+     "n": 74,
+     "flagged": 46,
+     "unflagged": 28,
+     "base_rate": 0.918918918918919,
+     "flag_share": 0.6216216216216216,
+     "confusion": {
+      "tp": 44,
+      "fp": 2,
+      "fn": 24,
+      "tn": 4,
+      "precision": 0.9565217391304348,
+      "recall": 0.6470588235294118,
+      "fpr": 0.3333333333333333,
+      "base_rate": 0.918918918918919,
+      "flagged": 46
+     },
+     "risk_ratio": 1.1159420289855073,
+     "rr_ci": [
+      0.9478222481506582,
+      1.3138820221682999
+     ],
+     "mh_or": 3.1851851851851847,
+     "mh_ci": [
+      0.5501914123338217,
+      18.439772843578265
+     ],
+     "placebo_p": 0.12243878060969515
+    },
+    "first70": {
+     "n": 171,
+     "flagged": 106,
+     "unflagged": 65,
+     "base_rate": 0.8538011695906432,
+     "flag_share": 0.6198830409356725,
+     "confusion": {
+      "tp": 86,
+      "fp": 20,
+      "fn": 60,
+      "tn": 5,
+      "precision": 0.8113207547169812,
+      "recall": 0.589041095890411,
+      "fpr": 0.8,
+      "base_rate": 0.8538011695906432,
+      "flagged": 106
+     },
+     "risk_ratio": 0.8789308176100629,
+     "rr_ci": [
+      0.7830130292876014,
+      0.9865983748029644
+     ],
+     "mh_or": 0.32075471698113206,
+     "mh_ci": [
+      0.10682683604281319,
+      0.9630874813554646
+     ]
+    },
+    "unknown_row": {
+     "count": 319,
+     "share": 0.5646017699115045,
+     "high_rate_after_join": 0.8307210031347962
+    },
+    "insufficient": true,
+    "holm_adj_p": 1.0,
+    "gates": {
+     "by_segment": {
+      "full": {
+       "G1": false,
+       "G2": false,
+       "G3": false,
+       "G4": false
+      },
+      "holdout": {
+       "G1": false,
+       "G2": false,
+       "G3": null,
+       "G4": false
+      }
+     },
+     "G5_same_direction": false
+    },
+    "gates_all_met": null
+   }
+  },
+  "descriptive": {
+   "VETO_plus_UNKNOWN (every unknown treated as vetoed; sensitivity only)": {
+    "n": 562,
+    "flagged": 469,
+    "unflagged": 93,
+    "base_rate": 0.8523131672597865,
+    "flag_share": 0.8345195729537367,
+    "confusion": {
+     "tp": 395,
+     "fp": 74,
+     "fn": 84,
+     "tn": 9,
+     "precision": 0.8422174840085288,
+     "recall": 0.824634655532359,
+     "fpr": 0.891566265060241,
+     "base_rate": 0.8523131672597865,
+     "flagged": 469
+    },
+    "risk_ratio": 0.9324550715808712,
+    "rr_ci": [
+     0.8631752903052742,
+     1.0072953550482038
+    ],
+    "mh_or": 0.5335668449197862,
+    "mh_ci": [
+     0.2506475312406693,
+     1.1358323642306105
+    ]
+   },
+   "F2_HIND (Dec 3 hindsight; descriptive only)": {
+    "n": 540,
+    "flagged": 1,
+    "unflagged": 539,
+    "base_rate": 0.8518518518518519,
+    "flag_share": 0.001851851851851852,
+    "confusion": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 459,
+     "tn": 80,
+     "precision": 1.0,
+     "recall": 0.002173913043478261,
+     "fpr": 0.0,
+     "base_rate": 0.8518518518518519,
+     "flagged": 1
+    },
+    "risk_ratio": 1.1742919389978215,
+    "rr_ci": [
+     1.1336246245818775,
+     1.2164181406202914
+    ],
+    "mh_or": null,
+    "mh_ci": [
+     null,
+     null
+    ]
+   },
+   "VETO strict high-vs-low": {
+    "n": 224,
+    "flagged": 138,
+    "unflagged": 86,
+    "base_rate": 0.9553571428571429,
+    "flag_share": 0.6160714285714286,
+    "confusion": {
+     "tp": 130,
+     "fp": 8,
+     "fn": 84,
+     "tn": 2,
+     "precision": 0.9420289855072463,
+     "recall": 0.6074766355140186,
+     "fpr": 0.8,
+     "base_rate": 0.9553571428571429,
+     "flagged": 138
+    },
+    "risk_ratio": 0.9644582470669427,
+    "rr_ci": [
+     0.9149528890240382,
+     1.016642191629827
+    ],
+    "mh_or": 0.33860386879730864,
+    "mh_ci": [
+     0.07014371418497635,
+     1.634538194857405
+    ]
+   },
+   "VETO funder-cluster removal (5 most frequent hop-1 funders removed)": {
+    "n": 196,
+    "flagged": 103,
+    "unflagged": 93,
+    "base_rate": 0.8724489795918368,
+    "flag_share": 0.5255102040816326,
+    "confusion": {
+     "tp": 87,
+     "fp": 16,
+     "fn": 84,
+     "tn": 9,
+     "precision": 0.8446601941747572,
+     "recall": 0.5087719298245614,
+     "fpr": 0.64,
+     "base_rate": 0.8724489795918368,
+     "flagged": 103
+    },
+    "risk_ratio": 0.9351595006934813,
+    "rr_ci": [
+     0.8409111703238041,
+     1.0399710725694538
+    ],
+    "mh_or": 0.5611949283268747,
+    "mh_ci": [
+     0.22315003958828564,
+     1.411336283698956
+    ]
+   },
+   "VETO leave-one-funder-out": {
+    "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9": 0.9428013392857143,
+    "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t": 0.952468487394958,
+    "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS": 0.9425675675675675,
+    "AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2": 0.9436720997123682,
+    "7Y4QkndjxnkmieQLpTqHAvgYiNZvbkkhiy2qRLiu89Cw": 0.9447619047619048
+   },
+   "cex_dead_end_share": 0.3433628318584071,
+   "invisibility_share (unknown for F1)": 0.03893805309734513
+  }
+ },
+ "extension_manifest": {
+  "kind": "label-blind extension pull (data only, no label file opened)",
+  "started": "2026-12-06T15:07:35.301691-07:00",
+  "ended": "2026-12-06T16:02:57.265318-07:00",
+  "stop_reason": "flag_stop 150 >= 150",
+  "devs_traced": 565,
+  "first_funding_measured": 477,
+  "high_activity_not_traced": 85,
+  "F1_flagged": 145,
+  "F2_at_launch_flagged": 9,
+  "F1_or_F2_flagged": 150,
+  "rpc_calls_this_session": 3107,
+  "rpc_429_this_session": 78,
+  "trace_file": "data/trace_v2.jsonl",
+  "trace_sha256": "3dde3ea4a76b20b5fa4385e6f1aa118168ff473a0588259ec36d90c6c213be33",
+  "fetch_code_sha256": "b21829385e626c4793d0124821a1b94673b527279d9563d3685b25526f01a500",
+  "rpc": "https://api.mainnet-beta.solana.com (public, no key)",
+  "labels_read": false,
+  "helius_trace_sha256": "1ab6edcff04e17667f951d46076ccf24d1623f64668d25cdb55aed403d151730",
+  "helius_traced_devs": 85,
+  "helius_wallets_traced_with_helius": [
+   "6LdbamsnvcHQVmRaj2i7UzRp814B14XZLHkCt2JEPG5M",
+   "83QQFLxcEzuJZaejBnzAiW5tyfyaRHMLZnkhJbRPRWtf",
+   "HyYNVYmnFmi87NsQqWzLJhUTPBKQUfgfhdbBa554nMFF",
+   "1UzQuc76D7Lffkf1cDq1xkBZydLjJdPbsi494jbvb2M",
+   "D3iv4KK8PTgbqWZJuhGqHWatnEEpUBvyr9P28sWaxCyF",
+   "63jgL6o2Dc3WAJuzA9sjLrkUomFSzY151whpQiiiWjdC",
+   "2N7qg9a3N6DXgDBXvgZ5JGnXvxUnX1YhBEC5Y7waqxmi",
+   "En2u9zNbQKXkcE4idffUsKB9WKceXW4XRu5hnt4oLvjw",
+   "BRzRy4YXUhQxfkby2Y2PKiNir7MmHWWwWsDAVvLpnGyM",
+   "8HWKSxun9CWhhmig7VnFS855jEqd7L3ZELEofVWHPiK1",
+   "5qvLmTd6yKMn7T7DP6RPPcASBH231Rtvjta1Pzao48PR",
+   "9fR8gerfvGSycFGbK2VY1PFrPuU9jS6QM47S974yTUHC",
+   "BwaVFCDJ4HfRfFWq1S23LHkk5VF4GKEw9oz7F1PxgcHv",
+   "EKH2qRzgBH6Bh481xeprVBf6nXS1Sabx3uedpcebbNtx",
+   "BAxS7NBi9S8tN95Y9bdDaEvDfnori7jahPQF4pJ5p35G",
+   "DUKVDysvzUK5tdfe1Y3kShdEtgHy7j92caUHSHHrECiW",
+   "2T3sUJLrerhDj8oX8kmpXqwr39iGnUufjKqcxQqtkjv7",
+   "36DWP52MVRDooYNrcRVDyoCh2R1fPXCYqKJQYg9pFQoE",
+   "7m6zpeapVnx52JLqrcEsp56XXN6skUeWMZDUFzDjE2yC",
+   "8dSQxYMNtVFTyMMBseXdqkKVEkSxm6WZtkZPN3Mg5iEw",
+   "4S9U8HckRngscHWrW418cG6Suw62dhEZzmyrT2hxSye5",
+   "nhbDM2oJoMD21mFV9FTPbeYRG7RhV9EgitmhaT7pWCS",
+   "GTiCQZHknSenLbpbhjrztxDGwWr2fUPJDkefjKRZTwVa",
+   "7jyygvpK4YcoKZhA6LPJxVzY9bxkjckvyTGkicFRWamj",
+   "FZGm2Uab6WyBDhQhMPisJmad5vTd7RuAKBcS96URUMGe",
+   "4RePs4EchMosyRENfkUFwZcjgMsdTt9SzYMZomtvRQEi",
+   "BHREKFkPQgAtDs8Vb1UfLkUpjG6ScidTjHaCWFuG2AtX",
+   "FbXpLaxex2QmM5WjY3uGXFJr7aYBtXmbkcyWZEXQwVh5",
+   "AcBKXmjoR5ddH2qjPzMRoTbdYmBgHKnU37DTnsQ7QU1D",
+   "Aoqv9PMq3HfBLTW44WxGE8if7H2dr4wVwvyzUL9hBvwB",
+   "6d22FozaKK239PoBYVffkYKA1QPQZE8fC7AQkpmHQfjp",
+   "DvtXyMHL9hdsVUpReCCxFMqiA2unC5aF4huSHxb2m7sM",
+   "CW9un2h3ASDuTvH8ruuyeUtVrB58j29RFXYWMPYEm8in",
+   "J8aDpZZrhqbcntkDfvnikMqDdNkWgvCy3Dx4oUvcFMfs",
+   "C1QLktVRPStExbrU6YPaa8igcodmPaHuUMvLbDQRrj2Q",
+   "CvUx1XqJp4mVRQZjzXN2RJxqnsV77CfTKZVHdy4VCkHK",
+   "HvEwF4qB7FqrgkeQVcgJyRFtC6DAetLFRQLye4ZVGQRK",
+   "At4p5TuEB3rqFE4x4jWRmjNzak6Hz939pJ89Zy2khPEr",
+   "7fYbezB63mh9Ys2ymMTTbZMvw89wnaeSgLjvP7jrdSZK",
+   "8TpmXqTXrZSRtsV3AHyVaF9x4jVy2xMnbmqnm5s8UEin",
+   "2GdYuSSurGpYqBXVRYfiktKBF8kJEyNNY9jHCudYTHCZ",
+   "FA35pKLGpyLeGDHAXMRBwoUFQSBGsYSo8d4jMDa2tbyM",
+   "EfeBya37moNZQ2T6yjDbachWWZ2cEHfGcBS4vThVFkLd",
+   "AMaokHvLumVnwgYTPGEut9VPwRWXZy2jJQQzCkvrPafT",
+   "HAN61KQbgzjDBC4RpZJ1ET8v32S4zdKAjoD7EApJ96q6",
+   "A3h9kU6zsYzLp7zJaPQVHovRPgtu94mUwDNuZ9SkAERg",
+   "8XnALdTQkwnjBE9iM2eP2pDmeMtjKZ6DdpPyqg76Bf4r",
+   "orcACRJYTFjTeo2pV8TfYRTpmqfoYgbVi9GeANXTCc8",
+   "9tkyJHKBT3sUfihYPF77axY6FUcrXaVwQskcsTcPi8yi",
+   "Af7S8ncYkHoyuqyLTWY9JgGmMvR37xZ53an9vxT6oABL",
+   "DPMTQjpt6Vw8v5cRjy2HWUkbLd3BqjQEKTQSHzoYk6M2",
+   "9ZCrb9iKawp1e5Gw3r2BpHpCZQbHFg6DLguzQ5SkP2Eg",
+   "BC9yaCMM8yp5d1UwkG86nKcuc6pzgJxaAqPvhVy15Ks2",
+   "GmockLJVHPCSz6VZ1UENsxgis9xwAZGKyvmkYCNmsw2Y",
+   "BfAgS1vsK2Wja56zxcBrMMdn6sFgTnMmZu3wi4XwiAt3",
+   "FtdMbXwLyXY35s8gnoAVojEg7G5RFnBzZmkoFxDHnfnj",
+   "5fCw1RFEhAMjGP67HLFmAB4cTH13ui8VpFavxRFU2rzg",
+   "BJUt3h1gnNUs6YGDJPpMSDB9pgdycMKhuhKW38NikxYF",
+   "2zv1i23uwUBv4Zu9A8ZA8PJfLojz5523uekJkRtwTJgM",
+   "EnNEiTdV9g2Yau2pHipMvxjjrrMtkECG8Hj8a9WqXGzw",
+   "4rXiu7Vw9rdpHHKFLBGzzTWTWpgHVmUq2jJEKCt6FPGY",
+   "5WmR2hZQNECbLjK3S44UNadGq4LWLzs9opV52TDYeHFk",
+   "AJUr7JzXNr5EF751BpvGzvFLLpoxxWg8KrFMWoJ8rAtx",
+   "GT53gvv6zezx9JBLbbsgom3SwE2jvDaDZHrKEySV6JQW",
+   "MNhBbrscBPmeid54buiqSgyWa4D8PY6uKHoK2wJsTJN",
+   "9uW9cQpNVzsCbmTrtACdPwhmFMEciesMjPnQscwzPkNE",
+   "FXzJ6xwH2HfdKshERVAYiLh79PAUw9zC7ucngupt91ap",
+   "838oj13fZ6oUwTzUDLanroBvyhU3tbaiydNZNZCriX3j",
+   "B9Zbs2W9VK22AHnCWiK4PqBueDFzN17RNAFu5uFozLMJ",
+   "CXYCqhpmFDZcaJuTqoASCm4hyhHREQ51rAKbvPuUnckQ",
+   "5PA7XYpE4p78fWvH1HiSD1SQiRKGUWgbWc6jxzWiDpYT",
+   "CRMe5APgShyCqSyRc1igtw5RZVvh5GxGQnG6XRigxxK4",
+   "7FJr7VmyuZ4TnLNZBm5wGAYaykruZDL9rogNgFfh1tax",
+   "GMP7H1CgiRXcLvNL5irks8Z85YvBGEbdTFvKFGB4z8xZ",
+   "14AWic6mSANAfBdb4R7yzQkPXVwJZF98YsJSfgkSrRd6",
+   "449MHCnTKH86TTFo7HAcUyiGYbErB83ivd6JNpVKUxfw",
+   "8Lw4LX127JgAzTreZAoLATC2BZGSyAMx1NrPhu5ZtLeL",
+   "DdyVgN8cZ3tL3ShyZVvAwUDKfUPHKNgLvy6gQkrzHxHK",
+   "5R2ry1tX8FTM27u5ChahmpHadK1pUd8KsGmPd19scR2t",
+   "ArfVe1K5gt5zsxzRCWSQeWc1rJSJjZzuuYxmvRh71mMQ",
+   "FcJvXhnqfQQ1ZpB6DXBz8ZEW6zT6SrCVhGqCy3cTAPq9",
+   "6D7joFM84mSEYiyMK2jF57wP1kh7fSdVg3e4qF7Dr7im",
+   "Gmh3Wt423pU6GsS3FQyZjknifnAFW7g3J8HhbF2TrbZL",
+   "65aAHuqEoAHssenVDvRxbXup3eCiyUqNjpga6wNURLT7",
+   "CfTVZ4X2xt3i5RgbDw4FNhBaP5GNTBCA1YtU4CFGmSDt"
+  ],
+  "helius_fetch_code_sha256": "0bd34284f28faa92a361541a8aeff6069931d12bac051fac2522f3a529bb256d",
+  "helius_calls_total": 4970,
+  "helius_credit_assumption": "1 credit per standard RPC call (not verified against the Helius dashboard)",
+  "helius_note": "Helius used only to trace the too-active dev wallets (high_activity_not_traced on the public RPC pass); label-blind; key never stored"
+ },
+ "not_applicable_trade_metrics": "null = not applicable to a classification study (no strategy trades)",
+ "runs": [
+  {
+   "date": "2026-12-06 16:33 ",
+   "ledger": [
+    {
+     "date": "2026-12-06 16:33 ",
+     "test": "Throwaway funding-chain veto v2 (CLASSIFICATION SCREEN)",
+     "folder": "2026-12-06-throwaway-funding-veto",
+     "data_range": "MELT 2024-12-09 to 2025-02-28",
+     "n": "565 devs traced; VETO flagged 152",
+     "metrics": "see results.md",
+     "t_stat": "n/a",
+     "verdict": "INSUFFICIENT SAMPLE (flagged < 100 or unflagged < 100 in the measured sample or the holdout for at least one hypothesis); no verdict, no risk ratio as a claim"
+    }
+   ]
+  }
+ ]
+}

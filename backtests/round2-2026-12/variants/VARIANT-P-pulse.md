@@ -1,0 +1,41 @@
+# Round 2 variant spec P: pulse (P-4h entry, P-1d entry, P-veto)
+STATUS: DRAFT pending Overseer 3 + Lead Brain review, NOT RUN. Part of PREREG-round2-2026-12-04.md (master). Common rules are in the master. No parameter grid: every value is final.
+
+## Authority and scope
+- P-4h and P-1d are pulse used as a BUY signal. This is BACKTEST-ONLY, per the Owner (relayed by Lead Brain, logged in decisions/2026-12-04-1241-lead-brain-pulse-backtest.md, sha256 5cf9c8c5e2ffdc28f5de8eab93d0c6c3b66bdb054e639489ba4a3e89a80fb8a2): "Yes, test pulse as a buy signal in backtests only." These variants are NOT eligible for paper or live use. Paper or live use needs the Owner's own OK later. Provenance is relayed (Lead Brain, from the Owner via Brain Architect). Outside backtests the veto-only rule stays.
+- P-veto is SKIP-ONLY: it may remove an S1 entry, and never add, resize up, move or delay one.
+- Labels: P-4h, P-1d = SCREEN (path-contaminated only; no earlier test used these rules). P-veto = contaminated (the S1 trade list for 2022-2026 was produced and viewed in lookback-2026); information-grade screen.
+- Round-1 pulse work (2026-12-03-pulse-*) used Kraken TRADE-LEVEL flow (clockwork gaps, Hawkes, concentration) over about two weeks, which cannot span 2022-2025. Round 2 therefore uses a CANDLE proxy (volume and range burst). It is a different, weaker pulse definition; a candle burst is mechanically a volatility event, which is why a volatility-matched control is the primary p-value. Trade-level pulse remains descriptive and is not re-tested here.
+
+## Pulse flag (candle proxy; trailing data only; closed bars only)
+For native bar t (4h or 1d) of one coin, with baseline length L (4h: 42 bars = 7 days; 1d: 30 bars):
+- volRatio_t = volume_t / median(volume over bars t-L .. t-1)
+- rngRatio_t = (high_t - low_t) / median(high - low over bars t-L .. t-1)
+- BURST at t: volRatio_t >= 3.0 AND rngRatio_t >= 2.0. The L baseline bars must all exist and the median volume and median range must be > 0 (else no flag).
+- PULSE-BUY at t: BURST and close_t > open_t (bullish bar).
+- Declustering per coin: after a PULSE-BUY, the next one on that coin must be at least 6 bars later (4h) or 3 bars (1d).
+No threshold is tuned; 3.0 and 2.0 are fixed round numbers chosen before any count or return.
+
+## P-4h and P-1d entries (primaries; long-only)
+Signal at the close of bar t on a PULSE-BUY. Market fill at the open of the first 1h bar of bar t+1. Stop = fill - 2.0 x ATR14(bar t), target = fill + 3.0 x ATR14(bar t) (R:R = 1.5), Wilder ATR on native bars including bar t. Max hold / min hold / cooldown (bars): 4h 30 / 6 / 6; 1d 20 / 3 / 3 (min hold non-binding, recorded for audit). Common engine, global cap 5, 0.5% risk sizing, 2% daily stop, costs: MASTER sections 4 to 6.
+Warm-up and eligibility: later of 2022-01-01 00:00 UTC and (coin's first snapshot bar at that timeframe + 43 bars for 4h or + 31 bars for 1d). ATR14 needs 15 bars, covered by that.
+- PRIMARY p-value: VOLATILITY-MATCHED random-entry p (one-sided). 1,000 draws. In each draw, for every raw (post-declustering) PULSE-BUY signal of a coin in the period, replace it with a random eligible bar of the SAME coin and period whose trailing ATR14 / close at the bar falls in the same decile as the pulse bar's (deciles computed within coin over its eligible bars of the full run; this uses the whole-run distribution of the control population only, it never touches the signal). Same exits, engine, cost, cap. Compare mean net return per trade. p = (1 + #{control books with mean net >= pulse book's}) / (1 + 1000).
+- Additional controls required for "candidate": matched random entry (not vol-matched), circular-shift shuffled timing, and TIME-SHIFTED PULSE placebo: every coin's PULSE-BUY timestamps shifted by an offset drawn uniformly from {+-1 .. +-30 days} (whole days, same offset for the coin's whole series, wrapped inside the coin's eligible span), 1,000 draws. Each must give p <= 0.05, one-sided, unadjusted.
+- Gating t, block lengths: cluster 7 days (4h), 14 days (1d) of entry fill time; the same for the 10,000-resample block bootstrap.
+- Secondary: bearish and two-sided BURST entries are not tested (not in the family); per-coin tables; uncapped signal-level series.
+
+## P-veto (primary; skip-only on paper-fleet S1 entries)
+- Base book: paper-fleet trend_momentum v1 (S1), the lookback-2026 implementation unchanged (lookback.py, copied into data-snapshot/aux/ with its sha256 in the manifest; S1 rules sha 00454176cbb1...3749, preregistration/trend_momentum.md): 1h bars, Donchian 48 + EMA100, ATR14, stop 2 ATR, target 3 ATR, time stop 48 h, long+short combined, its own risk block (0.5% risk, 1x, max 5 open, 2% Denver-day stop, $10 minimum, R:R >= 1.5), universe as that code defines it. Round 2 does not re-derive or retune S1. S1 in round 2 uses the round-2 snapshot (holdout end fixed) through the LB_DATA setting of that code.
+- Veto rule: an S1 entry decided at the close of 1h bar t is VETOED if any of the 3 most recent CLOSED 4h bars of that coin, whose close time is <= the 1h bar's close time, is a BURST (either colour, parameters as above, L = 42, 4h). Coins/bars where the BURST test cannot be computed (insufficient history) are not vetoed.
+- Evaluation is "gated vs ungated on the identical signal list": run S1 ungated (executed trades as the S1 engine produces them). Label each executed trade vetoed or kept by the rule above. The GATED BOOK is the ungated trade list with the vetoed trades REMOVED. There is no re-simulation, no slot refill, no re-sizing, no delay. (A fully re-simulated gated engine run may be reported as a secondary, labelled path-dependent because a freed slot can admit a later entry; it is not the primary and not in Holm.)
+- Primary statistic: D = mean(vetoed trades' net return on equity at entry) - mean(kept trades'), pass/fail cost row; the veto helps if D < 0.
+- PRIMARY p-value: permutation p (one-sided, D as negative as observed): 10,000 shuffles of the vetoed/kept labels across the block's S1 trades, preserving the vetoed count. p = (1 + #{D_perm <= D_obs}) / (1 + 10,000).
+- Gating t: D divided by its block-bootstrap standard error (10,000 resamples, 7-day blocks of entry date); needs t <= -3 (veto removes the worse trades).
+- Verdict tiers: "FILTER-PASS" needs: >= 100 vetoed trades in the scored block, t <= -3, Holm-adjusted p < 0.05 (m = 12), D < 0 on the pass/fail AND the 2x row, and the circular-shift control (veto flags shifted within the coin by a random offset, 1,000 draws, same vetoed count in expectation) p <= 0.05. "STRATEGY-PASS" additionally needs the gated book's own gate (n >= 100, cluster t > 3, net > 0 on pass/fail and 2x). S1 is known (lookback) to fail net of Kraken costs, so a STRATEGY-PASS is not expected; FILTER-PASS means only "the veto removes worse trades".
+- Power: vetoed count is expected to be small (a burst is rare). If the vetoed count in a block is below 100 the verdict for that block is "insufficient sample". The count of S1 executed entries that WOULD be vetoed is estimated in the appendix from entry timestamps and coins only (columns sym, entry_mst of the existing S1 trade list; no return column read).
+
+## P-veto implementation details (fixed before any run)
+- S1 is run once as a CONTINUOUS book over 2022-01-01 00:00 UTC to the holdout end, using the S1 engine in data-snapshot/aux/lookback.py with LB_RUN_START=2022-01-01 and LB_DATA pointing at data-snapshot/. That engine ends at a Denver-day boundary; the round-2 end is 2026-12-03 23:59:59 UTC, so any S1 trade with entry fill at or after 2026-12-04 00:00:00 UTC is dropped and any S1 trade not exited by that instant is dropped (counted as open-at-end). The engine file itself is not edited; a wrapper applies the end rule after the run.
+- Blocks are slices of that continuous book by entry fill time: train = entry before 2025-07-01 00:00 UTC (a train trade that has not exited by that instant is dropped as right-censored and counted); holdout = entry at or after it.
+- S1 is the combined long+short book as registered. Long-only and short-only splits are reported descriptively, not as separate primaries (m stays as in the master).
+- 4h BURST bars for the veto are built from the same snapshot 1h bars (4h bar complete only with all 4 hourly bars present).

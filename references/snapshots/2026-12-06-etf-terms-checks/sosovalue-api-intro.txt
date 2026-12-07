@@ -1,0 +1,190 @@
+Introduction | SoSoValue API Doc
+For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending .md to page URLs.
+Skip to content💻SoSoValue API Doc
+
+⌘Ctrlk
+
+💻SoSoValue API Doc
+
+Introduction
+Setting Up Your API Key
+Authentication
+Query Modes
+Response Format
+Rate Limit
+Error Responses
+Endpoint Overview
+
+1. Currency & Pairs
+Currency & Pairs Overview
+1.1 Currency List
+1.2 Currency Info
+1.3 Market Snapshot
+1.4 Token Economics
+1.5 Historical Klines
+1.6 Historical Supply
+1.7 Trading Pairs
+1.8 Sector & Spotlight
+1.9 Currency Fundraising
+
+2. ETF
+ETF Overview
+2.1 ETF Summary History
+2.2 ETF List
+2.3 ETF Market Snapshot
+2.4 ETF Historical Data
+
+3. SoSoValue Index
+SoSoValue Index Overview
+3.1 Index List
+3.2 Index Constituents
+3.3 Index Market Snapshot
+3.4 Index Historical Klines
+
+4. Crypto Stocks
+Crypto Stocks Overview
+4.1 Crypto Stocks List
+4.2 Company Market Snapshot
+4.3 Company Historical Market Cap
+4.4 Company Historical Klines
+
+5. BTC Treasuries
+BTC Treasuries Overview
+5.1 BTC Treasuries List
+5.2 BTC Purchase History
+
+6. Feeds
+Feeds Overview
+6.1 News Feed
+6.2 Hot News
+6.3 Featured News
+6.4 News Search
+6.5 Daily AI Podcast
+
+7. Fundraising
+Fundraising Overview
+7.1 Project List
+7.2 Project Detail
+
+8. Macro
+Macro Overview
+8.1 Macroeconomic Events
+8.2 Event History
+8.3 Macro Rates
+8.4 FOMC Target Rate Probabilities
+
+9. Analysis Charts
+Analysis Charts Overview
+9.1 Chart List
+9.2 Chart Data
+
+10. Market Overview
+Market Overview
+10.1 Crypto Market Overview
+
+11. Market Data API (v3)
+Market Data API (v3) Overview
+11.1 Responses & Errors
+11.2 Pagination, Data Types & Time
+11.3 Instruments & Listings
+11.4 Candles
+11.5 Quotes & Daily Metrics
+11.6 Corporate Actions
+11.7 Issuers & Fundamentals
+11.8 Holders, Ratings & Insiders
+11.9 Market Aggregates
+11.10 Search & Vocabularies
+11.11 Quick Start & Integration Checklist
+
+Core Tools
+SoSoValue CLI
+
+Resources
+Useful Links
+OpenAPI Specs (OAS)
+
+Powered by GitBook
+
+ On this page
+
+Copy
+On this page
+Introduction
+Base URL: https://openapi.sosovalue.com/openapi/v1
+Quick Start
+
+Obtain your API Key
+
+Include x-soso-api-key: YOUR_API_KEY in the Header of every request
+
+Refer to each module's documentation for API usage
+
+Documentation Structure
+
+Authentication
+
+Setting Up Your API Key
+
+Query Modes
+
+Response Format
+
+Rate Limit
+
+Error Responses
+
+Endpoint Overview
+
+API Modules
+
+Module
+Description
+
+Currency & Pairs
+
+Currency list, market data, klines, supply, trading pairs, etc.
+
+ETF
+
+ETF summary, list, market snapshot, historical data
+
+SoSoValue Index
+
+Index list, constituents, market snapshot, klines
+
+Crypto Stocks
+
+Stock list, market snapshot, market cap, klines
+
+BTC Treasuries
+
+BTC treasury company list and purchase history
+
+Feeds
+
+News feed, hot news, featured news, search
+
+Fundraising
+
+Project fundraising information
+
+Macro
+
+Macroeconomic events
+
+Analysis Charts
+
+Chart list and data
+
+Market Overview
+
+Total market cap, 24h volume, BTC/ETH gas snapshot
+
+NextSetting Up Your API Key
+
+Last updated 4 months ago
+
+Quick Start
+Documentation Structure
+API Modules
+

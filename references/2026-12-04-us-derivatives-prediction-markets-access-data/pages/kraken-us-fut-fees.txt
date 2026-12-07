@@ -1,0 +1,203 @@
+
+US Futures Fees on Kraken Pro | Kraken Support
+EN
+EN
+Buy crypto in minutes
+Get the Kraken app
+EN
+Ask AI
+All
+Filter by:
+Select Product
+How do I deposit cash into my account?
+I need help with account verification
+Why can't I access my account?
+Are there any crypto withdrawal fees?
+I need help signing into my account
+Support
+US Futures
+US Futures 101
+US Futures Fees
+Last updated:
+October 30, 2026
+US Futures Fees
+Fee structures vary by product and contract. For CME-listed contracts, fees are flat per-contract charges assessed at entry and exit. For Bitnomial-listed perpetual futures, see below.
+What Fees are Charged?
+Each trade will include the following fees:
+Fee
+Description
+Commission
+Commissions are the fees charged by the brokerage firm for executing the trade. To view fees for a specific contract, select the ⓘ button next to any contract on the Trade page.
+Exchange & NFA Fee
+These fees are charged by the exchange and the National Futures Association (NFA). This fee does not vary between brokerage firms, but does vary between different futures contracts.
+Clearing Fee
+This fee is charged by the clearing firm, also known as the Futures Commission Merchant (FCM), and can vary between brokerage firms, but does not vary between futures contracts.
+Funding Rate — Perpetual futures only
+A periodic payment between long and short positions, aggregated and settled as a single cash adjustment at 3:00 pm CT daily. Can be positive or negative. Not a per-trade fee — applies while a position is open. See 
+US Perpetual Futures
+ for details.
+These fees apply on each side of the trade, both when a position is opened and when it is closed.
+Kraken Commission Fee
+Commission fees vary by product and contract type.
+CME-listed contracts
+Kraken Derivatives US charges a flat per-contract commission fee. Current rates for example:
+MNQ: $0.39/Contract
+MES: $0.39/Contract
+NQ: $1.29/Contract
+ES: $1.29/Contract
+You can view the breakdown of fees in Kraken Pro's Order form Est. Fee section.
+Example for MNQ Contract:
+Bitnomial-listed contracts (perpetual futures)
+Kraken Derivatives US charges a flat per-contract fee for perpetual futures. All-in rate: $0.0113/contract per side, comprising:
+Commission: $0.0003/contract
+Exchange/Clearing fee: $0.001/contract
+NFA fee: $0.01/contract
+You can view the full fee breakdown in the order form Est. Fee section before confirming any trade.
+How to Calculate All-In Rates
+All rates quoted on Kraken’s website are per contract and per side. To calculate a round-turn rate (buy and sell), you will need to double the per-contract rate. To calculate a rate for trades involving multiple positions, multiply the all-in, round-trip rate by the number of contracts you are trading.
+Can Fees Change?
+Yes. Exchange, NFA, and clearing fees are subject to change by the respective parties. Kraken Derivatives US reserves the right to change commission fees. Traders should regularly review their contract's fee schedule and the 
+contract specifications
+ page for the latest details.
+Fee changes can occur due to:
+•
+CME or Bitnomial fee schedule updates
+•
+NFA regulatory adjustments
+•
+FCM clearing cost revisions
+Where Can I See Fees Before I Trade?
+All fees are clearly broken out:
+•
+In the order preview window before confirming your trade
+•
+On the 
+contract specification
+ page for each instrument
+Futures and spot margin trading involves substantial risk and is not suitable for everyone. You may lose all or more than the initial investment, exceeding the value of collateral deposited with the firm to open and maintain the position. You may be required to provide additional collateral on short notice or no notice, and you may remain responsible for any deficiency after liquidation and collateral application. Trading should be undertaken only with risk capital, funds that can be lost without jeopardizing one's financial security or lifestyle, and only by those who can afford such losses. While leverage can increase potential returns, it also significantly increases risk. Leverage available may vary by asset. Past performance is not necessarily indicative of future results. Availability of spot margin trading through Kraken Derivatives US is subject to certain limitations and eligibility criteria. View 
+Risk Disclosure
+ Statement.
+U.S. Futures and spot margin trading is provided by NinjaTrader Clearing, LLC d/b/a Kraken Derivatives US, a CFTC-registered Futures Commission Merchant and NFA Member (NFA ID: 0309379), with financing provided by Payward Accredited LLC. View 
+Disclosures
+.
+Create account
+Create account
+Sign in
+Create account
+Create account
+Sign in
+Features
+→
+Buy Crypto
+Sell Crypto
+Margin Trading
+Futures Trading
+OTC Trading
+Institutions
+API Trading
+Staking Rewards
+Recurring buys
+Kraken Borrow
+Kraken Funded
+About Kraken
+→
+Kraken Security
+Kraken Careers
+Kraken Blog
+Kraken Developer
+Press Room
+Affiliate Program
+Asset Listings
+Kraken Status
+Support Center
+Complaints
+Crypto Prices
+→
+Bitcoin Price
+Ethereum Price
+Dogecoin Price
+XRP Price
+Cardano Price
+Solana Price
+Litecoin Price
+Crypto categories
+Price predictions
+Convert Crypto
+→
+BTC to USD
+ETH to USD
+XRP to USD
+BNB to USD
+SOL to USD
+DOGE to USD
+ADA to USD
+TRX to USD
+LTC to USD
+Buy Crypto
+→
+Buy Bitcoin
+Buy Ethereum
+Buy Dogecoin
+Buy XRP
+Buy Cardano
+Buy Solana
+Buy Litecoin
+Buy Stocks
+→
+Buy Nvidia
+Buy Tesla
+Buy Apple
+Buy Amazon
+Buy Palantir
+Buy Microsoft
+Buy Tokenized Equities
+→
+Buy NVDAx
+Buy TSLAx
+Buy AAPLx
+Buy SPYx
+Buy AMZNx
+Financial Education
+→
+What is cryptocurrency?
+What are Smart Contracts?
+What is Bitcoin?
+What is tokenization
+Best Crypto apps
+Best crypto exchanges
+Kraken vs Coinbase
+Privacy Hub
+Privacy Notice
+Cookies Policy
+Do Not Sell/Share
+Compliance Hub
+Terms of Service
+Exchange Trading Rules
+Disclosures
+by 
+PAYWARD
+© 2011–2026 Payward, Inc.
+Trading
+Kraken
+Kraken Pro
+NinjaTrader
+Breakout
+VIP
+API Trading
+|
+Services
+Payward Services
+xStocks
+CF Benchmarks
+Reap
+|
+Banking
+Krak
+Prime
+OTC
+Custody
+|
+Asset Management
+These materials are for general information purposes only and are not investment or financial product advice or a recommendation or solicitation to buy, sell, stake or hold any cryptoasset or to engage in any specific trading strategy. Kraken does not and will not work to increase or decrease the price of any particular cryptoasset it makes available. The unpredictable nature of the crypto-asset markets can lead to loss of funds. Tax may be payable on any return and/or on any increase in the value of your cryptoassets and you should seek independent advice on your taxation position. Geographic restrictions may apply. Some crypto products and markets are unregulated. Kraken’s regulatory status for its various products and services differs per jurisdiction and you may not be protected by government compensation and/or regulatory protection schemes. See 
+Legal Disclosures
+ for each jurisdiction.

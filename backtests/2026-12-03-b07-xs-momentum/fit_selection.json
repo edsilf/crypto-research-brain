@@ -1,0 +1,27 @@
+{
+ "selected_at": "2026-12-03T23:24:46.533904-07:00",
+ "rule": "no selection: J/K (1,1) and (2,2) are pre-committed co-primaries",
+ "split": "2024-11-27 12:00:00+00:00",
+ "fit": {
+  "J1K1": {
+   "fit_gross_excess_t": 0.8906814319885089
+  },
+  "J2K2": {
+   "fit_gross_excess_t": 0.5370642695042581
+  }
+ },
+ "universe_excluded": {
+  "BUSD": "plan list",
+  "CBETH": "plan list",
+  "DAI": "plan list",
+  "EURC": "plan list",
+  "GUSD": "plan list",
+  "MUSD": "pegged-USD (median 1.0006, cv 0.0035)",
+  "PAX": "plan list",
+  "PYUSD": "plan list",
+  "USD1": "pegged-USD (median 0.9994, cv 0.0006)",
+  "USDS": "plan list",
+  "USDT": "plan list",
+  "WBTC": "plan list"
+ }
+}

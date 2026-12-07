@@ -1,0 +1,5 @@
+asset,row,fee RT bps,"measured spread + 2 x slippage (p90, $10k, Kraken book)",fee + measured,pass/fail RT bps (after 70 bps floor),2x hurdle RT bps
+BTC-USD,BUS,4.0,4.956,8.96,70.00,140.00
+BTC-USD,KT1,160.0,4.956,164.96,164.96,329.91
+ETH-USD,BUS,4.0,2.596,6.60,70.00,140.00
+ETH-USD,KT1,160.0,2.596,162.60,162.60,325.19

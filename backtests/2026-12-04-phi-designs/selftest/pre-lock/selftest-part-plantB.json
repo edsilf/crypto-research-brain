@@ -1,0 +1,73 @@
+{
+ "part": "plantB",
+ "draws": 199,
+ "wall_s": 1603.7074999809265,
+ "checks": [
+  {
+   "name": "E0 plant bookkeeping PHI-TIME-1d (6 synthetic coins)",
+   "ok": true,
+   "detail": "planted 200; after planting 239 phi signals, 169 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-TIME-1d: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 168, \"signals\": 170, \"mean_pf\": 0.003909411704569117, \"t\": 12.640236541867036, \"clusters\": 116, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 0.035, \"dsr209\": 1.0, \"mean_2x\": 0.002418042507425438, \"sec\": 63.5}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-TIME-1d: expected none",
+   "ok": true,
+   "detail": "{\"n\": 136, \"signals\": 144, \"mean_pf\": -0.0018932188660977355, \"t\": -4.73531209187676, \"clusters\": 104, \"ctrl_ps\": {\"primary_placebo\": 0.59, \"random_entry\": 0.81, \"shuffle\": 0.83}, \"holm7\": 1.0, \"dsr209\": 2.0152578714543226e-08, \"mean_2x\": -0.0033357768015936616, \"sec\": 61.7}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-TIME-1d: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 150, \"signals\": 161, \"mean_pf\": 0.0023286861825958776, \"t\": 5.564688074274201, \"clusters\": 107, \"ctrl_ps\": {\"primary_placebo\": 0.545, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 1.0, \"dsr209\": 0.9999948843321802, \"mean_2x\": 0.0008512671733896145, \"sec\": 59.6}"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-SWING-4h-T (6 synthetic coins)",
+   "ok": true,
+   "detail": "planted 338; after planting 338 phi signals, 323 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-SWING-4h-T: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 228, \"signals\": 228, \"mean_pf\": 0.0017019100287036539, \"t\": 5.754983292489592, \"clusters\": 175, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 0.035, \"dsr209\": 0.9999121190648673, \"mean_2x\": -0.001963359502122772, \"sec\": 34.4}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-SWING-4h-T: expected none",
+   "ok": true,
+   "detail": "{\"n\": 228, \"signals\": 230, \"mean_pf\": -0.003781864254824316, \"t\": -9.653097673233601, \"clusters\": 170, \"ctrl_ps\": {\"primary_placebo\": 0.575, \"random_entry\": 0.74, \"shuffle\": 0.725}, \"holm7\": 1.0, \"dsr209\": 1.7998445691821392e-33, \"mean_2x\": -0.007397694166490253, \"sec\": 34.8}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-SWING-4h-T: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 229, \"signals\": 231, \"mean_pf\": -0.0020688347089625214, \"t\": -5.094127368414501, \"clusters\": 169, \"ctrl_ps\": {\"primary_placebo\": 0.575, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 1.0, \"dsr209\": 6.249456857978546e-14, \"mean_2x\": -0.005693059817422207, \"sec\": 32.9}"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-CONF-4h (80 synthetic coins)",
+   "ok": true,
+   "detail": "planted 538; after planting 553 phi signals, 523 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-CONF-4h: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 358, \"signals\": 358, \"mean_pf\": 0.003101455839008974, \"t\": 20.095085424030977, \"clusters\": 221, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005, \"placebo_q_only\": 0.005, \"placebo_r_only\": 0.005}, \"holm7\": 0.035, \"dsr209\": 1.0, \"mean_2x\": -0.000440325746520577, \"sec\": 310.9}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-CONF-4h: expected none",
+   "ok": true,
+   "detail": "{\"n\": 345, \"signals\": 346, \"mean_pf\": -0.003966879664697178, \"t\": -13.610063041777506, \"clusters\": 221, \"ctrl_ps\": {\"primary_placebo\": 0.98, \"random_entry\": 0.92, \"shuffle\": 0.96, \"placebo_q_only\": 0.97, \"placebo_r_only\": 0.67}, \"holm7\": 1.0, \"dsr209\": 3.276468793542138e-50, \"mean_2x\": -0.007476832538734847, \"sec\": 314.7}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-CONF-4h: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 341, \"signals\": 342, \"mean_pf\": -0.0038423408036058673, \"t\": -12.938884570918226, \"clusters\": 219, \"ctrl_ps\": {\"primary_placebo\": 0.98, \"random_entry\": 0.835, \"shuffle\": 0.895, \"placebo_q_only\": 0.97, \"placebo_r_only\": 0.62}, \"holm7\": 1.0, \"dsr209\": 1.0790557425723983e-46, \"mean_2x\": -0.007354359777344051, \"sec\": 329.1}"
+  },
+  {
+   "name": "E planted generic structure effect (no phi condition) PHI-CONF-4h: expected placebo_q",
+   "ok": true,
+   "detail": "{\"n\": 360, \"signals\": 360, \"mean_pf\": 0.00209570977387186, \"t\": 9.541720728625991, \"clusters\": 222, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005, \"placebo_q_only\": 1.0, \"placebo_r_only\": 0.005}, \"holm7\": 0.035, \"dsr209\": 0.999999999997964, \"mean_2x\": -0.0014241551932216918, \"sec\": 319.0}"
+  }
+ ],
+ "banner": "SYNTHETIC DATA ONLY - no real price was read"
+}

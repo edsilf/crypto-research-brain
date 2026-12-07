@@ -1,0 +1,258 @@
+{
+ "n": 63,
+ "passed": 63,
+ "checks": [
+  [
+   "S1 entry at next open, time exit at open after 3 bars",
+   true
+  ],
+  [
+   "S2 intrabar stop at level",
+   true
+  ],
+  [
+   "S3 gap below stop exits at open",
+   true
+  ],
+  [
+   "S4 stop before target in the same bar",
+   true
+  ],
+  [
+   "S5 fill at or below the stop is skipped",
+   true
+  ],
+  [
+   "S6 signal exit at next open",
+   true
+  ],
+  [
+   "S7 no entry before i0",
+   true
+  ],
+  [
+   "S8 stop distance from the fill",
+   true
+  ],
+  [
+   "S9 open trade at data end is censored",
+   true
+  ],
+  [
+   "L-TL-seed1-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TL-seed1-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-TL3-seed1-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TL3-seed1-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-TLb-seed1-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TLb-seed1-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-CH-seed1-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-CH-seed1-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-WT-seed1-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-WT-seed1-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-VR-seed1-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-VR-seed1-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-FA-seed1-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-FA-seed1-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-GP-seed1-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-GP-seed1-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-DOW-BTC-seed1 truncation invariance",
+   true
+  ],
+  [
+   "L-DOW-ETH-seed1 truncation invariance",
+   true
+  ],
+  [
+   "L-TL-seed2-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TL-seed2-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-TL3-seed2-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TL3-seed2-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-TLb-seed2-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TLb-seed2-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-CH-seed2-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-CH-seed2-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-WT-seed2-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-WT-seed2-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-VR-seed2-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-VR-seed2-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-FA-seed2-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-FA-seed2-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-GP-seed2-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-GP-seed2-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-DOW-BTC-seed2 truncation invariance",
+   true
+  ],
+  [
+   "L-DOW-ETH-seed2 truncation invariance",
+   true
+  ],
+  [
+   "L-TL-seed3-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TL-seed3-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-TL3-seed3-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TL3-seed3-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-TLb-seed3-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-TLb-seed3-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-CH-seed3-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-CH-seed3-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-WT-seed3-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-WT-seed3-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-VR-seed3-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-VR-seed3-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-FA-seed3-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-FA-seed3-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-GP-seed3-cut2000 truncation invariance",
+   true
+  ],
+  [
+   "L-GP-seed3-cut2600 truncation invariance",
+   true
+  ],
+  [
+   "L-DOW-BTC-seed3 truncation invariance",
+   true
+  ],
+  [
+   "L-DOW-ETH-seed3 truncation invariance",
+   true
+  ]
+ ]
+}

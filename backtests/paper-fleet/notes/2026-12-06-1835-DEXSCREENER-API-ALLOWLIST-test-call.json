@@ -1,0 +1,18 @@
+{
+  "when_mst": "2026-12-06 18:38:59 MST",
+  "when_utc": "2026-12-07T01:38:59Z",
+  "url": "https://api.dexscreener.com/tokens/v1/solana/So11111111111111111111111111111111111111112",
+  "purpose": "one connectivity test only; response not used for a paper or live trade",
+  "calls": {
+    "api.dexscreener.com": 1
+  },
+  "fails": {},
+  "result": "OK",
+  "error": null,
+  "summary": {
+    "type": "list",
+    "n_pairs": 1,
+    "first_pair_symbols": "SOL/USDC",
+    "has_priceUsd": true
+  }
+}

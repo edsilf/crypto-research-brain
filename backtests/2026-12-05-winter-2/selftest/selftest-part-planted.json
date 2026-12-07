@@ -1,0 +1,100 @@
+{
+ "part": "planted",
+ "wall_s": 243.4475977420807,
+ "checks": [
+  {
+   "part": "planted",
+   "name": "DCA-PHASE on a 40-day planted cycle: mean g > 0, every gating control p <= 0.05",
+   "ok": true,
+   "info": {
+    "stats": {
+     "n": 462,
+     "mean": 0.03165599903027158,
+     "t": 14.207788712037969,
+     "n_clusters": 77,
+     "trade_t": 8.653327580226227,
+     "win": 0.5151515151515151,
+     "ties_zero": 122,
+     "median": 0.007600455628611199,
+     "dropped": 0
+    },
+    "ps": {
+     "random_day": 0.004975124378109453,
+     "phase_surrogate": 0.004975124378109453,
+     "shuffle": 0.004975124378109453
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "FIBGAP-21 on the same market has no phase information: random-day-in-month p > 0.05",
+   "ok": true,
+   "info": {
+    "stats": {
+     "n": 666,
+     "mean": -0.0021927519515070677,
+     "t": -0.5408990425128143,
+     "n_clusters": 77,
+     "trade_t": -0.31395597105364215,
+     "win": 0.46846846846846846,
+     "ties_zero": 18,
+     "median": -0.002438610467173446,
+     "dropped": 0
+    },
+    "ps": {
+     "random_day_month": 0.6517412935323383,
+     "anchor_offset": 0.31343283582089554
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "RANK-TOP3 picks the 4 planted coins of 12 far more than chance (share >= 0.6 vs 0.33)",
+   "ok": true,
+   "info": {
+    "n": 1831,
+    "share": 0.99399235390497
+   }
+  },
+  {
+   "part": "planted",
+   "name": "RANK-TOP3 planted: pf mean > 0, t > 3, every gating control p <= 0.05",
+   "ok": true,
+   "info": {
+    "pf": {
+     "n": 232,
+     "mean": 0.013686647967070784,
+     "t": 16.08135241449759,
+     "n_clusters": 122,
+     "trade_t": 14.395737575232763,
+     "win": 0.75
+    },
+    "ps": {
+     "random_rank": 0.004975124378109453,
+     "phase_surrogate": 0.004975124378109453,
+     "random_entry": 0.004975124378109453,
+     "shuffle": 0.004975124378109453
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "FW-STRONG detects a planted 14-day cycle (signals >= 5x the same walks without it)",
+   "ok": true,
+   "info": {
+    "planted": 14896,
+    "noise": 332
+   }
+  },
+  {
+   "part": "structural",
+   "name": "planted 14-day cycle: full-cycle hold gross mean < half-cycle hold gross mean (structural property of the registered FW exit)",
+   "ok": true,
+   "info": {
+    "full_cycle_mean": 0.02175018797947638,
+    "half_cycle_mean": 0.037512177811923834,
+    "n": 14835
+   }
+  }
+ ]
+}

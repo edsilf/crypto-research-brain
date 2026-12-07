@@ -1,0 +1,45 @@
+## fng.py
+3225 2018-02-01 00:00:00 2026-12-04 00:00:00 gaps: 2
+fresh extreme-fear entries (<=24 after 7d >24): 33
+non-overlap h=7: 33
+non-overlap h=30: 28
+non-overlap h=90: 17
+days <=24: 701 of 3225
+episodes of <=24: 110
+by year: {2018: 7, 2019: 7, 2020: 1, 2021: 5, 2022: 4, 2024: 2, 2025: 4, 2026: 3}
+after 30d >24: 14
+## prem.py
+2017-08-17 00:00:00 2026-10-31 00:00:00 3363
+pos share all: 0.59  median 0.0139  within .1: 0.674
+2018 pos share 0.416 n 365
+2019 pos share 0.54 n 365
+2020 pos share 0.719 n 366
+2021 pos share 0.885 n 365
+2022 pos share 0.611 n 365
+2023 pos share 0.748 n 365
+2024 pos share 0.519 n 366
+2025 pos share 0.6 n 365
+2026 pos share 0.132 n 304
+Rule A: days on 1240 entries(episodes) 39
+A entries by year: {2019: 5, 2020: 7, 2021: 9, 2023: 4, 2024: 7, 2025: 7}
+A on-share 2026: 0.0  last 30d on: 0
+B daily raw days 104 7d-dedupe events 24 by year {2018: 4, 2022: 10, 2025: 2, 2026: 8}
+   fwd30 mean -0.083 median -0.042 n 24 win 0.46
+   >+2sd events 16 fwd30 mean 0.125 median 0.101
+B 14dmean raw days 160 7d-dedupe events 24 by year {2018: 5, 2022: 9, 2024: 1, 2025: 1, 2026: 8}
+   fwd30 mean -0.126 median -0.123 n 24 win 0.33
+   >+2sd events 4 fwd30 mean 0.132 median 0.065
+all days fwd30 median 0.0157
+## recon.py
+stable lag 0 n 114 mean 0.0219 sd 0.0990 t 2.37
+    pre n 81 mean 0.0275 t 2.24
+    post n 33 mean 0.0082 t 0.78
+stable lag 1 n 114 mean 0.0264 sd 0.0974 t 2.89
+    pre n 81 mean 0.0308 t 2.61
+    post n 33 mean 0.0153 t 1.24
+uncond 14d mean 0.0211
+F&G h 7 n 33 mean -0.031 med -0.020 sd 0.107 t -1.65 | uncond mean 0.008
+F&G h 30 n 27 mean -0.020 med -0.022 sd 0.176 t -0.58 | uncond mean 0.037
+F&G h 90 n 16 mean -0.053 med -0.053 sd 0.224 t -0.95 | uncond mean 0.138
+## item 10 switch count (inline, ETH/BTC > 50d mean and 50d > 200d mean, Sundays, Coinbase ETH-USD/BTC-USD, from 2016-05-22)
+weeks 550 switches 48 entries to ETH 24

@@ -1,0 +1,723 @@
+{
+ "made": "2026-12-05 13:28 MST",
+ "synthetic_only": true,
+ "params": {
+  "planted_draws": 150,
+  "planted_nboot": 3000,
+  "null_seeds": 8,
+  "null_draws": 60,
+  "null_nboot": 1500
+ },
+ "n": 98,
+ "passed": 98,
+ "failed": [],
+ "parts": [
+  "selftest-part-e2e.json",
+  "selftest-part-guard.json",
+  "selftest-part-lookahead.json",
+  "selftest-part-null.json",
+  "selftest-part-parity.json",
+  "selftest-part-planted.json",
+  "selftest-part-units.json"
+ ],
+ "checks": [
+  {
+   "part": "e2e",
+   "name": "train step covers Block A + pre2022_unseen only and holdout step Block B + ten_year only (the ten-year window is never touched before the holdout)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "per-buy file written per block with entry/exit time, coin, gross, net, regime for all 7 weekly + 7 biweekly + M1 + M2 + B1",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "final writes results.json + results.md with verdicts, picks, coverage table, books, deltas, cost rows, regime block, not-measured list",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "DSR raised to --cum-trials 365 in the set statistics",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "regime chart written (own file) and its bucket sums equal the totals; verdicts are independent of it",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "every verdict is INSUFFICIENT SAMPLE (n < 100), FAIL or CANDIDATE (SCREEN); no 'confirmed'",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "pooled n = sum of coin n, Block A weekly pooled filled >= 100 on synthetic",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "Appendix A counts run on a synthetic market with prices never read (ts-only loader) and flag the 7 weekly variants",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "count_wd.py never touches a price column (no .o/.c/['o']/['c'] use) and uses the ts-only loader",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "accepts two distinct keys after the lock",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with no CODE LOCK row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses when the lock row quotes another CODE-HASHES sha",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with the Overseer 3 key only",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with the Lead Brain key only",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a single combined row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses two rows that both name Overseer 3",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses keys logged before the lock",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses keys followed by a weekly-dow AMENDMENT row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "a clearance row mentioning 'amendment' does not reset the floor",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a NOT CLEARED row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses an 8-hex PREREG prefix",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses different review prefixes",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses when the review prefix is only in the sha column",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses winter-2 clearance rows",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a review prefix shorter than 8 hex",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses an UNCLEARED row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses rows that omit 'clearance'",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "a later CODE LOCK that quotes the sha resets the floor (keys before it do not count)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "driver refuses on the real log now (no code lock / no clearance), reads no price and writes nothing",
+   "ok": true,
+   "info": "REFUSED: prereg/CODE-HASHES.sha256 missing"
+  },
+  {
+   "part": "guard",
+   "name": "driver refuses --cum-trials below 359 (raise-only)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "driver re-verifies code hashes, PREREG sha, data manifest and the BUS fee sha before reading a price",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "holdout step refuses without the logged picks sha and creates the one-time LOCK first",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "future perturbation after 2023-03-01: every fill, fill price, daily mark and regime label before the cut is unchanged (all 17 schedules x 3 coins)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "the perturbation does change later outcomes (the test has power)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "future perturbation after 2025-09-15: every fill, fill price, daily mark and regime label before the cut is unchanged (all 17 schedules x 3 coins)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "the perturbation does change later outcomes (the test has power)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "truncation invariance: opens at scheduled buy times equal on the full and the truncated series",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "null",
+   "name": "pure random walks (8 markets x 7 weekdays = 56 variants): none passes the edge gates",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "part": "null",
+   "name": "pure random walks: share of raw sign-flip p < 0.05 is at most 0.20 (nominal 0.05)",
+   "ok": true,
+   "info": 0.089
+  },
+  {
+   "part": "parity",
+   "name": "M-0008 engine.py sha recorded",
+   "ok": true,
+   "info": "eb29f94657e1c7181a8d4ba06d7342c26b3f78550bf65bb430c2b7d1c8be7e9a"
+  },
+  {
+   "part": "parity",
+   "name": "M1, M2, B1 buy lists identical to engine.py (block_A)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "M1, M2, B1 buy lists identical to engine.py (block_B)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "M1, M2, B1 buy lists identical to engine.py (ten_year)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "weekly and biweekly lists identical to engine.every_n_days_denver compositions",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "cost rows identical to lookback.rt_frac (gross, pf, pf2x, maker) for BTC, ETH, SOL",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "simulate() reproduces engine._simulate_with_marks and simulate_net (net, fills, max drawdown, Sharpe, every daily mark) on synthetic bars: 2 coins x 2 blocks x 5 schedules x 4 rows",
+   "ok": true,
+   "info": []
+  },
+  {
+   "part": "parity",
+   "name": "simulate_c3() reproduces bh10.book (net, max drawdown, daily marks) on synthetic bars",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] W-Wed (10% cheaper opens on Wed 01:00 Denver) has the largest t vs M1 and t > 3",
+   "ok": true,
+   "info": {
+    "W-Mon": -3.68,
+    "W-Tue": -3.3,
+    "W-Wed": 3.69,
+    "W-Thu": -3.36,
+    "W-Fri": -3.49,
+    "W-Sat": -3.3,
+    "W-Sun": -3.74
+   }
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] W-Wed: delta > 0 on Kraken and 2x rows; sign-flip p <= 0.01; random-weekday p <= 0.05",
+   "ok": true,
+   "info": [
+    0.0016661112962345886,
+    0.006622516556291391
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] the best-weekly-day rule picks W-Wed",
+   "ok": true,
+   "info": [
+    [
+     "W-Wed",
+     2011.551993
+    ],
+    [
+     "W-Thu",
+     1527.592111
+    ],
+    [
+     "W-Fri",
+     1524.477716
+    ]
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] B-Wed (biweekly on the planted day) beats the other biweekly days on net",
+   "ok": true,
+   "info": [
+    [
+     "B-Wed",
+     2027.951659
+    ],
+    [
+     "B-Tue",
+     1533.548839
+    ],
+    [
+     "B-Thu",
+     1527.206313
+    ]
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] the six other weekdays are not detected (t <= 3)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] W-Wed (10% cheaper opens on Wed 01:00 Denver) has the largest t vs M1 and t > 3",
+   "ok": true,
+   "info": {
+    "W-Mon": -2.24,
+    "W-Tue": -2.43,
+    "W-Wed": 3.96,
+    "W-Thu": -2.31,
+    "W-Fri": -2.31,
+    "W-Sat": -2.16,
+    "W-Sun": -2.28
+   }
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] W-Wed: delta > 0 on Kraken and 2x rows; sign-flip p <= 0.01; random-weekday p <= 0.05",
+   "ok": true,
+   "info": [
+    0.0006664445184938354,
+    0.006622516556291391
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] the best-weekly-day rule picks W-Wed",
+   "ok": true,
+   "info": [
+    [
+     "W-Wed",
+     -118.069062
+    ],
+    [
+     "W-Sat",
+     -397.918161
+    ],
+    [
+     "W-Sun",
+     -401.734008
+    ]
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] B-Wed (biweekly on the planted day) beats the other biweekly days on net",
+   "ok": true,
+   "info": [
+    [
+     "B-Wed",
+     -122.249756
+    ],
+    [
+     "B-Sun",
+     -404.204517
+    ],
+    [
+     "B-Sat",
+     -404.750304
+    ]
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] the six other weekdays are not detected (t <= 3)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "planted W-Wed passes G1-G5 and G7 in both blocks (n>=100, t>3, delta>0 on pf and 2x, Holm7<0.05, random-weekday p, PBO)",
+   "ok": true,
+   "info": {
+    "A": {
+     "G1_n>=100": true,
+     "G2_t>3": true,
+     "G3_delta>0_pf_and_2x": true,
+     "G4_holm7<0.05": true,
+     "G5_random_weekday_p<=0.05": true,
+     "G6_dsr359>=0.95": false,
+     "G7_pbo<=0.5(set)": true,
+     "passed": false
+    },
+    "B": {
+     "G1_n>=100": true,
+     "G2_t>3": true,
+     "G3_delta>0_pf_and_2x": true,
+     "G4_holm7<0.05": true,
+     "G5_random_weekday_p<=0.05": true,
+     "G6_dsr359>=0.95": false,
+     "G7_pbo<=0.5(set)": true,
+     "passed": false
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "DSR note: with var_sr over all 7 series the planted standout does not reach 0.95 (its own SR inflates var_sr); with var_sr of the six others (the descriptive dsr_loo) it does (mechanism shown, rule unchanged)",
+   "ok": true,
+   "info": {
+    "block_A": [
+     1.697067804280726e-07,
+     0.9998847633775818
+    ],
+    "block_B": [
+     0.0044964491994046295,
+     0.9993137040054157
+    ]
+   }
+  },
+  {
+   "part": "planted",
+   "name": "verdict wording: gates all True in both blocks reads CANDIDATE (SCREEN), viewed window",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "verdict wording: the planted effect with the DSR gate failing reads FAIL (not CANDIDATE)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "verdict wording: n < 100 reads INSUFFICIENT SAMPLE (never a bare FAIL or pass)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "planted: the cost-row table has gross, pf, pf2x, maker, bus, bus2x",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "W-Mon: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 366
+  },
+  {
+   "part": "units",
+   "name": "B-Mon: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Tue: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Tue: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Wed: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Wed: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Thu: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Thu: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Fri: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Fri: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Sat: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Sat: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Sun: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 366
+  },
+  {
+   "part": "units",
+   "name": "B-Sun: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "seven weekly variants start on seven consecutive local days",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "calendar counts: Block A has >= 100 weekly buys per weekday for BTC/ETH",
+   "ok": true,
+   "info": 366
+  },
+  {
+   "part": "units",
+   "name": "B-Fri equals M-0008 B1 exactly",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "Holm m = 7 (padded) known values",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "Holm with fewer p-values than m pads with p = 1",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "cost rows: gross 0; pf = max(1.6% + measured, 0.7%); pf2x = 2x; maker = 0.8% + measured; BUS_TT = 2 x taker + measured; BUS_TT_2X = 2x that",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "BUS rows are not measured when the fee file gives no value (rows list shrinks, never invented)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "BUS_BASE_TAKER_PCT parses from the shared fee file (value read, not hard-coded here)",
+   "ok": true,
+   "info": "BUS_BASE_TAKER_PCT: 0.02%"
+  },
+  {
+   "part": "units",
+   "name": "gross row: no fees, equity identity net = eq_end - 1000 and fees_usd = 0",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "fees reduce net (pf < gross row), fees_usd > 0 and gross_usd = net + fees (M-0008 definition)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "net_only equals simulate net",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "a placeholder bar at a scheduled buy is skipped (counted) and its cash stays undeployed",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "sum of the monthly paired differences = delta net $ exactly",
+   "ok": true,
+   "info": [
+    -13.330727154645047,
+    -13.330727154645047
+   ]
+  },
+  {
+   "part": "units",
+   "name": "paired_stats returns t, sign-flip p in (0,1], CI containing the total's bulk",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "SOL effective start = first full Denver day after its first 1h bar",
+   "ok": true,
+   "info": "2021-06-17 00:00:00-06:00"
+  },
+  {
+   "part": "units",
+   "name": "SOL Block A starts after 2021-06-17 and BTC/ETH at the window start",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "random-weekday control: at most one buy per Denver week, all at 01:00 Denver, in the window",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "regime label follows REGIME-RULE View 1 (R = close(D-1)/close(D-91) - 1, +-15%)",
+   "ok": true,
+   "info": [
+    "Rising",
+    0.5467899881317211
+   ]
+  },
+  {
+   "part": "units",
+   "name": "first 91 days of history are Unlabeled",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "per-buy rows: entry/exit time, coin, gross and net; regime buckets sum to the total",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "C3 buy-and-hold: one fill, net < gross by the round-trip cost",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

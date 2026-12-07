@@ -1,0 +1,21 @@
+written_at=2026-12-05 12:58 PM MST (PREREG-LOG rows 12:59 MST)
+rule_sha=eb9264e764b4a49bb4c2fd2a43208a7598625fb62dc74ebb1bd137b6a61d7225
+script_sha=c59a1348f3c8c5431df074a78e0cb6e9a695638cfc1e80926a1aab53f7e8e1f4
+set=2026-12-04-four-mood n=8167
+  results-regimes.md sha256=dea7fc4b1f251599741a221240aec5237278803002c4ae4db11715f31c72c13f
+  trades csv sha256=aa5623702ba99751156f91d279b5495c03d5a0218f03b824f780426658393c9e
+  regime-stats sha256=93a8be14baf155503f90c75befe55f89d0e2da32562701dbfdaafab6d2db3086
+  chart sha256=08e2f448d5c84a17f1d481f023fad0e4c754727ebeb06f174690c1e99e041537
+  note: RF-HOLD and source-as-written not measured
+set=2026-12-04-phi-designs n=4659
+  results-regimes.md sha256=229e4980bf19226d6c9045a63a23b145f24bd6322bab1296c70f062a42420815
+  trades csv sha256=857ad11efaac9af0d641f89ea6da1074fbf064a2ebe805f794ab9e23da4fff9b
+  regime-stats sha256=540bec2e76c98aa30727ea9523760e848303d44828418c28f055a27bfcff4c53
+  chart sha256=e38473909211d03e6eabe15b7aa17b68be5a27907f93ad431c2d31d44a070e0e
+  note: 136 unlabeled
+set=2026-12-04-pulse-set n=2854
+  results-regimes.md sha256=cacea922b5e7052e3e9bdbf0cefbdecad451593d9ec37281c05c244b35dcdd98
+  trades csv sha256=cecc132076eecd3912820db6a1430bbe807a8a3607cbd950e541396a526555c4
+  regime-stats sha256=64e8450270c5f66fc09deed5749449790c949ec865d3cf22339914e99b780c37
+  chart sha256=24a45c31e8b33f97eb17f1df86bffbe4be5b084ae1f21a3cd383f4a7d7b2df2f
+  note: TK-4h and TK-1d not measured; 141 unlabeled

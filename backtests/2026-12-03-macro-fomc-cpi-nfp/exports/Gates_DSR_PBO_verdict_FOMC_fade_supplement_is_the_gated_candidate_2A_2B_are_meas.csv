@@ -1,0 +1,5 @@
+asset,row,holdout n,net bps,net t,placebo p,G1,G2,G3,G4,G5 (2x),DSR,PBO,verdict
+BTC,BUS,7,-63.6,-2.21,0.459,False,False,False,False,False,0.0000,0.188,**FAIL**
+BTC,KT1,7,-158.5,-5.52,0.449,False,False,False,False,False,0.0000,0.019,**FAIL**
+ETH,BUS,7,-65.8,-2.28,0.481,False,False,False,False,False,0.0000,0.275,**FAIL**
+ETH,KT1,7,-158.4,-5.49,0.487,False,False,False,False,False,0.0000,0.114,**FAIL**

@@ -1,0 +1,6 @@
+url=https://docs.jito.wtf/lowlatencytxnsend/
+fetch_utc=2026-12-04T15:07:19Z
+fetch_mst=2026-12-04 08:07:19 MST (America/Denver)
+curl_result=200 https://docs.jito.wtf/lowlatencytxnsend/
+a14aefb0f3b5f1b6a8fb0a83adfabe2bbb73bfd3f56e71c4c08294f02da83ddc  <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-lowlatency.body
+98161 <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-lowlatency.body

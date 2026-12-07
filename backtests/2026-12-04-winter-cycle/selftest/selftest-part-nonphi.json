@@ -1,0 +1,37 @@
+{
+ "part": "nonphi",
+ "wall_s": 212.5811791419983,
+ "checks": [
+  {
+   "check": "non-phi planted cycles: PHI-HALF primary placebo p > 0.05 (phi not credited for any tidy cycle)",
+   "passed": true,
+   "n": 0,
+   "mean": null,
+   "t": null,
+   "ps": {
+    "primary_placebo": 1.0,
+    "random_entry": 1.0,
+    "shuffle": 1.0,
+    "phase_surrogate": 1.0
+   },
+   "gross": null,
+   "dsurr": null,
+   "wall": 10.942023515701294
+  },
+  {
+   "check": "non-phi planted cycles: STRONG-HALF detects the cycle (phase surrogate p <= 0.05, mean > 0)",
+   "passed": true,
+   "n": 457,
+   "mean": 0.01408231324274392,
+   "t": 15.559022566513866,
+   "ps": {
+    "phase_surrogate": 0.004975124378109453,
+    "random_entry": 0.004975124378109453,
+    "shuffle": 0.004975124378109453
+   },
+   "gross": 0.01582983204616546,
+   "dsurr": null,
+   "wall": 201.53184127807617
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Funding extremes -> next-24h spot return (spec Test 3) + RohOnChain (a) funding fade
+Rerun: `python3 run_backtest.py` (about 25 s). Refetch: `python3 fetch_data.py` (Kraken Futures historicalfundingrates, Hyperliquid fundingHistory, Coinbase hourly spot; no Binance).
+- Pre-registration (read-only, hashed in `../PREREG-LOG.md`): `test_plan.md`, `test_plan-amendment-20261203-2215.md`, `test_plan-amendment-20261203-2225.md`, `test_plan-amendment-20261203-2252.md` (cost rule, revised direction splits: prior completed day / 00:00 UTC to the event hour; no F7 same-day label; F7 -1.85 sd supplement not run).
+- `run_backtest.py` = v1 (strict prior-180d mid-rank, non-overlapping 24h blocks, holdout 2026, RohOnChain (a) L=90d tuned on the first 70% of each dataset). `run_legacy_v0.py` is imported for the data class and kept with `results_v0_legacy.*`. Intermediate/placeholder outputs moved to `../_archive/2026-12-03-not-results/` (not results). Amendment 4: `test_plan-amendment-20261203-2259.md`. Kraken fit n=0 (2026 is the only post-warmup sample). Info-only; no paper promotion. Cell-level CSVs in `exports/`; trade-level series deferred to the next rerun.
+- Costs: see `results.md` (max(fees + measured spread + slippage, 0.70% RT), 2x hurdle, sensitivity rows). Research only; cannot enter paper trading without a new Overseer review.
+
+- Amendment 3: status rejected-for-money; S_BA14 in the headline; any retest needs a new unseen holdout (2026 has been seen).

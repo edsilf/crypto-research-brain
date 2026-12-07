@@ -1,0 +1,9 @@
+{
+ "bars": 5220000,
+ "gen_s": 3.843224287033081,
+ "signals_s": 2.797746419906616,
+ "train_no_controls_s": 4.802527904510498,
+ "holdout_no_controls_s": 3.2663044929504395,
+ "trades_train_total_42_variants": 7194831,
+ "max_trades_one_variant": 1237501
+}

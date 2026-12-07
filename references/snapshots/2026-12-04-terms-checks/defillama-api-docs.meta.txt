@@ -1,0 +1,6 @@
+url=https://api-docs.defillama.com/
+fetch_utc=2026-12-04T15:08:39Z
+fetch_mst=2026-12-04 08:08:39 MST (America/Denver)
+curl_result=200 https://api-docs.defillama.com/
+003fd506def1a87a2a023397ef366fbf33fed5922767102287dbff33e0cea30e  <brain-root>/references/snapshots/2026-12-04-terms-checks/defillama-api-docs.body
+5158 <brain-root>/references/snapshots/2026-12-04-terms-checks/defillama-api-docs.body

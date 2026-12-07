@@ -1,0 +1,22 @@
+{
+ "part": "lookahead",
+ "written": "2026-12-05T11:19:25-07:00",
+ "elapsed_s": 7.4,
+ "n_checks": 1,
+ "n_pass": 1,
+ "checks": [
+  {
+   "name": "a_no_lookahead_perturb_after_k_leaves_past_unchanged",
+   "pass_": true,
+   "ks": [
+    12000,
+    20000,
+    27000
+   ],
+   "arrays_and_variants_checked": "features, raw, conf, intents, FM-FULL/CALM/RANGE/NERV trades+hourly equity (0.5% sizing, 2% K2, R:R rule on), RF-HOLD hourly equity, FM-FULL source-as-written book trades+hourly equity",
+   "mismatches": "[]"
+  }
+ ],
+ "extra": {},
+ "synthetic_only": true
+}

@@ -1,0 +1,1165 @@
+{
+  "timestamp": "2026-12-03 22:03:21 MST",
+  "binance_us": [
+    {
+      "symbol": "BTCUSD",
+      "bookTicker": {
+        "bid": 51662.98,
+        "bidQty": 0.00076,
+        "ask": 51678.24,
+        "askQty": 0.02002,
+        "mid": 51670.61,
+        "spread": 15.26,
+        "spread_bps": 2.9533229818653197,
+        "top_bid_usd": 39.2638648,
+        "top_ask_usd": 1034.5983648
+      },
+      "latency_s": 0.98,
+      "depth_top": {
+        "bid": 51672.25,
+        "bidQty": 0.00038,
+        "ask": 51685.17,
+        "askQty": 0.02147,
+        "mid": 51678.71,
+        "spread": 12.92,
+        "spread_bps": 2.500062404808479,
+        "top_bid_usd": 19.635455,
+        "top_ask_usd": 1109.6805999,
+        "lastUpdateId": 4766270560
+      },
+      "book_vs_depth_mid_diff": -8.1,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 51685.17,
+          "slip_bps": 1.2500312024042395,
+          "worst": 51685.17
+        },
+        "500": {
+          "filled": true,
+          "vwap": 51685.17,
+          "slip_bps": 1.2500312024042395,
+          "worst": 51685.17
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 51685.17,
+          "slip_bps": 1.2500312024042395,
+          "worst": 51685.17
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 51686.20994221026,
+          "slip_bps": 1.4512634332901262,
+          "worst": 51687.04
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 51686.731579304396,
+          "slip_bps": 1.5522019230733752,
+          "worst": 51687.3
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 51687.01578808942,
+          "slip_bps": 1.6071972557782257,
+          "worst": 51687.3
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 51690.014841763965,
+          "slip_bps": 2.187523985014701,
+          "worst": 51695.22
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 51666.84574344402,
+          "slip_bps": 2.295772583329347,
+          "worst": 51659.12
+        },
+        "500": {
+          "filled": true,
+          "vwap": 51660.66496384641,
+          "slip_bps": 3.491773721439875,
+          "worst": 51659.12
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 51659.892470372106,
+          "slip_bps": 3.6412537441221975,
+          "worst": 51659.12
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 51656.10192637139,
+          "slip_bps": 4.374736449227887,
+          "worst": 51648.94
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 51652.520714924874,
+          "slip_bps": 5.067712618044522,
+          "worst": 51648.94
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 51650.292226808284,
+          "slip_bps": 5.498932382737978,
+          "worst": 51646.61
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 51645.404598671405,
+          "slip_bps": 6.444704468938014,
+          "worst": 51637.82
+        }
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "bookTicker": {
+        "bid": 51714.77,
+        "bidQty": 0.12274,
+        "ask": 51734.96,
+        "askQty": 0.00148,
+        "mid": 51724.865,
+        "spread": 20.19,
+        "spread_bps": 3.903345131978595,
+        "top_bid_usd": 6347.4708698,
+        "top_ask_usd": 76.5677408
+      },
+      "latency_s": 0.968,
+      "depth_top": {
+        "bid": 51715.55,
+        "bidQty": 0.12274,
+        "ask": 51726.1,
+        "askQty": 0.00148,
+        "mid": 51720.825,
+        "spread": 10.55,
+        "spread_bps": 2.039797315684736,
+        "top_bid_usd": 6347.566607,
+        "top_ask_usd": 76.554628,
+        "lastUpdateId": 3525481476
+      },
+      "book_vs_depth_mid_diff": 4.04,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 51726.1211008067,
+          "slip_bps": 1.0239784084445145,
+          "worst": 51726.19
+        },
+        "500": {
+          "filled": true,
+          "vwap": 51740.356938896584,
+          "slip_bps": 3.776416732831175,
+          "worst": 51744.6
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 51742.47838246189,
+          "slip_bps": 4.186588760309326,
+          "worst": 51744.6
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 51747.274619765165,
+          "slip_bps": 5.113920701219839,
+          "worst": 51751.21
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 51749.24223506401,
+          "slip_bps": 5.494350692204096,
+          "worst": 51751.21
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 51750.22609882629,
+          "slip_bps": 5.68457653687776,
+          "worst": 51751.21
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 51752.486042800694,
+          "slip_bps": 6.1215270252727985,
+          "worst": 51755.59
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 51715.55,
+          "slip_bps": 1.019898657842368,
+          "worst": 51715.55
+        },
+        "500": {
+          "filled": true,
+          "vwap": 51715.55,
+          "slip_bps": 1.019898657842368,
+          "worst": 51715.55
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 51715.55,
+          "slip_bps": 1.019898657842368,
+          "worst": 51715.55
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 51715.55,
+          "slip_bps": 1.019898657842368,
+          "worst": 51715.55
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 51715.55,
+          "slip_bps": 1.019898657842368,
+          "worst": 51715.55
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 51713.85586385593,
+          "slip_bps": 1.3474526255272863,
+          "worst": 51708.72
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 51706.51293306571,
+          "slip_bps": 2.767176844973225,
+          "worst": 51693.28
+        }
+      }
+    },
+    {
+      "symbol": "ETHUSD",
+      "bookTicker": {
+        "bid": 1572.64,
+        "bidQty": 1.4274,
+        "ask": 1572.7,
+        "askQty": 0.0134,
+        "mid": 1572.67,
+        "spread": 0.06,
+        "spread_bps": 0.38151678355917007,
+        "top_bid_usd": 2244.786336,
+        "top_ask_usd": 21.07418
+      },
+      "latency_s": 0.973,
+      "depth_top": {
+        "bid": 1572.78,
+        "bidQty": 0.0134,
+        "ask": 1572.98,
+        "askQty": 0.0067,
+        "mid": 1572.88,
+        "spread": 0.2,
+        "spread_bps": 1.2715528203041555,
+        "top_bid_usd": 21.075252,
+        "top_ask_usd": 10.538966,
+        "lastUpdateId": 4024168292
+      },
+      "book_vs_depth_mid_diff": -0.21,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 1573.3050067701704,
+          "slip_bps": 2.7020927862921793,
+          "worst": 1573.37
+        },
+        "500": {
+          "filled": true,
+          "vwap": 1573.3570009244584,
+          "slip_bps": 3.0326593539135986,
+          "worst": 1573.37
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 1573.3635004353796,
+          "slip_bps": 3.073981711126732,
+          "worst": 1573.37
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 1573.3729866271074,
+          "slip_bps": 3.1342926803531452,
+          "worst": 1573.43
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 1573.4014927970732,
+          "slip_bps": 3.3155281844336764,
+          "worst": 1573.43
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 1573.4639127141554,
+          "slip_bps": 3.7123792924785786,
+          "worst": 1574.28
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 1573.9540191161755,
+          "slip_bps": 6.828360181168078,
+          "worst": 1574.29
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 1572.717396737051,
+          "slip_bps": 1.033793187966282,
+          "worst": 1572.69
+        },
+        "500": {
+          "filled": true,
+          "vwap": 1572.6954792710499,
+          "slip_bps": 1.1731392665061522,
+          "worst": 1572.69
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 1572.6927396307524,
+          "slip_bps": 1.1905572532396829,
+          "worst": 1572.69
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 1572.6646321683152,
+          "slip_bps": 1.3692578689081603,
+          "worst": 1572.38
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 1572.5223032042973,
+          "slip_bps": 2.2741518469479653,
+          "worst": 1572.38
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 1572.4409624375076,
+          "slip_bps": 2.791297254034101,
+          "worst": 1572.1
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 1572.033285764743,
+          "slip_bps": 5.383209369163975,
+          "worst": 1571.53
+        }
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "bookTicker": {
+        "bid": 1575.31,
+        "bidQty": 0.0224,
+        "ask": 1575.41,
+        "askQty": 0.0225,
+        "mid": 1575.36,
+        "spread": 0.1,
+        "spread_bps": 0.6347755433678651,
+        "top_bid_usd": 35.286944,
+        "top_ask_usd": 35.446725
+      },
+      "latency_s": 0.988,
+      "depth_top": {
+        "bid": 1574.8,
+        "bidQty": 1.3176,
+        "ask": 1575.1,
+        "askQty": 0.0112,
+        "mid": 1574.95,
+        "spread": 0.3,
+        "spread_bps": 1.904822375313502,
+        "top_bid_usd": 2074.95648,
+        "top_ask_usd": 17.64112,
+        "lastUpdateId": 3245230373
+      },
+      "book_vs_depth_mid_diff": 0.41,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 1575.2435653581642,
+          "slip_bps": 1.8639662094943017,
+          "worst": 1575.39
+        },
+        "500": {
+          "filled": true,
+          "vwap": 1575.360710893663,
+          "slip_bps": 2.607771000114702,
+          "worst": 1575.39
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 1575.375355310697,
+          "slip_bps": 2.7007543775804423,
+          "worst": 1575.39
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 1575.4025226636231,
+          "slip_bps": 2.873250983352524,
+          "worst": 1575.6
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 1575.5012551437337,
+          "slip_bps": 3.5001437743015047,
+          "worst": 1575.6
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 1575.904712496787,
+          "slip_bps": 6.061859086237605,
+          "worst": 1576.38
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 1576.1898506000418,
+          "slip_bps": 7.8723172166850235,
+          "worst": 1576.38
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 1574.8,
+          "slip_bps": 0.952411187656751,
+          "worst": 1574.8
+        },
+        "500": {
+          "filled": true,
+          "vwap": 1574.8,
+          "slip_bps": 0.952411187656751,
+          "worst": 1574.8
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 1574.8,
+          "slip_bps": 0.952411187656751,
+          "worst": 1574.8
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 1574.7472859909788,
+          "slip_bps": 1.2871139339109656,
+          "worst": 1574.49
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 1574.5967346780737,
+          "slip_bps": 2.2430256320914626,
+          "worst": 1574.43
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 1574.500341249121,
+          "slip_bps": 2.8550668330993467,
+          "worst": 1573.81
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 1574.0794707619634,
+          "slip_bps": 5.527345236589543,
+          "worst": 1573.76
+        }
+      }
+    },
+    {
+      "symbol": "SOLUSD",
+      "bookTicker": {
+        "bid": 67.28,
+        "bidQty": 13.158,
+        "ask": 67.31,
+        "askQty": 0.344,
+        "mid": 67.295,
+        "spread": 0.03,
+        "spread_bps": 4.45798350546103,
+        "top_bid_usd": 885.27024,
+        "top_ask_usd": 23.15464
+      },
+      "latency_s": 0.959,
+      "depth_top": {
+        "bid": 67.29,
+        "bidQty": 12.983,
+        "ask": 67.33,
+        "askQty": 34.128,
+        "mid": 67.31,
+        "spread": 0.04,
+        "spread_bps": 5.942653394740752,
+        "top_bid_usd": 873.62607,
+        "top_ask_usd": 2297.83824,
+        "lastUpdateId": 2412986915
+      },
+      "book_vs_depth_mid_diff": -0.015,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 67.33,
+          "slip_bps": 2.971326697370376,
+          "worst": 67.33
+        },
+        "500": {
+          "filled": true,
+          "vwap": 67.33,
+          "slip_bps": 2.971326697370376,
+          "worst": 67.33
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 67.33,
+          "slip_bps": 2.971326697370376,
+          "worst": 67.33
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 67.33161685264042,
+          "slip_bps": 3.211536568180761,
+          "worst": 67.35
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 67.34080717173137,
+          "slip_bps": 4.5769085917950685,
+          "worst": 67.35
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 67.3602683586705,
+          "slip_bps": 7.468185807532272,
+          "worst": 67.38
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 67.37685710066489,
+          "slip_bps": 9.932714405718672,
+          "worst": 67.4
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 67.29,
+          "slip_bps": 2.971326697370376,
+          "worst": 67.29
+        },
+        "500": {
+          "filled": true,
+          "vwap": 67.29,
+          "slip_bps": 2.971326697370376,
+          "worst": 67.29
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 67.28873609660742,
+          "slip_bps": 3.1591001920334953,
+          "worst": 67.28
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 67.28349416641905,
+          "slip_bps": 3.9378745477565777,
+          "worst": 67.28
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 67.27808884462179,
+          "slip_bps": 4.740923395960648,
+          "worst": 67.27
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 67.26654400469832,
+          "slip_bps": 6.456097950033644,
+          "worst": 67.25
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 67.25291468210214,
+          "slip_bps": 8.48095645488864,
+          "worst": 67.23
+        }
+      }
+    },
+    {
+      "symbol": "SOLUSDT",
+      "bookTicker": {
+        "bid": 67.41,
+        "bidQty": 0.346,
+        "ask": 67.42,
+        "askQty": 0.348,
+        "mid": 67.415,
+        "spread": 0.01,
+        "spread_bps": 1.4833494029518652,
+        "top_bid_usd": 23.32386,
+        "top_ask_usd": 23.46216
+      },
+      "latency_s": 0.975,
+      "depth_top": {
+        "bid": 67.41,
+        "bidQty": 0.346,
+        "ask": 67.42,
+        "askQty": 0.348,
+        "mid": 67.415,
+        "spread": 0.01,
+        "spread_bps": 1.4833494029518652,
+        "top_bid_usd": 23.32386,
+        "top_ask_usd": 23.46216,
+        "lastUpdateId": 1813019289
+      },
+      "book_vs_depth_mid_diff": 0.0,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 67.43530650266742,
+          "slip_bps": 3.0121638607749532,
+          "worst": 67.44
+        },
+        "500": {
+          "filled": true,
+          "vwap": 67.43906124826742,
+          "slip_bps": 3.5691238251760167,
+          "worst": 67.44
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 67.43953062086688,
+          "slip_bps": 3.6387481816923186,
+          "worst": 67.44
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 67.4398122475627,
+          "slip_bps": 3.680523260802905,
+          "worst": 67.44
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 67.44694416012504,
+          "slip_bps": 4.738435084927135,
+          "worst": 67.46
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 67.4534714483124,
+          "slip_bps": 5.706659988489748,
+          "worst": 67.46
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 67.46276625856775,
+          "slip_bps": 7.085405112772798,
+          "worst": 67.48
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 67.40233212069137,
+          "slip_bps": 1.8790891209113816,
+          "worst": 67.4
+        },
+        "500": {
+          "filled": true,
+          "vwap": 67.40046641122757,
+          "slip_bps": 2.155839022833836,
+          "worst": 67.4
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 67.4002332048069,
+          "slip_bps": 2.1904316833214224,
+          "worst": 67.4
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 67.4000932817291,
+          "slip_bps": 2.211187164710834,
+          "worst": 67.4
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 67.38940814954707,
+          "slip_bps": 3.7961656089787796,
+          "worst": 67.37
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 67.37970267718552,
+          "slip_bps": 5.235826272266601,
+          "worst": 67.37
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 67.36953340877704,
+          "slip_bps": 6.744284094482042,
+          "worst": 67.36
+        }
+      }
+    },
+    {
+      "symbol": "XRPUSD",
+      "bookTicker": {
+        "bid": 0.8412,
+        "bidQty": 632.7,
+        "ask": 0.8414,
+        "askQty": 38.5,
+        "mid": 0.8413,
+        "spread": 0.0002,
+        "spread_bps": 2.3772732675621064,
+        "top_bid_usd": 532.22724,
+        "top_ask_usd": 32.3939
+      },
+      "latency_s": 0.943,
+      "depth_top": {
+        "bid": 0.8412,
+        "bidQty": 632.7,
+        "ask": 0.8414,
+        "askQty": 38.5,
+        "mid": 0.8413,
+        "spread": 0.0002,
+        "spread_bps": 2.3772732675621064,
+        "top_bid_usd": 532.22724,
+        "top_ask_usd": 32.3939,
+        "lastUpdateId": 631909832
+      },
+      "book_vs_depth_mid_diff": 0.0,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 0.8414676034972653,
+          "slip_bps": 1.9921965679942384,
+          "worst": 0.8415
+        },
+        "500": {
+          "filled": true,
+          "vwap": 0.8414935204998921,
+          "slip_bps": 2.3002555555943283,
+          "worst": 0.8415
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 0.8414967602374731,
+          "slip_bps": 2.3387642633196926,
+          "worst": 0.8415
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 0.841555411028102,
+          "slip_bps": 3.035909046738227,
+          "worst": 0.8416
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 0.8415897702550715,
+          "slip_bps": 3.4443154055810203,
+          "worst": 0.8417
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 0.8416736538428007,
+          "slip_bps": 4.4413864590597365,
+          "worst": 0.8418
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 0.8418673984360043,
+          "slip_bps": 6.744305669848569,
+          "worst": 0.8421
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 0.8412,
+          "slip_bps": 1.1886366337810532,
+          "worst": 0.8412
+        },
+        "500": {
+          "filled": true,
+          "vwap": 0.8412,
+          "slip_bps": 1.1886366337810532,
+          "worst": 0.8412
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 0.8411075271862755,
+          "slip_bps": 2.2878023739986513,
+          "worst": 0.841
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 0.8410430075752353,
+          "slip_bps": 3.0547061067946366,
+          "worst": 0.841
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 0.8410213223718801,
+          "slip_bps": 3.312464377985523,
+          "worst": 0.8409
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 0.840931825313868,
+          "slip_bps": 4.376259195673039,
+          "worst": 0.8408
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 0.8407781734765624,
+          "slip_bps": 6.202621222366136,
+          "worst": 0.8405
+        }
+      }
+    },
+    {
+      "symbol": "DOGEUSD",
+      "bookTicker": {
+        "bid": 0.05558,
+        "bidQty": 21523.0,
+        "ask": 0.05561,
+        "askQty": 242.0,
+        "mid": 0.055595,
+        "spread": 3e-05,
+        "spread_bps": 5.396168720208652,
+        "top_bid_usd": 1196.24834,
+        "top_ask_usd": 13.45762
+      },
+      "latency_s": 0.957,
+      "depth_top": {
+        "bid": 0.05558,
+        "bidQty": 21523.0,
+        "ask": 0.05561,
+        "askQty": 242.0,
+        "mid": 0.055595,
+        "spread": 3e-05,
+        "spread_bps": 5.396168720208652,
+        "top_bid_usd": 1196.24834,
+        "top_ask_usd": 13.45762,
+        "lastUpdateId": 1154130035
+      },
+      "book_vs_depth_mid_diff": 0.0,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 0.05561865402857251,
+          "slip_bps": 4.2547043029964104,
+          "worst": 0.05562
+        },
+        "500": {
+          "filled": true,
+          "vwap": 0.05561973080050293,
+          "slip_bps": 4.448385736653578,
+          "worst": 0.05562
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 0.055624547125645275,
+          "slip_bps": 5.314709172636567,
+          "worst": 0.05563
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 0.05563090167729248,
+          "slip_bps": 6.457716933623917,
+          "worst": 0.05564
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 0.05564391113983986,
+          "slip_bps": 8.797758762452801,
+          "worst": 0.05568
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 0.05567120356891315,
+          "slip_bps": 13.706910497913041,
+          "worst": 0.0557
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 0.055699684867234284,
+          "slip_bps": 18.82990686829483,
+          "worst": 0.05573
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 0.05558,
+          "slip_bps": 2.698084360104326,
+          "worst": 0.05558
+        },
+        "500": {
+          "filled": true,
+          "vwap": 0.05558,
+          "slip_bps": 2.698084360104326,
+          "worst": 0.05558
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 0.05558,
+          "slip_bps": 2.698084360104326,
+          "worst": 0.05558
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 0.05557478454435099,
+          "slip_bps": 3.6362003145980277,
+          "worst": 0.05557
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 0.05555563473170386,
+          "slip_bps": 7.08072098140928,
+          "worst": 0.05551
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 0.05553280799063545,
+          "slip_bps": 11.186619185996966,
+          "worst": 0.05551
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 0.05550529688399023,
+          "slip_bps": 16.13510495723904,
+          "worst": 0.05547
+        }
+      }
+    },
+    {
+      "symbol": "ADAUSD",
+      "bookTicker": {
+        "bid": 0.13878,
+        "bidQty": 95.6,
+        "ask": 0.13887,
+        "askQty": 95.3,
+        "mid": 0.138825,
+        "spread": 9e-05,
+        "spread_bps": 6.482982171799027,
+        "top_bid_usd": 13.267368,
+        "top_ask_usd": 13.234311
+      },
+      "latency_s": 0.975,
+      "depth_top": {
+        "bid": 0.13878,
+        "bidQty": 95.2,
+        "ask": 0.13887,
+        "askQty": 95.3,
+        "mid": 0.138825,
+        "spread": 9e-05,
+        "spread_bps": 6.482982171799027,
+        "top_bid_usd": 13.211856,
+        "top_ask_usd": 13.234311,
+        "lastUpdateId": 1610503080
+      },
+      "book_vs_depth_mid_diff": 0.0,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 0.1388873528070555,
+          "slip_bps": 4.491468183360167,
+          "worst": 0.13889
+        },
+        "500": {
+          "filled": true,
+          "vwap": 0.13888947055333825,
+          "slip_bps": 4.644016087754416,
+          "worst": 0.13889
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 0.13889438547225605,
+          "slip_bps": 4.998053106865117,
+          "worst": 0.1389
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 0.13892379573642735,
+          "slip_bps": 7.116566643425118,
+          "worst": 0.13896
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 0.13899862588759598,
+          "slip_bps": 12.506817042750585,
+          "worst": 0.13914
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 0.13906927701452065,
+          "slip_bps": 17.596039223529665,
+          "worst": 0.13914
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 0.13911170217576682,
+          "slip_bps": 20.652056601246883,
+          "worst": 0.13914
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 0.13876264204070446,
+          "slip_bps": 4.491839315364307,
+          "worst": 0.13876
+        },
+        "500": {
+          "filled": true,
+          "vwap": 0.13876052840009215,
+          "slip_bps": 4.644091475444081,
+          "worst": 0.13876
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 0.1387509616034686,
+          "slip_bps": 5.3332178304630125,
+          "worst": 0.13874
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 0.13874438443354362,
+          "slip_bps": 5.806992001180801,
+          "worst": 0.13874
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 0.1386960039977778,
+          "slip_bps": 9.29198647377754,
+          "worst": 0.13856
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 0.1386141105356465,
+          "slip_bps": 15.1910293069323,
+          "worst": 0.13851
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 0.1385465926372082,
+          "slip_bps": 20.054555216408858,
+          "worst": 0.1385
+        }
+      }
+    },
+    {
+      "symbol": "AVAXUSD",
+      "bookTicker": {
+        "bid": 6.118,
+        "bidQty": 2.08,
+        "ask": 6.123,
+        "askQty": 2.08,
+        "mid": 6.1205,
+        "spread": 0.005,
+        "spread_bps": 8.16926721673066,
+        "top_bid_usd": 12.72544,
+        "top_ask_usd": 12.73584
+      },
+      "latency_s": 0.967,
+      "depth_top": {
+        "bid": 6.118,
+        "bidQty": 2.08,
+        "ask": 6.123,
+        "askQty": 2.08,
+        "mid": 6.1205,
+        "spread": 0.005,
+        "spread_bps": 8.16926721673066,
+        "top_bid_usd": 12.72544,
+        "top_ask_usd": 12.73584,
+        "lastUpdateId": 617960845
+      },
+      "book_vs_depth_mid_diff": 0.0,
+      "buy_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 6.125602137592201,
+          "slip_bps": 8.336145073444097,
+          "worst": 6.127
+        },
+        "500": {
+          "filled": true,
+          "vwap": 6.12710568765383,
+          "slip_bps": 10.792725518879253,
+          "worst": 6.128
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 6.128063103095005,
+          "slip_bps": 12.357002034155316,
+          "worst": 6.13
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 6.130154504881924,
+          "slip_bps": 15.774046045133417,
+          "worst": 6.133
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 6.133084565777743,
+          "slip_bps": 20.561336128980702,
+          "worst": 6.138
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 6.271596853693224,
+          "slip_bps": 246.87011468544182,
+          "worst": 6.915
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 7.050048953818624,
+          "slip_bps": 1518.7467589553544,
+          "worst": 7.7
+        }
+      },
+      "sell_impact_vs_depth_mid_bps": {
+        "100": {
+          "filled": true,
+          "vwap": 6.115381599811828,
+          "slip_bps": 8.36271577186789,
+          "worst": 6.115
+        },
+        "500": {
+          "filled": true,
+          "vwap": 6.115076316152425,
+          "slip_bps": 8.861504529980259,
+          "worst": 6.115
+        },
+        "1000": {
+          "filled": true,
+          "vwap": 6.115038157838105,
+          "slip_bps": 8.923849623225374,
+          "worst": 6.115
+        },
+        "2500": {
+          "filled": true,
+          "vwap": 6.112579379782896,
+          "slip_bps": 12.941132615152767,
+          "worst": 6.109
+        },
+        "5000": {
+          "filled": true,
+          "vwap": 6.110789165738258,
+          "slip_bps": 15.866079996310477,
+          "worst": 6.109
+        },
+        "10000": {
+          "filled": true,
+          "vwap": 6.108002733513933,
+          "slip_bps": 20.418701880675236,
+          "worst": 6.101
+        },
+        "25000": {
+          "filled": true,
+          "vwap": 6.101348813684624,
+          "slip_bps": 31.290231705540407,
+          "worst": 6.092
+        }
+      }
+    }
+  ]
+}

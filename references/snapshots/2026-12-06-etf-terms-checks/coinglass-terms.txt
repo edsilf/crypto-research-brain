@@ -1,0 +1,160 @@
+Terms of Service
+
+API
+Download APP
+English
+
+Market
+Stocks
+Exchanges
+Open InterestFunding Rate
+Liquidation
+Data
+Supercharts
+Legend
+WatchlistMore
+
+Search
+
+ /
+
+Login
+
+Terms of Service
+Effective Date: April 20, 2022
+
+Welcome to Coinglass ("we", "us", or "our"). These Terms of Service govern your access to and use of our website (coinglass.com) and related services (the "Service").
+
+Please read these Terms carefully before accessing or using the Service. By using the Service, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree, you must not use the Service.
+
+1. Nature of the Service
+
+Coinglass is a cryptocurrency data platform that provides market data, indicators, and related analytical content.
+
+We do not provide any services related to trading, order matching, custody, or settlement. All content is provided for informational purposes only and does not constitute investment advice.
+
+2. Eligibility
+
+You must be of legal age in your jurisdiction to use the Service.
+
+You agree not to:
+
+Use the Service in violation of any applicable laws or regulations;
+Engage in any unlawful or improper activities through the Service;
+Interfere with or disrupt the operation of the website or systems.
+
+3. Accounts and Access
+
+Certain features may require account registration.
+
+You are responsible for the accuracy and security of your account information and for all activities conducted under your account.
+
+We reserve the right to suspend or terminate your access in the following cases:
+
+Violation of these Terms;
+Abuse of the Service or data;
+Security risks or unlawful activities.
+
+4. Data and Intellectual Property
+
+All content available on the website and API, including but not limited to:
+
+Data;
+Charts;
+Indicators;
+Text and interface;
+
+is the intellectual property of Coinglass or its licensors.
+
+You are granted a limited, non-exclusive, non-transferable license to use the Service. You may not:
+
+Copy, sell, or redistribute data;
+Use the data for commercial purposes without authorization;
+Scrape, crawl, or extract data in bulk without permission.
+
+5. API Usage
+
+When using the Coinglass API, you agree to:
+
+Use the API only within the permitted scope;
+Not abuse endpoints or send excessive or abnormal requests;
+Not interfere with system stability.
+
+We reserve the right to limit or terminate API access at our discretion.
+
+6. Third-Party Services
+
+The Service may include data or links from third parties.
+
+We are not responsible for the content, services, or accuracy of third-party sources. You use such services at your own risk.
+
+7. Disclaimer
+
+All information provided through the Service is for reference purposes only and does not constitute investment advice.
+
+We do not guarantee the:
+
+Accuracy;
+Completeness;
+Timeliness;
+
+of any data. Any decisions made based on the Service are at your own risk.
+
+8. Limitation of Liability
+
+To the fullest extent permitted by law, Coinglass shall not be liable for:
+
+Data errors or delays;
+Service interruptions or unavailability;
+Any losses arising from the use of the Service.
+
+9. Service Changes and Termination
+
+We reserve the right at any time to:
+
+Modify, suspend, or discontinue the Service;
+Update features or content;
+Restrict access;
+
+without prior notice and without liability.
+
+10. Changes to Terms
+
+We may update these Terms from time to time.
+
+Your continued use of the Service after changes become effective constitutes your acceptance of the revised Terms.
+
+11. Governing Law
+
+These Terms shall be governed by and construed in accordance with the laws of Hong Kong.
+
+12. Contact Us
+
+If you have any questions regarding these Terms, please contact us at:
+
+[email redacted]
+
+Market
+
+Exchanges
+
+Search
+
+More
+
+APP
+
+About
+About UsContact UsDisclaimerTerms of UsePrivacy Policy
+
+Products
+StocksLegendAPPAPIChartBitcoin On-chain Metrics
+
+More
+Learning CenterAlertsCookie Preferences
+
+Community
+X(Twitter)Telegram
+
+© 2026 CoinGlass, all rights reserved
+

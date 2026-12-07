@@ -1,0 +1,226 @@
+Fibonacci retracements
+ are horizontal levels drawn at fixed fractions of a previous price swing, usually 0.382, 0.5 and 0.618, where traders expect a pullback to pause or turn. The ratios come from the sequence Leonardo of Pisa described in 1202, and R. N. Elliott linked that sequence to market waves by 1940.
+1
+·
+3
+1
+ J. J. O'Connor, E. F. Robertson (MacTutor History of Mathematics, University of St Andrews) · Leonardo Pisano Fibonacci · October 1998
+3
+ Market Technicians Association (now CMT Association), Technically Speaking, Vol. 33 No. 7 · Newsletter, January 2005: R. N. Elliott, the Fibonacci Summation Series (Educational Bulletin of 1 October 1940) and Nature's Law (June 1946) · January 2005
+ We measured 344 pullbacks of Bitcoin and Ether since 2017 and every first touch of a level after a confirmed swing. Pullbacks ended at the three Fibonacci levels as often as at control levels nearby, and price reacted to Fibonacci levels no better than to the controls.
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+How the levels are drawn
+Take a swing from a low L to a high H. The 0.618 retracement level is H − 0.618 × (H − L): after a rise from $100 to $200 it sits at $138.20, the 0.5 level at $150 and the 0.382 level at $161.80. In a downswing the levels are measured upwards from the low. Extensions such as 1.618 project the next move beyond the old extreme by the same fractions.
+The ratio of two neighbouring Fibonacci numbers, 89/144 for example, approaches 0.618, and 0.382 is 1 − 0.618. The 0.5 level is not a Fibonacci ratio; charting tools include it by convention.
+Origin
+Leonardo Pisano, known as Fibonacci, published Liber abaci in 1202; its rabbit problem produces the sequence 1, 1, 2, 3, 5, 8 in which each number is the sum of the two before.
+1
+1
+ J. J. O'Connor, E. F. Robertson (MacTutor History of Mathematics, University of St Andrews) · Leonardo Pisano Fibonacci · October 1998
+ Ralph Nelson Elliott brought the sequence into market analysis. In an Educational Bulletin of 1 October 1940 he wrote that the Fibonacci Summation Series is the basis of the Wave Principle, and his last work, Nature's Law: The Secret of the Universe, came out in June 1946.
+3
+3
+ Market Technicians Association (now CMT Association), Technically Speaking, Vol. 33 No. 7 · Newsletter, January 2005: R. N. Elliott, the Fibonacci Summation Series (Educational Bulletin of 1 October 1940) and Nature's Law (June 1946) · January 2005
+ Sources that date the link to 1946 miss the earlier bulletin. We found no reliable source naming who first drew retracement lines at 38.2% and 61.8% on a chart.
+Earlier research
+Empirical studies of retracements are few. Gurrib, Nourani and Bhaskaran (2022) applied Fibonacci retracements to leading US energy stocks and energy cryptocurrencies from November 2017 to January 2020; the levels tracked the stocks better than the cryptocurrencies, and their Fibonacci strategy beat 
+buy-and-hold
+ on that sample.
+4
+4
+ Ikhlaas Gurrib, Mohammad Nourani, Rajesh Kumar Bhaskaran (Financial Innovation 8, article 8) · Energy crypto currencies and leading U.S. energy stock prices: are Fibonacci retracements profitable? · 2022
+ We know of no test on Bitcoin that compares Fibonacci levels with control levels, so we ran one.
+What we tested
+We used 
+Binance
+ spot daily candles for BTCUSDT and ETHUSDT from 17 August 2017 to 4 December 2026.
+5
+5
+ Binance · Spot API: Market data endpoints, Kline/Candlestick data (GET /api/v3/klines)
+ Two questions, two tests.
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+Where pullbacks end. A zigzag on daily highs and lows confirms a turn once price moves 20% from the last extreme; we repeated it at 10% and 30%. Depth of a retracement = the next swing divided by the previous one, so 1.0 means price went all the way back. We counted retracements within ±0.03 of each Fibonacci level and of three control levels that no one draws, 0.45, 0.56 and 0.70, and compared each Fibonacci window with the windows on either side.
+How price reacts. A swing high is the highest high within ten days either side, known ten days later; the leg starts at the latest such swing low before it. After that we waited for the first touch of each level not yet reached, until price made a new high or broke the low, and measured the return from the level 7 and 30 days later and whether price got half-way back to the high before breaking the low.
+Where pullbacks ended
+Zigzag
+Coin
+Retracements
+At 0.382 / 0.5 / 0.618
+At 0.45 / 0.56 / 0.70
+Share at Fibonacci
+Share at controls
+10%
+BTC
+546
+13 / 23 / 32
+19 / 27 / 30
+12.5%
+13.9%
+20%
+BTC
+131
+3 / 7 / 8
+8 / 6 / 3
+13.7%
+13.0%
+30%
+BTC
+50
+2 / 1 / 3
+2 / 2 / 3
+12.0%
+14.0%
+10%
+ETH
+855
+21 / 43 / 46
+34 / 48 / 43
+12.9%
+14.6%
+20%
+ETH
+213
+7 / 7 / 19
+9 / 14 / 10
+15.5%
+15.5%
+30%
+ETH
+68
+3 / 2 / 3
+6 / 2 / 1
+11.8%
+13.2%
+Window ±0.03 around each level. Source: Binance, our calculation.
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+Depth of BTC and ETH pullbacks, 20% zigzag
+Dashed lines: the 0.382, 0.5 and 0.618 levels. Retracements do not cluster at them. Depths above 1.6 are not shown.
+Depth of BTC and ETH pullbacks, 20% zigzag
+Number of retracements by depth as a fraction of the previous swing, 344 in all
+0
+10
+20
+30
+40
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+0.382
+0.5
+0.618
+100%: back to the start
+algosys.terminal
+retracements
+Fibonacci levels
+Depth of BTC and ETH retracements on a 20% zigzag, with the 0.382, 0.5 and 0.618 levels. Source: Binance, our calculation.
+On every zigzag and on both coins the Fibonacci windows held about the same share of retracements as the control windows, and on the 10% zigzag slightly less.
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+ With BTC and ETH combined on the 20% zigzag, the three Fibonacci windows held 51 retracements; the same three windows shifted by −0.08 to +0.08 held between 42 and 52. Taken level by level, 0.618 held 27 against 20 and 15 in the windows to its left and right, 0.5 held 14 against 16 and 20, and 0.382 held 10 against 6 and 16. One level above its neighbours and one below is what noise looks like at these sample sizes. The histogram has its peak between 0.5 and 0.7 because that is the middle of the distribution, and half of all retracements went back to 0.97 of the swing or deeper.
+How price reacted to a touch
+Level touched
+BTC touches
+BTC higher after 30 days
+BTC half-way back to the high first
+ETH touches
+ETH higher after 30 days
+0.382
+6
+16.7%
+50.0%
+3
+33.3%
+0.5
+15
+40.0%
+46.7%
+14
+28.6%
+0.618
+16
+43.8%
+31.3%
+20
+35.0%
+0.45 (control)
+12
+25.0%
+41.7%
+8
+25.0%
+0.56 (control)
+12
+25.0%
+25.0%
+17
+35.3%
+0.70 (control)
+23
+52.2%
+47.8%
+25
+32.0%
+Any day
+54.0%
+51.9%
+Returns from the level price, as if a 
+limit order
+ had filled there. Source: Binance, our calculation.
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+After a pullback reached any level, Fibonacci or control, price was less often higher a month later than after a random day, because a touch also selects falling markets. Fibonacci levels did not stand out from the controls: on Bitcoin price went half-way back to the high first after 31% of touches of 0.618 and after 48% of touches of 0.70.
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+ With 3 to 25 touches per level, none of these differences is reliable.
+Our assessment
+On Bitcoin and Ether since 2017, Fibonacci retracement levels did not attract pullbacks more than arbitrary levels near them, and the first touch of a level did not produce a better bounce.
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+ Traders who draw these lines will still see price react at them, as it reacts at any level that happens to sit inside a pullback. Our test uses mechanical swings; a trader choosing swings by eye may get other results, and they would be hard to test without hindsight. These are historical results, not a forecast.
+Figures that are often misquoted
+Claim
+What the data show
+Why it differs
+"Pullbacks tend to stop at 0.618"
+27 BTC and ETH retracements near 0.618 against 20 and 15 next to it; 0.5 below its neighbours
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+Charts are shown with the swings that fit
+"0.5 is a Fibonacci level"
+0.5 is not a ratio of Fibonacci numbers
+Charting tools include it by default
+"Elliott connected Fibonacci and markets in 1946"
+He did so in a bulletin of 1 October 1940
+3
+3
+ Market Technicians Association (now CMT Association), Technically Speaking, Vol. 33 No. 7 · Newsletter, January 2005: R. N. Elliott, the Fibonacci Summation Series (Educational Bulletin of 1 October 1940) and Nature's Law (June 1946) · January 2005
+Nature's Law of 1946 is the better-known work
+How we collected the data and checked the facts
+We follow the 
+AlgoSys editorial guidelines
+: every figure is checked against a primary source, key numbers against at least two, and archived copies are kept for each link. Every retracement, the window counts, the shifted levels and the touch test are in the 
+methodology PDF
+.
+2
+2
+ AlgoSys · Fibonacci retracements on Bitcoin and Ether: depth of pullbacks and reaction to levels (PDF) · 5 December 2026
+ How Elliott wave theory uses the same ratios is described on our page about 
+Fibonacci ratios in Elliott waves
+.

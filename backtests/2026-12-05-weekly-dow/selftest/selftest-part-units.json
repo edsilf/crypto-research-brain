@@ -1,0 +1,222 @@
+{
+ "part": "units",
+ "wall_s": 0.185516357421875,
+ "checks": [
+  {
+   "part": "units",
+   "name": "W-Mon: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 366
+  },
+  {
+   "part": "units",
+   "name": "B-Mon: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Tue: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Tue: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Wed: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Wed: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Thu: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Thu: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Fri: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Fri: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Sat: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 365
+  },
+  {
+   "part": "units",
+   "name": "B-Sat: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "W-Sun: every 7 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 366
+  },
+  {
+   "part": "units",
+   "name": "B-Sun: every 14 days at 01:00 Denver on the weekday (across DST), first buy is the first occurrence >= start, none after end",
+   "ok": true,
+   "info": 183
+  },
+  {
+   "part": "units",
+   "name": "seven weekly variants start on seven consecutive local days",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "calendar counts: Block A has >= 100 weekly buys per weekday for BTC/ETH",
+   "ok": true,
+   "info": 366
+  },
+  {
+   "part": "units",
+   "name": "B-Fri equals M-0008 B1 exactly",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "Holm m = 7 (padded) known values",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "Holm with fewer p-values than m pads with p = 1",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "cost rows: gross 0; pf = max(1.6% + measured, 0.7%); pf2x = 2x; maker = 0.8% + measured; BUS_TT = 2 x taker + measured; BUS_TT_2X = 2x that",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "BUS rows are not measured when the fee file gives no value (rows list shrinks, never invented)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "BUS_BASE_TAKER_PCT parses from the shared fee file (value read, not hard-coded here)",
+   "ok": true,
+   "info": "BUS_BASE_TAKER_PCT: 0.02%"
+  },
+  {
+   "part": "units",
+   "name": "gross row: no fees, equity identity net = eq_end - 1000 and fees_usd = 0",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "fees reduce net (pf < gross row), fees_usd > 0 and gross_usd = net + fees (M-0008 definition)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "net_only equals simulate net",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "a placeholder bar at a scheduled buy is skipped (counted) and its cash stays undeployed",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "sum of the monthly paired differences = delta net $ exactly",
+   "ok": true,
+   "info": [
+    -13.330727154645047,
+    -13.330727154645047
+   ]
+  },
+  {
+   "part": "units",
+   "name": "paired_stats returns t, sign-flip p in (0,1], CI containing the total's bulk",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "SOL effective start = first full Denver day after its first 1h bar",
+   "ok": true,
+   "info": "2021-06-17 00:00:00-06:00"
+  },
+  {
+   "part": "units",
+   "name": "SOL Block A starts after 2021-06-17 and BTC/ETH at the window start",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "random-weekday control: at most one buy per Denver week, all at 01:00 Denver, in the window",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "regime label follows REGIME-RULE View 1 (R = close(D-1)/close(D-91) - 1, +-15%)",
+   "ok": true,
+   "info": [
+    "Rising",
+    0.5467899881317211
+   ]
+  },
+  {
+   "part": "units",
+   "name": "first 91 days of history are Unlabeled",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "per-buy rows: entry/exit time, coin, gross and net; regime buckets sum to the total",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "C3 buy-and-hold: one fill, net < gross by the round-trip cost",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

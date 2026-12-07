@@ -1,0 +1,97 @@
+{
+ "captured": "2026-12-03 ~23:20 MST",
+ "counts": {
+  "Kraken": 665,
+  "Coinbase": 399,
+  "Gemini": 238,
+  "BinanceUS": 54,
+  "Bitstamp": 114,
+  "CryptoCom": 400
+ },
+ "memecoin_listing": {
+  "Kraken (USD pairs)": {
+   "DOGE": false,
+   "SHIB": true,
+   "PEPE": true,
+   "BONK": true,
+   "WIF": true,
+   "FLOKI": true,
+   "POPCAT": true,
+   "TRUMP": true,
+   "PENGU": true,
+   "FARTCOIN": true,
+   "MOG": true,
+   "MEW": true
+  },
+  "Coinbase Exchange (USD, online)": {
+   "DOGE": true,
+   "SHIB": true,
+   "PEPE": true,
+   "BONK": true,
+   "WIF": true,
+   "FLOKI": true,
+   "POPCAT": true,
+   "TRUMP": true,
+   "PENGU": true,
+   "FARTCOIN": true,
+   "MOG": true,
+   "MEW": false
+  },
+  "Gemini (usd symbols)": {
+   "DOGE": true,
+   "SHIB": true,
+   "PEPE": true,
+   "BONK": true,
+   "WIF": true,
+   "FLOKI": false,
+   "POPCAT": true,
+   "TRUMP": true,
+   "PENGU": true,
+   "FARTCOIN": true,
+   "MOG": false,
+   "MEW": false
+  },
+  "Binance.US (USD, TRADING)": {
+   "DOGE": true,
+   "SHIB": true,
+   "PEPE": true,
+   "BONK": true,
+   "WIF": false,
+   "FLOKI": true,
+   "POPCAT": false,
+   "TRUMP": true,
+   "PENGU": false,
+   "FARTCOIN": false,
+   "MOG": false,
+   "MEW": false
+  },
+  "Bitstamp global list (USD, enabled; US list excludes some per FAQ)": {
+   "DOGE": true,
+   "SHIB": true,
+   "PEPE": true,
+   "BONK": true,
+   "WIF": true,
+   "FLOKI": true,
+   "POPCAT": true,
+   "TRUMP": true,
+   "PENGU": true,
+   "FARTCOIN": true,
+   "MOG": false,
+   "MEW": true
+  },
+  "Crypto.com Exchange (USD spot, global list)": {
+   "DOGE": true,
+   "SHIB": true,
+   "PEPE": true,
+   "BONK": true,
+   "WIF": true,
+   "FLOKI": true,
+   "POPCAT": true,
+   "TRUMP": true,
+   "PENGU": true,
+   "FARTCOIN": true,
+   "MOG": true,
+   "MEW": false
+  }
+ }
+}

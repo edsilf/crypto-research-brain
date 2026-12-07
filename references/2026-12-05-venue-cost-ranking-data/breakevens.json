@@ -1,0 +1,143 @@
+{
+ "pairs": [
+  {
+   "a": "KR+",
+   "b": "KR-APP",
+   "label": "Kraken+ monthly ($4.99) vs Kraken app, no subscription",
+   "m1": 500.0,
+   "w4": 500.0
+  },
+  {
+   "a": "KR+A",
+   "b": "KR-APP",
+   "label": "Kraken+ annual ($4.17/mo) vs Kraken app, no subscription",
+   "m1": 420.0,
+   "w4": 420.0
+  },
+  {
+   "a": "CB1-B",
+   "b": "CB-S",
+   "label": "Coinbase One Basic ($4.99) vs Coinbase simple buy, no subscription",
+   "m1": 335.0,
+   "w4": 45.0
+  },
+  {
+   "a": "CB1-BA",
+   "b": "CB-S",
+   "label": "Coinbase One Basic annual ($4.17/mo) vs Coinbase simple buy",
+   "m1": 280.0,
+   "w4": 45.0
+  },
+  {
+   "a": "CB1-P",
+   "b": "CB-S",
+   "label": "Coinbase One Preferred ($29.99) vs Coinbase simple buy",
+   "m1": 2025.0,
+   "w4": 2025.0
+  },
+  {
+   "a": "CB1-P",
+   "b": "CB1-B",
+   "label": "Coinbase One Preferred vs Coinbase One Basic",
+   "m1": 2200.0,
+   "w4": 2200.0
+  },
+  {
+   "a": "CB1-PR",
+   "b": "CB-S",
+   "label": "Coinbase One Premium ($299.99) vs Coinbase simple buy",
+   "m1": 20150.0,
+   "w4": 20150.0
+  },
+  {
+   "a": "CB1-PR",
+   "b": "CB1-P",
+   "label": "Coinbase One Premium vs Coinbase One Preferred",
+   "m1": 28125.0,
+   "w4": 28125.0
+  },
+  {
+   "a": "CB1-PA",
+   "b": "CBA-T",
+   "label": "Coinbase One Preferred + Advanced (25% rebate) vs Advanced taker, no subscription",
+   "m1": 16000.0,
+   "w4": 16000.0
+  },
+  {
+   "a": "SOFI+",
+   "b": "SOFI",
+   "label": "SoFi Plus ($10, 1% match intact) vs SoFi, no subscription",
+   "m1": 1025.0,
+   "w4": 1025.0
+  },
+  {
+   "a": "ETO-P",
+   "b": "ETO",
+   "label": "eToro Club subscription ($4.99, international Platinum rate) vs eToro 1%",
+   "m1": 10000.0,
+   "w4": 10000.0
+  },
+  {
+   "a": "RHG",
+   "b": "RH-MM",
+   "label": "Robinhood Gold ($5) vs Robinhood, no subscription",
+   "m1": null,
+   "w4": null
+  }
+ ],
+ "vs_cheapest_nosub_BTC": {
+  "KR+": {
+   "m1": null,
+   "w4": null
+  },
+  "KR+A": {
+   "m1": null,
+   "w4": null
+  },
+  "CB1-B": {
+   "m1": null,
+   "w4": null
+  },
+  "CB1-BA": {
+   "m1": null,
+   "w4": null
+  },
+  "CB1-P": {
+   "m1": null,
+   "w4": null
+  },
+  "CB1-PR": {
+   "m1": null,
+   "w4": null
+  },
+  "CB1-PA": {
+   "m1": null,
+   "w4": null
+  },
+  "CDC-L+": {
+   "m1": null,
+   "w4": null
+  },
+  "CDC-LP": {
+   "m1": null,
+   "w4": null
+  },
+  "CDC-LPA": {
+   "m1": null,
+   "w4": null
+  },
+  "SOFI+": {
+   "m1": null,
+   "w4": null
+  },
+  "ETO-P": {
+   "m1": null,
+   "w4": null
+  },
+  "RHG": {
+   "m1": null,
+   "w4": null
+  }
+ },
+ "scan": "budgets $10..$60,000/month"
+}

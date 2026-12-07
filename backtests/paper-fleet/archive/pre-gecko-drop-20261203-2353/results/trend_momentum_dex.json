@@ -1,0 +1,278 @@
+{
+ "method": "trend_momentum_dex",
+ "version": "v1",
+ "category": "standard",
+ "status": "paper",
+ "segment": "dex",
+ "stub": false,
+ "description": "Donchian breakout with EMA trend filter, long and paper-short, all coins (CEX + Solana memecoins). [DEX segment: Solana memecoins, GROSS P&L only]",
+ "venue": "solana-dex (DexScreener mid; Jupiter public quote for cost measurement)",
+ "cost_model": "PASS/FAIL per leg = max(measured all-in, 2%): all-in = Jupiter public quote cost vs DexScreener mid at the paper size (includes swap/LP fee and price impact; floored at 0) + base fee + priority fee (p75 of sampled real swap txs) + Jito tip (public tip_floor p75) in USD / leg notional + MEV allowance (heuristic same-block sandwich scan of the public trade tape, LOWER BOUND); must also pass at 2x (backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md; components in dex_cost_model.json). Null for a fill if a component could not be measured. Sensitivity: measured_allin_no_floor; gross is mid to mid.",
+ "cost_rule": {
+  "file": "backtests/COST-RULE-2026-12-03-2220.md",
+  "sha256": "924edd281658997dfa71ba6cddf911a2bc60c8eca1f45a55177cc95d19c64b6b"
+ },
+ "curve_rule_changes": [
+  {
+   "ts": "2026-12-04T06:40:49Z",
+   "amendment": "dex_measured_components_2340",
+   "note": "from this point 'strategy'/'baseline'/'random' use the DEX pass/fail cost (per leg max(measured all-in, 2%)); earlier history of those curves was GROSS (net was null) and is kept unchanged (copied to sens_gross*)"
+  }
+ ],
+ "test_window": {
+  "start": "2026-12-04T05:27:08Z",
+  "end": "2026-12-04T06:40:49Z"
+ },
+ "trade_count": 0,
+ "open_trades": 1,
+ "win_rate": null,
+ "total_return_pct": -0.1100585368810636,
+ "total_return_pct_2x": -0.2201170737621161,
+ "gross_return_pct": 0.0,
+ "max_drawdown_pct": -0.11006000000000071,
+ "sharpe": null,
+ "t_stat": null,
+ "baseline_return_pct": -1.2593407106772925,
+ "random_control_return_pct": -0.1100585368810636,
+ "random_control_trade_count": 0,
+ "random_control_open": 1,
+ "holdout_pass": null,
+ "dsr": null,
+ "dsr_note": "needs 30+ closed trades",
+ "pbo": null,
+ "pbo_note": "fleet-level CSCV (S=8) across CEX methods' per-run pass/fail returns; null until >=2 methods have 30+ closed trades and >=64 aligned runs",
+ "n_trials": 11,
+ "cost_passfail": {
+  "rule": "PASS/FAIL (DEX amendment 2026-12-03 23:33): per leg max(measured all-in, 2%); null where the all-in could not be measured",
+  "total_return_pct": -0.1100585368810636,
+  "baseline_return_pct": -1.2593407106772925,
+  "random_control_return_pct": -0.1100585368810636,
+  "closed_trade_pnl_usd": null,
+  "at_2x": {
+   "rule": "2x HURDLE: 2 x the DEX pass/fail cost",
+   "total_return_pct": -0.2201170737621161,
+   "baseline_return_pct": -3.2593407106772943,
+   "random_control_return_pct": -0.2201170737621161,
+   "closed_trade_pnl_usd": null
+  }
+ },
+ "cost_sensitivity": {
+  "gross": {
+   "label": "GROSS: mid to mid, no costs (labelled gross)",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": 0.7406592893226982,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  },
+  "measured_allin_no_floor": {
+   "label": "SENSITIVITY: measured all-in per leg with NO 2% floor",
+   "total_return_pct": -0.00035429534125386297,
+   "baseline_return_pct": 0.42320921032554804,
+   "random_control_return_pct": -0.00035429534125386297,
+   "closed_trade_pnl_usd": null
+  }
+ },
+ "equity_curve": {
+  "strategy": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    998.8994
+   ]
+  ],
+  "baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    987.4066
+   ]
+  ],
+  "random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    998.8994
+   ]
+  ],
+  "passfail": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "passfail_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "passfail_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "passfail_2x": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    997.7988
+   ]
+  ],
+  "passfail_2x_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    967.4066
+   ]
+  ],
+  "passfail_2x_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    997.7988
+   ]
+  ],
+  "sens_dex_floor": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_dex_floor_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    980.0
+   ]
+  ],
+  "sens_dex_floor_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_gross": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1000.0
+   ]
+  ],
+  "sens_gross_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1007.4066
+   ]
+  ],
+  "sens_gross_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1000.0
+   ]
+  ],
+  "sens_measured_allin_no_floor": [
+   [
+    "2026-12-04T06:40:49Z",
+    999.9965
+   ]
+  ],
+  "sens_measured_allin_no_floor_baseline": [
+   [
+    "2026-12-04T06:40:49Z",
+    1004.2321
+   ]
+  ],
+  "sens_measured_allin_no_floor_random": [
+   [
+    "2026-12-04T06:40:49Z",
+    999.9965
+   ]
+  ]
+ },
+ "equity_curve_label": "strategy/baseline/random = PASS/FAIL cost (per leg max(measured all-in, 2%)); *_2x = 2x; sens_gross = mid to mid; sens_measured_allin_no_floor",
+ "definitions": {
+  "total_return_pct": "marked equity under the PASS/FAIL cost vs $1,000 (null when not measurable, e.g. DEX)",
+  "max_drawdown_pct": "largest peak-to-trough fall of the strategy curve, negative %, null until 2 points",
+  "sharpe": "per-trade Sharpe (mean/stdev of closed-trade pass/fail P&L / equity at entry), NOT annualized; null until 10 closed trades",
+  "t_stat": "mean/(stdev/sqrt(n)) of the same per-trade returns; null until 10 closed trades",
+  "dsr": "Deflated Sharpe Ratio on per-trade pass/fail returns, null until 30 closed trades; n_trials = registered non-stub method versions in the fleet"
+ },
+ "not_measured": [],
+ "cost_caveats": [
+  "MEV/sandwich allowance is a heuristic lower bound from same-block patterns on the public trade tape (recall unknown)",
+  "swap/LP fee is inside the Jupiter quote cost (no per-hop feeAmount in this API version)",
+  "priority fee / base fee come from sampled real swaps; Jito tip from the public tip_floor p75, not from a landed bundle of ours"
+ ],
+ "dex_cost_model": {
+  "file": "dex_cost_model.json",
+  "amendment": "backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+  "amendment_sha256": "d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c",
+  "measured_at": "2026-12-04T06:40:49Z",
+  "components": {
+   "base_fee_usd": 0.000340325,
+   "priority_fee_usd_p75": 0.0025219784124999997,
+   "jito_tip_usd_p75": 0.00068065,
+   "network_usd_per_tx": 0.0035429534124999996,
+   "note": "per transaction; each paper leg is one transaction",
+   "mev_allowance_frac": 0.0,
+   "swap_lp_fee_and_price_impact": "per fill from the Jupiter public quote vs the DexScreener mid (see trades.csv dex_quote_cost_bps, price_impact_bps); Jupiter's quote has no per-hop feeAmount in this API version, so the LP/protocol fee is inside the quote cost",
+   "not_included": [
+    "ATA/token-account rent (refundable)",
+    "failed-tx fees",
+    "wallet funding/withdrawal"
+   ]
+  },
+  "usable": true
+ },
+ "preregistration": "preregistration/trend_momentum_dex.md",
+ "rules_sha256": "e5d3e8e8b2928490b6351a6f237b42f4b585140594b80dda82426422b248ec68",
+ "prereg_file_sha256": "cdde081996ed245c0504e011d768736b0bf827e6f15f2ee2b215bc9e9b4b5e66",
+ "amendments": [
+  {
+   "fleet_amendment": true,
+   "id": "dex_measured_components_2340",
+   "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+   "sha": "d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c",
+   "new_rules_sha256": "5f76d25ab39c9a093fbe89752141e3c2c22959763b4a401bc5eb504eac796767",
+   "accepted_ts": 1796366449.6555395,
+   "accepted_iso": "2026-12-04T06:40:49Z",
+   "prior_rules_sha256": "e5d3e8e8b2928490b6351a6f237b42f4b585140594b80dda82426422b248ec68"
+  }
+ ],
+ "last_run": "2026-12-04T06:40:49Z",
+ "data_notes": [],
+ "approval": "none - paper results are never self-approved; Overseers and the Owner decide",
+ "paper_only": true,
+ "verdict": "pending",
+ "blocked_reasons": [],
+ "days_of_paper": 0.051
+}

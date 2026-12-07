@@ -1,0 +1,5 @@
+asset,row,fee RT bps,measured spread + 2 x slippage bps,pass/fail RT bps (after 70 floor),2x hurdle bps
+BTC,BUS,4.0,4.956,70.00,140.00
+BTC,KT1,160.0,4.956,164.96,329.91
+ETH,BUS,4.0,2.596,70.00,140.00
+ETH,KT1,160.0,2.596,162.60,325.19

@@ -1,0 +1,61 @@
+{
+ "part": "cx",
+ "wall_s": 61.659342765808105,
+ "checks": [
+  {
+   "check": "CX CX-PHI-TIME-4h: entries identical to phi-designs PHI-TIME-4h; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 1643
+  },
+  {
+   "check": "CX CX-PHI-TIME-1d: entries identical to phi-designs PHI-TIME-1d; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 741
+  },
+  {
+   "check": "CX CX-PHI-SWING-4h-ST: entries identical to phi-designs PHI-SWING-4h-ST; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 28
+  },
+  {
+   "check": "CX CX-PHI-SWING-4h-S: entries identical to phi-designs PHI-SWING-4h-S; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 146
+  },
+  {
+   "check": "CX CX-PHI-SWING-4h-T: entries identical to phi-designs PHI-SWING-4h-T; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 470
+  },
+  {
+   "check": "CX CX-PHI-CONF-4h: entries identical to phi-designs PHI-CONF-4h; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 1
+  },
+  {
+   "check": "CX CX-PHI-NEST-4h: entries identical to phi-designs PHI-NEST-4h; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 6
+  },
+  {
+   "check": "hold permutation keeps entries and the multiset of holds",
+   "passed": true
+  },
+  {
+   "check": "CX pipeline runs end to end with its 4 gating controls",
+   "passed": true,
+   "n": 1150,
+   "mean": 0.0025728549711549376,
+   "t": 12.773042272474958,
+   "ps": {
+    "primary_placebo": 0.49019607843137253,
+    "random_entry": 0.0196078431372549,
+    "shuffle": 0.0392156862745098,
+    "hold_permutation": 0.2549019607843137
+   },
+   "gross": 0.004225926250252369,
+   "dsurr": null,
+   "wall": 57.009676694869995
+  }
+ ]
+}

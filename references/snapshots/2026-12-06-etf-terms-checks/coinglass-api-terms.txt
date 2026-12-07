@@ -1,0 +1,145 @@
+CoinGlass API Terms of Use
+
+API
+Download APP
+English
+
+Market
+Stocks
+Exchanges
+Open InterestFunding Rate
+Liquidation
+Data
+Supercharts
+Legend
+WatchlistMore
+
+Search
+
+ /
+
+Login
+
+CoinGlass API Terms of Use
+1. License & Intellectual Property
+
+License Grant:
+CoinGlass grants you a non-exclusive, non-transferable, and revocable license to access and use the API to obtain data in accordance with the official documentation and these Terms. This license is granted solely for lawful purposes and may not be exercised beyond the scope expressly permitted herein.
+
+Ownership:
+All rights, title, and interest in and to the CoinGlass API, including all data, interface designs, documentation, algorithms, trademarks, and branding, are owned by CoinGlass or its licensors. Your use of the API grants you only a limited right to use the data and does not constitute any transfer or assignment of intellectual property rights.
+
+2. Account Security
+
+API Key Management:
+You are responsible for safeguarding your API key. All requests made using your API key will be deemed to have been made by you, and you shall be fully responsible for all activities conducted under your account.
+
+Security Compliance:
+You must not disclose, transfer, or share your API key with any third party. If you become aware of any unauthorized use, loss, or compromise of your API key, you must immediately reset the key or notify CoinGlass through official channels.
+
+Liability:
+CoinGlass shall not be liable for any loss or damage arising from your failure to properly secure your API key or maintain adequate security measures.
+
+3. Data Usage Restrictions
+
+Data obtained through the CoinGlass API may only be used as a supplementary component within your own application or product and must not serve as the core value or primary service offering.
+
+Without prior written consent from CoinGlass, you may not:
+
+Provide, share, distribute, sell, or sublicense API data or any derived data to third parties;
+Offer the data as a standalone or primary data service;
+Develop products or services that are similar to, substitute for, or competitive with CoinGlass;
+Collect, store, or aggregate data in bulk to create independent databases or for redistribution purposes;
+Provide API access to third parties via proxy, gateway, or any other forwarding mechanism.
+4. Prohibited Conduct
+
+You agree not to use the API to:
+
+Engage in any activity that violates applicable laws or regulations;
+Circumvent or attempt to circumvent CoinGlass’s access restrictions, rate limits, or quota controls;
+Use multiple accounts, IP addresses, proxies, or other technical means to bypass limitations;
+Launch malicious requests, denial-of-service (DoS) attacks, or any activity that may disrupt the stability, security, or normal operation of the API;
+Reverse engineer, decompile, disassemble, or otherwise attempt to derive the underlying structure, logic, or source code of the API;
+Misuse API resources in any manner or engage in conduct that may harm CoinGlass’s interests.
+5. Attribution
+
+Source Attribution:
+When displaying or using data obtained from the CoinGlass API in any application, website, product, social media, or research report, you must clearly attribute the data source in a reasonably visible location.
+
+Attribution Format:
+Attribution must include “Data Source: CoinGlass” or “Powered by CoinGlass,” and, where feasible, include a link to the official CoinGlass website.
+
+Enforcement:
+Failure to comply with attribution requirements may result in corrective requests, or the restriction, suspension, or termination of API access.
+
+6. Availability & Maintenance
+
+Maintenance & Interruptions:
+CoinGlass reserves the right to perform upgrades, maintenance, optimization, or repairs at any time, which may result in service interruptions or performance fluctuations.
+
+Service Changes:
+CoinGlass may, at any time and for any reason, modify API structures, change data fields, adjust access policies, limit usage, or discontinue any part of the service without prior notice.
+
+User Responsibility:
+You are responsible for any adaptation costs or impacts resulting from such changes or interruptions.
+
+No Guarantee:
+CoinGlass does not guarantee the availability, timeliness, reliability, or security of the API.
+
+API Stability Disclaimer:
+You acknowledge and agree that the functionality, data formats, response structures, and behavior of the CoinGlass API may change, be suspended, or be interrupted at any time. You must not rely on any specific implementation, data format, or behavior of the API, and you assume all risks and impacts arising from such changes or instability.
+
+7. Termination
+
+CoinGlass reserves the right, at its sole discretion and without prior notice, to restrict, suspend, or terminate your access to the API at any time, including but not limited to revoking API keys or blocking access.
+
+If you violate these Terms, CoinGlass may take immediate action and reserves the right to pursue further remedies.
+
+Termination shall not affect any obligations or liabilities incurred prior to termination.
+
+8. Disclaimer
+
+Data Disclaimer:
+CoinGlass makes no representations or warranties, express or implied, regarding the accuracy, completeness, timeliness, reliability, or fitness for a particular purpose of the data provided via the API.
+
+Use at Your Own Risk:
+All data is provided for reference purposes only. Any decisions made based on such data, including trading, investment, or business decisions, are at your sole risk.
+
+9. Limitation of Liability
+
+To the maximum extent permitted by applicable law, CoinGlass shall not be liable for any direct, indirect, incidental, special, or consequential damages (including but not limited to trading losses, loss of profits, data loss, or reputational damage), whether arising in contract, tort, or otherwise, in connection with the use of or inability to use the API.
+
+10. Amendments
+
+CoinGlass reserves the right to update, modify, or replace these Terms at any time due to business, legal, or technical requirements.
+
+Updated Terms will take effect upon publication through official channels. You are responsible for reviewing the latest version periodically. Continued use of the API constitutes acceptance of the updated Terms.
+
+11. Acceptance
+
+By accessing, calling, or integrating the CoinGlass API, you acknowledge that you have read, understood, and agreed to be bound by these Terms in full.
+
+Market
+
+Exchanges
+
+Search
+
+More
+
+APP
+
+About
+About UsContact UsDisclaimerTerms of UsePrivacy Policy
+
+Products
+StocksLegendAPPAPIChartBitcoin On-chain Metrics
+
+More
+Learning CenterAlertsCookie Preferences
+
+Community
+X(Twitter)Telegram
+
+© 2026 CoinGlass, all rights reserved
+

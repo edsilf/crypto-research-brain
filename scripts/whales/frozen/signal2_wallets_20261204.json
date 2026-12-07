@@ -1,0 +1,20 @@
+{
+ "selected_at_utc": "2026-12-05 05:33:04",
+ "cutoff_utc": "2026-12-05 00:00:00",
+ "window_start_utc": "2026-06-08 00:00:00",
+ "cutoff_note": "tightened from prereg 2026-12-05 04:00:00 UTC to 00:00:00 UTC by Lead Brain 2026-12-04 21:53 MST; no fills or candles after 00:00 UTC",
+ "leaderboard_fetched_utc": "2026-12-05 04:55:19",
+ "leaderboard_sha256": "66793c2bab212ddfc70dc14aa88f3ee2b27f9abf9f728c4baeb77b0a6279754a",
+ "leaderboard_disclosure": "no free historical leaderboard at 00:00 UTC; pool ranking uses the live leaderboard at fetch time (after 00:00 UTC)",
+ "pool_n": 60,
+ "eligible_before_pool_cut": 1265,
+ "alpha_bonferroni": 0.0008333333333333334,
+ "base_rates": {
+  "BTC": 0.18981481481481483,
+  "ETH": 0.09189814814814815
+ },
+ "status": "BLOCKED",
+ "n_qualified": 0,
+ "wallets": [],
+ "detail": []
+}

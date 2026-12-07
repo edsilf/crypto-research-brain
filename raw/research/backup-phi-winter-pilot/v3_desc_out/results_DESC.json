@@ -1,0 +1,904 @@
+{
+ "label": "DESCRIPTIVE ONLY - not a test; no p-values; holdout already used by the single FINAL run",
+ "prereg": "PREREG_v3_2026-12-03.md sha256 f628dbc3...",
+ "risk_per_trade": 0.005,
+ "costs": [
+  "0.154",
+  "per_asset",
+  "0.7",
+  "1.4"
+ ],
+ "repro_check": {
+  "W540_A": {
+   "n_match": true,
+   "mean_net_match": true,
+   "mean_excess_match": true
+  },
+  "W540_B": {
+   "n_match": true,
+   "mean_net_match": true,
+   "mean_excess_match": true
+  },
+  "W1080_A": {
+   "n_match": true,
+   "mean_net_match": true,
+   "mean_excess_match": true
+  },
+  "W1080_B": {
+   "n_match": true,
+   "mean_net_match": true,
+   "mean_excess_match": true
+  },
+  "W1620_A": {
+   "n_match": true,
+   "mean_net_match": true,
+   "mean_excess_match": true
+  },
+  "W1620_B": {
+   "n_match": true,
+   "mean_net_match": true,
+   "mean_excess_match": true
+  },
+  "W2160_A": {
+   "n_match": true,
+   "mean_net_match": true,
+   "mean_excess_match": true
+  },
+  "W2160_B": {
+   "n_match": true,
+   "mean_net_match": true,
+   "mean_excess_match": true
+  }
+ },
+ "cells": {
+  "W540_hold_cost0.154": {
+   "A": {
+    "n": 15,
+    "mean_net": 0.012904426736536105,
+    "mean_excess": 0.33098684618425456,
+    "worst_trade": -9.062301983429933,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2025-06-11 12:00:00+00:00",
+    "best_trade": 17.9359051174366,
+    "share_losing": 0.6,
+    "max_losing_streak": 5,
+    "max_drawdown_sum_of_trade_pct_full_notional": 17.365997428945374
+   },
+   "B": {
+    "n": 15,
+    "mean_net": -0.007945885709348503,
+    "mean_excess": 0.029363226761787303,
+    "worst_trade": -1.1139152844827584,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2026-10-05 16:00:00+00:00",
+    "best_trade": 1.4750882027318486,
+    "share_losing": 0.6,
+    "max_losing_streak": 5,
+    "max_drawdown_pct_equity_at_0p5risk": 2.315858983243942,
+    "worst_trade_pct_equity_at_0p5risk": -0.5569576422413792,
+    "size_pct_equity": {
+     "min": 8.088245866283245,
+     "median": 18.859179366177404,
+     "max": 36.98548197492158,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.351881801456665,
+     "median": 2.6512288275740903,
+     "max": 6.1818101015487885
+    },
+    "net_pct_equity_sum_at_0p5risk": -0.05959414282011377
+   },
+   "A_longshort": {
+    "n": 19,
+    "n_long": 10,
+    "n_short": 9,
+    "mean_net": 1.1265286807470583,
+    "mean_net_long": 1.1884382580633934,
+    "mean_net_short": 1.0577402615066862,
+    "mean_excess_direction_matched": 0.4979138845830238,
+    "t_excess_descriptive": 0.3118031739761258,
+    "hit": 0.631578947368421,
+    "worst_trade": -9.062301983429933,
+    "worst_short": -7.179512176265947,
+    "max_drawdown_sum_of_trade_pct_full_notional": 12.497523560457676
+   }
+  },
+  "W540_hold_costper_asset": {
+   "A": {
+    "n": 15,
+    "mean_net": 0.024237760069869788,
+    "mean_excess": 0.3309868461842548,
+    "worst_trade": -9.048301983429933,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2025-06-11 12:00:00+00:00",
+    "best_trade": 17.9099051174366,
+    "share_losing": 0.6,
+    "max_losing_streak": 5,
+    "max_drawdown_sum_of_trade_pct_full_notional": 17.295997428945373
+   },
+   "B": {
+    "n": 15,
+    "mean_net": -0.003052708469076067,
+    "mean_excess": 0.029507403497457382,
+    "worst_trade": -1.1035593495297804,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2026-10-05 16:00:00+00:00",
+    "best_trade": 1.4772689110625017,
+    "share_losing": 0.6,
+    "max_losing_streak": 5,
+    "max_drawdown_pct_equity_at_0p5risk": 2.2980825973750365,
+    "worst_trade_pct_equity_at_0p5risk": -0.5517796747648902,
+    "size_pct_equity": {
+     "min": 8.088245866283245,
+     "median": 18.859179366177404,
+     "max": 36.98548197492158,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.351881801456665,
+     "median": 2.6512288275740903,
+     "max": 6.1818101015487885
+    },
+    "net_pct_equity_sum_at_0p5risk": -0.022895313518070504
+   },
+   "A_longshort": {
+    "n": 19,
+    "n_long": 10,
+    "n_short": 9,
+    "mean_net": 1.1363181544312688,
+    "mean_net_long": 1.1984382580633932,
+    "mean_net_short": 1.0672958170622417,
+    "mean_excess_direction_matched": 0.49791388458302377,
+    "t_excess_descriptive": 0.3118031739761257,
+    "hit": 0.631578947368421,
+    "worst_trade": -9.048301983429933,
+    "worst_short": -7.165512176265946,
+    "max_drawdown_sum_of_trade_pct_full_notional": 12.427523560457676
+   }
+  },
+  "W540_hold_cost0.7": {
+   "A": {
+    "n": 15,
+    "mean_net": -0.5330955732634638,
+    "mean_excess": 0.33098684618425434,
+    "worst_trade": -9.608301983429932,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2025-06-11 12:00:00+00:00",
+    "best_trade": 17.3899051174366,
+    "share_losing": 0.6666666666666666,
+    "max_losing_streak": 6,
+    "max_drawdown_sum_of_trade_pct_full_notional": 21.513792121048198
+   },
+   "B": {
+    "n": 15,
+    "mean_net": -0.21560334948184284,
+    "mean_excess": 0.03458292942248118,
+    "worst_trade": -1.517796747648902,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2026-10-05 16:00:00+00:00",
+    "best_trade": 1.3867645578720356,
+    "share_losing": 0.6,
+    "max_losing_streak": 5,
+    "max_drawdown_pct_equity_at_0p5risk": 3.0091380321312275,
+    "worst_trade_pct_equity_at_0p5risk": -0.758898373824451,
+    "size_pct_equity": {
+     "min": 8.088245866283245,
+     "median": 18.859179366177404,
+     "max": 36.98548197492158,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.351881801456665,
+     "median": 2.6512288275740903,
+     "max": 6.1818101015487885
+    },
+    "net_pct_equity_sum_at_0p5risk": -1.6170251211138216
+   },
+   "A_longshort": {
+    "n": 19,
+    "n_long": 10,
+    "n_short": 9,
+    "mean_net": 0.5805286807470583,
+    "mean_net_long": 0.6424382580633935,
+    "mean_net_short": 0.511740261506686,
+    "mean_excess_direction_matched": 0.49791388458302377,
+    "t_excess_descriptive": 0.3118031739761257,
+    "hit": 0.5789473684210527,
+    "worst_trade": -9.608301983429932,
+    "worst_short": -7.725512176265947,
+    "max_drawdown_sum_of_trade_pct_full_notional": 15.227523560457676
+   }
+  },
+  "W540_hold_cost1.4": {
+   "A": {
+    "n": 15,
+    "mean_net": -1.233095573263464,
+    "mean_excess": 0.33098684618425456,
+    "worst_trade": -10.308301983429933,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2025-06-11 12:00:00+00:00",
+    "best_trade": 16.689905117436602,
+    "share_losing": 0.6666666666666666,
+    "max_losing_streak": 6,
+    "max_drawdown_sum_of_trade_pct_full_notional": 29.213792121048193
+   },
+   "B": {
+    "n": 15,
+    "mean_net": -0.4818308671388871,
+    "mean_excess": 0.04127485591055026,
+    "worst_trade": -2.035593495297804,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2026-10-05 16:00:00+00:00",
+    "best_trade": 1.27352911574407,
+    "share_losing": 0.6,
+    "max_losing_streak": 5,
+    "max_drawdown_pct_equity_at_0p5risk": 4.596087819055437,
+    "worst_trade_pct_equity_at_0p5risk": -1.017796747648902,
+    "size_pct_equity": {
+     "min": 8.088245866283245,
+     "median": 18.859179366177404,
+     "max": 36.98548197492158,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.351881801456665,
+     "median": 2.6512288275740903,
+     "max": 6.1818101015487885
+    },
+    "net_pct_equity_sum_at_0p5risk": -3.6137315035416533
+   },
+   "A_longshort": {
+    "n": 19,
+    "n_long": 10,
+    "n_short": 9,
+    "mean_net": -0.11947131925294174,
+    "mean_net_long": -0.05756174193660648,
+    "mean_net_short": -0.18825973849331407,
+    "mean_excess_direction_matched": 0.49791388458302405,
+    "t_excess_descriptive": 0.3118031739761259,
+    "hit": 0.3684210526315789,
+    "worst_trade": -10.308301983429933,
+    "worst_short": -8.425512176265947,
+    "max_drawdown_sum_of_trade_pct_full_notional": 19.646102410719273
+   }
+  },
+  "W1080_hold_cost0.154": {
+   "A": {
+    "n": 35,
+    "mean_net": -1.2829807890341238,
+    "mean_excess": -0.3767013944258112,
+    "worst_trade": -17.838826139469834,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2025-11-08 20:00:00+00:00",
+    "best_trade": 33.74051532289884,
+    "share_losing": 0.6571428571428571,
+    "max_losing_streak": 10,
+    "max_drawdown_sum_of_trade_pct_full_notional": 71.93854792612971
+   },
+   "B": {
+    "n": 35,
+    "mean_net": -0.3533905644572815,
+    "mean_excess": -0.1240903825936799,
+    "worst_trade": -1.1049294578949236,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2026-10-19 04:00:00+00:00",
+    "best_trade": 1.4670731804493862,
+    "share_losing": 0.7142857142857143,
+    "max_losing_streak": 7,
+    "max_drawdown_pct_equity_at_0p5risk": 6.184334878002427,
+    "worst_trade_pct_equity_at_0p5risk": -0.5524647289474618,
+    "size_pct_equity": {
+     "min": 7.5577899794097485,
+     "median": 16.28962348608977,
+     "max": 34.068005810040134,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.4676526791381657,
+     "median": 3.069438654779013,
+     "max": 6.615690583651931
+    },
+    "net_pct_equity_sum_at_0p5risk": -6.184334878002426
+   },
+   "A_longshort": {
+    "n": 46,
+    "n_long": 23,
+    "n_short": 23,
+    "mean_net": -2.292997200054829,
+    "mean_net_long": -4.047157538354222,
+    "mean_net_short": -0.5388368617554365,
+    "mean_excess_direction_matched": -2.1712997140875108,
+    "t_excess_descriptive": -1.7794470462623548,
+    "hit": 0.41304347826086957,
+    "worst_trade": -25.55166702014845,
+    "worst_short": -25.55166702014845,
+    "max_drawdown_sum_of_trade_pct_full_notional": 139.32520595514455
+   }
+  },
+  "W1080_hold_costper_asset": {
+   "A": {
+    "n": 35,
+    "mean_net": -1.2838379318912665,
+    "mean_excess": -0.37670139442581113,
+    "worst_trade": -17.864826139469834,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2025-11-08 20:00:00+00:00",
+    "best_trade": 33.71451532289884,
+    "share_losing": 0.6857142857142857,
+    "max_losing_streak": 10,
+    "max_drawdown_sum_of_trade_pct_full_notional": 71.88854792612972
+   },
+   "B": {
+    "n": 35,
+    "mean_net": -0.35341273833163744,
+    "mean_excess": -0.12458907806803196,
+    "worst_trade": -1.0953904162681123,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2026-10-19 04:00:00+00:00",
+    "best_trade": 1.468436907464281,
+    "share_losing": 0.7142857142857143,
+    "max_losing_streak": 7,
+    "max_drawdown_pct_equity_at_0p5risk": 6.184722920803655,
+    "worst_trade_pct_equity_at_0p5risk": -0.5476952081340561,
+    "size_pct_equity": {
+     "min": 7.5577899794097485,
+     "median": 16.28962348608977,
+     "max": 34.068005810040134,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.4676526791381657,
+     "median": 3.069438654779013,
+     "max": 6.615690583651931
+    },
+    "net_pct_equity_sum_at_0p5risk": -6.184722920803655
+   },
+   "A_longshort": {
+    "n": 46,
+    "n_long": 23,
+    "n_short": 23,
+    "mean_net": -2.2955189391852637,
+    "mean_net_long": -4.050548842702048,
+    "mean_net_short": -0.5404890356684802,
+    "mean_excess_direction_matched": -2.1712997140875108,
+    "t_excess_descriptive": -1.7794470462623548,
+    "hit": 0.41304347826086957,
+    "worst_trade": -25.57766702014845,
+    "worst_short": -25.57766702014845,
+    "max_drawdown_sum_of_trade_pct_full_notional": 139.56720595514452
+   }
+  },
+  "W1080_hold_cost0.7": {
+   "A": {
+    "n": 35,
+    "mean_net": -1.8289807890341239,
+    "mean_excess": -0.37670139442581146,
+    "worst_trade": -18.384826139469833,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2025-11-08 20:00:00+00:00",
+    "best_trade": 33.19451532289884,
+    "share_losing": 0.7142857142857143,
+    "max_losing_streak": 15,
+    "max_drawdown_sum_of_trade_pct_full_notional": 80.12854792612973
+   },
+   "B": {
+    "n": 35,
+    "mean_net": -0.541417960220494,
+    "mean_excess": -0.12326495693411772,
+    "worst_trade": -1.4769520813405617,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2026-10-19 04:00:00+00:00",
+    "best_trade": 1.3503326384063006,
+    "share_losing": 0.7142857142857143,
+    "max_losing_streak": 7,
+    "max_drawdown_pct_equity_at_0p5risk": 9.474814303858645,
+    "worst_trade_pct_equity_at_0p5risk": -0.7384760406702808,
+    "size_pct_equity": {
+     "min": 7.5577899794097485,
+     "median": 16.28962348608977,
+     "max": 34.068005810040134,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.4676526791381657,
+     "median": 3.069438654779013,
+     "max": 6.615690583651931
+    },
+    "net_pct_equity_sum_at_0p5risk": -9.474814303858645
+   },
+   "A_longshort": {
+    "n": 46,
+    "n_long": 23,
+    "n_short": 23,
+    "mean_net": -2.838997200054829,
+    "mean_net_long": -4.593157538354221,
+    "mean_net_short": -1.0848368617554367,
+    "mean_excess_direction_matched": -2.1712997140875108,
+    "t_excess_descriptive": -1.7794470462623548,
+    "hit": 0.3695652173913043,
+    "worst_trade": -26.09766702014845,
+    "worst_short": -26.09766702014845,
+    "max_drawdown_sum_of_trade_pct_full_notional": 159.52720595514455
+   }
+  },
+  "W1080_hold_cost1.4": {
+   "A": {
+    "n": 35,
+    "mean_net": -2.528980789034124,
+    "mean_excess": -0.3767013944258111,
+    "worst_trade": -19.084826139469833,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2025-11-08 20:00:00+00:00",
+    "best_trade": 32.49451532289884,
+    "share_losing": 0.7142857142857143,
+    "max_losing_streak": 15,
+    "max_drawdown_sum_of_trade_pct_full_notional": 90.62854792612976
+   },
+   "B": {
+    "n": 35,
+    "mean_net": -0.7824787240194845,
+    "mean_excess": -0.12220671890903806,
+    "worst_trade": -1.9539041626811233,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2026-10-19 04:00:00+00:00",
+    "best_trade": 1.2006652768126012,
+    "share_losing": 0.7142857142857143,
+    "max_losing_streak": 7,
+    "max_drawdown_pct_equity_at_0p5risk": 13.693377670340979,
+    "worst_trade_pct_equity_at_0p5risk": -0.9769520813405618,
+    "size_pct_equity": {
+     "min": 7.5577899794097485,
+     "median": 16.28962348608977,
+     "max": 34.068005810040134,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.4676526791381657,
+     "median": 3.069438654779013,
+     "max": 6.615690583651931
+    },
+    "net_pct_equity_sum_at_0p5risk": -13.693377670340979
+   },
+   "A_longshort": {
+    "n": 46,
+    "n_long": 23,
+    "n_short": 23,
+    "mean_net": -3.5389972000548293,
+    "mean_net_long": -5.293157538354221,
+    "mean_net_short": -1.7848368617554369,
+    "mean_excess_direction_matched": -2.1712997140875108,
+    "t_excess_descriptive": -1.7794470462623548,
+    "hit": 0.3695652173913043,
+    "worst_trade": -26.79766702014845,
+    "worst_short": -26.79766702014845,
+    "max_drawdown_sum_of_trade_pct_full_notional": 185.4272059551445
+   }
+  },
+  "W1620_hold_cost0.154": {
+   "A": {
+    "n": 46,
+    "mean_net": -0.6454417827076663,
+    "mean_excess": -0.386301721574359,
+    "worst_trade": -19.37661975059919,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2026-11-12 20:00:00+00:00",
+    "best_trade": 33.76075409836064,
+    "share_losing": 0.6086956521739131,
+    "max_losing_streak": 12,
+    "max_drawdown_sum_of_trade_pct_full_notional": 95.58193027381137
+   },
+   "B": {
+    "n": 46,
+    "mean_net": -0.1585824830948614,
+    "mean_excess": -0.04736946095922839,
+    "worst_trade": -1.1352174939148536,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2026-09-28 00:00:00+00:00",
+    "best_trade": 1.4761765378948204,
+    "share_losing": 0.6304347826086957,
+    "max_losing_streak": 7,
+    "max_drawdown_pct_equity_at_0p5risk": 6.181001727488865,
+    "worst_trade_pct_equity_at_0p5risk": -0.5676087469574268,
+    "size_pct_equity": {
+     "min": 7.559476758192749,
+     "median": 14.611276022792635,
+     "max": 43.90178373858886,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.138905888146201,
+     "median": 3.4234008630189456,
+     "max": 6.614214395964827
+    },
+    "net_pct_equity_sum_at_0p5risk": -3.647397111181812
+   },
+   "A_longshort": {
+    "n": 61,
+    "n_long": 36,
+    "n_short": 25,
+    "mean_net": 1.221005741663712,
+    "mean_net_long": 0.6947295952947168,
+    "mean_net_short": 1.9788433924350644,
+    "mean_excess_direction_matched": 1.4245066471212027,
+    "t_excess_descriptive": 1.1882420095869273,
+    "hit": 0.39344262295081966,
+    "worst_trade": -20.81488117489986,
+    "worst_short": -7.856983366333327,
+    "max_drawdown_sum_of_trade_pct_full_notional": 60.27376185567964
+   }
+  },
+  "W1620_hold_costper_asset": {
+   "A": {
+    "n": 46,
+    "mean_net": -0.6392678696641876,
+    "mean_excess": -0.3863017215743586,
+    "worst_trade": -19.36261975059919,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2026-11-12 20:00:00+00:00",
+    "best_trade": 33.734754098360646,
+    "share_losing": 0.6086956521739131,
+    "max_losing_streak": 12,
+    "max_drawdown_sum_of_trade_pct_full_notional": 95.58593027381136
+   },
+   "B": {
+    "n": 46,
+    "mean_net": -0.1563772299346508,
+    "mean_excess": -0.04753914223036916,
+    "worst_trade": -1.1229249944680488,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2026-09-28 00:00:00+00:00",
+    "best_trade": 1.4783423071771093,
+    "share_losing": 0.6304347826086957,
+    "max_losing_streak": 7,
+    "max_drawdown_pct_equity_at_0p5risk": 6.172041628430005,
+    "worst_trade_pct_equity_at_0p5risk": -0.5614624972340244,
+    "size_pct_equity": {
+     "min": 7.559476758192749,
+     "median": 14.611276022792635,
+     "max": 43.90178373858886,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.138905888146201,
+     "median": 3.4234008630189456,
+     "max": 6.614214395964827
+    },
+    "net_pct_equity_sum_at_0p5risk": -3.5966762884969685
+   },
+   "A_longshort": {
+    "n": 61,
+    "n_long": 36,
+    "n_short": 25,
+    "mean_net": 1.2277926269096135,
+    "mean_net_long": 0.7009518175169394,
+    "mean_net_short": 1.9864433924350644,
+    "mean_excess_direction_matched": 1.4245066471212033,
+    "t_excess_descriptive": 1.188242009586928,
+    "hit": 0.39344262295081966,
+    "worst_trade": -20.84088117489986,
+    "worst_short": -7.842983366333327,
+    "max_drawdown_sum_of_trade_pct_full_notional": 60.00776185567965
+   }
+  },
+  "W1620_hold_cost0.7": {
+   "A": {
+    "n": 46,
+    "mean_net": -1.191441782707666,
+    "mean_excess": -0.3863017215743586,
+    "worst_trade": -19.92261975059919,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2026-11-12 20:00:00+00:00",
+    "best_trade": 33.21475409836064,
+    "share_losing": 0.6521739130434783,
+    "max_losing_streak": 14,
+    "max_drawdown_sum_of_trade_pct_full_notional": 104.06976453836756
+   },
+   "B": {
+    "n": 46,
+    "mean_net": -0.33890740291976307,
+    "mean_excess": -0.04543597335753319,
+    "worst_trade": -1.614624972340244,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2026-09-28 00:00:00+00:00",
+    "best_trade": 1.391711535885551,
+    "share_losing": 0.6521739130434783,
+    "max_losing_streak": 8,
+    "max_drawdown_pct_equity_at_0p5risk": 8.115029579100117,
+    "worst_trade_pct_equity_at_0p5risk": -0.807312486170122,
+    "size_pct_equity": {
+     "min": 7.559476758192749,
+     "median": 14.611276022792635,
+     "max": 43.90178373858886,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.138905888146201,
+     "median": 3.4234008630189456,
+     "max": 6.614214395964827
+    },
+    "net_pct_equity_sum_at_0p5risk": -7.7948702671545504
+   },
+   "A_longshort": {
+    "n": 61,
+    "n_long": 36,
+    "n_short": 25,
+    "mean_net": 0.6750057416637119,
+    "mean_net_long": 0.1487295952947168,
+    "mean_net_short": 1.4328433924350643,
+    "mean_excess_direction_matched": 1.4245066471212025,
+    "t_excess_descriptive": 1.1882420095869273,
+    "hit": 0.3770491803278688,
+    "worst_trade": -21.36088117489986,
+    "worst_short": -8.402983366333327,
+    "max_drawdown_sum_of_trade_pct_full_notional": 70.64776185567963
+   }
+  },
+  "W1620_hold_cost1.4": {
+   "A": {
+    "n": 46,
+    "mean_net": -1.8914417827076662,
+    "mean_excess": -0.38630172157435877,
+    "worst_trade": -20.62261975059919,
+    "worst_trade_asset": "ETH-USD",
+    "worst_trade_entry": "2026-11-12 20:00:00+00:00",
+    "best_trade": 32.51475409836065,
+    "share_losing": 0.6739130434782609,
+    "max_losing_streak": 17,
+    "max_drawdown_sum_of_trade_pct_full_notional": 115.96976453836758
+   },
+   "B": {
+    "n": 46,
+    "mean_net": -0.5700931975670729,
+    "mean_excess": -0.04295714309894961,
+    "worst_trade": -2.229249944680488,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2026-09-28 00:00:00+00:00",
+    "best_trade": 1.2834230717711028,
+    "share_losing": 0.6521739130434783,
+    "max_losing_streak": 8,
+    "max_drawdown_pct_equity_at_0p5risk": 13.112143544042679,
+    "worst_trade_pct_equity_at_0p5risk": -1.114624972340244,
+    "size_pct_equity": {
+     "min": 7.559476758192749,
+     "median": 14.611276022792635,
+     "max": 43.90178373858886,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.138905888146201,
+     "median": 3.4234008630189456,
+     "max": 6.614214395964827
+    },
+    "net_pct_equity_sum_at_0p5risk": -13.112143544042679
+   },
+   "A_longshort": {
+    "n": 61,
+    "n_long": 36,
+    "n_short": 25,
+    "mean_net": -0.024994258336288124,
+    "mean_net_long": -0.5512704047052832,
+    "mean_net_short": 0.7328433924350642,
+    "mean_excess_direction_matched": 1.4245066471212025,
+    "t_excess_descriptive": 1.1882420095869273,
+    "hit": 0.3770491803278688,
+    "worst_trade": -22.06088117489986,
+    "worst_short": -9.102983366333326,
+    "max_drawdown_sum_of_trade_pct_full_notional": 83.94776185567966
+   }
+  },
+  "W2160_hold_cost0.154": {
+   "A": {
+    "n": 75,
+    "mean_net": -0.9325598369273774,
+    "mean_excess": -0.2396014707562443,
+    "worst_trade": -34.62095610226725,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2026-01-27 08:00:00+00:00",
+    "best_trade": 25.723500844206836,
+    "share_losing": 0.5066666666666667,
+    "max_losing_streak": 10,
+    "max_drawdown_sum_of_trade_pct_full_notional": 133.67334317190767
+   },
+   "B": {
+    "n": 75,
+    "mean_net": -0.06316484900757811,
+    "mean_excess": 0.026313790838003205,
+    "worst_trade": -1.0895758066806063,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2025-04-27 20:00:00+00:00",
+    "best_trade": 1.4785518829312276,
+    "share_losing": 0.6,
+    "max_losing_streak": 10,
+    "max_drawdown_pct_equity_at_0p5risk": 7.157424513205621,
+    "worst_trade_pct_equity_at_0p5risk": -0.5447879033403031,
+    "size_pct_equity": {
+     "min": 4.413951612903229,
+     "median": 14.980469887151754,
+     "max": 37.41314324262694,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.3364287431223403,
+     "median": 3.337679016522928,
+     "max": 11.327718195604106
+    },
+    "net_pct_equity_sum_at_0p5risk": -2.3686818377841794
+   },
+   "A_longshort": {
+    "n": 102,
+    "n_long": 46,
+    "n_short": 56,
+    "mean_net": -0.01407825895134313,
+    "mean_net_long": -0.4844978264977623,
+    "mean_net_short": 0.37233781439035857,
+    "mean_excess_direction_matched": 0.052385451503294746,
+    "t_excess_descriptive": 0.06463021366292014,
+    "hit": 0.47058823529411764,
+    "worst_trade": -17.27989780992424,
+    "worst_short": -17.27989780992424,
+    "max_drawdown_sum_of_trade_pct_full_notional": 83.20649858478323
+   }
+  },
+  "W2160_hold_costper_asset": {
+   "A": {
+    "n": 75,
+    "mean_net": -0.9276265035940442,
+    "mean_excess": -0.23960147075624438,
+    "worst_trade": -34.64695610226725,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2026-01-27 08:00:00+00:00",
+    "best_trade": 25.737500844206835,
+    "share_losing": 0.5066666666666667,
+    "max_losing_streak": 10,
+    "max_drawdown_sum_of_trade_pct_full_notional": 133.68134317190766
+   },
+   "B": {
+    "n": 75,
+    "mean_net": -0.06111493542802234,
+    "mean_excess": 0.026323983283566367,
+    "worst_trade": -1.0859990846681924,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2026-11-08 20:00:00+00:00",
+    "best_trade": 1.4805017117556616,
+    "share_losing": 0.6,
+    "max_losing_streak": 10,
+    "max_drawdown_pct_equity_at_0p5risk": 7.147926288312409,
+    "worst_trade_pct_equity_at_0p5risk": -0.5429995423340962,
+    "size_pct_equity": {
+     "min": 4.413951612903229,
+     "median": 14.980469887151754,
+     "max": 37.41314324262694,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.3364287431223403,
+     "median": 3.337679016522928,
+     "max": 11.327718195604106
+    },
+    "net_pct_equity_sum_at_0p5risk": -2.2918100785508377
+   },
+   "A_longshort": {
+    "n": 102,
+    "n_long": 46,
+    "n_short": 56,
+    "mean_net": -0.009097866794480186,
+    "mean_net_long": -0.480932609106458,
+    "mean_net_short": 0.3784806715332159,
+    "mean_excess_direction_matched": 0.052385451503294815,
+    "t_excess_descriptive": 0.06463021366292022,
+    "hit": 0.47058823529411764,
+    "worst_trade": -17.26589780992424,
+    "worst_short": -17.26589780992424,
+    "max_drawdown_sum_of_trade_pct_full_notional": 83.32049858478322
+   }
+  },
+  "W2160_hold_cost0.7": {
+   "A": {
+    "n": 75,
+    "mean_net": -1.4785598369273776,
+    "mean_excess": -0.23960147075624444,
+    "worst_trade": -35.16695610226725,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2026-01-27 08:00:00+00:00",
+    "best_trade": 25.177500844206836,
+    "share_losing": 0.5733333333333334,
+    "max_losing_streak": 10,
+    "max_drawdown_sum_of_trade_pct_full_notional": 159.88134317190767
+   },
+   "B": {
+    "n": 75,
+    "mean_net": -0.23851174241676942,
+    "mean_excess": 0.029267012301322108,
+    "worst_trade": -1.4071627576391195,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2025-04-27 20:00:00+00:00",
+    "best_trade": 1.4025085587783077,
+    "share_losing": 0.6133333333333333,
+    "max_losing_streak": 10,
+    "max_drawdown_pct_equity_at_0p5risk": 11.31740464732149,
+    "worst_trade_pct_equity_at_0p5risk": -0.7035813788195597,
+    "size_pct_equity": {
+     "min": 4.413951612903229,
+     "median": 14.980469887151754,
+     "max": 37.41314324262694,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.3364287431223403,
+     "median": 3.337679016522928,
+     "max": 11.327718195604106
+    },
+    "net_pct_equity_sum_at_0p5risk": -8.944190340628854
+   },
+   "A_longshort": {
+    "n": 102,
+    "n_long": 46,
+    "n_short": 56,
+    "mean_net": -0.5600782589513429,
+    "mean_net_long": -1.0304978264977622,
+    "mean_net_short": -0.17366218560964145,
+    "mean_excess_direction_matched": 0.0523854515032946,
+    "t_excess_descriptive": 0.06463021366291996,
+    "hit": 0.46078431372549017,
+    "worst_trade": -17.82589780992424,
+    "worst_short": -17.82589780992424,
+    "max_drawdown_sum_of_trade_pct_full_notional": 99.04049858478321
+   }
+  },
+  "W2160_hold_cost1.4": {
+   "A": {
+    "n": 75,
+    "mean_net": -2.1785598369273775,
+    "mean_excess": -0.2396014707562445,
+    "worst_trade": -35.866956102267245,
+    "worst_trade_asset": "SOL-USD",
+    "worst_trade_entry": "2026-01-27 08:00:00+00:00",
+    "best_trade": 24.477500844206837,
+    "share_losing": 0.5866666666666667,
+    "max_losing_streak": 10,
+    "max_drawdown_sum_of_trade_pct_full_notional": 193.48134317190772
+   },
+   "B": {
+    "n": 75,
+    "mean_net": -0.4633154519157326,
+    "mean_excess": 0.033053193664551506,
+    "worst_trade": -1.814325515278239,
+    "worst_trade_asset": "BTC-USD",
+    "worst_trade_entry": "2025-04-27 20:00:00+00:00",
+    "best_trade": 1.3050171175566154,
+    "share_losing": 0.6133333333333333,
+    "max_losing_streak": 10,
+    "max_drawdown_pct_equity_at_0p5risk": 17.374329446839972,
+    "worst_trade_pct_equity_at_0p5risk": -0.9071627576391196,
+    "size_pct_equity": {
+     "min": 4.413951612903229,
+     "median": 14.980469887151754,
+     "max": 37.41314324262694,
+     "share_over_100pct": 0.0
+    },
+    "stop_dist_pct": {
+     "min": 1.3364287431223403,
+     "median": 3.337679016522928,
+     "max": 11.327718195604106
+    },
+    "net_pct_equity_sum_at_0p5risk": -17.374329446839972
+   },
+   "A_longshort": {
+    "n": 102,
+    "n_long": 46,
+    "n_short": 56,
+    "mean_net": -1.2600782589513428,
+    "mean_net_long": -1.7304978264977624,
+    "mean_net_short": -0.873662185609641,
+    "mean_excess_direction_matched": 0.052385451503294635,
+    "t_excess_descriptive": 0.06463021366292,
+    "hit": 0.43137254901960786,
+    "worst_trade": -18.52589780992424,
+    "worst_short": -18.52589780992424,
+    "max_drawdown_sum_of_trade_pct_full_notional": 131.8002595663993
+   }
+  }
+ },
+ "repro_all_match": true
+}

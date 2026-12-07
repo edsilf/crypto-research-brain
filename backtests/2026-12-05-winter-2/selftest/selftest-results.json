@@ -1,0 +1,677 @@
+{
+ "made": "2026-12-05 13:09 MST",
+ "synthetic_only": true,
+ "draws": {
+  "planted": 200,
+  "null": 100
+ },
+ "n": 82,
+ "passed": 82,
+ "failed": [],
+ "parts": [
+  "selftest-part-e2e.json",
+  "selftest-part-guard.json",
+  "selftest-part-lookahead.json",
+  "selftest-part-null.json",
+  "selftest-part-planted.json",
+  "selftest-part-units.json"
+ ],
+ "checks": [
+  {
+   "part": "e2e",
+   "name": "run_block train: 10 variants, set stats with Holm m = 10 and DSR N = 340",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "run_block holdout: 10 variants, set stats with Holm m = 10 and DSR N = 340",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "AMENDMENT 1: per-trade file written for every variant and block (entry/exit time, coin, variant, gross and net return, regime)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "final writes results.json + results.md; DSR raised to --cum-trials 345",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "verdict wording: INSUFFICIENT SAMPLE when n < 100, never a bare FAIL there",
+   "ok": true,
+   "info": [
+    "FAIL",
+    "FAIL",
+    "FAIL",
+    "FAIL",
+    "FAIL",
+    "INSUFFICIENT SAMPLE (n < 100): no verdict on edge",
+    "INSUFFICIENT SAMPLE (n < 100): no verdict on edge",
+    "FAIL",
+    "FAIL",
+    "INSUFFICIENT SAMPLE (n < 100): no verdict on edge"
+   ]
+  },
+  {
+   "part": "e2e",
+   "name": "AMENDMENT 1: regime buckets (Rising + Sideways + Falling + Unlabeled) sum to the total, all blocks and per block",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "AMENDMENT 1: regime chart written and results.md has the market-conditions block; verdicts unchanged by it",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "anchored Fib table is descriptive (no p-value)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "accepts two distinct keys after the lock",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with no CODE LOCK row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses when the lock row quotes another CODE-HASHES sha",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with the Overseer 3 key only",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with the Lead Brain key only",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a single combined row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses keys logged before the lock",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses keys followed by a winter-2 AMENDMENT row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "a clearance row mentioning 'amendment' does not reset the floor",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a NOT CLEARED row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses an 8-hex PREREG prefix",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses different review prefixes",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses when the review prefix is only in the sha column",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses winter-cycle clearance rows",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a review prefix shorter than 8 hex",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses an UNCLEARED row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "driver refuses on the real log now (no clearance) and writes nothing",
+   "ok": true,
+   "info": "REFUSED: prereg/CODE-HASHES.sha256 missing"
+  },
+  {
+   "part": "guard",
+   "name": "driver refuses --cum-trials below 340 (raise-only)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-C-FW-STRONG truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=8996"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-C-FW-PHI truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=6"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-D-RANK-TOP3 truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=1086"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-D-RANK-TOP5 truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=1828"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-E-COMP-4h truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=9"
+  },
+  {
+   "part": "lookahead",
+   "name": "DCA-PHASE day choices invariant at 2021-06-01",
+   "ok": true,
+   "info": "n=460"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-C-FW-STRONG truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=12737"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-C-FW-PHI truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=6"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-D-RANK-TOP3 truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=1613"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-D-RANK-TOP5 truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=2681"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-E-COMP-4h truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=11"
+  },
+  {
+   "part": "lookahead",
+   "name": "DCA-PHASE day choices invariant at 2023-03-01",
+   "ok": true,
+   "info": "n=670"
+  },
+  {
+   "part": "lookahead",
+   "name": "every spectral feature uses windows ending at t (window_spectra rows end at bar t)",
+   "ok": true,
+   "info": "by construction: sliding_window_view rows end at a..b-1; verified by the invariance checks above"
+  },
+  {
+   "part": "null",
+   "name": "W2-A-DCA-PHASE on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 924,
+    "mean": -0.001325434248566076,
+    "ps": {
+     "random_day": 0.36633663366336633,
+     "phase_surrogate": 0.12871287128712872,
+     "shuffle": 0.2376237623762376
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-B-FIBGAP-13 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 2160,
+    "mean": -0.0027044718744497287,
+    "ps": {
+     "random_day_month": 0.594059405940594,
+     "anchor_offset": 0.009900990099009901
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-B-FIBGAP-21 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 1332,
+    "mean": -0.003772997795997755,
+    "ps": {
+     "random_day_month": 0.6336633663366337,
+     "anchor_offset": 0.7821782178217822
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-B-FIBGAP-34 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 828,
+    "mean": -0.005365798029225094,
+    "ps": {
+     "random_day_month": 0.9207920792079208,
+     "anchor_offset": 0.8217821782178217
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-B-FIBGAP-55 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 516,
+    "mean": -0.0036122459753214113,
+    "ps": {
+     "random_day_month": 0.21782178217821782,
+     "anchor_offset": 0.5742574257425742
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-C-FW-STRONG on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 152,
+    "mean": -0.0012656709595876587,
+    "ps": {
+     "phase_surrogate": 0.6633663366336634,
+     "random_entry": 0.36633663366336633,
+     "shuffle": 0.38613861386138615
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-C-FW-PHI on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 0,
+    "mean": null,
+    "ps": {
+     "primary_placebo": 1.0,
+     "random_entry": 1.0,
+     "shuffle": 1.0,
+     "phase_surrogate": 1.0
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-D-RANK-TOP3 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 271,
+    "mean": -0.001456763806138728,
+    "ps": {
+     "random_rank": 1.0,
+     "phase_surrogate": 0.5247524752475248,
+     "random_entry": 0.9405940594059405,
+     "shuffle": 0.801980198019802
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-D-RANK-TOP5 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 415,
+    "mean": -0.001277393413301192,
+    "ps": {
+     "random_rank": 1.0,
+     "phase_surrogate": 0.4158415841584158,
+     "random_entry": 0.7326732673267327,
+     "shuffle": 0.6336633663366337
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-E-COMP-4h on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 14,
+    "mean": 0.00019498574845171912,
+    "ps": {
+     "primary_placebo": 0.36633663366336633,
+     "random_entry": 0.07920792079207921,
+     "shuffle": 0.10891089108910891
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "DCA-PHASE on a 40-day planted cycle: mean g > 0, every gating control p <= 0.05",
+   "ok": true,
+   "info": {
+    "stats": {
+     "n": 462,
+     "mean": 0.03165599903027158,
+     "t": 14.207788712037969,
+     "n_clusters": 77,
+     "trade_t": 8.653327580226227,
+     "win": 0.5151515151515151,
+     "ties_zero": 122,
+     "median": 0.007600455628611199,
+     "dropped": 0
+    },
+    "ps": {
+     "random_day": 0.004975124378109453,
+     "phase_surrogate": 0.004975124378109453,
+     "shuffle": 0.004975124378109453
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "FIBGAP-21 on the same market has no phase information: random-day-in-month p > 0.05",
+   "ok": true,
+   "info": {
+    "stats": {
+     "n": 666,
+     "mean": -0.0021927519515070677,
+     "t": -0.5408990425128143,
+     "n_clusters": 77,
+     "trade_t": -0.31395597105364215,
+     "win": 0.46846846846846846,
+     "ties_zero": 18,
+     "median": -0.002438610467173446,
+     "dropped": 0
+    },
+    "ps": {
+     "random_day_month": 0.6517412935323383,
+     "anchor_offset": 0.31343283582089554
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "RANK-TOP3 picks the 4 planted coins of 12 far more than chance (share >= 0.6 vs 0.33)",
+   "ok": true,
+   "info": {
+    "n": 1831,
+    "share": 0.99399235390497
+   }
+  },
+  {
+   "part": "planted",
+   "name": "RANK-TOP3 planted: pf mean > 0, t > 3, every gating control p <= 0.05",
+   "ok": true,
+   "info": {
+    "pf": {
+     "n": 232,
+     "mean": 0.013686647967070784,
+     "t": 16.08135241449759,
+     "n_clusters": 122,
+     "trade_t": 14.395737575232763,
+     "win": 0.75
+    },
+    "ps": {
+     "random_rank": 0.004975124378109453,
+     "phase_surrogate": 0.004975124378109453,
+     "random_entry": 0.004975124378109453,
+     "shuffle": 0.004975124378109453
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "FW-STRONG detects a planted 14-day cycle (signals >= 5x the same walks without it)",
+   "ok": true,
+   "info": {
+    "planted": 14896,
+    "noise": 332
+   }
+  },
+  {
+   "part": "structural",
+   "name": "planted 14-day cycle: full-cycle hold gross mean < half-cycle hold gross mean (structural property of the registered FW exit)",
+   "ok": true,
+   "info": {
+    "full_cycle_mean": 0.02175018797947638,
+    "half_cycle_mean": 0.037512177811923834,
+    "n": 14835
+   }
+  },
+  {
+   "part": "units",
+   "name": "null_tables_w2 windows 40..90",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "9-19 d band bins W60 = [4,5,6], W90 = [5..10]",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "TAU = ln(100)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "g_of(200) from the copied winter-cycle table",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "Holm m = 10 pads reserved slots",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "months: Block A 84, Block B 35",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "Fib instants from 2017-01-01 00:00 UTC every 21 days",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "phase_day fallback = day 7 (not qualified)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "phase_day: decision bar of day d-1 -> day 4",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "phase_day: the bar of day 1 itself decides day 2 (closes at 00:00 of day 2)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "fill skips a zero-volume placeholder to the next hour",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "fill returns None beyond 6 h",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "pair g = ln(P_M1/P_X); day-1 buy g = 0; missing fill dropped",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "month-cluster t matches the locked cluster formula",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "BUS rows: parse + 2 x taker + measured spread; 2x doubles",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "pass/fail = max(1.6% + measured, 0.70%); 2x row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "top_sets: top N by score, ties by ticker order; < 2N eligible -> none",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "top_sets N=1 tie-break",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "compression 100 -> 61.8 -> 38.2 swings, upside breakout at first close > U",
+   "ok": true,
+   "info": [
+    [
+     55,
+     118.2,
+     100.0
+    ]
+   ]
+  },
+  {
+   "part": "units",
+   "name": "close < L first -> downside breakout counted, not traded",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "ratio 0.84 (outside 0.618 +- 10%) -> no pattern",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "a new pivot confirmed before the breakout cancels it",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "pattern starting before the segment warm-up is ignored",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "no breakout within 30 bars -> none",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "regime label: first 91 days Unlabeled; +20% Rising; 0% Sideways; -16.7% Falling; placeholder day unlabeled",
+   "ok": true,
+   "info": [
+    "Unlabeled",
+    "Rising",
+    "Sideways",
+    "Sideways",
+    "Falling",
+    "Unlabeled"
+   ]
+  },
+  {
+   "part": "units",
+   "name": "regime split: buckets sum to total; n < 30 marked too few to judge",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "DCA book: one buy, price doubles, half RT each side",
+   "ok": true,
+   "info": [
+    0.9681280000000001,
+    0.9681279999999999
+   ]
+  }
+ ]
+}

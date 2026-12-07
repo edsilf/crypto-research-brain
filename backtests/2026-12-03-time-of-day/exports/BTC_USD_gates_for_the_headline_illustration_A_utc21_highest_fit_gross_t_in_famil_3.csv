@@ -1,0 +1,4 @@
+cell,role,holdout n,holdout gross bps,fit gross bps,holdout BUS net bps,holdout BUS t,holdout S_BA14 net bps,holdout S_BA14 t,fit S_BA14 net bps,fit S_BA14 t,holdout KT1 net bps,holdout KT1 t
+A_utc21,headline illustration (highest fit gross t),337,0.88,5.15,-69.12,-31.19,-13.12,-5.92,-8.85,-6.25,-164.08,-74.05
+A_utc14,retired net-t primary under the 70 bps floor,337,-0.06,-1.12,-70.06,-18.58,-14.06,-3.73,-15.12,-8.55,-165.01,-43.77
+B_vojtko_21-23,pre-declared Vojtko 21-23 UTC,337,-1.16,9.11,-71.16,-21.80,-15.16,-4.64,-4.89,-2.76,-166.12,-50.88

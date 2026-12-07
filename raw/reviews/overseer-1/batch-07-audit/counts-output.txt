@@ -1,0 +1,35 @@
+FNG 2018-02-01 2026-12-04 3225 missing days 4
+FNG th 24 events 33 non-overlap30d 28 first 2018-03-27
+FNG th 20 events 39 non-overlap30d 28 first 2018-03-29
+FNG th 15 events 25 non-overlap30d 21 first 2018-03-30
+events by year {2018: 7, 2019: 7, 2020: 1, 2021: 5, 2022: 4, 2024: 2, 2025: 4, 2026: 3}
+days<=24 701 of 3225
+STABLE 2017-11-29 2026-12-04 3293
+daily jumps >3%: 73 >5%: 40 largest {datetime.date(2018, 1, 11): 272.801, datetime.date(2018, 1, 29): 0.996, datetime.date(2018, 9, 6): 0.662, datetime.date(2018, 7, 29): 0.499, datetime.date(2018, 7, 31): 0.498}
+STABLE entries 114 first 2018-12-05 by year {2018: 2, 2019: 13, 2020: 15, 2021: 13, 2022: 2, 2023: 25, 2024: 19, 2025: 18, 2026: 7}
+PREMIUM overlap 2017-08-17 2026-12-04 3397
+median 0.0133 within0.1 66.9 pos share 58.4
+2024 pos share 51.9
+2025 pos share 60.0
+2026 pos share 11.8
+RuleA days long 1394 entries 42 by year {2017: 2, 2018: 1, 2019: 5, 2020: 7, 2021: 9, 2023: 4, 2024: 7, 2025: 7}
+70/30 cut 2024-02-19 RuleA entries in holdout 13 days long in holdout 336 of 1020
+RuleB daily P events 12 in holdout 7
+RuleB 14d mean P events 9 in holdout 5
+----
+since 2020 n 2530 median 0.0131 within 0.1 81.3 pos 60.5
+2026 pos share 11.8 neg days 2026 298 of 338
+BTC 1 d log-ret sd 3.36 %  n 3228
+BTC 7 d log-ret sd 8.8 %  n 3222
+BTC 30 d log-ret sd 18.97 %  n 3199
+FNG 70/30 cut 2024-04-10 events after cut 9 events before 24
+FNG events after 2024-01-01 ['2024-08-06', '2024-09-06', '2025-02-26', '2025-04-07', '2025-10-12', '2025-11-04', '2026-01-21', '2026-05-28', '2026-11-13']
+n 7 t>3 needs effect size d >= 1.134
+n 13 t>3 needs effect size d >= 0.832
+n 14 t>3 needs effect size d >= 0.802
+n 28 t>3 needs effect size d >= 0.567
+n 33 t>3 needs effect size d >= 0.522
+n 42 t>3 needs effect size d >= 0.463
+n 100 t>3 needs effect size d >= 0.3
+post-2020 daily jumps >3% 21 >5% 7 max 0.366 2020-04-03
+stable entries since 2020 99 >=30d apart 48 in last 30% (since 2024-03-22 ) 37

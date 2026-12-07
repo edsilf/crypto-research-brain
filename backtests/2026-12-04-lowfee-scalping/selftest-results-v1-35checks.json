@@ -1,0 +1,207 @@
+{
+ "checks": [
+  {
+   "name": "time exit h=3 long: fill O[i+1], exit O[i+4]; ratio",
+   "pass": true,
+   "detail": "1.01"
+  },
+  {
+   "name": "cost arithmetic long (all 7 rows) equals hand calc 0.01-c-c*1.01",
+   "pass": true,
+   "detail": "[('HL_TT', 0.0090955), ('HL_MM', 0.0096985), ('HL_TT_SLIP', 0.0088945), ('HL_TT_SLIP_2X', 0.007789), ('HL_TT_RANGE', 0.0086935), ('KRK_TT', -0.00608), ('KRK_MM', 0.00196)]"
+  },
+  {
+   "name": "short cost arithmetic: -(X/E-1)-c-c*X/E",
+   "pass": true,
+   "detail": "-0.01090450000000001"
+  },
+  {
+   "name": "bracket long: target hit exact price 101.5",
+   "pass": true,
+   "detail": "1.015"
+  },
+  {
+   "name": "bracket long: stop hit exact price 99",
+   "pass": true,
+   "detail": "0.99"
+  },
+  {
+   "name": "bracket long: both hit same bar -> stop first",
+   "pass": true,
+   "detail": "0.99"
+  },
+  {
+   "name": "bracket long: open gaps through stop -> fill at open 98",
+   "pass": true,
+   "detail": "0.98"
+  },
+  {
+   "name": "bracket short: target at E(1-1.5R)=98.5",
+   "pass": true,
+   "detail": "0.985"
+  },
+  {
+   "name": "bracket short: open gaps through stop -> fill at open 102",
+   "pass": true,
+   "detail": "1.02"
+  },
+  {
+   "name": "bracket no hit -> time exit at open of bar i+16 (ratio 1)",
+   "pass": true,
+   "detail": "(np.float64(1.0), np.int64(21))"
+  },
+  {
+   "name": "xR long: target +0.75% -> ratio 1.0075",
+   "pass": true,
+   "detail": "1.0075"
+  },
+  {
+   "name": "xR long: stop -0.40% -> ratio 0.996",
+   "pass": true,
+   "detail": "0.996"
+  },
+  {
+   "name": "xR short: stop +0.40% -> ratio 1.004",
+   "pass": true,
+   "detail": "1.004"
+  },
+  {
+   "name": "R1 Kalman z kernel equals pure-python reference on gapped series",
+   "pass": true,
+   "detail": "4145 finite z values"
+  },
+  {
+   "name": "late exit: target bar 9 missing -> next existing open (bar 12), ratio 1.02",
+   "pass": true,
+   "detail": "(np.int64(12), np.float64(1.02))"
+  },
+  {
+   "name": "no exit bar within 60 minutes -> trade invalid (dropped)",
+   "pass": true,
+   "detail": "-1"
+  },
+  {
+   "name": "missing fill bar (i+1) -> no trade",
+   "pass": true,
+   "detail": "-1"
+  },
+  {
+   "name": "a missing bar inside a lookback window removes signals (a1: bars j..j+10; b2: j..j+59)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "funding: long pays +rate when crossing an hour mark; short receives; no cross -> 0; before first record -> uncovered",
+   "pass": true,
+   "detail": "(array([0.0001]), array([-0.0001]), array([0.]), array([False]))"
+  },
+  {
+   "name": "Holm: [0.001,0.01,0.04,0.5] -> [0.004,0.03,0.08,0.5]",
+   "pass": true,
+   "detail": "[0.004 0.03  0.08  0.5  ]"
+  },
+  {
+   "name": "trade_stats: n, win rate, total, max dd (peak 1.01 -> 0.99 = 0.02)",
+   "pass": true,
+   "detail": "{'n': 3, 'days': 2, 'trades_per_hour': 0.125, 'win_rate': 0.6666666666666666, 'mean_net': 0.006666666666666665, 'total_return': 0.019999999999999997, 'max_dd': 0.020000000000000018, 'sharpe': 13.509256086106296, 't_trade': 0.45883146774112343, 't_day': 1.0000000000000002, 't_gate': 0.45883146774112343, 'time_in_market': 0.0020833333333333333, 'ruin': False, 'equity_end': 1.02}"
+  },
+  {
+   "name": "no-lookahead: signals and R through bar k identical when all bars after k are altered",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no-lookahead: all 42 variants' trades inside [0,k) identical when future bars altered",
+   "pass": true,
+   "detail": "46822 trades"
+  },
+  {
+   "name": "determinism: same seed -> identical results",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zero-edge arm: no variant passes the edge bar (4 series x 42 variants, m=126)",
+   "pass": true,
+   "detail": "0 passes; cells t_gate>3 on primary row: 0/168; [{'seed': 101, 'trades_total': 481554, 'best_t_gate_primary': -5.929230029026418, 'best_mean_net': -0.0008293044203411472}, {'seed': 102, 'trades_total': 482097, 'best_t_gate_primary': -7.007125349382925, 'best_mean_net': -0.0009728922780369605}, {'seed': 103, 'trades_total': 481872, 'best_t_gate_primary': -5.962987433429344, 'best_mean_net': -0.0007386134231872909}, {'seed': 104, 'trades_total': 476380, 'best_t_gate_primary': -7.217631284059271, 'best_mean_net': -0.000952245155333897}]"
+  },
+  {
+   "name": "null control p-values roughly uniform on zero-cost diagnostic row (random-entry): mean in [0.35,0.65], share p<0.05 <= 0.20",
+   "pass": true,
+   "detail": "n=168 mean=0.504 share<0.05=0.113"
+  },
+  {
+   "name": "null control p-values roughly uniform (shuffled-timing): mean in [0.35,0.65], share p<0.05 <= 0.20",
+   "pass": true,
+   "detail": "n=168 mean=0.511 share<0.05=0.077"
+  },
+  {
+   "name": "planted momentum edge detected: at least one of ['a1-x3', 'a1-x5', 'a1-x15'] passes train gates + Holm(m=126) + holdout",
+   "pass": true,
+   "detail": "{'a1-x3': {'t_gate': 5.89, 'holm': 0.0252, 'train_pass': True, 'edge_pass': True}, 'a1-x5': {'t_gate': 88.19, 'holm': 0.0252, 'train_pass': True, 'edge_pass': True}, 'a1-x15': {'t_gate': 81.04, 'holm': 0.0252, 'train_pass': True, 'edge_pass': True}}"
+  },
+  {
+   "name": "planted momentum edge: unrelated rules ['b1-x5', 'c2-x5'] do not pass",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "planted mean-reversion edge detected: at least one of ['b1-x3', 'b1-x5'] passes train gates + Holm(m=126) + holdout",
+   "pass": true,
+   "detail": "{'b1-x3': {'t_gate': -6.43, 'holm': 1.0, 'train_pass': False, 'edge_pass': False}, 'b1-x5': {'t_gate': 47.38, 'holm': 0.0252, 'train_pass': True, 'edge_pass': True}}"
+  },
+  {
+   "name": "planted mean-reversion edge: unrelated rules ['a1-x5', 'c1-x5'] do not pass",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "planted pulse-follow edge detected: at least one of ['c1-x3', 'c1-x5'] passes train gates + Holm(m=126) + holdout",
+   "pass": true,
+   "detail": "{'c1-x3': {'t_gate': 0.34, 'holm': 1.0, 'train_pass': False, 'edge_pass': False}, 'c1-x5': {'t_gate': 8.13, 'holm': 0.0252, 'train_pass': True, 'edge_pass': True}}"
+  },
+  {
+   "name": "planted pulse-follow edge: unrelated rules ['b1-x5', 'a2-x5'] do not pass",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "planted kalman-reversion (R1) edge detected: at least one of ['r1-x3', 'r1-x5'] passes train gates + Holm(m=126) + holdout",
+   "pass": true,
+   "detail": "{'r1-x3': {'t_gate': 2.89, 'holm': 1.0, 'train_pass': False, 'edge_pass': False}, 'r1-x5': {'t_gate': 22.57, 'holm': 0.0252, 'train_pass': True, 'edge_pass': True}}"
+  },
+  {
+   "name": "planted kalman-reversion (R1) edge: unrelated rules ['a1-x5', 'c1-x5'] do not pass",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "timing": {
+  "momentum": {
+   "train_s": 215.468092918396,
+   "holdout_s": 0.3038504123687744,
+   "bars": 350000
+  },
+  "mean-reversion": {
+   "train_s": 76.53989005088806,
+   "holdout_s": 0.2864196300506592,
+   "bars": 350000
+  },
+  "pulse-follow": {
+   "train_s": 16.27191686630249,
+   "holdout_s": 0.2652394771575928,
+   "bars": 350000
+  },
+  "kalman-reversion (R1)": {
+   "train_s": 33.80153965950012,
+   "holdout_s": 0.2707962989807129,
+   "bars": 350000
+  },
+  "total_s": 392.18447828292847
+ },
+ "summary": {
+  "checks": 35,
+  "passed": 35,
+  "all_pass": true
+ }
+}

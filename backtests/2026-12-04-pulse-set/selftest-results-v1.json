@@ -1,0 +1,401 @@
+{
+ "n": 55,
+ "passed": 53,
+ "failed": [
+  "planted effect detected [DV-4h]: all controls p<=0.05 and mean>0",
+  "null (same patterns, no drift) does NOT pass G5 [TK-4h]"
+ ],
+ "draws": 200,
+ "seconds": 1064.969378709793,
+ "timing": [
+  {
+   "variant": "VS-4h",
+   "kind": "PLANTED",
+   "seconds": 58.76053476333618,
+   "books": 608,
+   "n": 244
+  },
+  {
+   "variant": "VS-4h",
+   "kind": "NULL",
+   "seconds": 60.52096223831177,
+   "books": 608,
+   "n": 244
+  },
+  {
+   "variant": "QL-4h",
+   "kind": "PLANTED",
+   "seconds": 43.44606423377991,
+   "books": 608,
+   "n": 244
+  },
+  {
+   "variant": "QL-4h",
+   "kind": "NULL",
+   "seconds": 44.93508338928223,
+   "books": 608,
+   "n": 244
+  },
+  {
+   "variant": "DV-4h",
+   "kind": "PLANTED",
+   "seconds": 72.6124804019928,
+   "books": 608,
+   "n": 272
+  },
+  {
+   "variant": "DV-4h",
+   "kind": "NULL",
+   "seconds": 96.2884418964386,
+   "books": 608,
+   "n": 399
+  },
+  {
+   "variant": "TK-4h",
+   "kind": "PLANTED",
+   "seconds": 70.16411876678467,
+   "books": 608,
+   "n": 293
+  },
+  {
+   "variant": "TK-4h",
+   "kind": "NULL",
+   "seconds": 69.45018434524536,
+   "books": 608,
+   "n": 293
+  },
+  {
+   "variant": "VS-1d",
+   "kind": "PLANTED",
+   "seconds": 63.78278732299805,
+   "books": 608,
+   "n": 83
+  },
+  {
+   "variant": "VS-1d",
+   "kind": "NULL",
+   "seconds": 61.26857376098633,
+   "books": 608,
+   "n": 83
+  },
+  {
+   "variant": "QL-1d",
+   "kind": "PLANTED",
+   "seconds": 50.69021034240723,
+   "books": 608,
+   "n": 83
+  },
+  {
+   "variant": "QL-1d",
+   "kind": "NULL",
+   "seconds": 54.935832500457764,
+   "books": 608,
+   "n": 83
+  },
+  {
+   "variant": "DV-1d",
+   "kind": "PLANTED",
+   "seconds": 60.49158191680908,
+   "books": 608,
+   "n": 75
+  },
+  {
+   "variant": "DV-1d",
+   "kind": "NULL",
+   "seconds": 81.43533563613892,
+   "books": 608,
+   "n": 101
+  },
+  {
+   "variant": "TK-1d",
+   "kind": "PLANTED",
+   "seconds": 60.6150279045105,
+   "books": 608,
+   "n": 67
+  },
+  {
+   "variant": "TK-1d",
+   "kind": "NULL",
+   "seconds": 62.07295250892639,
+   "books": 608,
+   "n": 67
+  }
+ ],
+ "results": [
+  {
+   "test": "guard two_keys [zero rows] -> REFUSE",
+   "ok": true,
+   "detail": "no pulse-set CODE LOCK row with the CODE-HASHES sha"
+  },
+  {
+   "test": "guard two_keys [lock row only] -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED rows required after the CODE LOCK row: Overseer 3 found=False, Lead Brain found=False"
+  },
+  {
+   "test": "guard two_keys [one combined row] -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED rows required after the CODE LOCK row: Overseer 3 found=False, Lead Brain found=False"
+  },
+  {
+   "test": "guard two_keys [Overseer 3 only] -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED rows required after the CODE LOCK row: Overseer 3 found=True, Lead Brain found=False"
+  },
+  {
+   "test": "guard two_keys [Lead Brain only] -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED rows required after the CODE LOCK row: Overseer 3 found=False, Lead Brain found=True"
+  },
+  {
+   "test": "guard two_keys [both rows BEFORE lock] -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED rows required after the CODE LOCK row: Overseer 3 found=False, Lead Brain found=False"
+  },
+  {
+   "test": "guard two_keys [NOT CLEARED row] -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED rows required after the CODE LOCK row: Overseer 3 found=False, Lead Brain found=True"
+  },
+  {
+   "test": "guard two_keys [wrong prereg sha] -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED rows required after the CODE LOCK row: Overseer 3 found=False, Lead Brain found=True"
+  },
+  {
+   "test": "guard two_keys [two distinct rows after lock] -> ACCEPT",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "test": "real driver refuses now (no CODE LOCK / CLEARED rows) and writes nothing",
+   "ok": true,
+   "detail": "REFUSED: prereg/CODE-HASHES.sha256 missing. No real-price outcome run is allowed. Nothing was read."
+  },
+  {
+   "test": "holdout refuses before a saved train run, and refuses a second run (LOCK)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "Holm m=8: [0.001,0.02,0.04,...] -> [0.008,0.14,0.24,...]",
+   "ok": true,
+   "detail": "[0.008, 0.14, 0.24]"
+  },
+  {
+   "test": "zero-trade variant -> primary p = 1",
+   "ok": true,
+   "detail": "n 0"
+  },
+  {
+   "test": "family: m stays 8 with missing variants (reserved p = 1); gates G1-G7 and verdict lines carry label, survivorship tag, Block A note",
+   "ok": true,
+   "detail": "VS-4h [SCREEN (best possible: candidate, viewed window, forward confirmation required)] FAIL: G4_holm8<0.05, G6_dsr219>=0.95. n 240, mean net/trade 0.004064685642589347, cluster t 35.67560763444086 (1"
+  },
+  {
+   "test": "verdict text never says 'confirmed'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "holdout uses the same gates incl. G2 cluster t>3, labelled INFORMATION-ONLY",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "team cost floor: PASS/FAIL >= max(0.70% RT, 2 x 0.80% Kraken taker + spread); 2x row = 2 x PASS/FAIL; lower-bound coin flagged",
+   "ok": true,
+   "detail": "{'BTC': 0.0164, 'ETH': 0.016300000000000002, 'SOL': 0.0165, 'XRP': 0.0166}"
+  },
+  {
+   "test": "Coinbase side mapping: side 'sell' (maker sell) -> taker BUY (+1); 'buy' -> taker SELL (-1)",
+   "ok": true,
+   "detail": "[(5, 1577836801.0, 2.0, 1), (4, 1577836800.0, 1.0, -1)]"
+  },
+  {
+   "test": "1d TKS = volume-weighted aggregate of the day's 6 samples; any invalid sample -> NaN",
+   "ok": true,
+   "detail": "[0.5 nan]"
+  },
+  {
+   "test": "invalid TKS1000 sample -> NaN bar (breaks the z window)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "taker data absent -> TK NOT MEASURED with p = 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "TKS1000 validity: 1,000 trades and newest trade inside the closing bar",
+   "ok": true,
+   "detail": "[True, False, False]"
+  },
+  {
+   "test": "brute-force flag == vectorised flag [VS-4h]",
+   "ok": true,
+   "detail": "360 bars, 62 flagged, mismatches 0"
+  },
+  {
+   "test": "brute-force flag == vectorised flag [VS-1d]",
+   "ok": true,
+   "detail": "341 bars, 45 flagged, mismatches 0"
+  },
+  {
+   "test": "brute-force flag == vectorised flag [QL-4h]",
+   "ok": true,
+   "detail": "360 bars, 62 flagged, mismatches 0"
+  },
+  {
+   "test": "brute-force flag == vectorised flag [QL-1d]",
+   "ok": true,
+   "detail": "341 bars, 45 flagged, mismatches 0"
+  },
+  {
+   "test": "brute-force flag == vectorised flag [DV-4h]",
+   "ok": true,
+   "detail": "360 bars, 72 flagged, mismatches 0"
+  },
+  {
+   "test": "brute-force flag == vectorised flag [DV-1d]",
+   "ok": true,
+   "detail": "360 bars, 76 flagged, mismatches 0"
+  },
+  {
+   "test": "brute-force flag == vectorised flag [TK-4h]",
+   "ok": true,
+   "detail": "360 bars, 65 flagged, mismatches 0"
+  },
+  {
+   "test": "brute-force flag == vectorised flag [TK-1d]",
+   "ok": true,
+   "detail": "347 bars, 53 flagged, mismatches 0"
+  },
+  {
+   "test": "no lookahead: perturbing every bar/sample after T leaves signals due <= T unchanged [VS-4h]",
+   "ok": true,
+   "detail": "133 signals <= T; later signals changed=True"
+  },
+  {
+   "test": "no lookahead: perturbing every bar/sample after T leaves signals due <= T unchanged [VS-1d]",
+   "ok": true,
+   "detail": "47 signals <= T; later signals changed=True"
+  },
+  {
+   "test": "no lookahead: perturbing every bar/sample after T leaves signals due <= T unchanged [QL-4h]",
+   "ok": true,
+   "detail": "133 signals <= T; later signals changed=True"
+  },
+  {
+   "test": "no lookahead: perturbing every bar/sample after T leaves signals due <= T unchanged [QL-1d]",
+   "ok": true,
+   "detail": "47 signals <= T; later signals changed=True"
+  },
+  {
+   "test": "no lookahead: perturbing every bar/sample after T leaves signals due <= T unchanged [DV-4h]",
+   "ok": true,
+   "detail": "196 signals <= T; later signals changed=True"
+  },
+  {
+   "test": "no lookahead: perturbing every bar/sample after T leaves signals due <= T unchanged [DV-1d]",
+   "ok": true,
+   "detail": "45 signals <= T; later signals changed=True"
+  },
+  {
+   "test": "no lookahead: perturbing every bar/sample after T leaves signals due <= T unchanged [TK-4h]",
+   "ok": true,
+   "detail": "208 signals <= T; later signals changed=True"
+  },
+  {
+   "test": "no lookahead: perturbing every bar/sample after T leaves signals due <= T unchanged [TK-1d]",
+   "ok": true,
+   "detail": "44 signals <= T; later signals changed=True"
+  },
+  {
+   "test": "fills happen at or after the signal bar close (next 1h open)",
+   "ok": true,
+   "detail": "245 trades"
+  },
+  {
+   "test": "planted effect detected [VS-4h]: all controls p<=0.05 and mean>0",
+   "ok": true,
+   "detail": "n 244, mean pf 0.003998257305463169, cluster t 33.1492284920804, C1 0.0050 C2 0.0050 C3 0.0050, 58.8s"
+  },
+  {
+   "test": "null (same patterns, no drift) does NOT pass G5 [VS-4h]",
+   "ok": true,
+   "detail": "n 244, mean pf -0.0027460014821377265, cluster t -7.575706771823958, C1 0.1542 C2 0.1741 C3 0.1493, 60.5s"
+  },
+  {
+   "test": "planted effect detected [QL-4h]: all controls p<=0.05 and mean>0",
+   "ok": true,
+   "detail": "n 244, mean pf 0.0036387763525619287, cluster t 32.39846483092168, C1 0.0050 C2 0.0050 C3 0.0050, 43.4s"
+  },
+  {
+   "test": "null (same patterns, no drift) does NOT pass G5 [QL-4h]",
+   "ok": true,
+   "detail": "n 244, mean pf -0.0029329762502728236, cluster t -7.870191848249322, C1 1.0000 C2 0.9652 C3 0.9652, 44.9s"
+  },
+  {
+   "test": "planted effect detected [DV-4h]: all controls p<=0.05 and mean>0",
+   "ok": false,
+   "detail": "n 272, mean pf -0.0009614749527139126, cluster t -2.4678413648629647, C1 0.0050 C2 0.0050 C3 0.0050, 72.6s"
+  },
+  {
+   "test": "null (same patterns, no drift) does NOT pass G5 [DV-4h]",
+   "ok": true,
+   "detail": "n 399, mean pf -0.003685510662265024, cluster t -12.886708934790787, C1 0.7413 C2 0.1692 C3 0.2090, 96.3s"
+  },
+  {
+   "test": "planted effect detected [TK-4h]: all controls p<=0.05 and mean>0",
+   "ok": true,
+   "detail": "n 293, mean pf 0.0008014436639701908, cluster t 2.6256004937384008, C1 0.0050 C2 0.0050 C3 0.0050, 70.2s"
+  },
+  {
+   "test": "null (same patterns, no drift) does NOT pass G5 [TK-4h]",
+   "ok": false,
+   "detail": "n 293, mean pf -0.0025006891099611976, cluster t -7.355392544454359, C1 0.0498 C2 0.0498 C3 0.0299, 69.5s"
+  },
+  {
+   "test": "planted effect detected [VS-1d]: all controls p<=0.05 and mean>0",
+   "ok": true,
+   "detail": "n 83, mean pf 0.006134664290323089, cluster t 513.2592758499768, C1 0.0050 C2 0.0050 C3 0.0050, 63.8s"
+  },
+  {
+   "test": "null (same patterns, no drift) does NOT pass G5 [VS-1d]",
+   "ok": true,
+   "detail": "n 83, mean pf -0.0016549579297118644, cluster t -2.6509151330743737, C1 0.5572 C2 0.6567 C3 0.6269, 61.3s"
+  },
+  {
+   "test": "planted effect detected [QL-1d]: all controls p<=0.05 and mean>0",
+   "ok": true,
+   "detail": "n 83, mean pf 0.005966434640014205, cluster t 578.3667319615989, C1 0.0050 C2 0.0050 C3 0.0050, 50.7s"
+  },
+  {
+   "test": "null (same patterns, no drift) does NOT pass G5 [QL-1d]",
+   "ok": true,
+   "detail": "n 83, mean pf -0.0017089164451169448, cluster t -2.669217414922409, C1 1.0000 C2 1.0000 C3 1.0000, 54.9s"
+  },
+  {
+   "test": "planted effect detected [DV-1d]: all controls p<=0.05 and mean>0",
+   "ok": true,
+   "detail": "n 75, mean pf 0.0025253842595884123, cluster t 4.057869774453271, C1 0.0050 C2 0.0050 C3 0.0050, 60.5s"
+  },
+  {
+   "test": "null (same patterns, no drift) does NOT pass G5 [DV-1d]",
+   "ok": true,
+   "detail": "n 101, mean pf -0.0020192700243378964, cluster t -4.271503458705601, C1 0.6766 C2 0.0299 C3 0.0846, 81.4s"
+  },
+  {
+   "test": "planted effect detected [TK-1d]: all controls p<=0.05 and mean>0",
+   "ok": true,
+   "detail": "n 67, mean pf 0.005643263006647135, cluster t 18.859202170393583, C1 0.0050 C2 0.0050 C3 0.0050, 60.6s"
+  },
+  {
+   "test": "null (same patterns, no drift) does NOT pass G5 [TK-1d]",
+   "ok": true,
+   "detail": "n 67, mean pf -0.00106983024053541, cluster t -1.6420515217653742, C1 0.4279 C2 0.4577 C3 0.3433, 62.1s"
+  }
+ ]
+}

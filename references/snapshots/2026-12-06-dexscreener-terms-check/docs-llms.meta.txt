@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/llms.txt
+fetch_utc=2026-12-07T00:42:43Z
+fetch_mst=2026-12-06 17:42:43 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/llms.txt
+size_download=2828
+bytes=2828
+sha256=6c446776848487f3dcd7f655905bb5758e299dad07a4407264c2e078bbb719fb

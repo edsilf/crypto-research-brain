@@ -1,0 +1,89 @@
+{
+  "measured_at": "2026-12-03T23:53:11.916281-07:00",
+  "source": "backtests/2026-12-03-b07-_batch/forward/depth10_log.csv",
+  "window": "first snapshot 2026-12-04 06:24:58 UTC through last pre-restart row 2026-12-04 06:49:58 UTC (logger restarted 2026-12-03 23:52:41 MST)",
+  "venue": "kraken",
+  "asset": "SOLUSD",
+  "n": 6,
+  "spread_bps": {
+    "min": 1.4681,
+    "median": 1.4878,
+    "p90": 2.21485,
+    "max": 2.9373,
+    "percentile_convention": "numpy.percentile (linear)"
+  },
+  "bid_depth10_usd_median": 343399.315,
+  "ask_depth10_usd_median": 428293.345,
+  "levels": 500,
+  "note": "Logger stores touch spread and dollar depth within 10 bps of mid, not $10k slippage, so PF cannot be taken from this log alone. The 12-snapshot live Depth walk in cost_model_kraken_SOL_2026-12-03-2347.json supplies slippage. Implied PF from that walk is 166.924 bps. Spent batch-07 holdouts were not recosted (still 160 bps fee-only lower bound). Sample is thin (6 five-minute log spreads + 12 ~5s Depth snaps).",
+  "rows": [
+    {
+      "utc": "2026-12-04 06:24:58",
+      "venue": "kraken",
+      "asset": "SOL",
+      "mid": 67.005,
+      "spread_bps": 1.4924,
+      "bid_depth10_usd": 409314.56,
+      "ask_depth10_usd": 462059.97,
+      "levels_bid": 500,
+      "levels_ask": 500
+    },
+    {
+      "utc": "2026-12-04 06:29:58",
+      "venue": "kraken",
+      "asset": "SOL",
+      "mid": 67.025,
+      "spread_bps": 1.492,
+      "bid_depth10_usd": 353152.27,
+      "ask_depth10_usd": 539298.27,
+      "levels_bid": 500,
+      "levels_ask": 500
+    },
+    {
+      "utc": "2026-12-04 06:34:58",
+      "venue": "kraken",
+      "asset": "SOL",
+      "mid": 67.405,
+      "spread_bps": 1.4836,
+      "bid_depth10_usd": 333646.36,
+      "ask_depth10_usd": 420065.87,
+      "levels_bid": 500,
+      "levels_ask": 500
+    },
+    {
+      "utc": "2026-12-04 06:39:58",
+      "venue": "kraken",
+      "asset": "SOL",
+      "mid": 68.09,
+      "spread_bps": 2.9373,
+      "bid_depth10_usd": 183447.82,
+      "ask_depth10_usd": 251050.82,
+      "levels_bid": 500,
+      "levels_ask": 500
+    },
+    {
+      "utc": "2026-12-04 06:44:58",
+      "venue": "kraken",
+      "asset": "SOL",
+      "mid": 68.11500000000001,
+      "spread_bps": 1.4681,
+      "bid_depth10_usd": 357801.21,
+      "ask_depth10_usd": 430608.47,
+      "levels_bid": 500,
+      "levels_ask": 500
+    },
+    {
+      "utc": "2026-12-04 06:49:58",
+      "venue": "kraken",
+      "asset": "SOL",
+      "mid": 67.61500000000001,
+      "spread_bps": 1.479,
+      "bid_depth10_usd": 307696.4,
+      "ask_depth10_usd": 425978.22,
+      "levels_bid": 500,
+      "levels_ask": 500
+    }
+  ],
+  "companion_live_depth_walk": "backtests/_shared/cost_model_kraken_SOL_2026-12-03-2347.json",
+  "holdouts_not_recosted": true
+}

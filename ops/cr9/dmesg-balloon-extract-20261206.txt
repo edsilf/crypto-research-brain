@@ -1,0 +1,110 @@
+[  368.799359] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[ 1509.450180] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[ 8659.819107] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[ 8660.272006] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[ 9292.763226] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[ 9437.286348] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[ 9437.678233] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[11243.874234] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[11244.267889] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[13768.786891] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[15791.635011] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[21555.913449] systemd[1]: systemd-timesyncd.service: Watchdog timeout (limit 3min)!
+[21555.915847] systemd[1]: systemd-udevd.service: Watchdog timeout (limit 3min)!
+[21555.929561] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[21555.935606] systemd[1]: systemd-timesyncd.service: Failed with result 'watchdog'.
+[21555.971909] systemd[1]: systemd-udevd.service: Failed with result 'watchdog'.
+[25644.412557] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[25946.079710] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[25946.334702] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[26305.058349] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[26305.703636] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[26515.366657] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[27205.923586] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[28155.045852] systemd[1]: systemd-udevd.service: Watchdog timeout (limit 3min)!
+[28155.062946] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[28155.082900] systemd[1]: systemd-udevd.service: Failed with result 'watchdog'.
+[29669.882522] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[29670.188912] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[29670.598036] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[30271.286320] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[31484.846867] systemd[1]: systemd-logind.service: Watchdog timeout (limit 3min)!
+[31484.865422] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[31484.867976] systemd[1]: systemd-logind.service: Failed with result 'watchdog'.
+[47568.628919] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[49440.486555] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[49441.248768] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[50139.029936] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[50291.045987] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[50291.673854] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[51448.757985] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[53251.837007] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[54665.816216] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[54667.244401] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[56516.685619] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[57016.835719] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[57515.726652] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[57875.307785] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[57876.124841] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[58627.455458] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[60262.462293] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[61361.623087] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[65393.985303] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[66616.806579] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[69058.458833] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[69058.770350] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[73035.507350] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[73036.025938] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[73285.261032] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[73750.987153] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[75203.957615] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[75352.863370] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[79237.777883] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[79825.696471] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[81520.023090] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[81679.157791] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[81827.157450] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[84180.816415] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[84652.500747] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[89864.999833] systemd[1]: systemd-timesyncd.service: Watchdog timeout (limit 3min)!
+[89865.082366] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[89865.089825] systemd[1]: systemd-timesyncd.service: Failed with result 'watchdog'.
+[90181.617584] systemd[1]: systemd-logind.service: Failed with result 'watchdog'.
+[90181.620043] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[90181.651015] systemd[1]: systemd-timesyncd.service: Failed with result 'watchdog'.
+[90357.738290] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[94398.733754] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[99728.365630] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[101501.169736] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[101501.459637] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[103098.562152] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[104654.889807] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[106250.367753] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[106965.216032] systemd[1]: systemd-udevd.service: Watchdog timeout (limit 3min)!
+[106965.217709] systemd[1]: systemd-timesyncd.service: Watchdog timeout (limit 3min)!
+[106965.243779] systemd[1]: systemd-udevd.service: Failed with result 'watchdog'.
+[106965.248218] systemd[1]: systemd-timesyncd.service: Failed with result 'watchdog'.
+[106965.253277] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[107241.800962] Workqueue: events_freezable update_balloon_size_func
+[107241.801147]  ? balloon_page_alloc+0x15/0x20
+[107241.801154]  ? fill_balloon+0x88/0x210
+[107241.801156]  ? update_balloon_size_func+0x87/0x150
+[107241.821256] systemd[1]: systemd-logind.service: Failed with result 'watchdog'.
+[107241.970932] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[111503.272959] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[112130.537612] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[112279.112367] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[112544.097991] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[113222.911862] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[113700.513976] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[116052.561421] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[116052.896370] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[116784.581101] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[118755.772410] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[119065.988396] systemd[1]: systemd-logind.service: Watchdog timeout (limit 3min)!
+[119066.007647] systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+[119066.015992] systemd[1]: systemd-logind.service: Failed with result 'watchdog'.
+[119873.883536] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[121146.808543] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[121147.371337] virtio_balloon virtio0: Out of puff! Can't get 1 pages
+[123941.856119] virtio_balloon virtio0: Out of puff! Can't get 1 pages

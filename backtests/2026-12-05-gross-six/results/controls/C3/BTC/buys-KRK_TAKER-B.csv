@@ -1,0 +1,2 @@
+book,strategy,row,block,coin,side,entry_t,exit_t,entry_utc,exit_utc,entry_px,exit_px,notional,eq_entry,gross_usd,cost_usd,net_usd,gross_ret,net_ret,gross_ret_on_eq,net_ret_on_eq,reason,scored,asset,entry_mst
+C3,C3,KRK_TAKER,B,BTC,long,1704128400,1796367600,2024-01-01 17:00 UTC,2026-12-04 07:00 UTC,42738.88,51343.96,991.7839231310332,1000.0,199.68656177364494,18.08638517178496,181.60017660185997,0.20134079320749648,0.1831045778888545,0.19968656177364494,0.18160017660185998,end_sale,True,BTC,2024-01-01 10:00 MST

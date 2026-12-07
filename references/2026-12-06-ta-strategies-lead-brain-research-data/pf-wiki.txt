@@ -1,0 +1,333 @@
+
+From Wikipedia, the free encyclopedia
+Charting technique used in technical analysis
+Point and figure
+ (P&F) is a charting technique used in 
+technical analysis
+.  Point and figure charting does not plot price against time as time-based charts do.  Instead it plots price against changes in direction by plotting a column of Xs as the price rises and a column of Os as the price falls.
+[
+1
+]
+[
+2
+]
+History
+[
+edit
+]
+The technique is over 100 years old. "Hoyle" was the first to write about it and showed charts in his 1898 book, The Game in Wall Street.
+[
+3
+]
+  The first book/manual dedicated to Point and Figure was written by Victor Devilliers in 1933. Chartcraft Inc, in the US, popularized the system in the 1940s. Cohen founded Chartcraft and wrote on point and figure charting in 1947. Chartcraft published further pioneering books on P&F charting, namely those by Burke, Aby and Zieg. Chartcraft Inc is still running today, providing daily point and figure services for the US market under the name of Investors Intelligence. Veteran Mike Burke still works for Chartcraft, having started back in 1962 under the guidance of Cohen. Burke went on to train other point and figure gurus, such as Thomas Dorsey who would go on to write authoritative texts on the subject.
+A detailed history can be found in Jeremy du Plessis’ ‘The Definitive Guide to Point and Figure’ where many references and examples are cited.
+[
+4
+]
+Du Plessis describes the historical development of these charts from a price recording system to a charting method. Traders kept track of prices by writing them down in columns. They noticed patterns in their price record and started referring to them first as ‘fluctuation charts’ and then as ‘figure charts’. They started using Xs instead of numbers and these charts became known as ‘point charts’. Traders used both point charts and figure charts together and referred to them as their point and figure charts, which is where Du Plessis suggests the name point and figure came from. Modern point and figure charts are drawn with Xs and Os where columns of Xs are rising prices and columns of Os are falling prices, although many traditionalists such as David Fuller and Louise Yamada still use the Xs only point method of plotting.
+Advantages of point and figure
+[
+edit
+]
+Point and Figure charts are based primarily on price action, not time. If there are no significant price moves over time, P&F charts will show no new data. This difference can make P&F charts ideal for detecting directional patterns and trends in a condensed format.
+How to draw
+[
+edit
+]
+Sample point and figure chart with box size set to $5 and reversal threshold set to 3 box sizes.
+The correct way to draw a point and figure chart is to plot every price change but practicality has rendered this difficult to do for a large quantity of stocks so many point and figure chartists use the summary prices at the end of each day.  Some prefer to use the day's closing price and some prefer to use the day's high or low depending on the direction of the last column.  The high/low method was invented by A.W. Cohen in his 1947 book, 'How to Use the Three-Point Reversal Method of Point & Figure Stock Market Timing' and has a large following.
+The charts are constructed by deciding on the value represented by each X and O.  Any price change below this value is ignored so point and figure acts as a sieve to filter out the smaller price changes.  The charts change column when the price changes direction by the value of a certain number of Xs or Os.  Traditionally this was one and is called a 1 box reversal chart. More common is three, called a 3 box reversal chart.
+45 degree trend lines
+[
+edit
+]
+Because point and figure charts are plotted on squared paper, 45 degree lines may be used to define up trends and down trends from important highs and lows on the chart allowing objective analysis of trends.
+Price targets
+[
+edit
+]
+Also in common usage are two methods of obtaining price targets from point and figure charts.
+[
+citation needed
+]
+  The vertical method measures the length of the thrust off a high or low and projects the thrust to obtain a target.  The horizontal method measures the width of a congestion pattern and uses that to obtain a target.
+Computerization
+[
+edit
+]
+In the US, Chartcraft used an 
+IBM S/360
+ in the 1960s to produce point and figure charts.
+Point and figure charts were automated in the UK in the early 1980s by the Indexia company run by Jeremy Du Plessis.  This automation increased the popularity and usage of point and figure charts because hundreds of charts could be viewed and altered quickly and easily.  At the same time  a method of log scaling point and figure charts was devised, where the value of the Xs and Os was set to a percentage rather than a price.  This allowed the sensitivity of Point and Figure charts to remain constant no matter what the price level.
+Kaufman
+, in 
+New Trading Systems and Methods
+, 2005, documents research he and Kermit Zeig performed over many years computerizing point and figure charting. LeBeau and Lucas also developed computerized point and figure charts in 
+Technical Traders Guide to Computer Analysis of the Futures Markets
+.
+See also
+[
+edit
+]
+Kagi chart
+Line break chart
+Renko chart
+External links
+[
+edit
+]
+Sample P&F stock chart for Dow Jones Industrial Average
+Further reading
+[
+edit
+]
+Aby, Carroll D.Jr. 
+Point & Figure Charting: The Complete Guide
+, 
+ISBN
+0-934380-30-9
+Anderson, J.A. and Faff, R. "Point and Figure Charting: A Computational Methodology and Trading Performance in the S&P 500 Futures Market", 
+International Review of Financial Analysis
+ (Forthcoming, 2006)
+Anderson, J.A., 2004. "P&F Charting - Computational Method and Distributional Forms", chapter in 
+Computational Finance & Its Applications
+, Witpress, UK
+Burke, Michael L. 
+All New Guide to the Three-Point Reversal Method of Point and Figure
+, 116 pages, ringbound, 
+ISBN
+99931-2-861-9
+.
+Cohen, A.W. 
+How to Use the Three-Point Reversal Method of Point & Figure Stock Market Timing
+ first edition 1947 - Out Of Print
+Cohen, A.W. 
+The Chartcraft method of point and figure trading - A technical approach to stock market trading
+Cohen, A.W. 
+Technical indicator analysis by point & figure technique
+De Villiers, Victor and Owen Taylor. 
+The Point and Figure Method - of anticipating Stock Price Movements
+, 
+ISBN
+1-883272-83-1
+De Villiers, Victor 
+The Point and Figure Method - of anticipating Stock Price Movements
+ - A reprint of the 1933 edition including a chart on the 1929 crash, 
+ISBN
+0-930233-64-6
+De Villiers, Victor Taylor. 
+Devilliers & Taylor On Point And Figure Charting
+, 
+ISBN
+0-273-64975-2
+Dorsey, Thomas J. 
+Tom Dorsey's Trading Tips - A Playbook for Stock Market Success
+,  
+ISBN
+1-57660-077-7
+Dorsey, Thomas J. 
+Sicher anlegen mit Point und Figure. Klare Signale mit einfachen Methoden
+, 
+ISBN
+3-932114-38-8
+Du Plessis, Jeremy 
+The Definitive Guide to Point and Figure, A Comprehensive Guide to the Theory and Practical Use of the Point and Figure Charting Method
+, 
+ISBN
+1-897597-63-0
+Hauschild, K. and Winkelmann, M. (1985), 
+Kapitalmarketeffizienz und Point and Figure Analyse, Kredit Und Kapital
+, 18.
+Kaufman, Perry J.
+ (2005), 
+New Trading Systems and Methods
+, Chapters 5 and 21, 
+ISBN
+978-0-471-26847-5
+LeBeau, Charles and Lucas, David (1991), 
+Technical Traders Guide to Computer Analysis of the Futures Markets
+, 
+ISBN
+978-1-55623-468-2
+Rivalland, Marc 
+Marc Rivalland on Swing Trading
+, 214 pages, paperback, 
+ISBN
+1-897597-19-3
+Stottner, R. (1990), - P&F-Filteranalyse, Averaging-Strategie und Buy&Hold-Anlageregel, Jahrb. f. Nationalok. u. Stat., 207.
+Weber Heinrich and Kermit Zieg. 
+The Complete Guide to Point and Figure Charting: The New Science of an Old Art
+, 
+ISBN
+1-897597-28-2
+Wheelan, Alexander H. 
+Study Helps in Point and Figure Technique
+, first edition 1947 - Out Of Print
+References
+[
+edit
+]
+↑
+Plessis, Jeremy du (2012-10-04). 
+The Definitive Guide to Point and Figure: A Comprehensive Guide to the Theory and Practical Use of the Point and Figure Charting Method
+. Harriman House Limited. 
+ISBN
+9780857192615
+.
+↑
+Staff, Investopedia. 
+"Point And Figure Charting Basics | Investopedia"
+. 
+Investopedia
+. Retrieved 
+2016-01-28
+.
+↑
+Hoyle (1898). 
+"The Game in Wall Street, and how to Play it Successfully"
+.
+↑
+Plessis, Jeremy du (2012-10-04). 
+The Definitive Guide to Point and Figure: A Comprehensive Guide to the Theory and Practical Use of the Point and Figure Charting Method
+. Harriman House Limited. 
+ISBN
+9780857192615
+.
+v
+t
+e
+Technical analysis
+Concepts
+Breakout
+Dead cat bounce
+Dow theory
+Elliott wave principle
+Market trend
+Charts
+Candlestick
+Renko
+Kagi
+Line
+Open-high-low-close
+Point and figure
+Line break
+Patterns
+Chart
+Broadening top
+Cup and handle
+Double top and double bottom
+Flag and pennant
+Gap
+Head and shoulders
+Island reversal
+Price channels
+Triangle
+Triple top and triple bottom
+Wedge pattern
+Candlestick
+Simple
+Doji
+Complex
+Hikkake pattern
+Morning star
+Three black crows
+Three white soldiers
+Point and figure
+Bull trap
+Bear trap
+Indicators
+Support 
+&
+resistance
+Fibonacci retracement
+Pivot point
+ (PP)
+Trend
+Average directional index
+ (A.D.X.)
+Commodity channel index
+ (CCI)
+Detrended price oscillator
+ (DPO)
+Know sure thing oscillator
+ (KST)
+Ichimoku Kinkō Hyō
+Moving average convergence/divergence
+ (MACD)
+Mass index
+Moving average
+ (MA)
+Parabolic SAR
+ (SAR)
+Smart money index
+ (SMI)
+Trend line
+Trix
+Vortex indicator
+ (VI)
+Momentum
+Money flow index
+ (MFI)
+Relative strength index
+ (RSI)
+Stochastic oscillator
+True strength index
+ (TSI)
+Ultimate oscillator
+Williams %R
+ (%R)
+Volume
+Accumulation/distribution line
+Ease of movement
+ (EMV)
+Force index
+ (FI)
+Negative volume index
+ (NVI)
+On-balance volume
+ (OBV)
+Put/call ratio
+ (PCR)
+Volume–price trend
+ (VPT)
+Volatility
+Average true range
+ (ATR)
+Bollinger Bands
+ (BB)
+Donchian channel
+Keltner channel
+CBOE Market Volatility Index
+ (VIX)
+VolDex
+Standard deviation
+ (σ)
+Breadth
+Advance–decline line
+ (ADL)
+Arms index
+ (TRIN)
+McClellan oscillator
+Other
+Coppock curve
+Ulcer index
+Analysts
+John Bollinger
+Ned Davis
+Charles Dow
+Ralph Nelson Elliott
+Bob Farrell
+John Murphy
+Mark Hulbert
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Point_and_figure_chart&oldid=1345010208
+"
+Categories
+: 
+Financial charts
+Technical analysis
+Hidden categories: 
+Articles with short description
+Short description matches Wikidata
+All articles with unsourced statements
+Articles with unsourced statements from May 2013

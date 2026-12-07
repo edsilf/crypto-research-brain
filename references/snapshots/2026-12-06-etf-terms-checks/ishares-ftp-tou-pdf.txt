@@ -1,0 +1,110 @@
+                                            FTP Site Access
+                                             Terms of Use
+
+As a prior condition to gaining access to information (the "Data") for certain BlackRock and iShares
+ETFs (the “BlackRock Products”) on a BlackRock operated FTP site (the "FTP Site") you, as the user of
+the FTP Site, must acknowledge and agree to these Terms of Use.
+
+Terms of Use
+
+By accessing the FTP Site, downloading or using the Data from the FTP Site and/or producing any
+derivative works or materials based on or incorporating any Data, you agree to accept these Terms of
+Use that apply to the access, download and use of the Data on or from the FTP Site. If you do not wish
+to be bound by these Terms of Use, please do not access the FTP Site, download or use any of the Data
+contained in the FTP Site. You agree that you will use the any pricing information found within the
+Data internally solely to support the BlackRock Products and for no other purpose.
+
+The Data contained in the FTP Site is provided on an "as is" and "as available" basis, without warranty of any
+kind, whether express or implied. BlackRock Fund Advisors and its affiliates (collectively "BlackRock") do
+not guarantee and shall not be responsible for the content, accuracy, timeliness, non-infringement, or
+completeness of the Data or have any liability resulting from use of the Data by you or any of the end
+users or clients of your products or services. The Data is derived from internal and/or third-party
+sources considered by BlackRock to be reliable, but its accuracy is not guaranteed. To the extent the
+Data includes information provided by or subject to the rights of any third parties ("third-party
+providers"), such third-party providers do not guarantee and shall not be responsible for the content,
+accuracy, timeliness, non-infringement, or completeness of the Data or have any liability resulting
+from use of the Data.
+
+BlackRock is under no obligation to provide the Data in any specified form and is free to change the
+nature and content of the Data at any time without prior notice. While BlackRock may from time to time
+provide expected specifications for the content and posting or delivery of the Data, BlackRock is under
+no obligation to adhere to any specifications, whether provided by BlackRock or otherwise, regarding
+the nature, availability, composition, format or timing of the FTP Site, the Data or any information
+included therein. Successful downloading or delivery of the Data cannot be guaranteed. It is your
+responsibility to screen the Data for viruses on receipt. BlackRock accepts no liability for any viruses
+contained on the FTP Site or within the Data. The Data is also available on the relevant product
+webpages on www.ishares.com .
+
+
+You hereby agree not to attribute any of the Data to BlackRock or circulate any Data to any third party
+without BlackRock’s consent. If such consent is granted, you will include the following disclaimer with
+any Data so attributed or circulated:
+
+         "BlackRock calculates historical performance information ("Data") using internal
+         and/or third -party data considered by BlackRock to be reliable but its accuracy and
+         completeness is not guaranteed. The Data is provided on an "as is" and “as available”
+         basis and BlackRock does not guarantee or give any warranty (whether express or
+         implied) as toits accuracy, completeness, timeliness or non-infringement. Reliance
+         upon the Data is at the user's discretion and risk and BlackRock and its third-party
+         suppliers are not liable for any loss or damage caused by such reliance. The
+         information provided is not intended to be, and should not be treated as investment
+         advice, nor a recommendation about the suitability of any products for the
+         circumstances of any particular investor. An investor should seek independent
+         investment advice prior to investing."
+
+BlackRock reserves the right to update and amend the Data at any time. In the event that you share any
+Data, you agree to provide any updates to such data to the other users.
+
+If you produce any calculations, analytics or metrics using the Data, you may freely use and distribute
+the resultant information you produce provided that you do not attribute or connect the resultant
+information or any calculation process carried out by you, to BlackRock. Notwithstanding any other
+provision, you may not use pricing information found within the Data to produce any calculations,
+analytics or metrics to distribute to third parties. In the event that you attributethe underlying Data to
+BlackRock, you must comply with your obligations set out above, including obtaining the prior written
+consent of BlackRock to such attribution, and also clearly disclose to any party to which you provide
+such resultant information that such resultant information has not been provided by BlackRock, that
+BlackRock has not endorsed, validated or verified the resultant information and that BlackRock has no
+obligation or liability in connection with the resultant information.
+
+The Data is being provided for informational purposes only and access is being provided at the request
+of you as the user, which access can be revoked at any time without notice by BlackRock in its sole
+discretion. The Data does not constitute an advertisement, an offer to sell or a solicitation of an offer to
+buy any security or product. You confirm that you will not access, download or use the Data in a manner
+that would breach any applicable laws or regulations, including without limitation, applicable financial
+promotion regulations, federal or state securities laws or regulations and the regulations of any
+applicable self-regulatory organization. In the event of a breach or a potential breach of any of the
+foregoing, you should stop accessing the FTP Site and stop using the Data and promptly notify
+BlackRock. In addition, you agree not to knowingly use the FTP Site in any manner that could damage,
+disable, overburden or impair the FTP Site or interfere with any other party's use of the FTP Site.
+
+Other than as required under applicable law, under no circumstance will BlackRock or its third-party
+suppliers be liable for any loss or damage caused by your (or your end user clients') reliance on any
+Data. Investment in any security or product mentioned herein or in the Data may not be suitable for
+all investors. Past performance is not a guide to future performance. The price of the investments may
+go up or down and an investor may not get back the amount invested. Please note that BlackRock is
+unable, and does notpurport, to give any legal, tax, regulatory or investment advice. BlackRock has not
+considered the suitability of any instruments or products against your individual needs or
+circumstances or your risk tolerance and assumes no responsibility in connection therewith.
+BlackRock is not providing any recommendation to enter in any transaction or to engage in any of the
+BlackRock Products. The Data is also not intended to be research. The information provided is not
+intended to be, and should not be treated as legal, regulatory, tax or investment advice, nor a
+recommendation about the suitability of any products for the circumstances of any particular
+investor. Each user of the Data should seek independent investment, legal and tax advice prior to
+making any investment decision.
+
+In the event that you use or disseminate any Data that relates to indices , CUSIPs or other identifiers,
+or other market data owned and/or published by third-party providers, it is your responsibility to obtain
+the necessary license and/or permission to do so from such third-party providers so as not to infringe
+their intellectual property rights. BlackRock may collect information about users’ access to and use
+of the FTP Site for various purposes including to improve the FTP Site or to validate that you are
+authorized to access third party data contained in the Data. Authorization is required from CUSIP
+Global Services (“CGS”), managed by S&P Global Market Intelligence LLC, in connection with your
+access to and use of CUSIP, CINS and/or CGS ISIN identifiers and standard security descriptions
+provided by CGS.
+
+These Terms of Use may be updated from time to time in BlackRock's sole discretion. By continuing to
+access, download and/or use the Data after receiving notice of any updated version of the Terms of Use,
+you are deemed to have agreed to the updated version of the Terms of Use. If you do not wish to agree
+to the updated version of the Terms of Use, you should cease to access, download and/or use the Data
+upon receipt of notice of such updated version of the Terms of Use.
+

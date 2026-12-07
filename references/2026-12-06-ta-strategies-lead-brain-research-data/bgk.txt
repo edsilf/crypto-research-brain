@@ -1,0 +1,53 @@
+The Dow Theory:
+William Peter Hamilton’s Track Record
+Reconsidered
+Stephen J. Brown
+New York University Stern School of Business
+William N. Goetzmann
+Yale School of Management
+Alok Kumar*
+Yale School of Management
+
+March 13, 1998
+
+Abstract: Alfred Cowles’ (1934) test of the Dow Theory apparently
+provides strong evidence against the ability of Wall Street’s most famous
+chartist to forecast the stock market. We review Cowles’ evidence and
+find it supports the contrary conclusion. Cowles analyzed editorials
+published by the chief exponent of the Dow Theory, William Peter
+Hamilton. We find that Hamilton’s timing strategies actually yield high
+Sharpe ratios and positive alphas for the period 1902 to 1929. Neural net
+modeling to replicate Hamilton’s market calls provides interesting insight
+into the Dow Theory and allows us to examine the properties of the
+Theory itself out-of-sample.
+
+Introduction
+Alfred Cowles’ (1934) test of the Dow Theory apparently provides strong evidence
+against the ability of Wall Street’s most famous chartist to forecast the stock market. Cowles’
+analysis is a landmark in the development of empirical evidence about the informational
+efficiency of the market. He claims that market timing based upon the Dow Theory results in
+returns that lag the market. In this paper, we review Cowles’ evidence and find that it supports
+the contrary conclusion - the Dow Theory, as applied by its major practitioner, William Peter
+Hamilton, over the period 1902 to 1929, yields positive risk adjusted returns. The difference in
+the results is apparently due to the lack of adjustment for risk. Cowles compares the returns
+obtained from Hamilton’s market timing strategy to a benchmark of a fully invested stock
+portfolio. In fact, the Hamilton portfolio, as Cowles interprets it, is frequently out of the market.
+Adjustment for systematic risk appears to vindicate Hamilton as a market timer.
+To estimate the risk adjusted returns that may have been obtained by following the Dow
+Theory over the Hamilton period, we classify the market forecasts he made over 255 editorials
+published in The Wall Street Journal during his tenure as editor. Using the riskless rate as a
+benchmark, we find that Hamilton’s ratio of correct to incorrect calls was higher than would be
+expected by chance. Using total return data for the Cowles index of stock market returns and the
+S&P index over the 27-year period, we find that the systematic risk of a trading strategy
+proposed by Cowles based upon editorials published in The Wall Street Journal is relatively low.
+We apply market timing measures used to identify skill to the time-series of returns to the
+Hamilton strategy, and we find significant positive evidence. An event-study analysis of the Dow
+Industrial Index around Hamilton’s editorials shows a significant difference in mean returns over
+a 40-day period following “Bull” vs. “Bear” market calls. The event study also shows that
+Hamilton’s forecasts were based upon a momentum strategy. Our finding suggests a plain reason
+why the Dow Theory remains to this day a popular method for timing the market. During the
+first three decades of this century it appeared to work. Regardless of whether it has worked since
+then, this early success established a reputation that has endured for decades.
+2
+
+

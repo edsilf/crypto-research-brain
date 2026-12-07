@@ -1,0 +1,741 @@
+{
+ "end": "2026-12-06 16:00 MST",
+ "cost_row": "pf",
+ "variants": {
+  "W-4h": {
+   "method": "M-0019",
+   "windows": {
+    "2.5y": {
+     "trades": 274,
+     "wins": 110,
+     "win_rate": 0.40145985401459855,
+     "net_closed_usd": -369.1208701200072,
+     "final_equity": 630.8791298799932,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "runtime_s": 4.8,
+     "first_fill_mst": "2024-06-07 06:00 MDT",
+     "skips": {
+      "coin_open": 30,
+      "cooldown": 16,
+      "cap_skipped": 30,
+      "daily_stop_block": 1
+     }
+    },
+    "1y": {
+     "trades": 104,
+     "wins": 40,
+     "win_rate": 0.38461538461538464,
+     "net_closed_usd": -188.23310195969975,
+     "final_equity": 811.7668980402996,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "runtime_s": 4.9,
+     "first_fill_mst": "2025-12-06 05:00 MST",
+     "skips": {
+      "cooldown": 4,
+      "coin_open": 10
+     }
+    },
+    "10y": {
+     "trades": 619,
+     "wins": 232,
+     "win_rate": 0.37479806138933763,
+     "net_closed_usd": -681.5745117936038,
+     "final_equity": 318.4254882063956,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "runtime_s": 5.0,
+     "first_fill_mst": "2017-03-12 10:00 MDT",
+     "skips": {
+      "cooldown": 36,
+      "coin_open": 72,
+      "cap_skipped": 40,
+      "daily_stop_block": 2
+     }
+    },
+    "5y": {
+     "trades": 474,
+     "wins": 172,
+     "win_rate": 0.3628691983122363,
+     "net_closed_usd": -619.3737211154901,
+     "final_equity": 380.6262788845101,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "runtime_s": 5.1,
+     "first_fill_mst": "2021-12-10 05:00 MST",
+     "skips": {
+      "coin_open": 51,
+      "cooldown": 28,
+      "cap_skipped": 40,
+      "daily_stop_block": 2
+     }
+    }
+   }
+  },
+  "W-1d": {
+   "method": "M-0020",
+   "windows": {
+    "1y": {
+     "trades": 26,
+     "wins": 9,
+     "win_rate": 0.34615384615384615,
+     "net_closed_usd": -32.83805816762802,
+     "final_equity": 967.161941832372,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "runtime_s": 0.5,
+     "first_fill_mst": "2025-12-11 17:00 MST",
+     "skips": {
+      "cap_skipped": 8,
+      "coin_open": 1
+     }
+    },
+    "2.5y": {
+     "trades": 53,
+     "wins": 17,
+     "win_rate": 0.32075471698113206,
+     "net_closed_usd": -75.47558333774556,
+     "final_equity": 924.5244166622546,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.5,
+     "first_fill_mst": "2024-07-24 18:00 MDT",
+     "skips": {
+      "cooldown": 1,
+      "coin_open": 5,
+      "cap_skipped": 8
+     }
+    },
+    "5y": {
+     "trades": 84,
+     "wins": 34,
+     "win_rate": 0.40476190476190477,
+     "net_closed_usd": -55.392513271386484,
+     "final_equity": 944.6074867286125,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "runtime_s": 0.6,
+     "first_fill_mst": "2021-12-12 17:00 MST",
+     "skips": {
+      "cooldown": 5,
+      "coin_open": 9,
+      "cap_skipped": 8
+     }
+    },
+    "10y": {
+     "trades": 115,
+     "wins": 44,
+     "win_rate": 0.3826086956521739,
+     "net_closed_usd": -83.91228327295447,
+     "final_equity": 916.0877167270452,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.7,
+     "first_fill_mst": "2017-06-17 18:00 MDT",
+     "skips": {
+      "cooldown": 9,
+      "coin_open": 12,
+      "cap_skipped": 8
+     }
+    }
+   }
+  },
+  "W-1w": {
+   "method": "M-0021",
+   "windows": {
+    "1y": {
+     "trades": 3,
+     "wins": 1,
+     "win_rate": 0.3333333333333333,
+     "net_closed_usd": 2.7521442155406093,
+     "final_equity": 1002.7521442155406,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "runtime_s": 0.2,
+     "first_fill_mst": "2026-02-01 17:00 MST",
+     "skips": {
+      "min_notional": 2,
+      "coin_open": 1
+     }
+    },
+    "5y": {
+     "trades": 28,
+     "wins": 13,
+     "win_rate": 0.4642857142857143,
+     "net_closed_usd": 29.658276152386293,
+     "final_equity": 1029.658276152386,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "runtime_s": 0.2,
+     "first_fill_mst": "2022-12-18 17:00 MST",
+     "skips": {
+      "min_notional": 10,
+      "coin_open": 10,
+      "cooldown": 5
+     }
+    },
+    "2.5y": {
+     "trades": 7,
+     "wins": 3,
+     "win_rate": 0.42857142857142855,
+     "net_closed_usd": 11.594222954208638,
+     "final_equity": 1011.5942229542086,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.2,
+     "first_fill_mst": "2024-08-25 18:00 MDT",
+     "skips": {
+      "min_notional": 8,
+      "coin_open": 1
+     }
+    },
+    "10y": {
+     "trades": 32,
+     "wins": 16,
+     "win_rate": 0.5,
+     "net_closed_usd": 50.762031387928886,
+     "final_equity": 1050.762031387929,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.3,
+     "first_fill_mst": "2020-09-06 18:00 MDT",
+     "skips": {
+      "coin_open": 11,
+      "min_notional": 11,
+      "cooldown": 6
+     }
+    }
+   }
+  },
+  "F-4h": {
+   "method": "M-0035",
+   "windows": {
+    "1y": {
+     "trades": 272,
+     "wins": 55,
+     "win_rate": 0.20220588235294118,
+     "net_closed_usd": -578.7293131193508,
+     "final_equity": 421.2706868806487,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "runtime_s": 1.4,
+     "first_fill_mst": "2025-12-10 05:00 MST",
+     "skips": {
+      "cap_skipped": 80,
+      "min_notional": 21,
+      "limit_cancelled": 148,
+      "daily_stop_block": 32,
+      "limit_expired": 25,
+      "coin_open": 2,
+      "cooldown": 1
+     }
+    },
+    "2.5y": {
+     "trades": 687,
+     "wins": 147,
+     "win_rate": 0.21397379912663755,
+     "net_closed_usd": -851.2708273081447,
+     "final_equity": 148.72917269185504,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "runtime_s": 1.5,
+     "first_fill_mst": "2024-06-06 14:00 MDT",
+     "skips": {
+      "min_notional": 25,
+      "limit_cancelled": 490,
+      "cap_skipped": 192,
+      "coin_open": 4,
+      "daily_stop_block": 156,
+      "limit_expired": 91,
+      "cooldown": 5
+     }
+    },
+    "5y": {
+     "trades": 1120,
+     "wins": 251,
+     "win_rate": 0.22410714285714287,
+     "net_closed_usd": -961.261735493599,
+     "final_equity": 38.73826450640113,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "runtime_s": 1.6,
+     "first_fill_mst": "2021-12-09 23:00 MST",
+     "skips": {
+      "limit_expired": 132,
+      "limit_cancelled": 924,
+      "cap_skipped": 212,
+      "daily_stop_block": 192,
+      "cooldown": 11,
+      "min_notional": 322,
+      "coin_open": 2
+     }
+    },
+    "10y": {
+     "trades": 1427,
+     "wins": 379,
+     "win_rate": 0.26559215136650316,
+     "net_closed_usd": -966.9245850161552,
+     "final_equity": 33.07541498384606,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "runtime_s": 2.0,
+     "first_fill_mst": "2017-01-11 06:00 MST",
+     "skips": {
+      "limit_cancelled": 1350,
+      "bad_levels": 1,
+      "limit_expired": 168,
+      "cooldown": 16,
+      "coin_open": 3,
+      "daily_stop_block": 160,
+      "cap_skipped": 171,
+      "min_notional": 601
+     }
+    }
+   }
+  },
+  "F-1d": {
+   "method": "M-0036",
+   "windows": {
+    "1y": {
+     "trades": 63,
+     "wins": 22,
+     "win_rate": 0.3492063492063492,
+     "net_closed_usd": -18.491599648444016,
+     "final_equity": 981.5084003515562,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "runtime_s": 0.3,
+     "first_fill_mst": "2026-01-18 16:00 MST",
+     "skips": {
+      "cap_skipped": 19,
+      "limit_cancelled": 20,
+      "cooldown": 1,
+      "daily_stop_block": 1
+     }
+    },
+    "2.5y": {
+     "trades": 141,
+     "wins": 47,
+     "win_rate": 0.3333333333333333,
+     "net_closed_usd": -91.9938620548239,
+     "final_equity": 908.0061379451759,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.4,
+     "first_fill_mst": "2024-06-11 09:00 MDT",
+     "skips": {
+      "limit_cancelled": 74,
+      "cap_skipped": 44,
+      "daily_stop_block": 2,
+      "limit_expired": 7,
+      "cooldown": 1
+     }
+    },
+    "5y": {
+     "trades": 227,
+     "wins": 74,
+     "win_rate": 0.32599118942731276,
+     "net_closed_usd": -205.18516103829378,
+     "final_equity": 794.814838961705,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "runtime_s": 0.4,
+     "first_fill_mst": "2022-01-05 13:00 MST",
+     "skips": {
+      "cap_skipped": 61,
+      "daily_stop_block": 3,
+      "limit_cancelled": 133,
+      "cooldown": 2,
+      "limit_expired": 7
+     }
+    },
+    "10y": {
+     "trades": 308,
+     "wins": 102,
+     "win_rate": 0.33116883116883117,
+     "net_closed_usd": -221.60856946269334,
+     "final_equity": 778.3914305373057,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.7,
+     "first_fill_mst": "2017-04-09 11:00 MDT",
+     "skips": {
+      "limit_cancelled": 209,
+      "limit_expired": 10,
+      "cap_skipped": 64,
+      "daily_stop_block": 3,
+      "cooldown": 2
+     }
+    }
+   }
+  },
+  "F-1w": {
+   "method": "M-0037",
+   "windows": {
+    "1y": {
+     "trades": 6,
+     "wins": 1,
+     "win_rate": 0.16666666666666666,
+     "net_closed_usd": -11.257207216282536,
+     "final_equity": 986.4999804551604,
+     "open_at_end": 1,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "runtime_s": 0.1,
+     "first_fill_mst": "2026-05-16 03:00 MDT",
+     "skips": {}
+    },
+    "2.5y": {
+     "trades": 16,
+     "wins": 5,
+     "win_rate": 0.3125,
+     "net_closed_usd": -5.248591165705754,
+     "final_equity": 992.4949668760154,
+     "open_at_end": 1,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.1,
+     "first_fill_mst": "2024-08-05 00:00 MDT",
+     "skips": {
+      "limit_cancelled": 3
+     }
+    },
+    "5y": {
+     "trades": 25,
+     "wins": 9,
+     "win_rate": 0.36,
+     "net_closed_usd": -19.108084012251304,
+     "final_equity": 978.6669121766304,
+     "open_at_end": 1,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "runtime_s": 0.2,
+     "first_fill_mst": "2022-01-20 18:00 MST",
+     "skips": {
+      "limit_cancelled": 15
+     }
+    },
+    "10y": {
+     "trades": 34,
+     "wins": 13,
+     "win_rate": 0.38235294117647056,
+     "net_closed_usd": -22.43853300205607,
+     "final_equity": 975.3440178027572,
+     "open_at_end": 1,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.3,
+     "first_fill_mst": "2017-09-14 06:00 MDT",
+     "skips": {
+      "limit_cancelled": 26
+     }
+    }
+   }
+  },
+  "P-4h": {
+   "method": "M-0040",
+   "windows": {
+    "1y": {
+     "trades": 495,
+     "wins": 157,
+     "win_rate": 0.31717171717171716,
+     "net_closed_usd": -726.4081764033642,
+     "final_equity": 275.9822062678677,
+     "open_at_end": 3,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "runtime_s": 1.1,
+     "first_fill_mst": "2025-12-09 09:00 MST",
+     "skips": {
+      "cap_skipped": 376,
+      "cooldown": 90,
+      "coin_open": 33,
+      "daily_stop_block": 30,
+      "min_notional": 1
+     }
+    },
+    "2.5y": {
+     "trades": 1169,
+     "wins": 434,
+     "win_rate": 0.3712574850299401,
+     "net_closed_usd": -873.5583665253052,
+     "final_equity": 126.4416334746952,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "runtime_s": 1.3,
+     "first_fill_mst": "2024-06-07 02:00 MDT",
+     "skips": {
+      "daily_stop_block": 45,
+      "cooldown": 224,
+      "cap_skipped": 842,
+      "coin_open": 88,
+      "min_notional": 34
+     }
+    },
+    "5y": {
+     "trades": 1569,
+     "wins": 602,
+     "win_rate": 0.38368387507966856,
+     "net_closed_usd": -947.5123330235124,
+     "final_equity": 52.487666976488775,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "runtime_s": 1.3,
+     "first_fill_mst": "2021-12-06 05:00 MST",
+     "skips": {
+      "coin_open": 134,
+      "cap_skipped": 731,
+      "cooldown": 337,
+      "daily_stop_block": 43,
+      "min_notional": 1407
+     }
+    },
+    "10y": {
+     "trades": 2115,
+     "wins": 872,
+     "win_rate": 0.4122931442080378,
+     "net_closed_usd": -950.1560898883523,
+     "final_equity": 49.84391011164764,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "runtime_s": 1.5,
+     "first_fill_mst": "2017-01-02 09:00 MST",
+     "skips": {
+      "cooldown": 503,
+      "coin_open": 174,
+      "min_notional": 2384,
+      "cap_skipped": 449,
+      "daily_stop_block": 25
+     }
+    }
+   }
+  },
+  "P-1d": {
+   "method": "M-0041",
+   "windows": {
+    "1y": {
+     "trades": 73,
+     "wins": 25,
+     "win_rate": 0.3424657534246575,
+     "net_closed_usd": -80.23911058440216,
+     "final_equity": 916.431875437669,
+     "open_at_end": 3,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "runtime_s": 0.2,
+     "first_fill_mst": "2026-01-01 17:00 MST",
+     "skips": {
+      "cooldown": 9,
+      "cap_skipped": 57,
+      "coin_open": 7
+     }
+    },
+    "2.5y": {
+     "trades": 186,
+     "wins": 69,
+     "win_rate": 0.3709677419354839,
+     "net_closed_usd": -142.50604728518135,
+     "final_equity": 854.3903098143351,
+     "open_at_end": 3,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.1,
+     "first_fill_mst": "2024-06-07 18:00 MDT",
+     "skips": {
+      "coin_open": 19,
+      "cooldown": 31,
+      "cap_skipped": 119
+     }
+    },
+    "5y": {
+     "trades": 356,
+     "wins": 142,
+     "win_rate": 0.398876404494382,
+     "net_closed_usd": -176.85121640156848,
+     "final_equity": 820.169450776121,
+     "open_at_end": 3,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "runtime_s": 0.2,
+     "first_fill_mst": "2021-12-06 17:00 MST",
+     "skips": {
+      "cooldown": 75,
+      "coin_open": 47,
+      "cap_skipped": 170
+     }
+    },
+    "10y": {
+     "trades": 559,
+     "wins": 252,
+     "win_rate": 0.45080500894454384,
+     "net_closed_usd": 10.937964390368876,
+     "final_equity": 1007.2789409930917,
+     "open_at_end": 3,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "runtime_s": 0.5,
+     "first_fill_mst": "2017-01-02 17:00 MST",
+     "skips": {
+      "cooldown": 135,
+      "coin_open": 82,
+      "cap_skipped": 181,
+      "min_notional": 1,
+      "daily_stop_block": 1
+     }
+    }
+   }
+  }
+ }
+}

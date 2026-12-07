@@ -1,0 +1,6 @@
+url=https://farside.co.uk/robots.txt
+fetch_utc=2026-12-04T15:06:39Z
+fetch_mst=2026-12-04 08:06:39 MST (America/Denver)
+curl_result=200 https://farside.co.uk/robots.txt
+b6805128e10dfea0167276a088d35f06169f35da7e800b90f5353d198d62a5a0  <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-robots.body
+33 <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-robots.body

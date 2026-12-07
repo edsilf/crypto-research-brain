@@ -1,0 +1,2 @@
+coin,side,tag,fill_t,exit_t,entry,exit,reason,notional,qty,gross,cost,net,eq_entry,ret_on_eq,hold_s,stop,target,equity_after,gap_overlap,scored
+AVAX,1,WC-1d-MULTI-HALF,1691798400,1692057600,12.44,12.36,time,100.00000000000001,8.038585209003218,-0.643086816720258,1.6766514469453382,-2.319738263665596,1000.0,-0.0023197382636655963,259200,11.818,12440012.44,997.6802617363344,False,True

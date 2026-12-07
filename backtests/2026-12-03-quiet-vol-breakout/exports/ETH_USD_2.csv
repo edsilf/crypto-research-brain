@@ -1,0 +1,5 @@
+mode,row,n quiet,n control,difference bps,95% CI
+long,BUS,22,157,89.4,-57.0 to 240.3
+long,KT1,22,157,89.4,-57.8 to 233.8
+ls,BUS,38,298,40.9,-79.1 to 158.8
+ls,KT1,38,298,40.9,-86.2 to 163.0

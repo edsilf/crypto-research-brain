@@ -1,0 +1,903 @@
+{
+ "end": "2026-12-06 16:00 MST",
+ "cost_row": "pf",
+ "variants": {
+  "WC-1d-200-PHI-HALF": {
+   "method": "M-0026",
+   "windows": {
+    "2.5y": {
+     "trades": 41,
+     "wins": 5,
+     "win_rate": 0.12195121951219512,
+     "final_equity": 865.3753009384219,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-07-07 18:00 MDT",
+     "n_signals_all": 165,
+     "runtime_s": 3.1
+    },
+    "5y": {
+     "trades": 59,
+     "wins": 8,
+     "win_rate": 0.13559322033898305,
+     "final_equity": 824.708034112895,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2022-05-01 18:00 MDT",
+     "n_signals_all": 165,
+     "runtime_s": 3.2
+    },
+    "10y": {
+     "trades": 103,
+     "wins": 27,
+     "win_rate": 0.2621359223300971,
+     "final_equity": 849.240007289575,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2020-11-05 17:00 MST",
+     "n_signals_all": 165,
+     "runtime_s": 0.2
+    },
+    "1y": {
+     "trades": 21,
+     "wins": 2,
+     "win_rate": 0.09523809523809523,
+     "final_equity": 909.688192464806,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2026-01-18 17:00 MST",
+     "n_signals_all": 165,
+     "runtime_s": 3.3
+    }
+   }
+  },
+  "WC-1d-200-PHI-FULL": {
+   "method": "M-0026",
+   "windows": {
+    "1y": {
+     "trades": 23,
+     "wins": 2,
+     "win_rate": 0.08695652173913043,
+     "final_equity": 887.8390590948914,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2026-01-18 17:00 MST",
+     "n_signals_all": 195,
+     "runtime_s": 0.1
+    },
+    "2.5y": {
+     "trades": 46,
+     "wins": 6,
+     "win_rate": 0.13043478260869565,
+     "final_equity": 903.8022241760807,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-07-07 18:00 MDT",
+     "n_signals_all": 195,
+     "runtime_s": 0.1
+    },
+    "5y": {
+     "trades": 65,
+     "wins": 11,
+     "win_rate": 0.16923076923076924,
+     "final_equity": 865.0212095781437,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2022-01-10 17:00 MST",
+     "n_signals_all": 195,
+     "runtime_s": 0.1
+    },
+    "10y": {
+     "trades": 113,
+     "wins": 30,
+     "win_rate": 0.26548672566371684,
+     "final_equity": 873.9129672663656,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2020-11-05 17:00 MST",
+     "n_signals_all": 195,
+     "runtime_s": 0.1
+    }
+   }
+  },
+  "WC-1d-200-STRONG-HALF": {
+   "method": "M-0026",
+   "windows": {
+    "1y": {
+     "trades": 212,
+     "wins": 42,
+     "win_rate": 0.19811320754716982,
+     "final_equity": 595.3762543864702,
+     "open_at_end": 2,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-21 17:00 MST",
+     "n_signals_all": 2342,
+     "runtime_s": 0.1
+    },
+    "2.5y": {
+     "trades": 532,
+     "wins": 109,
+     "win_rate": 0.20488721804511278,
+     "final_equity": 249.54115134651283,
+     "open_at_end": 2,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-06-06 18:00 MDT",
+     "n_signals_all": 2342,
+     "runtime_s": 0.2
+    },
+    "5y": {
+     "trades": 814,
+     "wins": 185,
+     "win_rate": 0.22727272727272727,
+     "final_equity": 145.40977037112515,
+     "open_at_end": 2,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-12-09 17:00 MST",
+     "n_signals_all": 2342,
+     "runtime_s": 0.5
+    },
+    "10y": {
+     "trades": 1088,
+     "wins": 273,
+     "win_rate": 0.2509191176470588,
+     "final_equity": 185.35109971282603,
+     "open_at_end": 2,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-03-11 17:00 MST",
+     "n_signals_all": 2342,
+     "runtime_s": 0.9
+    }
+   }
+  },
+  "WC-1d-200-PV-HALF": {
+   "method": "M-0026",
+   "windows": {
+    "1y": {
+     "trades": 2,
+     "wins": 0,
+     "win_rate": 0.0,
+     "final_equity": 989.6044287059981,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2026-05-12 18:00 MDT",
+     "n_signals_all": 14,
+     "runtime_s": 2.1
+    },
+    "10y": {
+     "trades": 9,
+     "wins": 2,
+     "win_rate": 0.2222222222222222,
+     "final_equity": 991.241487673411,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-08-31 18:00 MDT",
+     "n_signals_all": 14,
+     "runtime_s": 0.1
+    },
+    "2.5y": {
+     "trades": 5,
+     "wins": 2,
+     "win_rate": 0.4,
+     "final_equity": 1012.1949550234416,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-07-07 18:00 MDT",
+     "n_signals_all": 14,
+     "runtime_s": 2.1
+    },
+    "5y": {
+     "trades": 6,
+     "wins": 2,
+     "win_rate": 0.3333333333333333,
+     "final_equity": 1005.4741722571156,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2023-06-05 18:00 MDT",
+     "n_signals_all": 14,
+     "runtime_s": 2.1
+    }
+   }
+  },
+  "WC-1d-200-AMP-HALF": {
+   "method": "M-0026",
+   "windows": {
+    "1y": {
+     "trades": 8,
+     "wins": 0,
+     "win_rate": 0.0,
+     "final_equity": 951.6865913509439,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-26 17:00 MST",
+     "n_signals_all": 47,
+     "runtime_s": 0.2
+    },
+    "2.5y": {
+     "trades": 18,
+     "wins": 1,
+     "win_rate": 0.05555555555555555,
+     "final_equity": 901.8443507417478,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-06-17 18:00 MDT",
+     "n_signals_all": 47,
+     "runtime_s": 0.2
+    },
+    "5y": {
+     "trades": 29,
+     "wins": 6,
+     "win_rate": 0.20689655172413793,
+     "final_equity": 900.6388714278962,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-12-14 17:00 MST",
+     "n_signals_all": 47,
+     "runtime_s": 0.2
+    },
+    "10y": {
+     "trades": 44,
+     "wins": 12,
+     "win_rate": 0.2727272727272727,
+     "final_equity": 911.215662503677,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-10-04 18:00 MDT",
+     "n_signals_all": 47,
+     "runtime_s": 0.2
+    }
+   }
+  },
+  "WC-1d-MULTI-HALF": {
+   "method": "M-0026",
+   "windows": {
+    "2.5y": {
+     "trades": 0,
+     "wins": 0,
+     "win_rate": null,
+     "final_equity": 1000.0,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": null,
+     "n_signals_all": 1,
+     "runtime_s": 11.5
+    },
+    "5y": {
+     "trades": 1,
+     "wins": 0,
+     "win_rate": 0.0,
+     "final_equity": 997.6802617363344,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2023-08-11 18:00 MDT",
+     "n_signals_all": 1,
+     "runtime_s": 11.5
+    },
+    "10y": {
+     "trades": 1,
+     "wins": 0,
+     "win_rate": 0.0,
+     "final_equity": 997.6802617363344,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2023-08-11 18:00 MDT",
+     "n_signals_all": 1,
+     "runtime_s": 0.3
+    },
+    "1y": {
+     "trades": 0,
+     "wins": 0,
+     "win_rate": null,
+     "final_equity": 1000.0,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": null,
+     "n_signals_all": 1,
+     "runtime_s": 12.1
+    }
+   }
+  },
+  "CX-PHI-TIME-4h": {
+   "method": "M-0022",
+   "windows": {
+    "1y": {
+     "trades": 438,
+     "wins": 120,
+     "win_rate": 0.273972602739726,
+     "final_equity": 535.99503421198,
+     "open_at_end": 2,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-07 09:00 MST",
+     "n_signals_all": 3576,
+     "runtime_s": 12.3
+    },
+    "2.5y": {
+     "trades": 1041,
+     "wins": 304,
+     "win_rate": 0.2920268972142171,
+     "final_equity": 191.54943643303147,
+     "open_at_end": 2,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-06-06 10:00 MDT",
+     "n_signals_all": 3576,
+     "runtime_s": 13.6
+    },
+    "10y": {
+     "trades": 1675,
+     "wins": 484,
+     "win_rate": 0.288955223880597,
+     "final_equity": 99.06513105730006,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-01-11 17:00 MST",
+     "n_signals_all": 3576,
+     "runtime_s": 1.9
+    },
+    "5y": {
+     "trades": 1421,
+     "wins": 409,
+     "win_rate": 0.28782547501759326,
+     "final_equity": 99.13135573390475,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-12-06 05:00 MST",
+     "n_signals_all": 3576,
+     "runtime_s": 14.2
+    }
+   }
+  },
+  "CX-PHI-TIME-1d": {
+   "method": "M-0022",
+   "windows": {
+    "1y": {
+     "trades": 85,
+     "wins": 19,
+     "win_rate": 0.2235294117647059,
+     "final_equity": 864.7786262078016,
+     "open_at_end": 1,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-24 17:00 MST",
+     "n_signals_all": 557,
+     "runtime_s": 0.9
+    },
+    "10y": {
+     "trades": 481,
+     "wins": 84,
+     "win_rate": 0.17463617463617465,
+     "final_equity": 364.86157008519723,
+     "open_at_end": 1,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-03-09 17:00 MST",
+     "n_signals_all": 557,
+     "runtime_s": 0.6
+    },
+    "2.5y": {
+     "trades": 228,
+     "wins": 46,
+     "win_rate": 0.20175438596491227,
+     "final_equity": 643.5409346472595,
+     "open_at_end": 1,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-06-12 18:00 MDT",
+     "n_signals_all": 557,
+     "runtime_s": 1.7
+    },
+    "5y": {
+     "trades": 375,
+     "wins": 69,
+     "win_rate": 0.184,
+     "final_equity": 446.54754163513775,
+     "open_at_end": 1,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-12-11 17:00 MST",
+     "n_signals_all": 557,
+     "runtime_s": 1.7
+    }
+   }
+  },
+  "CX-PHI-SWING-4h-ST": {
+   "method": "M-0023",
+   "windows": {
+    "1y": {
+     "trades": 15,
+     "wins": 3,
+     "win_rate": 0.2,
+     "final_equity": 949.4577439423713,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-07 13:00 MST",
+     "n_signals_all": 69,
+     "runtime_s": 0.0
+    },
+    "2.5y": {
+     "trades": 29,
+     "wins": 11,
+     "win_rate": 0.3793103448275862,
+     "final_equity": 1008.5205251866067,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-09-08 22:00 MDT",
+     "n_signals_all": 69,
+     "runtime_s": 0.0
+    },
+    "5y": {
+     "trades": 53,
+     "wins": 17,
+     "win_rate": 0.32075471698113206,
+     "final_equity": 970.6574715825735,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-12-19 09:00 MST",
+     "n_signals_all": 69,
+     "runtime_s": 0.0
+    },
+    "10y": {
+     "trades": 69,
+     "wins": 20,
+     "win_rate": 0.2898550724637681,
+     "final_equity": 938.81873725121,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-07-02 18:00 MDT",
+     "n_signals_all": 69,
+     "runtime_s": 0.1
+    }
+   }
+  },
+  "CX-PHI-SWING-4h-S": {
+   "method": "M-0023",
+   "windows": {
+    "1y": {
+     "trades": 94,
+     "wins": 27,
+     "win_rate": 0.2872340425531915,
+     "final_equity": 861.2085460851688,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-07 13:00 MST",
+     "n_signals_all": 509,
+     "runtime_s": 0.1
+    },
+    "2.5y": {
+     "trades": 221,
+     "wins": 64,
+     "win_rate": 0.2895927601809955,
+     "final_equity": 702.9790243124902,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-06-09 10:00 MDT",
+     "n_signals_all": 509,
+     "runtime_s": 0.1
+    },
+    "5y": {
+     "trades": 370,
+     "wins": 107,
+     "win_rate": 0.2891891891891892,
+     "final_equity": 531.5293716088684,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-12-19 09:00 MST",
+     "n_signals_all": 509,
+     "runtime_s": 0.2
+    },
+    "10y": {
+     "trades": 503,
+     "wins": 145,
+     "win_rate": 0.2882703777335984,
+     "final_equity": 428.3792183585529,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-02-15 13:00 MST",
+     "n_signals_all": 509,
+     "runtime_s": 0.2
+    }
+   }
+  },
+  "CX-PHI-SWING-4h-T": {
+   "method": "M-0023",
+   "windows": {
+    "1y": {
+     "trades": 185,
+     "wins": 41,
+     "win_rate": 0.22162162162162163,
+     "final_equity": 656.3347058567362,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-07 13:00 MST",
+     "n_signals_all": 1107,
+     "runtime_s": 0.2
+    },
+    "2.5y": {
+     "trades": 433,
+     "wins": 120,
+     "win_rate": 0.27713625866050806,
+     "final_equity": 465.38797399282544,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-06-07 10:00 MDT",
+     "n_signals_all": 1107,
+     "runtime_s": 0.2
+    },
+    "5y": {
+     "trades": 749,
+     "wins": 215,
+     "win_rate": 0.2870493991989319,
+     "final_equity": 261.26825814004997,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-12-07 21:00 MST",
+     "n_signals_all": 1107,
+     "runtime_s": 0.3
+    },
+    "10y": {
+     "trades": 1017,
+     "wins": 299,
+     "win_rate": 0.29400196656833827,
+     "final_equity": 191.8840753727311,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-02-22 01:00 MST",
+     "n_signals_all": 1107,
+     "runtime_s": 0.3
+    }
+   }
+  },
+  "CX-PHI-CONF-4h": {
+   "method": "M-0024",
+   "windows": {
+    "1y": {
+     "trades": 19,
+     "wins": 4,
+     "win_rate": 0.21052631578947367,
+     "final_equity": 945.1443097750762,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-07 09:00 MST",
+     "n_signals_all": 142,
+     "runtime_s": 3.6
+    },
+    "10y": {
+     "trades": 139,
+     "wins": 52,
+     "win_rate": 0.37410071942446044,
+     "final_equity": 851.9260115316911,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-02-28 21:00 MST",
+     "n_signals_all": 142,
+     "runtime_s": 0.1
+    },
+    "5y": {
+     "trades": 97,
+     "wins": 34,
+     "win_rate": 0.35051546391752575,
+     "final_equity": 877.1146289903066,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2021-12-28 13:00 MST",
+     "n_signals_all": 142,
+     "runtime_s": 3.5
+    },
+    "2.5y": {
+     "trades": 59,
+     "wins": 23,
+     "win_rate": 0.3898305084745763,
+     "final_equity": 923.7385510627577,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-06-07 14:00 MDT",
+     "n_signals_all": 142,
+     "runtime_s": 3.8
+    }
+   }
+  },
+  "CX-PHI-NEST-4h": {
+   "method": "M-0025",
+   "windows": {
+    "1y": {
+     "trades": 19,
+     "wins": 3,
+     "win_rate": 0.15789473684210525,
+     "final_equity": 942.9945587954752,
+     "open_at_end": 0,
+     "window": [
+      "2025-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1765004400,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2025-12-24 17:00 MST",
+     "n_signals_all": 163,
+     "runtime_s": 1.0
+    },
+    "2.5y": {
+     "trades": 46,
+     "wins": 8,
+     "win_rate": 0.17391304347826086,
+     "final_equity": 863.9838952035816,
+     "open_at_end": 0,
+     "window": [
+      "2024-06-06 00:00 MDT",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1717653600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2024-08-22 22:00 MDT",
+     "n_signals_all": 163,
+     "runtime_s": 1.0
+    },
+    "10y": {
+     "trades": 126,
+     "wins": 36,
+     "win_rate": 0.2857142857142857,
+     "final_equity": 797.2045588157839,
+     "open_at_end": 0,
+     "window": [
+      "2016-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1481007600,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2017-01-20 17:00 MST",
+     "n_signals_all": 163,
+     "runtime_s": 0.1
+    },
+    "5y": {
+     "trades": 91,
+     "wins": 21,
+     "win_rate": 0.23076923076923078,
+     "final_equity": 788.8479338449388,
+     "open_at_end": 0,
+     "window": [
+      "2021-12-06 00:00 MST",
+      "2026-12-06 16:00 MST"
+     ],
+     "start_ts": 1638774000,
+     "end_ts": 1796598000,
+     "first_fill_mst": "2022-01-09 17:00 MST",
+     "n_signals_all": 163,
+     "runtime_s": 1.0
+    }
+   }
+  }
+ }
+}

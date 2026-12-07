@@ -1,0 +1,841 @@
+{
+ "method": "MELT creator-history groups (CLEAN_k / UNKNOWN / ROTTEN) vs high-risk label, time split 70/30, week-permutation placebo",
+ "category": "experimental",
+ "status": "backtested",
+ "test_window": {
+  "start": "2024-12-09",
+  "end": "2025-02-28"
+ },
+ "trade_count": null,
+ "win_rate": null,
+ "total_return_pct": null,
+ "max_drawdown_pct": null,
+ "sharpe": null,
+ "t_stat": null,
+ "baseline_return_pct": null,
+ "holdout_pass": false,
+ "equity_curve": {
+  "strategy": [],
+  "baseline": []
+ },
+ "venue": "DEX (Solana pump.fun to Raydium)",
+ "cost_model": "DEX: max(measured all-in, 2%/side) and 2x; measured components unavailable; gross only",
+ "cost_passfail": {
+  "dex": {
+   "floor_rt": 0.04,
+   "measured_allin_rt": null,
+   "passfail_rt": null,
+   "passfail_rt_if_measured_missing_is_floor": 0.04,
+   "hurdle_2x_rt": 0.08,
+   "status": "measured all-in components (swap fee, priority/gas, tips, MEV, slippage) NOT available: results at the floor are provisional and not counted as pass; a fail at the floor is a fail"
+  }
+ },
+ "cost_sensitivity": {
+  "note": "not applicable to unlisted DEX tokens"
+ },
+ "dsr": null,
+ "pbo": null,
+ "dsr_pbo_null_reason": "filter/veto study: no strategy return series, so DSR/PBO do not apply",
+ "n_trials": 3,
+ "verdict": "BLOCKED",
+ "verdict_note": "vs pre-registered bar; pending Overseer review (never self-approved)",
+ "blocked_reasons": [
+  "net-of-cost return impact not measured: no measured DEX swap fee, priority/gas, MEV, slippage for the exit"
+ ],
+ "classification_verdict": "FAIL",
+ "not_applicable_trade_metrics": "null = not applicable to a filter/veto study (no strategy trades); equity_curve empty until a paper/shadow run appends to 'runs'",
+ "rugs_caught": null,
+ "good_tokens_wrongly_flagged": null,
+ "total_rugs": 34881,
+ "total_good_tokens": 6580,
+ "criteria": {
+  "c1_holdout_clean2_ge_100": false,
+  "c2_rr_ci_upper_lt_1": true,
+  "c3_mh_terc_ci_upper_lt_1": true,
+  "c4_placebo_p_lt_0p01": false
+ },
+ "summary": {
+  "holdout_rr": 0.6735524292831794,
+  "holdout_rr_ci": [
+   0.458986890816129,
+   0.9884222928166692
+  ],
+  "placebo_p_holdout": 0.11177644710578842
+ },
+ "runs": [
+  {
+   "date": "2026-12-03T22:15:06.891903-07:00",
+   "results": {
+    "CLEAN_1_vs_UNKNOWN": {
+     "first70": {
+      "label": "CLEAN_1 vs UNKNOWN [first70]",
+      "n_A": 288,
+      "n_B": 26064,
+      "high_rate_A": 0.6736111111111112,
+      "high_rate_B": 0.8344076120319214,
+      "rr": 0.8072926246091595,
+      "rr_lo": 0.7447962078225355,
+      "rr_hi": 0.8750331633047634,
+      "mh_terc": [
+       0.5072846620688458,
+       0.392987892785985,
+       0.6548235533313113
+      ],
+      "mh_week": [
+       0.40837266047274046,
+       0.31791475152396104,
+       0.5245690205382462
+      ],
+      "gross_mean_ln_A": -0.8287575053362245,
+      "gross_mean_ln_B": -1.051000572409305,
+      "gross_welch_t_A_vs_B": 3.3860757555511425
+     },
+     "holdout30": {
+      "label": "CLEAN_1 vs UNKNOWN [holdout30]",
+      "n_A": 128,
+      "n_B": 10594,
+      "high_rate_A": 0.7109375,
+      "high_rate_B": 0.8595431376250708,
+      "rr": 0.8271109021524269,
+      "rr_lo": 0.7404101138280147,
+      "rr_hi": 0.9239642080555233,
+      "mh_terc": [
+       0.5223999478490877,
+       0.3484529288998178,
+       0.783180977626939
+      ],
+      "mh_week": [
+       0.4140893372253318,
+       0.2797573441672277,
+       0.6129239599201253
+      ],
+      "gross_mean_ln_A": -0.960591631926254,
+      "gross_mean_ln_B": -1.0971249065713733,
+      "gross_welch_t_A_vs_B": 1.3794980520659643
+     },
+     "all": {
+      "label": "CLEAN_1 vs UNKNOWN [all]",
+      "n_A": 416,
+      "n_B": 36658,
+      "high_rate_A": 0.6850961538461539,
+      "high_rate_B": 0.8416716678487642,
+      "rr": 0.8139707917188147,
+      "rr_lo": 0.762514968215823,
+      "rr_hi": 0.8688989428255074,
+      "mh_terc": [
+       0.512907196829185,
+       0.41333460111235415,
+       0.6364669007898097
+      ],
+      "mh_week": [
+       0.409856775382631,
+       0.3318752717068899,
+       0.5061617741601717
+      ],
+      "gross_mean_ln_A": -0.8693218519793106,
+      "gross_mean_ln_B": -1.0643303011482692,
+      "gross_welch_t_A_vs_B": 3.564019333405408
+     }
+    },
+    "CLEAN_2_vs_UNKNOWN": {
+     "first70": {
+      "label": "CLEAN_2 vs UNKNOWN [first70]",
+      "n_A": 47,
+      "n_B": 26064,
+      "high_rate_A": 0.5531914893617021,
+      "high_rate_B": 0.8344076120319214,
+      "rr": 0.6629751231710229,
+      "rr_lo": 0.5127259552161552,
+      "rr_hi": 0.85725329383478,
+      "mh_terc": [
+       0.3271511238549833,
+       0.1813216743875086,
+       0.5902651086865977
+      ],
+      "mh_week": [
+       0.24491092669224104,
+       0.13755546850251676,
+       0.43605218074012686
+      ],
+      "gross_mean_ln_A": -0.6572127547926019,
+      "gross_mean_ln_B": -1.051000572409305,
+      "gross_welch_t_A_vs_B": 2.680782125704889
+     },
+     "holdout30": {
+      "label": "CLEAN_2 vs UNKNOWN [holdout30]",
+      "n_A": 19,
+      "n_B": 10594,
+      "high_rate_A": 0.5789473684210527,
+      "high_rate_B": 0.8595431376250708,
+      "rr": 0.6735524292831794,
+      "rr_lo": 0.458986890816129,
+      "rr_hi": 0.9884222928166692,
+      "mh_terc": [
+       0.3203708553361442,
+       0.12113314123901874,
+       0.8473113460030672
+      ],
+      "mh_week": [
+       0.21924296738371513,
+       0.0827409300674902,
+       0.5809395508125066
+      ],
+      "gross_mean_ln_A": -0.9502179218935997,
+      "gross_mean_ln_B": -1.0971249065713733,
+      "gross_welch_t_A_vs_B": 0.6651763635740755
+     },
+     "all": {
+      "label": "CLEAN_2 vs UNKNOWN [all]",
+      "n_A": 66,
+      "n_B": 36658,
+      "high_rate_A": 0.5606060606060606,
+      "high_rate_B": 0.8416716678487642,
+      "rr": 0.6660626489173841,
+      "rr_lo": 0.5379399515063785,
+      "rr_hi": 0.8247006957570842,
+      "mh_terc": [
+       0.32577296930331456,
+       0.19672998511188164,
+       0.5394603545989322
+      ],
+      "mh_week": [
+       0.23769197509715048,
+       0.14463830805474995,
+       0.390612112278017
+      ],
+      "gross_mean_ln_A": -0.7415627271398588,
+      "gross_mean_ln_B": -1.0643303011482692,
+      "gross_welch_t_A_vs_B": 2.63238811260832
+     }
+    },
+    "CLEAN_3_vs_UNKNOWN": {
+     "first70": {
+      "label": "CLEAN_3 vs UNKNOWN [first70]",
+      "n_A": 5,
+      "n_B": 26064,
+      "high_rate_A": 0.4,
+      "high_rate_B": 0.8344076120319214,
+      "rr": 0.4793820121390473,
+      "rr_lo": 0.1638494410241546,
+      "rr_hi": 1.4025504885830133,
+      "mh_terc": [
+       0.21739998004589442,
+       0.03630148488090193,
+       1.3019509113474317
+      ],
+      "mh_week": [
+       0.08320156274881202,
+       0.013110150108211217,
+       0.5280259941119032
+      ],
+      "gross_mean_ln_A": -0.34814305052070316,
+      "gross_mean_ln_B": -1.051000572409305,
+      "gross_welch_t_A_vs_B": 1.2984040640956793
+     },
+     "holdout30": {
+      "label": "CLEAN_3 vs UNKNOWN [holdout30]",
+      "n_A": 10,
+      "n_B": 10594,
+      "high_rate_A": 0.4,
+      "high_rate_B": 0.8595431376250708,
+      "rr": 0.46536349659565124,
+      "rr_lo": 0.21782131020593187,
+      "rr_hi": 0.9942240442819311,
+      "mh_terc": [
+       0.2088791848617176,
+       0.05880740546653432,
+       0.7419221018571296
+      ],
+      "mh_week": [
+       0.0896579908333478,
+       0.021864651793343952,
+       0.36765073582007735
+      ],
+      "gross_mean_ln_A": -0.6099699287737683,
+      "gross_mean_ln_B": -1.0971249065713733,
+      "gross_welch_t_A_vs_B": 1.9647610233907575
+     },
+     "all": {
+      "label": "CLEAN_3 vs UNKNOWN [all]",
+      "n_A": 15,
+      "n_B": 36658,
+      "high_rate_A": 0.4,
+      "high_rate_B": 0.8416716678487642,
+      "rr": 0.4752447008491606,
+      "rr_lo": 0.2557006711609441,
+      "rr_hi": 0.8832887479714437,
+      "mh_terc": [
+       0.2149169317780134,
+       0.07643436291268561,
+       0.6043000269085693
+      ],
+      "mh_week": [
+       0.08645808644679193,
+       0.028032976919545233,
+       0.26665026456142105
+      ],
+      "gross_mean_ln_A": -0.5226943026894133,
+      "gross_mean_ln_B": -1.0643303011482692,
+      "gross_welch_t_A_vs_B": 2.302927971651175
+     }
+    },
+    "ROTTEN_vs_UNKNOWN": {
+     "first70": {
+      "label": "ROTTEN vs UNKNOWN [first70]",
+      "n_A": 2670,
+      "n_B": 26064,
+      "high_rate_A": 0.850187265917603,
+      "high_rate_B": 0.8344076120319214,
+      "rr": 1.0189112055764395,
+      "rr_lo": 1.0019202764011903,
+      "rr_hi": 1.0361902731206167,
+      "mh_terc": [
+       0.9228635710258902,
+       0.8219375385400934,
+       1.0361823505948975
+      ],
+      "mh_week": [
+       1.01472270136748,
+       0.9066462984590797,
+       1.1356823078862308
+      ],
+      "gross_mean_ln_A": -1.0941381993707284,
+      "gross_mean_ln_B": -1.051000572409305,
+      "gross_welch_t_A_vs_B": -1.8681166206997177
+     },
+     "holdout30": {
+      "label": "ROTTEN vs UNKNOWN [holdout30]",
+      "n_A": 1717,
+      "n_B": 10594,
+      "high_rate_A": 0.8573092603377985,
+      "high_rate_B": 0.8595431376250708,
+      "rr": 0.9974010876365734,
+      "rr_lo": 0.9768927429448233,
+      "rr_hi": 1.0183399731477054,
+      "mh_terc": [
+       0.9119789594704588,
+       0.7833566661251739,
+       1.0617202335569595
+      ],
+      "mh_week": [
+       0.9953052025666572,
+       0.8594672139040683,
+       1.1526122581876947
+      ],
+      "gross_mean_ln_A": -1.1669818204965554,
+      "gross_mean_ln_B": -1.0971249065713733,
+      "gross_welch_t_A_vs_B": -2.30690031996581
+     },
+     "all": {
+      "label": "ROTTEN vs UNKNOWN [all]",
+      "n_A": 4387,
+      "n_B": 36658,
+      "high_rate_A": 0.8529746979712788,
+      "high_rate_B": 0.8416716678487642,
+      "rr": 1.0134292629231587,
+      "rr_lo": 1.0002765461650072,
+      "rr_hi": 1.0267549258118414,
+      "mh_terc": [
+       0.9256699200192848,
+       0.8444944380541306,
+       1.014648246592224
+      ],
+      "mh_week": [
+       1.0083070011314232,
+       0.9221496093052537,
+       1.1025141671931211
+      ],
+      "gross_mean_ln_A": -1.1226480004815205,
+      "gross_mean_ln_B": -1.0643303011482692,
+      "gross_welch_t_A_vs_B": -3.181992732353161
+     }
+    },
+    "CLEAN_2_vs_ROTTEN": {
+     "first70": {
+      "label": "CLEAN_2 vs ROTTEN [first70]",
+      "n_A": 47,
+      "n_B": 2670,
+      "high_rate_A": 0.5531914893617021,
+      "high_rate_B": 0.850187265917603,
+      "rr": 0.6506701659012092,
+      "rr_lo": 0.5029903100024824,
+      "rr_hi": 0.8417093855979404,
+      "mh_terc": [
+       0.3733274274129311,
+       0.20453761619547003,
+       0.6814070225868022
+      ],
+      "mh_week": [
+       0.23901034934511836,
+       0.1323624879795399,
+       0.43158713594825926
+      ],
+      "gross_mean_ln_A": -0.6572127547926019,
+      "gross_mean_ln_B": -1.0941381993707284,
+      "gross_welch_t_A_vs_B": 2.94633184498511
+     },
+     "holdout30": {
+      "label": "CLEAN_2 vs ROTTEN [holdout30]",
+      "n_A": 19,
+      "n_B": 1717,
+      "high_rate_A": 0.5789473684210527,
+      "high_rate_B": 0.8573092603377985,
+      "rr": 0.6753074942791762,
+      "rr_lo": 0.45999515066911606,
+      "rr_hi": 0.9914022162326203,
+      "mh_terc": [
+       0.33719365428150466,
+       0.1263846774735428,
+       0.8996308948251787
+      ],
+      "mh_week": [
+       0.23506186619239056,
+       0.08704261738582425,
+       0.6347934218582908
+      ],
+      "gross_mean_ln_A": -0.9502179218935997,
+      "gross_mean_ln_B": -1.1669818204965554,
+      "gross_welch_t_A_vs_B": 0.9753109327768761
+     }
+    }
+   },
+   "placebo": {
+    "obs_holdout": -0.2805957692040182,
+    "p_holdout": 0.11177644710578842,
+    "obs_first70": -0.2812161226702192,
+    "p_first70": 0.011976047904191617,
+    "n_perm": 500
+   },
+   "monthly": {
+    "2024-12": {
+     "n_clean": 14,
+     "n_unknown": 8118,
+     "rate_clean": 0.6428571428571429,
+     "rate_unknown": 0.789849716678985
+    },
+    "2025-01": {
+     "n_clean": 37,
+     "n_unknown": 19297,
+     "rate_clean": 0.5675675675675675,
+     "rate_unknown": 0.8586826967922475
+    },
+    "2025-02": {
+     "n_clean": 15,
+     "n_unknown": 9243,
+     "rate_clean": 0.4666666666666667,
+     "rate_unknown": 0.851671535215839
+    }
+   },
+   "criteria": {
+    "c1_holdout_clean2_ge_100": false,
+    "c2_rr_ci_upper_lt_1": true,
+    "c3_mh_terc_ci_upper_lt_1": true,
+    "c4_placebo_p_lt_0p01": false
+   },
+   "leak": {
+    "bad": 0,
+    "total": 4803
+   },
+   "ledger": [
+    {
+     "date": "2026-12-03 22:15",
+     "test": "Clean creator history (CLEAN_2 vs UNKNOWN), MELT",
+     "folder": "2026-12-03-clean-creator-history",
+     "data_range": "2024-12-09 to 2025-02-28 (holdout from 2025-01-30)",
+     "n": "41461 tokens; holdout CLEAN_2 19, UNKNOWN 10594",
+     "metrics": "holdout high-risk rate CLEAN_2 0.579 vs UNKNOWN 0.860; RR 0.674 (0.459-0.988); placebo p 0.112; returns gross only, net not measured",
+     "t_stat": "gross Welch t 0.665",
+     "verdict": "classification FAIL; money BLOCKED (costs not measured) - pending Overseer"
+    }
+   ],
+   "rerun": "bash run.sh"
+  },
+  {
+   "date": "2026-12-03T22:29:24.251233-07:00",
+   "results": {
+    "CLEAN_1_vs_UNKNOWN": {
+     "first70": {
+      "label": "CLEAN_1 vs UNKNOWN [first70]",
+      "n_A": 288,
+      "n_B": 26064,
+      "high_rate_A": 0.6736111111111112,
+      "high_rate_B": 0.8344076120319214,
+      "rr": 0.8072926246091595,
+      "rr_lo": 0.7447962078225355,
+      "rr_hi": 0.8750331633047634,
+      "mh_terc": [
+       0.5072846620688458,
+       0.392987892785985,
+       0.6548235533313113
+      ],
+      "mh_week": [
+       0.40837266047274046,
+       0.31791475152396104,
+       0.5245690205382462
+      ],
+      "gross_mean_ln_A": -0.8287575053362245,
+      "gross_mean_ln_B": -1.051000572409305,
+      "gross_welch_t_A_vs_B": 3.3860757555511425
+     },
+     "holdout30": {
+      "label": "CLEAN_1 vs UNKNOWN [holdout30]",
+      "n_A": 128,
+      "n_B": 10594,
+      "high_rate_A": 0.7109375,
+      "high_rate_B": 0.8595431376250708,
+      "rr": 0.8271109021524269,
+      "rr_lo": 0.7404101138280147,
+      "rr_hi": 0.9239642080555233,
+      "mh_terc": [
+       0.5223999478490877,
+       0.3484529288998178,
+       0.783180977626939
+      ],
+      "mh_week": [
+       0.4140893372253318,
+       0.2797573441672277,
+       0.6129239599201253
+      ],
+      "gross_mean_ln_A": -0.960591631926254,
+      "gross_mean_ln_B": -1.0971249065713733,
+      "gross_welch_t_A_vs_B": 1.3794980520659643
+     },
+     "all": {
+      "label": "CLEAN_1 vs UNKNOWN [all]",
+      "n_A": 416,
+      "n_B": 36658,
+      "high_rate_A": 0.6850961538461539,
+      "high_rate_B": 0.8416716678487642,
+      "rr": 0.8139707917188147,
+      "rr_lo": 0.762514968215823,
+      "rr_hi": 0.8688989428255074,
+      "mh_terc": [
+       0.512907196829185,
+       0.41333460111235415,
+       0.6364669007898097
+      ],
+      "mh_week": [
+       0.409856775382631,
+       0.3318752717068899,
+       0.5061617741601717
+      ],
+      "gross_mean_ln_A": -0.8693218519793106,
+      "gross_mean_ln_B": -1.0643303011482692,
+      "gross_welch_t_A_vs_B": 3.564019333405408
+     }
+    },
+    "CLEAN_2_vs_UNKNOWN": {
+     "first70": {
+      "label": "CLEAN_2 vs UNKNOWN [first70]",
+      "n_A": 47,
+      "n_B": 26064,
+      "high_rate_A": 0.5531914893617021,
+      "high_rate_B": 0.8344076120319214,
+      "rr": 0.6629751231710229,
+      "rr_lo": 0.5127259552161552,
+      "rr_hi": 0.85725329383478,
+      "mh_terc": [
+       0.3271511238549833,
+       0.1813216743875086,
+       0.5902651086865977
+      ],
+      "mh_week": [
+       0.24491092669224104,
+       0.13755546850251676,
+       0.43605218074012686
+      ],
+      "gross_mean_ln_A": -0.6572127547926019,
+      "gross_mean_ln_B": -1.051000572409305,
+      "gross_welch_t_A_vs_B": 2.680782125704889
+     },
+     "holdout30": {
+      "label": "CLEAN_2 vs UNKNOWN [holdout30]",
+      "n_A": 19,
+      "n_B": 10594,
+      "high_rate_A": 0.5789473684210527,
+      "high_rate_B": 0.8595431376250708,
+      "rr": 0.6735524292831794,
+      "rr_lo": 0.458986890816129,
+      "rr_hi": 0.9884222928166692,
+      "mh_terc": [
+       0.3203708553361442,
+       0.12113314123901874,
+       0.8473113460030672
+      ],
+      "mh_week": [
+       0.21924296738371513,
+       0.0827409300674902,
+       0.5809395508125066
+      ],
+      "gross_mean_ln_A": -0.9502179218935997,
+      "gross_mean_ln_B": -1.0971249065713733,
+      "gross_welch_t_A_vs_B": 0.6651763635740755
+     },
+     "all": {
+      "label": "CLEAN_2 vs UNKNOWN [all]",
+      "n_A": 66,
+      "n_B": 36658,
+      "high_rate_A": 0.5606060606060606,
+      "high_rate_B": 0.8416716678487642,
+      "rr": 0.6660626489173841,
+      "rr_lo": 0.5379399515063785,
+      "rr_hi": 0.8247006957570842,
+      "mh_terc": [
+       0.32577296930331456,
+       0.19672998511188164,
+       0.5394603545989322
+      ],
+      "mh_week": [
+       0.23769197509715048,
+       0.14463830805474995,
+       0.390612112278017
+      ],
+      "gross_mean_ln_A": -0.7415627271398588,
+      "gross_mean_ln_B": -1.0643303011482692,
+      "gross_welch_t_A_vs_B": 2.63238811260832
+     }
+    },
+    "CLEAN_3_vs_UNKNOWN": {
+     "first70": {
+      "label": "CLEAN_3 vs UNKNOWN [first70]",
+      "n_A": 5,
+      "n_B": 26064,
+      "high_rate_A": 0.4,
+      "high_rate_B": 0.8344076120319214,
+      "rr": 0.4793820121390473,
+      "rr_lo": 0.1638494410241546,
+      "rr_hi": 1.4025504885830133,
+      "mh_terc": [
+       0.21739998004589442,
+       0.03630148488090193,
+       1.3019509113474317
+      ],
+      "mh_week": [
+       0.08320156274881202,
+       0.013110150108211217,
+       0.5280259941119032
+      ],
+      "gross_mean_ln_A": -0.34814305052070316,
+      "gross_mean_ln_B": -1.051000572409305,
+      "gross_welch_t_A_vs_B": 1.2984040640956793
+     },
+     "holdout30": {
+      "label": "CLEAN_3 vs UNKNOWN [holdout30]",
+      "n_A": 10,
+      "n_B": 10594,
+      "high_rate_A": 0.4,
+      "high_rate_B": 0.8595431376250708,
+      "rr": 0.46536349659565124,
+      "rr_lo": 0.21782131020593187,
+      "rr_hi": 0.9942240442819311,
+      "mh_terc": [
+       0.2088791848617176,
+       0.05880740546653432,
+       0.7419221018571296
+      ],
+      "mh_week": [
+       0.0896579908333478,
+       0.021864651793343952,
+       0.36765073582007735
+      ],
+      "gross_mean_ln_A": -0.6099699287737683,
+      "gross_mean_ln_B": -1.0971249065713733,
+      "gross_welch_t_A_vs_B": 1.9647610233907575
+     },
+     "all": {
+      "label": "CLEAN_3 vs UNKNOWN [all]",
+      "n_A": 15,
+      "n_B": 36658,
+      "high_rate_A": 0.4,
+      "high_rate_B": 0.8416716678487642,
+      "rr": 0.4752447008491606,
+      "rr_lo": 0.2557006711609441,
+      "rr_hi": 0.8832887479714437,
+      "mh_terc": [
+       0.2149169317780134,
+       0.07643436291268561,
+       0.6043000269085693
+      ],
+      "mh_week": [
+       0.08645808644679193,
+       0.028032976919545233,
+       0.26665026456142105
+      ],
+      "gross_mean_ln_A": -0.5226943026894133,
+      "gross_mean_ln_B": -1.0643303011482692,
+      "gross_welch_t_A_vs_B": 2.302927971651175
+     }
+    },
+    "ROTTEN_vs_UNKNOWN": {
+     "first70": {
+      "label": "ROTTEN vs UNKNOWN [first70]",
+      "n_A": 2670,
+      "n_B": 26064,
+      "high_rate_A": 0.850187265917603,
+      "high_rate_B": 0.8344076120319214,
+      "rr": 1.0189112055764395,
+      "rr_lo": 1.0019202764011903,
+      "rr_hi": 1.0361902731206167,
+      "mh_terc": [
+       0.9228635710258902,
+       0.8219375385400934,
+       1.0361823505948975
+      ],
+      "mh_week": [
+       1.01472270136748,
+       0.9066462984590797,
+       1.1356823078862308
+      ],
+      "gross_mean_ln_A": -1.0941381993707284,
+      "gross_mean_ln_B": -1.051000572409305,
+      "gross_welch_t_A_vs_B": -1.8681166206997177
+     },
+     "holdout30": {
+      "label": "ROTTEN vs UNKNOWN [holdout30]",
+      "n_A": 1717,
+      "n_B": 10594,
+      "high_rate_A": 0.8573092603377985,
+      "high_rate_B": 0.8595431376250708,
+      "rr": 0.9974010876365734,
+      "rr_lo": 0.9768927429448233,
+      "rr_hi": 1.0183399731477054,
+      "mh_terc": [
+       0.9119789594704588,
+       0.7833566661251739,
+       1.0617202335569595
+      ],
+      "mh_week": [
+       0.9953052025666572,
+       0.8594672139040683,
+       1.1526122581876947
+      ],
+      "gross_mean_ln_A": -1.1669818204965554,
+      "gross_mean_ln_B": -1.0971249065713733,
+      "gross_welch_t_A_vs_B": -2.30690031996581
+     },
+     "all": {
+      "label": "ROTTEN vs UNKNOWN [all]",
+      "n_A": 4387,
+      "n_B": 36658,
+      "high_rate_A": 0.8529746979712788,
+      "high_rate_B": 0.8416716678487642,
+      "rr": 1.0134292629231587,
+      "rr_lo": 1.0002765461650072,
+      "rr_hi": 1.0267549258118414,
+      "mh_terc": [
+       0.9256699200192848,
+       0.8444944380541306,
+       1.014648246592224
+      ],
+      "mh_week": [
+       1.0083070011314232,
+       0.9221496093052537,
+       1.1025141671931211
+      ],
+      "gross_mean_ln_A": -1.1226480004815205,
+      "gross_mean_ln_B": -1.0643303011482692,
+      "gross_welch_t_A_vs_B": -3.181992732353161
+     }
+    },
+    "CLEAN_2_vs_ROTTEN": {
+     "first70": {
+      "label": "CLEAN_2 vs ROTTEN [first70]",
+      "n_A": 47,
+      "n_B": 2670,
+      "high_rate_A": 0.5531914893617021,
+      "high_rate_B": 0.850187265917603,
+      "rr": 0.6506701659012092,
+      "rr_lo": 0.5029903100024824,
+      "rr_hi": 0.8417093855979404,
+      "mh_terc": [
+       0.3733274274129311,
+       0.20453761619547003,
+       0.6814070225868022
+      ],
+      "mh_week": [
+       0.23901034934511836,
+       0.1323624879795399,
+       0.43158713594825926
+      ],
+      "gross_mean_ln_A": -0.6572127547926019,
+      "gross_mean_ln_B": -1.0941381993707284,
+      "gross_welch_t_A_vs_B": 2.94633184498511
+     },
+     "holdout30": {
+      "label": "CLEAN_2 vs ROTTEN [holdout30]",
+      "n_A": 19,
+      "n_B": 1717,
+      "high_rate_A": 0.5789473684210527,
+      "high_rate_B": 0.8573092603377985,
+      "rr": 0.6753074942791762,
+      "rr_lo": 0.45999515066911606,
+      "rr_hi": 0.9914022162326203,
+      "mh_terc": [
+       0.33719365428150466,
+       0.1263846774735428,
+       0.8996308948251787
+      ],
+      "mh_week": [
+       0.23506186619239056,
+       0.08704261738582425,
+       0.6347934218582908
+      ],
+      "gross_mean_ln_A": -0.9502179218935997,
+      "gross_mean_ln_B": -1.1669818204965554,
+      "gross_welch_t_A_vs_B": 0.9753109327768761
+     }
+    }
+   },
+   "placebo": {
+    "obs_holdout": -0.2805957692040182,
+    "p_holdout": 0.11177644710578842,
+    "obs_first70": -0.2812161226702192,
+    "p_first70": 0.011976047904191617,
+    "n_perm": 500
+   },
+   "monthly": {
+    "2024-12": {
+     "n_clean": 14,
+     "n_unknown": 8118,
+     "rate_clean": 0.6428571428571429,
+     "rate_unknown": 0.789849716678985
+    },
+    "2025-01": {
+     "n_clean": 37,
+     "n_unknown": 19297,
+     "rate_clean": 0.5675675675675675,
+     "rate_unknown": 0.8586826967922475
+    },
+    "2025-02": {
+     "n_clean": 15,
+     "n_unknown": 9243,
+     "rate_clean": 0.4666666666666667,
+     "rate_unknown": 0.851671535215839
+    }
+   },
+   "criteria": {
+    "c1_holdout_clean2_ge_100": false,
+    "c2_rr_ci_upper_lt_1": true,
+    "c3_mh_terc_ci_upper_lt_1": true,
+    "c4_placebo_p_lt_0p01": false
+   },
+   "leak": {
+    "bad": 0,
+    "total": 4803
+   },
+   "ledger": [
+    {
+     "date": "2026-12-03 22:29",
+     "test": "Clean creator history (CLEAN_2 vs UNKNOWN), MELT",
+     "folder": "2026-12-03-clean-creator-history",
+     "data_range": "2024-12-09 to 2025-02-28 (holdout from 2025-01-30)",
+     "n": "41461 tokens; holdout CLEAN_2 19, UNKNOWN 10594",
+     "metrics": "holdout high-risk rate CLEAN_2 0.579 vs UNKNOWN 0.860; RR 0.674 (0.459-0.988); placebo p 0.112; returns gross only, net not measured",
+     "t_stat": "gross Welch t 0.665",
+     "verdict": "classification FAIL; money BLOCKED (costs not measured) - pending Overseer"
+    }
+   ],
+   "rerun": "bash run.sh"
+  }
+ ]
+}

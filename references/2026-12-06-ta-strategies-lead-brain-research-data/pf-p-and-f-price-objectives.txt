@@ -1,0 +1,14 @@
+Price Objectives can be formulated from classic P&F patterns and basic price movements. Chartists can also compute Price Objectives using the Vertical or Horizontal Count Methods.
+Breakout & Reversal Method
+. This article details the methodology for Price Objectives based on the Breakout and Reversal Method.
+Horizontal Count Method
+. The width of the P&F pattern is often central to its potency. The wider the pattern, the more important the break. This article shows how to compute a Price Objective using that width.
+Vertical Count Method
+. Sometimes strength begets strength as a strong move (long column) can signal the start of an extended move. In this case, chartists can use the column height to obtain a Price Objective.
+Previous
+P&F Bull & Bear Traps
+Next
+P&F Price Objectives: Breakout and Reversal Method
+Last updated 
+2 years ago
+Was this helpful?

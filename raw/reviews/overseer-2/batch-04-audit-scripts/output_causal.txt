@@ -1,0 +1,7 @@
+checked 600 mismatch 0
+1d BTC-USD 0.2 pivots 139 min dur 1 median confirm lag 4.0 median leg size % 33.43
+1d ETH-USD 0.2 pivots 214 min dur 1 median confirm lag 4.0 median leg size % 35.93
+1d SOL-USD 0.2 pivots 119 min dur 1 median confirm lag 4.0 median leg size % 36.39
+1h BTC-USD 0.03 pivots 3042 min dur 1 median confirm lag 4.0 median leg size % 5.4
+1h ETH-USD 0.03 pivots 4784 min dur 1 median confirm lag 3.0 median leg size % 5.42
+1h SOL-USD 0.03 pivots 5140 min dur 1 median confirm lag 2.0 median leg size % 5.45

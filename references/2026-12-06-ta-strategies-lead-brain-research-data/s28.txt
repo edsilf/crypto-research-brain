@@ -1,0 +1,74 @@
+
+Strategies
+ / S44
+Volume Climax Reversal
+Buy a heavy down bar on three times the volume, hold five bars.
+Watch it trade
+Download
+Practice it
+Open charts
+Results
+Market class
+Return
+Holding
+Sharpe
+Max DD
+Win rate
+Trades
+Crypto, 1d
++23.9%
++622%
+0.56
+-6.5%
+74.5%
+110
+Stocks, 1d
+-3.8%
++26K%
+-
+-8.8%
+32.2%
+59
+Commodities, 1d
++0.9%
++1,389%
+-
+-5.2%
+53.1%
+32
+Indices, 1d
+-0.6%
++478%
+-
+-2.6%
+50.0%
+4
+The exact rule
+Go long when close is below open and volume is above 3 x SMA(20) of volume and RSI(14) is below 35.
+Leave after 5 bars at most.
+Declared timeframe: 1d.
+Explain it with Ask AI
+(Premium, on a desktop)
+Watch it trade
+This runs the same engine in your browser on the latest candles, with your own costs. Press Replay to watch every entry and exit arrive bar by bar.
+Download
+Pine Script
+For TradingView
+Paper bot
+Runs on the Bot API, no real money
+Python backtest
+One file, no dependencies
+README
+The rule in plain words
+Want it to run by itself? 
+Read the automate guide
+, and use paper money first.
+Related strategies
+Range High Fade
+Short a 60-bar high with RSI stretched: 3 ATR stop, 2R target, 48 bars at most.
+Hourly Edge Fade
+Short a 60-bar high at market: 3 ATR stop, 2R target. The most stable row of our October study.
+RSI Reversion 30/70
+Buy RSI under 30, sell over 70.
+Research, not advice.
+ Past results do not predict future ones. Results run to 2026-11-15.

@@ -1,0 +1,1017 @@
+{
+ "study": "SA",
+ "stage": "holdout",
+ "label_sources": {
+  "coinbase-snapshot": 13514
+ },
+ "tables": {
+  "SA-S1": {
+   "total_n": 1052,
+   "cells": {
+    "Rising": {
+     "n": 599,
+     "judge": "ok",
+     "n_costed": 599,
+     "mean_net": -0.003272675103127173,
+     "win_rate_net": 0.35392320534223703,
+     "total_net_compounded": -0.8610667294255037,
+     "n_gross": 475,
+     "mean_gross": 5.122707058036664e-05,
+     "mean_bus_like": -0.0009487729294196334,
+     "total_gross_compounded": 0.01691788532260774
+    },
+    "Sideways": {
+     "n": 306,
+     "judge": "ok",
+     "n_costed": 306,
+     "mean_net": -0.00527202702907219,
+     "win_rate_net": 0.2777777777777778,
+     "total_net_compounded": -0.8026877357210273,
+     "n_gross": 194,
+     "mean_gross": -0.00027510823912678433,
+     "mean_bus_like": -0.0012751082391267842,
+     "total_gross_compounded": -0.0544528501212449
+    },
+    "Falling": {
+     "n": 142,
+     "judge": "ok",
+     "n_costed": 142,
+     "mean_net": -0.006156436714127883,
+     "win_rate_net": 0.28169014084507044,
+     "total_net_compounded": -0.5851333632344533,
+     "n_gross": 87,
+     "mean_gross": -0.0005298809591799392,
+     "mean_bus_like": -0.0015298809591799396,
+     "total_gross_compounded": -0.04616880699377568
+    },
+    "Unlabeled": {
+     "n": 5,
+     "judge": "too few to judge",
+     "n_costed": 5,
+     "mean_net": 0.0024181747360593826,
+     "win_rate_net": 0.6,
+     "total_net_compounded": 0.012081066865828438,
+     "n_gross": 4,
+     "mean_gross": 0.007452191882194108,
+     "mean_bus_like": 0.006452191882194107,
+     "total_gross_compounded": 0.030143623111080986
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-V1": {
+   "total_n": 1142,
+   "cells": {
+    "Rising": {
+     "n": 429,
+     "judge": "ok",
+     "n_costed": 429,
+     "mean_net": -0.003260364578140263,
+     "win_rate_net": 0.38461538461538464,
+     "total_net_compounded": -0.7556114584080047,
+     "n_gross": 373,
+     "mean_gross": 0.00011261904903945555,
+     "mean_bus_like": -0.0008873809509605445,
+     "total_gross_compounded": 0.03645677648940038
+    },
+    "Sideways": {
+     "n": 345,
+     "judge": "ok",
+     "n_costed": 345,
+     "mean_net": -0.004358695574449178,
+     "win_rate_net": 0.34492753623188405,
+     "total_net_compounded": -0.7798838345507755,
+     "n_gross": 297,
+     "mean_gross": 0.00028264087523491554,
+     "mean_bus_like": -0.0007173591247650844,
+     "total_gross_compounded": 0.08225117966508932
+    },
+    "Falling": {
+     "n": 353,
+     "judge": "ok",
+     "n_costed": 353,
+     "mean_net": -0.0034893929078652045,
+     "win_rate_net": 0.42492917847025496,
+     "total_net_compounded": -0.7109252770547363,
+     "n_gross": 296,
+     "mean_gross": 0.0008087732400385678,
+     "mean_bus_like": -0.00019122675996143215,
+     "total_gross_compounded": 0.2643735822316289
+    },
+    "Unlabeled": {
+     "n": 15,
+     "judge": "too few to judge",
+     "n_costed": 15,
+     "mean_net": -0.000895791921804579,
+     "win_rate_net": 0.5333333333333333,
+     "total_net_compounded": -0.013547407460662964,
+     "n_gross": 13,
+     "mean_gross": 0.0026923076923076926,
+     "mean_bus_like": 0.0016923076923076917,
+     "total_gross_compounded": 0.0353229526503922
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-V2": {
+   "total_n": 1300,
+   "cells": {
+    "Rising": {
+     "n": 886,
+     "judge": "ok",
+     "n_costed": 886,
+     "mean_net": -0.002002746297212525,
+     "win_rate_net": 0.3961625282167043,
+     "total_net_compounded": -0.8333581011070254,
+     "n_gross": 794,
+     "mean_gross": -0.00011499942508837983,
+     "mean_bus_like": -0.0011149994250883796,
+     "total_gross_compounded": -0.09985671541288754
+    },
+    "Sideways": {
+     "n": 188,
+     "judge": "ok",
+     "n_costed": 188,
+     "mean_net": -0.0016718264638329015,
+     "win_rate_net": 0.42021276595744683,
+     "total_net_compounded": -0.2723207235699765,
+     "n_gross": 178,
+     "mean_gross": 0.00027697875972111777,
+     "mean_bus_like": -0.0007230212402788822,
+     "total_gross_compounded": 0.047235846544950055
+    },
+    "Falling": {
+     "n": 168,
+     "judge": "ok",
+     "n_costed": 168,
+     "mean_net": -0.002842924719560687,
+     "win_rate_net": 0.3333333333333333,
+     "total_net_compounded": -0.3818884676104114,
+     "n_gross": 149,
+     "mean_gross": -0.00030289543797389117,
+     "mean_bus_like": -0.0013028954379738908,
+     "total_gross_compounded": -0.04651872186089323
+    },
+    "Unlabeled": {
+     "n": 58,
+     "judge": "ok",
+     "n_costed": 58,
+     "mean_net": -0.0022310219604201333,
+     "win_rate_net": 0.3620689655172414,
+     "total_net_compounded": -0.12238608825245001,
+     "n_gross": 52,
+     "mean_gross": -0.0002930812934052973,
+     "mean_bus_like": -0.0012930812934052972,
+     "total_gross_compounded": -0.01603645053396896
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-V3": {
+   "total_n": 1188,
+   "cells": {
+    "Rising": {
+     "n": 515,
+     "judge": "ok",
+     "n_costed": 515,
+     "mean_net": -0.0037935822145692124,
+     "win_rate_net": 0.2504854368932039,
+     "total_net_compounded": -0.861162412565753,
+     "n_gross": 327,
+     "mean_gross": 0.0001350260590440142,
+     "mean_bus_like": -0.0008649739409559857,
+     "total_gross_compounded": 0.03429946147352947
+    },
+    "Sideways": {
+     "n": 351,
+     "judge": "ok",
+     "n_costed": 351,
+     "mean_net": -0.0038291926301014002,
+     "win_rate_net": 0.28774928774928776,
+     "total_net_compounded": -0.7429566823961666,
+     "n_gross": 200,
+     "mean_gross": 0.0007405065714367437,
+     "mean_bus_like": -0.00025949342856325614,
+     "total_gross_compounded": 0.1525766470333485
+    },
+    "Falling": {
+     "n": 311,
+     "judge": "ok",
+     "n_costed": 311,
+     "mean_net": -0.0032222511784954417,
+     "win_rate_net": 0.31511254019292606,
+     "total_net_compounded": -0.6378223083779389,
+     "n_gross": 181,
+     "mean_gross": 0.001031778697282971,
+     "mean_bus_like": 3.1778697282970885e-05,
+     "total_gross_compounded": 0.1983724945878571
+    },
+    "Unlabeled": {
+     "n": 11,
+     "judge": "too few to judge",
+     "n_costed": 11,
+     "mean_net": -0.0011295308128554402,
+     "win_rate_net": 0.36363636363636365,
+     "total_net_compounded": -0.012712228974884443,
+     "n_gross": 6,
+     "mean_gross": -0.0016666666666666635,
+     "mean_bus_like": -0.002666666666666663,
+     "total_gross_compounded": -0.010122515581296843
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-V4": {
+   "total_n": 1879,
+   "cells": {
+    "Rising": {
+     "n": 798,
+     "judge": "ok",
+     "n_costed": 798,
+     "mean_net": -0.0010903296265121025,
+     "win_rate_net": 0.38220551378446116,
+     "total_net_compounded": -0.5823450318820407,
+     "n_gross": 780,
+     "mean_gross": -8.277218670307113e-05,
+     "mean_bus_like": -0.0010827721867030713,
+     "total_gross_compounded": -0.06483837025007089
+    },
+    "Sideways": {
+     "n": 538,
+     "judge": "ok",
+     "n_costed": 538,
+     "mean_net": -0.0009573224184394293,
+     "win_rate_net": 0.35687732342007433,
+     "total_net_compounded": -0.40322651422073263,
+     "n_gross": 508,
+     "mean_gross": 3.3471504437365405e-05,
+     "mean_bus_like": -0.0009665284955626347,
+     "total_gross_compounded": 0.016249554386031706
+    },
+    "Falling": {
+     "n": 532,
+     "judge": "ok",
+     "n_costed": 532,
+     "mean_net": -0.0008667814346108152,
+     "win_rate_net": 0.41541353383458646,
+     "total_net_compounded": -0.3700943429117486,
+     "n_gross": 524,
+     "mean_gross": 0.0001406140850050646,
+     "mean_bus_like": -0.0008593859149949353,
+     "total_gross_compounded": 0.07555070607916181
+    },
+    "Unlabeled": {
+     "n": 11,
+     "judge": "too few to judge",
+     "n_costed": 11,
+     "mean_net": 0.001881710636242802,
+     "win_rate_net": 0.7272727272727273,
+     "total_net_compounded": 0.020813790715557,
+     "n_gross": 9,
+     "mean_gross": 0.003345075246567791,
+     "mean_bus_like": 0.0023450752465677908,
+     "total_gross_compounded": 0.030438954218273917
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-V6": {
+   "total_n": 1331,
+   "cells": {
+    "Rising": {
+     "n": 611,
+     "judge": "ok",
+     "n_costed": 611,
+     "mean_net": -0.0021720725210611354,
+     "win_rate_net": 0.37970540098199673,
+     "total_net_compounded": -0.7379130012643718,
+     "n_gross": 596,
+     "mean_gross": -9.274864134765759e-05,
+     "mean_bus_like": -0.0010927486413476574,
+     "total_gross_compounded": -0.06328233653839099
+    },
+    "Sideways": {
+     "n": 238,
+     "judge": "ok",
+     "n_costed": 238,
+     "mean_net": -0.0017534482265950846,
+     "win_rate_net": 0.40756302521008403,
+     "total_net_compounded": -0.3441508450034173,
+     "n_gross": 225,
+     "mean_gross": 0.00039083719945451464,
+     "mean_bus_like": -0.0006091628005454853,
+     "total_gross_compounded": 0.08772673423111921
+    },
+    "Falling": {
+     "n": 446,
+     "judge": "ok",
+     "n_costed": 446,
+     "mean_net": -0.0017983174397726764,
+     "win_rate_net": 0.4147982062780269,
+     "total_net_compounded": -0.5553819992885652,
+     "n_gross": 435,
+     "mean_gross": 0.0003002621617703464,
+     "mean_bus_like": -0.0006997378382296534,
+     "total_gross_compounded": 0.13107048476962313
+    },
+    "Unlabeled": {
+     "n": 36,
+     "judge": "ok",
+     "n_costed": 36,
+     "mean_net": -0.0011600581228765209,
+     "win_rate_net": 0.4444444444444444,
+     "total_net_compounded": -0.04154165326143611,
+     "n_gross": 35,
+     "mean_gross": 0.0005794922777624245,
+     "mean_bus_like": -0.0004205077222375756,
+     "total_gross_compounded": 0.01984788805137261
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-S2-LS": {
+   "total_n": 581,
+   "cells": {
+    "Rising": {
+     "n": 229,
+     "judge": "ok",
+     "n_costed": 229,
+     "mean_net": -0.0002869189822127615,
+     "win_rate_net": 0.3930131004366812,
+     "total_net_compounded": -0.06829842654126594,
+     "n_gross": 229,
+     "mean_gross": 0.00031662621965518665,
+     "mean_bus_like": -0.0006833737803448132,
+     "total_gross_compounded": 0.06973725028058508
+    },
+    "Sideways": {
+     "n": 146,
+     "judge": "ok",
+     "n_costed": 146,
+     "mean_net": -0.000526539277432379,
+     "win_rate_net": 0.3150684931506849,
+     "total_net_compounded": -0.07783355648777646,
+     "n_gross": 146,
+     "mean_gross": 0.00025789620698929335,
+     "mean_bus_like": -0.0007421037930107065,
+     "total_gross_compounded": 0.03399854072327346
+    },
+    "Falling": {
+     "n": 206,
+     "judge": "ok",
+     "n_costed": 206,
+     "mean_net": -0.0005668021924149741,
+     "win_rate_net": 0.3640776699029126,
+     "total_net_compounded": -0.1127786015730845,
+     "n_gross": 206,
+     "mean_gross": 6.96078162264392e-05,
+     "mean_bus_like": -0.0009303921837735608,
+     "total_gross_compounded": 0.011484967514834743
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-V5-LS": {
+   "total_n": 316,
+   "cells": {
+    "Rising": {
+     "n": 126,
+     "judge": "ok",
+     "n_costed": 126,
+     "mean_net": 2.9360650047486315e-05,
+     "win_rate_net": 0.35714285714285715,
+     "total_net_compounded": -0.001464564850187644,
+     "n_gross": 126,
+     "mean_gross": 0.0006389642315209242,
+     "mean_bus_like": -0.00036103576847907557,
+     "total_gross_compounded": 0.07813657018332787
+    },
+    "Sideways": {
+     "n": 78,
+     "judge": "ok",
+     "n_costed": 78,
+     "mean_net": -0.00046800856457768106,
+     "win_rate_net": 0.34615384615384615,
+     "total_net_compounded": -0.03816274203951342,
+     "n_gross": 78,
+     "mean_gross": 0.0002954776030577356,
+     "mean_bus_like": -0.0007045223969422643,
+     "total_gross_compounded": 0.020821807862185793
+    },
+    "Falling": {
+     "n": 112,
+     "judge": "ok",
+     "n_costed": 112,
+     "mean_net": -0.001406975411637822,
+     "win_rate_net": 0.3482142857142857,
+     "total_net_compounded": -0.1470421077924573,
+     "n_gross": 112,
+     "mean_gross": -0.0007733151732423424,
+     "mean_bus_like": -0.0017733151732423423,
+     "total_gross_compounded": -0.08426259283910453
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-W-4h": {
+   "total_n": 488,
+   "cells": {
+    "Rising": {
+     "n": 144,
+     "judge": "ok",
+     "n_costed": 144,
+     "mean_net": -0.0013408321538426497,
+     "win_rate_net": 0.4097222222222222,
+     "total_net_compounded": -0.17759763695168007,
+     "n_gross": 144,
+     "mean_gross": 0.00013366383770712818,
+     "mean_bus_like": -0.0008663361622928718,
+     "total_gross_compounded": 0.01708033298639533
+    },
+    "Sideways": {
+     "n": 107,
+     "judge": "ok",
+     "n_costed": 107,
+     "mean_net": -0.0017578959653655741,
+     "win_rate_net": 0.4392523364485981,
+     "total_net_compounded": -0.1731720203269198,
+     "n_gross": 107,
+     "mean_gross": 0.0004472983246005624,
+     "mean_bus_like": -0.0005527016753994377,
+     "total_gross_compounded": 0.0470624806776625
+    },
+    "Falling": {
+     "n": 229,
+     "judge": "ok",
+     "n_costed": 229,
+     "mean_net": -0.0013151160366256488,
+     "win_rate_net": 0.43231441048034935,
+     "total_net_compounded": -0.2630564946364431,
+     "n_gross": 229,
+     "mean_gross": 0.0006431836093775107,
+     "mean_bus_like": -0.0003568163906224892,
+     "total_gross_compounded": 0.15426905719522077
+    },
+    "Unlabeled": {
+     "n": 8,
+     "judge": "too few to judge",
+     "n_costed": 8,
+     "mean_net": -0.004261886276536973,
+     "win_rate_net": 0.125,
+     "total_net_compounded": -0.03362459305786347,
+     "n_gross": 8,
+     "mean_gross": -0.0034607866790399835,
+     "mean_bus_like": -0.0044607866790399835,
+     "total_gross_compounded": -0.027383293983717083
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-W-1d": {
+   "total_n": 111,
+   "cells": {
+    "Rising": {
+     "n": 41,
+     "judge": "ok",
+     "n_costed": 41,
+     "mean_net": -0.000753632749720368,
+     "win_rate_net": 0.3902439024390244,
+     "total_net_compounded": -0.03105892025490431,
+     "n_gross": 41,
+     "mean_gross": -0.00012658717880871003,
+     "mean_bus_like": -0.0011265871788087103,
+     "total_gross_compounded": -0.005821738970611556
+    },
+    "Sideways": {
+     "n": 37,
+     "judge": "ok",
+     "n_costed": 37,
+     "mean_net": -0.00042953067847606387,
+     "win_rate_net": 0.43243243243243246,
+     "total_net_compounded": -0.01640026509451631,
+     "n_gross": 37,
+     "mean_gross": 0.0003388396310723652,
+     "mean_bus_like": -0.0006611603689276348,
+     "total_gross_compounded": 0.011977353466047669
+    },
+    "Falling": {
+     "n": 33,
+     "judge": "ok",
+     "n_costed": 33,
+     "mean_net": -0.0017804993398002717,
+     "win_rate_net": 0.30303030303030304,
+     "total_net_compounded": -0.057480361475980124,
+     "n_gross": 33,
+     "mean_gross": -0.0011113090515581959,
+     "mean_bus_like": -0.002111309051558196,
+     "total_gross_compounded": -0.036401461787030964
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-W-1w": {
+   "total_n": 24,
+   "cells": {
+    "Rising": {
+     "n": 14,
+     "judge": "too few to judge",
+     "n_costed": 14,
+     "mean_net": 0.0007133196387361704,
+     "win_rate_net": 0.5,
+     "total_net_compounded": 0.009809623344245955,
+     "n_gross": 14,
+     "mean_gross": 0.0009258826385724894,
+     "mean_bus_like": -7.41173614275106e-05,
+     "total_gross_compounded": 0.01281421930180926
+    },
+    "Sideways": {
+     "n": 5,
+     "judge": "too few to judge",
+     "n_costed": 5,
+     "mean_net": 0.003683544378821397,
+     "win_rate_net": 0.8,
+     "total_net_compounded": 0.018507183046512443,
+     "n_gross": 5,
+     "mean_gross": 0.003957479201424011,
+     "mean_bus_like": 0.002957479201424011,
+     "total_gross_compounded": 0.019896904053960496
+    },
+    "Falling": {
+     "n": 5,
+     "judge": "too few to judge",
+     "n_costed": 5,
+     "mean_net": 0.0020776524049804274,
+     "win_rate_net": 0.6,
+     "total_net_compounded": 0.010418573611285176,
+     "n_gross": 5,
+     "mean_gross": 0.002282216797837915,
+     "mean_bus_like": 0.0012822167978379152,
+     "total_gross_compounded": 0.0114500100630881
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-F-4h": {
+   "total_n": 1120,
+   "cells": {
+    "Rising": {
+     "n": 358,
+     "judge": "ok",
+     "n_costed": 358,
+     "mean_net": -0.0017970348147985774,
+     "win_rate_net": 0.30726256983240224,
+     "total_net_compounded": -0.4801528693370115,
+     "n_gross": 340,
+     "mean_gross": 0.0003961738754077434,
+     "mean_bus_like": -0.0006038261245922566,
+     "total_gross_compounded": 0.13304970482702183
+    },
+    "Sideways": {
+     "n": 253,
+     "judge": "ok",
+     "n_costed": 253,
+     "mean_net": -0.003535464874249894,
+     "win_rate_net": 0.22529644268774704,
+     "total_net_compounded": -0.5946649198217833,
+     "n_gross": 230,
+     "mean_gross": -0.0004394600603379025,
+     "mean_bus_like": -0.0014394600603379025,
+     "total_gross_compounded": -0.10196808565606663
+    },
+    "Falling": {
+     "n": 492,
+     "judge": "ok",
+     "n_costed": 492,
+     "mean_net": -0.003796607008903034,
+     "win_rate_net": 0.20121951219512196,
+     "total_net_compounded": -0.848068183497607,
+     "n_gross": 392,
+     "mean_gross": -0.0006525870855512557,
+     "mean_bus_like": -0.0016525870855512556,
+     "total_gross_compounded": -0.23410512242460768
+    },
+    "Unlabeled": {
+     "n": 17,
+     "judge": "too few to judge",
+     "n_costed": 17,
+     "mean_net": -0.0026079139550729013,
+     "win_rate_net": 0.17647058823529413,
+     "total_net_compounded": -0.04381837560162072,
+     "n_gross": 17,
+     "mean_gross": -0.0012723243433282992,
+     "mean_bus_like": -0.002272324343328299,
+     "total_gross_compounded": -0.021820326062755746
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-F-1d": {
+   "total_n": 251,
+   "cells": {
+    "Rising": {
+     "n": 78,
+     "judge": "ok",
+     "n_costed": 78,
+     "mean_net": -0.0008816869057014931,
+     "win_rate_net": 0.3076923076923077,
+     "total_net_compounded": -0.06857366690841171,
+     "n_gross": 78,
+     "mean_gross": -9.206459768705705e-05,
+     "mean_bus_like": -0.0010920645976870572,
+     "total_gross_compounded": -0.009345192326346119
+    },
+    "Sideways": {
+     "n": 82,
+     "judge": "ok",
+     "n_costed": 82,
+     "mean_net": 0.00026214251171281756,
+     "win_rate_net": 0.4146341463414634,
+     "total_net_compounded": 0.019068232396043827,
+     "n_gross": 81,
+     "mean_gross": 0.0014470386350124021,
+     "mean_bus_like": 0.00044703863501240206,
+     "total_gross_compounded": 0.1213488658590558
+    },
+    "Falling": {
+     "n": 90,
+     "judge": "ok",
+     "n_costed": 90,
+     "mean_net": -0.0009225306088752497,
+     "win_rate_net": 0.32222222222222224,
+     "total_net_compounded": -0.08195627628333446,
+     "n_gross": 89,
+     "mean_gross": -3.734728387577817e-05,
+     "mean_bus_like": -0.0010373472838757784,
+     "total_gross_compounded": -0.005704039580107789
+    },
+    "Unlabeled": {
+     "n": 1,
+     "judge": "too few to judge",
+     "n_costed": 1,
+     "mean_net": 0.01539410390529752,
+     "win_rate_net": 1.0,
+     "total_net_compounded": 0.015394103905297607,
+     "n_gross": 1,
+     "mean_gross": 0.016436170212765958,
+     "mean_bus_like": 0.015436170212765957,
+     "total_gross_compounded": 0.016436170212766
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-F-1w": {
+   "total_n": 39,
+   "cells": {
+    "Rising": {
+     "n": 30,
+     "judge": "ok",
+     "n_costed": 30,
+     "mean_net": -0.0002754856256055543,
+     "win_rate_net": 0.36666666666666664,
+     "total_net_compounded": -0.008890162563583881,
+     "n_gross": 30,
+     "mean_gross": 3.524939432413537e-05,
+     "mean_bus_like": -0.0009647506056758644,
+     "total_gross_compounded": 0.00040367511441252724
+    },
+    "Sideways": {
+     "n": 4,
+     "judge": "too few to judge",
+     "n_costed": 4,
+     "mean_net": 0.005344058092251268,
+     "win_rate_net": 0.75,
+     "total_net_compounded": 0.02140489919908628,
+     "n_gross": 4,
+     "mean_gross": 0.005615194226477648,
+     "mean_bus_like": 0.004615194226477647,
+     "total_gross_compounded": 0.022518967432456627
+    },
+    "Falling": {
+     "n": 5,
+     "judge": "too few to judge",
+     "n_costed": 5,
+     "mean_net": -0.0012843208768360908,
+     "win_rate_net": 0.4,
+     "total_net_compounded": -0.006471649702673554,
+     "n_gross": 5,
+     "mean_gross": -0.0008803838258752002,
+     "mean_bus_like": -0.0018803838258752003,
+     "total_gross_compounded": -0.0044587313513315685
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-P-4h": {
+   "total_n": 1633,
+   "cells": {
+    "Rising": {
+     "n": 510,
+     "judge": "ok",
+     "n_costed": 510,
+     "mean_net": -0.00148233020058676,
+     "win_rate_net": 0.38235294117647056,
+     "total_net_compounded": -0.5344097009817218,
+     "n_gross": 480,
+     "mean_gross": 8.521713232720184e-05,
+     "mean_bus_like": -0.000914782867672798,
+     "total_gross_compounded": 0.03389274027488143
+    },
+    "Sideways": {
+     "n": 404,
+     "judge": "ok",
+     "n_costed": 404,
+     "mean_net": -0.001484486717190195,
+     "win_rate_net": 0.41336633663366334,
+     "total_net_compounded": -0.45490041171583295,
+     "n_gross": 360,
+     "mean_gross": 0.0004933595044593912,
+     "mean_bus_like": -0.0005066404955406087,
+     "total_gross_compounded": 0.18705336239027703
+    },
+    "Falling": {
+     "n": 691,
+     "judge": "ok",
+     "n_costed": 691,
+     "mean_net": -0.0018949658443221838,
+     "win_rate_net": 0.36468885672937773,
+     "total_net_compounded": -0.7332012686698446,
+     "n_gross": 592,
+     "mean_gross": 0.00015386853162888985,
+     "mean_bus_like": -0.0008461314683711101,
+     "total_gross_compounded": 0.08460784245631103
+    },
+    "Unlabeled": {
+     "n": 28,
+     "judge": "too few to judge",
+     "n_costed": 28,
+     "mean_net": 0.0015650413650208867,
+     "win_rate_net": 0.6428571428571429,
+     "total_net_compounded": 0.04430610891547393,
+     "n_gross": 27,
+     "mean_gross": 0.002614437941195968,
+     "mean_bus_like": 0.0016144379411959673,
+     "total_gross_compounded": 0.07256552874364686
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-P-1d": {
+   "total_n": 280,
+   "cells": {
+    "Rising": {
+     "n": 112,
+     "judge": "ok",
+     "n_costed": 112,
+     "mean_net": -0.000739893877822145,
+     "win_rate_net": 0.375,
+     "total_net_compounded": -0.0812327549980435,
+     "n_gross": 112,
+     "mean_gross": -0.00012960573514611204,
+     "mean_bus_like": -0.0011296057351461116,
+     "total_gross_compounded": -0.01625785820086434
+    },
+    "Sideways": {
+     "n": 59,
+     "judge": "ok",
+     "n_costed": 59,
+     "mean_net": 0.0004720453005319525,
+     "win_rate_net": 0.5254237288135594,
+     "total_net_compounded": 0.02735812864531395,
+     "n_gross": 59,
+     "mean_gross": 0.00119956839372769,
+     "mean_bus_like": 0.0001995683937276902,
+     "total_gross_compounded": 0.07235290251001425
+    },
+    "Falling": {
+     "n": 102,
+     "judge": "ok",
+     "n_costed": 102,
+     "mean_net": -0.00011168616523349366,
+     "win_rate_net": 0.4215686274509804,
+     "total_net_compounded": -0.012782780837907515,
+     "n_gross": 102,
+     "mean_gross": 0.0005219533058869276,
+     "mean_bus_like": -0.0004780466941130724,
+     "total_gross_compounded": 0.05308135794809865
+    },
+    "Unlabeled": {
+     "n": 7,
+     "judge": "too few to judge",
+     "n_costed": 7,
+     "mean_net": 1.5164579584264933e-05,
+     "win_rate_net": 0.42857142857142855,
+     "total_net_compounded": -2.324514683305079e-05,
+     "n_gross": 7,
+     "mean_gross": 0.0003571428571428556,
+     "mean_bus_like": -0.0006428571428571443,
+     "total_gross_compounded": 0.0023686781178637872
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-FM-FULL|BTC": {
+   "total_n": 120,
+   "cells": {
+    "Rising": {
+     "n": 56,
+     "judge": "ok",
+     "n_costed": 56,
+     "mean_net": -0.018447751856975777,
+     "win_rate_net": 0.03571428571428571,
+     "total_net_compounded": -0.648286393978724,
+     "n_gross": 48,
+     "mean_gross": -0.002722524959328377,
+     "mean_bus_like": -0.003722524959328377,
+     "total_gross_compounded": -0.12427959218410989
+    },
+    "Sideways": {
+     "n": 35,
+     "judge": "ok",
+     "n_costed": 35,
+     "mean_net": -0.019297385292388038,
+     "win_rate_net": 0.02857142857142857,
+     "total_net_compounded": -0.4947277796593966,
+     "n_gross": 25,
+     "mean_gross": -0.00457845595319225,
+     "mean_bus_like": -0.00557845595319225,
+     "total_gross_compounded": -0.10876165965445062
+    },
+    "Falling": {
+     "n": 29,
+     "judge": "too few to judge",
+     "n_costed": 29,
+     "mean_net": -0.017246763435788976,
+     "win_rate_net": 0.13793103448275862,
+     "total_net_compounded": -0.39742422227023444,
+     "n_gross": 27,
+     "mean_gross": -0.001796781505685403,
+     "mean_bus_like": -0.0027967815056854028,
+     "total_gross_compounded": -0.04904902847301429
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-FM-FULL|ETH": {
+   "total_n": 149,
+   "cells": {
+    "Rising": {
+     "n": 67,
+     "judge": "ok",
+     "n_costed": 67,
+     "mean_net": -0.013260885722401208,
+     "win_rate_net": 0.23880597014925373,
+     "total_net_compounded": -0.5941061325662065,
+     "n_gross": 61,
+     "mean_gross": 0.0015808544101670488,
+     "mean_bus_like": 0.0005808544101670487,
+     "total_gross_compounded": 0.09411502512405634
+    },
+    "Sideways": {
+     "n": 32,
+     "judge": "ok",
+     "n_costed": 32,
+     "mean_net": -0.011574307066318545,
+     "win_rate_net": 0.25,
+     "total_net_compounded": -0.3139904719257326,
+     "n_gross": 19,
+     "mean_gross": 0.0036615120227047743,
+     "mean_bus_like": 0.0026615120227047743,
+     "total_gross_compounded": 0.06855729896705687
+    },
+    "Falling": {
+     "n": 50,
+     "judge": "ok",
+     "n_costed": 50,
+     "mean_net": -0.017110851357498676,
+     "win_rate_net": 0.2,
+     "total_net_compounded": -0.5802222653612183,
+     "n_gross": 47,
+     "mean_gross": -0.001379240541774984,
+     "mean_bus_like": -0.0023792405417749837,
+     "total_gross_compounded": -0.06744938803828371
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-FM-FULL|SOL": {
+   "total_n": 144,
+   "cells": {
+    "Rising": {
+     "n": 52,
+     "judge": "ok",
+     "n_costed": 52,
+     "mean_net": -0.018015868067971532,
+     "win_rate_net": 0.23076923076923078,
+     "total_net_compounded": -0.6159931969717656,
+     "n_gross": 42,
+     "mean_gross": -0.004888727154137103,
+     "mean_bus_like": -0.005888727154137104,
+     "total_gross_compounded": -0.19308941259214696
+    },
+    "Sideways": {
+     "n": 56,
+     "judge": "ok",
+     "n_costed": 56,
+     "mean_net": -0.018227513091942617,
+     "win_rate_net": 0.14285714285714285,
+     "total_net_compounded": -0.6466443795847883,
+     "n_gross": 52,
+     "mean_gross": -0.001306647263761865,
+     "mean_bus_like": -0.002306647263761866,
+     "total_gross_compounded": -0.07892483010084606
+    },
+    "Falling": {
+     "n": 36,
+     "judge": "ok",
+     "n_costed": 36,
+     "mean_net": -0.02044561850837121,
+     "win_rate_net": 0.08333333333333333,
+     "total_net_compounded": -0.5261537487113817,
+     "n_gross": 30,
+     "mean_gross": -0.0058206130070550645,
+     "mean_bus_like": -0.0068206130070550645,
+     "total_gross_compounded": -0.1627755549323534
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "SA-FM-FULL|BASKET": {
+   "total_n": 366,
+   "cells": {
+    "Rising": {
+     "n": 173,
+     "judge": "ok",
+     "n_costed": 173,
+     "mean_net": -0.00538074283317757,
+     "win_rate_net": 0.19653179190751446,
+     "total_net_compounded": -0.6078212809720532,
+     "n_gross": 144,
+     "mean_gross": -0.00038166857961598465,
+     "mean_bus_like": -0.0013816685796159847,
+     "total_gross_compounded": -0.055486594133447475
+    },
+    "Sideways": {
+     "n": 95,
+     "judge": "ok",
+     "n_costed": 95,
+     "mean_net": -0.006319076595127625,
+     "win_rate_net": 0.1368421052631579,
+     "total_net_compounded": -0.4531839078058155,
+     "n_gross": 81,
+     "mean_gross": -0.000834957825050832,
+     "mean_bus_like": -0.0018349578250508325,
+     "total_gross_compounded": -0.0667271745076865
+    },
+    "Falling": {
+     "n": 98,
+     "judge": "ok",
+     "n_costed": 98,
+     "mean_net": -0.0059953761227892425,
+     "win_rate_net": 0.15306122448979592,
+     "total_net_compounded": -0.44590627292031915,
+     "n_gross": 84,
+     "mean_gross": -0.0010015517927327339,
+     "mean_bus_like": -0.002001551792732734,
+     "total_gross_compounded": -0.08160901462846382
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  }
+ }
+}

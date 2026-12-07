@@ -1,0 +1,46 @@
+=== TEST START 2026-12-06 15:02:36 MST
+--- pids before
+508714 bash ./supervisor.sh
+508720 ./venv/bin/python logger.py
+510049 /bin/bash ./fleet_loop.sh
+510051 /bin/bash ./collectors_loop.sh
+510054 /bin/bash ./live_macro_loop.sh
+counts: cron=1 fleet_loop=1 collectors_loop=1 live_macro_loop=1 pulse_supervisor=1 logger_py=1
+crontab saved: 5 lines
+stopped
+killed fleet_loop 510049
+killed collectors_loop 510051
+killed live_macro_loop 510054
+venvs moved aside
+watchdog line removed; crontab now:
+0
+--- state after simulated replacement
+counts: cron=1 fleet_loop=0 collectors_loop=0 live_macro_loop=0 pulse_supervisor=0 logger_py=0
+ls: cannot access '<workspace>/backup-pulse-logger/venv': No such file or directory
+ls: cannot access '<brain-root>/backtests/paper-fleet/venv': No such file or directory
+--- check (expect rc 1)
+MISSING: cron daemon or crontab lines (daily pull / watchdog)
+MISSING: backup-pulse-logger/venv (websockets, sortedcontainers)
+MISSING: paper-fleet/venv (requirements.txt + numpy)
+MISSING: pulse logger (supervisor/logger)
+MISSING: fleet_loop.sh
+MISSING: collectors_loop.sh
+MISSING: live_macro_loop.sh
+check rc=1
+--- REPAIR run 15:02:42
+repair rc=0 took 17s
+--- verify
+counts: cron=1 fleet_loop=1 collectors_loop=1 live_macro_loop=1 pulse_supervisor=1 logger_py=1
+<workspace>/backup-pulse-logger/venv/bin/python
+<brain-root>/backtests/paper-fleet/venv/bin/python
+pulse venv ok
+fleet venv ok
+crontab diff vs pre-test (empty = identical):
+IDENTICAL
+incidents rows added: 0
+ALERTS lines added:
+- 2026-12-06 15:02 MST [Lead Technician restore-all.sh] restored: cron/scheduler pulse venv fleet venv pulse logger fleet_loop collectors_loop live_macro_loop (see ops/restore/restore.log). Quote/data gaps while down are NOT backfilled.
+--- final check
+OK: nothing missing
+final check rc=0
+=== TEST END 2026-12-06 15:03:03 MST

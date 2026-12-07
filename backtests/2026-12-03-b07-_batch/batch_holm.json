@@ -1,0 +1,71 @@
+{
+ "computed_at": "2026-12-03 23:33 MST",
+ "holm": [
+  {
+   "item": 1,
+   "primary": "USDC_BTC",
+   "p_one": 0.9523996485718347,
+   "holm_p": 1.0
+  },
+  {
+   "item": 2,
+   "primary": "A_W7",
+   "p_one": 0.4085703056450318,
+   "holm_p": 1.0
+  },
+  {
+   "item": 3,
+   "primary": "J1K1",
+   "p_one": 0.7880528386652915,
+   "holm_p": 1.0
+  },
+  {
+   "item": 3,
+   "primary": "J2K2",
+   "p_one": 0.9463591771368706,
+   "holm_p": 1.0
+  },
+  {
+   "item": 4,
+   "primary": "SOL_H7",
+   "p_one": 0.9804926621558292,
+   "holm_p": 1.0
+  },
+  {
+   "item": 6,
+   "primary": "U_SOL",
+   "p_one": 1.0,
+   "holm_p": 1.0
+  },
+  {
+   "item": 9,
+   "primary": "event_24h",
+   "p_one": 0.9999999998795048,
+   "holm_p": 1.0
+  },
+  {
+   "item": 10,
+   "primary": "ETH_20_100",
+   "p_one": 0.7808825212470699,
+   "holm_p": 1.0
+  },
+  {
+   "item": 11,
+   "primary": "SOL_liq_proxy_24h",
+   "p_one": 0.9999718798924033,
+   "holm_p": 1.0
+  },
+  {
+   "item": 12,
+   "primary": "ribbon_H90",
+   "p_one": 0.7454522939528433,
+   "holm_p": 1.0
+  },
+  {
+   "item": 13,
+   "primary": "solana_dexvol_7d",
+   "p_one": 0.8846996656458785,
+   "holm_p": 1.0
+  }
+ ]
+}

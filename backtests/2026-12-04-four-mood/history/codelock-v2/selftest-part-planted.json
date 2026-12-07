@@ -1,0 +1,197 @@
+{
+ "part": "planted",
+ "written": "2026-12-04T22:56:28-07:00",
+ "elapsed_s": 485.6,
+ "n_checks": 6,
+ "n_pass": 6,
+ "checks": [
+  {
+   "name": "h_planted_edge_detected_FM_FULL_BASKET",
+   "pass_": true,
+   "trades": 618,
+   "mean": 0.01618142136046883,
+   "t_gate": 12.125070184253781,
+   "screen": true,
+   "controls": {
+    "p_rand": 0.000999000999000999,
+    "p_shuf": 0.000999000999000999,
+    "p": 0.000999000999000999,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": 0.004453097429569687,
+    "p_rand_regime_stratified_info": 0.000999000999000999
+   }
+  },
+  {
+   "name": "h_planted_edge_detected_FM_CALM_single_coin",
+   "pass_": true,
+   "trades": 152,
+   "mean": 0.0234756153149717,
+   "t_gate": 7.605831210311559,
+   "screen": true,
+   "controls": {
+    "p_rand": 0.000999000999000999,
+    "p_shuf": 0.000999000999000999,
+    "p": 0.000999000999000999,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": 0.010275081275436975,
+    "p_rand_regime_stratified_info": 0.000999000999000999
+   }
+  },
+  {
+   "name": "h_no_edge_arm_does_not_pass_FM_FULL_BASKET",
+   "pass_": true,
+   "trades": 345,
+   "mean": 0.0002965273901685841,
+   "t_gate": 0.417403967495618,
+   "screen": false,
+   "controls": {
+    "p_rand": 0.23976023976023977,
+    "p_shuf": 0.6203796203796204,
+    "p": 0.6203796203796204,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": 0.0013281695820811063,
+    "p_rand_regime_stratified_info": 0.056943056943056944
+   }
+  },
+  {
+   "name": "h_no_edge_arm_does_not_pass_FM_CALM",
+   "pass_": true,
+   "trades": 48,
+   "mean": 0.0018482087970846089,
+   "t_gate": 0.5523949943586004,
+   "screen": false,
+   "controls": {
+    "p_rand": 0.3066933066933067,
+    "p_shuf": 0.4885114885114885,
+    "p": 0.4885114885114885,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": 0.006570442685911505,
+    "p_rand_regime_stratified_info": 0.059940059940059943
+   }
+  },
+  {
+   "name": "h_no_edge_arm_does_not_pass_RF_HOLD",
+   "pass_": true,
+   "trades": 240,
+   "mean": -0.0017300454185884887,
+   "t_gate": -1.78503441069938,
+   "screen": false,
+   "controls": {
+    "p_rand": 0.8701298701298701,
+    "p_shuf": 0.8721278721278721,
+    "p": 0.8721278721278721,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": -0.00043008834820460476
+   }
+  },
+  {
+   "name": "h_planted_mean_reversion_INFO_FM_RANGE",
+   "pass_": true,
+   "info_only": true,
+   "detected": false,
+   "trades": 96,
+   "mean": 0.002322871182130665,
+   "t_gate": 3.0899517197775626,
+   "screen": false,
+   "controls": null
+  }
+ ],
+ "extra": {
+  "planted": {
+   "edge|FM-FULL|BASKET|HL_TT": {
+    "trades": 618,
+    "mean": 0.01618142136046883,
+    "t_gate": 12.125070184253781,
+    "screen": true,
+    "controls": {
+     "p_rand": 0.000999000999000999,
+     "p_shuf": 0.000999000999000999,
+     "p": 0.000999000999000999,
+     "B_rand": 1000,
+     "B_shuf": 1000,
+     "rand_p95": 0.004453097429569687,
+     "p_rand_regime_stratified_info": 0.000999000999000999
+    }
+   },
+   "edge|FM-CALM|AAA|HL_TT": {
+    "trades": 152,
+    "mean": 0.0234756153149717,
+    "t_gate": 7.605831210311559,
+    "screen": true,
+    "controls": {
+     "p_rand": 0.000999000999000999,
+     "p_shuf": 0.000999000999000999,
+     "p": 0.000999000999000999,
+     "B_rand": 1000,
+     "B_shuf": 1000,
+     "rand_p95": 0.010275081275436975,
+     "p_rand_regime_stratified_info": 0.000999000999000999
+    }
+   },
+   "edge|RF-HOLD|AAA|HL_TT": {
+    "trades": 236,
+    "mean": -0.0004948451868328379,
+    "t_gate": -0.48846862675543856,
+    "screen": false,
+    "controls": null
+   },
+   "no_edge|FM-FULL|BASKET|HL_TT": {
+    "trades": 345,
+    "mean": 0.0002965273901685841,
+    "t_gate": 0.417403967495618,
+    "screen": false,
+    "controls": {
+     "p_rand": 0.23976023976023977,
+     "p_shuf": 0.6203796203796204,
+     "p": 0.6203796203796204,
+     "B_rand": 1000,
+     "B_shuf": 1000,
+     "rand_p95": 0.0013281695820811063,
+     "p_rand_regime_stratified_info": 0.056943056943056944
+    }
+   },
+   "no_edge|FM-CALM|AAA|HL_TT": {
+    "trades": 48,
+    "mean": 0.0018482087970846089,
+    "t_gate": 0.5523949943586004,
+    "screen": false,
+    "controls": {
+     "p_rand": 0.3066933066933067,
+     "p_shuf": 0.4885114885114885,
+     "p": 0.4885114885114885,
+     "B_rand": 1000,
+     "B_shuf": 1000,
+     "rand_p95": 0.006570442685911505,
+     "p_rand_regime_stratified_info": 0.059940059940059943
+    }
+   },
+   "no_edge|RF-HOLD|AAA|HL_TT": {
+    "trades": 240,
+    "mean": -0.0017300454185884887,
+    "t_gate": -1.78503441069938,
+    "screen": false,
+    "controls": {
+     "p_rand": 0.8701298701298701,
+     "p_shuf": 0.8721278721278721,
+     "p": 0.8721278721278721,
+     "B_rand": 1000,
+     "B_shuf": 1000,
+     "rand_p95": -0.00043008834820460476
+    }
+   },
+   "edge_mr|FM-RANGE|AAA|HL_TT": {
+    "trades": 96,
+    "mean": 0.002322871182130665,
+    "t_gate": 3.0899517197775626,
+    "screen": false,
+    "controls": null
+   }
+  }
+ },
+ "synthetic_only": true
+}

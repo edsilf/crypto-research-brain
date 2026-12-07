@@ -1,0 +1,550 @@
+{
+ "synthetic_only": true,
+ "n": 51,
+ "passed": 51,
+ "failed": [],
+ "wall_s": 24.5,
+ "prereg_sha": "08e2ba0e8d8004de454446cf99c7649bdb5e09b52c434411a83fa905881003a8",
+ "checks": [
+  {
+   "name": "A1_copied_files_byte_identical_to_locked_sources",
+   "pass_": true,
+   "bad": []
+  },
+  {
+   "name": "A2_inplace_reused_files_sha_ok",
+   "pass_": true,
+   "n": 7
+  },
+  {
+   "name": "A3_prereg_sha_matches_driver_and_is_read_only",
+   "pass_": true,
+   "sha": "08e2ba0e8d8004de454446cf99c7649bdb5e09b52c434411a83fa905881003a8"
+  },
+  {
+   "name": "A4_prereg_logged_on_PREREG_LOG",
+   "pass_": true
+  },
+  {
+   "name": "A5_constants",
+   "pass_": true
+  },
+  {
+   "name": "B1_binanceus_base_taker_parsed_0p02pct",
+   "pass_": true,
+   "info": {
+    "file": "<brain-root>/backtests/_shared/fees/BINANCEUS-FEES.md",
+    "sha256": "f4f003b198eb0ccf10d672ba768fac4ddc99c47a225096c51408b7aaa60ff551",
+    "matched": "BUS_BASE_TAKER_PCT: 0.02%",
+    "per_side": 0.0002,
+    "status": "measured"
+   }
+  },
+  {
+   "name": "B2_BUS_TT_round_trips_exact",
+   "pass_": true,
+   "got": {
+    "BTC": 0.00096828,
+    "ETH": 0.00065796,
+    "SOL": 0.0006984000000000001,
+    "APT": 0.0004
+   }
+  },
+  {
+   "name": "B3_fee_file_absent_or_unparsable_is_not_measured",
+   "pass_": true
+  },
+  {
+   "name": "B4_lookback_points_at_synthetic_folder",
+   "pass_": true,
+   "data": "/tmp/gs-selftest-u3suq67p/lbdata"
+  },
+  {
+   "name": "B5_lookback_rt_wrapper_delegates_unchanged_and_adds_bus_tt",
+   "pass_": true
+  },
+  {
+   "name": "B6_round2_cost_model_rows_unchanged_plus_bus",
+   "pass_": true
+  },
+  {
+   "name": "B7_fourmood_rows_equal_formula_and_bus_only_if_fee_0p02",
+   "pass_": true
+  },
+  {
+   "name": "B8_kraken_taker_and_maker_formulas",
+   "pass_": true
+  },
+  {
+   "name": "C1_sp2_hand_example",
+   "pass_": true,
+   "kept": [
+    [
+     "X",
+     0
+    ],
+    [
+     "X",
+     50
+    ],
+    [
+     "X",
+     130
+    ],
+    [
+     "Y",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "C2_sp2_spacing_zero_is_identity",
+   "pass_": true
+  },
+  {
+   "name": "C3_sp2_prefix_invariant_no_lookahead_and_variable_hold_spacing",
+   "pass_": true,
+   "kept": 200,
+   "of": 400
+  },
+  {
+   "name": "D1_S1_signals_on_synthetic_and_SP_thinning_96h",
+   "pass_": true,
+   "n_sig": 19197,
+   "n_thin": 2237
+  },
+  {
+   "name": "D2_S1_signals_prefix_invariant_no_lookahead",
+   "pass_": true,
+   "signals_before_cut": 3170
+  },
+  {
+   "name": "D3_lookback_books_schema_costs_window_gross_zero",
+   "pass_": true,
+   "trades": {
+    "S1|KRK_TAKER": 884,
+    "S1|BUS_TT": 1845,
+    "S1|KRK_MAKER": 1642,
+    "S1|GROSS": 1857,
+    "S1-SP|KRK_TAKER": 726,
+    "S1-SP|BUS_TT": 749,
+    "S1-SP|KRK_MAKER": 743,
+    "S1-SP|GROSS": 752,
+    "V3|KRK_TAKER": 877,
+    "V3|BUS_TT": 1047,
+    "V3|KRK_MAKER": 1013,
+    "V3|GROSS": 1053,
+    "V3-SP|KRK_TAKER": 395,
+    "V3-SP|BUS_TT": 403,
+    "V3-SP|KRK_MAKER": 400,
+    "V3-SP|GROSS": 403,
+    "S2|KRK_TAKER": 99,
+    "S2|BUS_TT": 99,
+    "S2|KRK_MAKER": 99,
+    "S2|GROSS": 99,
+    "S2-SP|KRK_TAKER": 50,
+    "S2-SP|BUS_TT": 50,
+    "S2-SP|KRK_MAKER": 50,
+    "S2-SP|GROSS": 50
+   }
+  },
+  {
+   "name": "D4_S2_SP_ranks_every_2nd_sunday",
+   "pass_": true,
+   "weekly": 44,
+   "biweekly": 22
+  },
+  {
+   "name": "D5_SP_twins_have_fewer_signals",
+   "pass_": true
+  },
+  {
+   "name": "D6_round2_signals_and_SP2_spacing",
+   "pass_": true,
+   "n": {
+    "WC-PHI-FULL": 931,
+    "WC-PHI-FULL-SP": 42,
+    "PHI-NEST": 4,
+    "PHI-NEST-SP": 2
+   },
+   "nest_holds_h": [
+    120.0
+   ]
+  },
+  {
+   "name": "D6b_PHI_NEST_hold_is_120h_so_SP_spacing_is_240h",
+   "pass_": true,
+   "holds": [
+    432000
+   ]
+  },
+  {
+   "name": "D7_round2_books_schema_costs_gross_zero",
+   "pass_": true,
+   "trades": {
+    "WC-PHI-FULL|KRK_TAKER": 67,
+    "WC-PHI-FULL|BUS_TT": 67,
+    "WC-PHI-FULL|KRK_MAKER": 67,
+    "WC-PHI-FULL|GROSS": 67,
+    "WC-PHI-FULL-SP|KRK_TAKER": 29,
+    "WC-PHI-FULL-SP|BUS_TT": 29,
+    "WC-PHI-FULL-SP|KRK_MAKER": 29,
+    "WC-PHI-FULL-SP|GROSS": 29,
+    "PHI-NEST|KRK_TAKER": 3,
+    "PHI-NEST|BUS_TT": 3,
+    "PHI-NEST|KRK_MAKER": 3,
+    "PHI-NEST|GROSS": 3,
+    "PHI-NEST-SP|KRK_TAKER": 2,
+    "PHI-NEST-SP|BUS_TT": 2,
+    "PHI-NEST-SP|KRK_MAKER": 2,
+    "PHI-NEST-SP|GROSS": 2
+   }
+  },
+  {
+   "name": "D8_FM_CALM_SP_intent_thinning_336h",
+   "pass_": true,
+   "calm_bars": 2512,
+   "kept": 59
+  },
+  {
+   "name": "D9_FM_intents_prefix_invariant_no_lookahead",
+   "pass_": true
+  },
+  {
+   "name": "D10_FM_books_schema_costs_window_gross_zero",
+   "pass_": true,
+   "trades": {
+    "FM-CALM|KRK_TAKER": 153,
+    "FM-CALM|BUS_TT": 159,
+    "FM-CALM|KRK_MAKER": 158,
+    "FM-CALM|GROSS": 159,
+    "FM-CALM-SP|KRK_TAKER": 37,
+    "FM-CALM-SP|BUS_TT": 36,
+    "FM-CALM-SP|KRK_MAKER": 37,
+    "FM-CALM-SP|GROSS": 36
+   }
+  },
+  {
+   "name": "E1_equity_stats",
+   "pass_": true,
+   "es": {
+    "total_return": 0.19999999999999996,
+    "equity_end": 1200.0,
+    "max_dd": -0.1,
+    "sharpe": 8.54382938323176
+   }
+  },
+  {
+   "name": "E2_tstat_known_value",
+   "pass_": true
+  },
+  {
+   "name": "E3_signflip_p_bounds",
+   "pass_": true,
+   "p_allpos": 0.0011997600479904018,
+   "p_noise": 0.8604279144171165
+  },
+  {
+   "name": "E4_paired_vs_identical_series_is_zero",
+   "pass_": true,
+   "pv": {
+    "status": "measured",
+    "delta_end_equity_usd": 0.0,
+    "sum_monthly_diff_usd": 0.0,
+    "n_months": 13,
+    "paired_sign_p_two_sided": 1.0,
+    "boot_ci95_sum_usd": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "E5_to_daily_marks_and_month_pnl_sum",
+   "pass_": true,
+   "dl": [
+    [
+     1551423600,
+     1000.0
+    ],
+    [
+     1551510000,
+     1010.0
+    ],
+    [
+     1551596400,
+     1020.0
+    ],
+    [
+     1551682800,
+     1020.0
+    ],
+    [
+     1551769200,
+     1020.0
+    ],
+    [
+     1551855600,
+     1020.0
+    ]
+   ]
+  },
+  {
+   "name": "E6_dsr_lower_at_larger_N",
+   "pass_": true,
+   "dsr10": {
+    "dsr": 0.052952942880745785,
+    "sr": 0.05412560962490885,
+    "sr0": 0.12671369275475905,
+    "T": 500,
+    "skew": -0.08151077532507615,
+    "kurt": 2.794908717476028
+   },
+   "dsr352": {
+    "dsr": 2.3099188043178956e-05,
+    "sr": 0.05412560962490885,
+    "sr0": 0.23702752450351885,
+    "T": 500,
+    "skew": -0.08151077532507615,
+    "kurt": 2.794908717476028
+   }
+  },
+  {
+   "name": "E7_n_cum_raise_only",
+   "pass_": true
+  },
+  {
+   "name": "E8_edge_bar_information_only",
+   "pass_": true
+  },
+  {
+   "name": "E9_book_stats_insufficient_sample_flag",
+   "pass_": true
+  },
+  {
+   "name": "F1_DCA_per_buy_rows_sum_to_engine_totals",
+   "pass_": true,
+   "info": {
+    "M1|BTC|KRK_TAKER": [
+     10,
+     -300.017437,
+     -300.017437
+    ],
+    "M1|BTC|BUS_TT": [
+     10,
+     -289.011821,
+     -289.011821
+    ],
+    "M1|BTC|GROSS": [
+     10,
+     -288.323052,
+     -288.323052
+    ],
+    "M1|basket|KRK_TAKER": [
+     30,
+     71.11233,
+     71.11233
+    ],
+    "M1|basket|BUS_TT": [
+     30,
+     87.953092,
+     87.953092
+    ],
+    "M1|basket|GROSS": [
+     30,
+     88.766139,
+     88.766139
+    ],
+    "M2|BTC|KRK_TAKER": [
+     20,
+     -298.8514,
+     -298.8514
+    ],
+    "M2|BTC|BUS_TT": [
+     20,
+     -287.827451,
+     -287.827451
+    ],
+    "M2|BTC|GROSS": [
+     20,
+     -287.137534,
+     -287.137534
+    ],
+    "M2|basket|KRK_TAKER": [
+     60,
+     56.078339,
+     56.078339
+    ],
+    "M2|basket|BUS_TT": [
+     60,
+     72.682726,
+     72.682726
+    ],
+    "M2|basket|GROSS": [
+     60,
+     73.485084,
+     73.485084
+    ]
+   }
+  },
+  {
+   "name": "F2_C3_legs_sum_to_bh10_totals",
+   "pass_": true,
+   "info": {
+    "BTC|KRK_TAKER": [
+     -281.401973,
+     -281.401973
+    ],
+    "BTC|BUS_TT": [
+     -270.103672,
+     -270.103672
+    ],
+    "BTC|GROSS": [
+     -269.396585,
+     -269.396585
+    ],
+    "basket|KRK_TAKER": [
+     179.179236,
+     179.179236
+    ],
+    "basket|BUS_TT": [
+     197.7191,
+     197.7191
+    ],
+    "basket|GROSS": [
+     198.612506,
+     198.612506
+    ],
+    "basket_btceth|KRK_TAKER": [
+     -308.991308,
+     -308.991308
+    ],
+    "basket_btceth|BUS_TT": [
+     -298.126792,
+     -298.126792
+    ],
+    "basket_btceth|GROSS": [
+     -297.551493,
+     -297.551493
+    ]
+   }
+  },
+  {
+   "name": "F3_weekly_and_anchored_biweekly_schedules",
+   "pass_": true,
+   "n_weekly": 44,
+   "n_biweekly": 22
+  },
+  {
+   "name": "F4_weekly_dow_handoff_validation_never_guesses",
+   "pass_": true,
+   "why": [
+    "source_results file missing or sha mismatch",
+    "best_weekly invalid",
+    "best_biweekly invalid",
+    "/tmp/gs-selftest-u3suq67p/nope.json missing",
+    "no --weekly-dow-best file given (WEEKLY-DOW not finished or not handed off)",
+    "best_weekly invalid"
+   ]
+  },
+  {
+   "name": "G1_regime_labels_R_shift1_over_shift91_pm15pct_placeholder_dropped",
+   "pass_": true,
+   "got": {
+    "50": "Unlabeled",
+    "91": "Sideways",
+    "100": "Sideways",
+    "121": "Rising",
+    "131": "Rising",
+    "161": "Falling",
+    "170": "Falling"
+   }
+  },
+  {
+   "name": "G2_calendar_eras",
+   "pass_": true,
+   "got": {
+    "2017-06-01": "2017 bull",
+    "2017-12-17": "2017 bull",
+    "2017-12-18": "2018 bear",
+    "2018-12-16": "2019-20 chop",
+    "2020-10-01": "2020-21 bull",
+    "2021-11-11": "2022 bear",
+    "2022-11-22": "2023-24 recovery",
+    "2025-01-01": "2025-26",
+    "2016-12-31": "pre-2017"
+   }
+  },
+  {
+   "name": "G3_split_buckets_sum_and_too_few_flag",
+   "pass_": true
+  },
+  {
+   "name": "H1_two_key_guard_accepts_only_the_valid_pattern",
+   "pass_": true,
+   "cases": {
+    "ok": true,
+    "only_o3": false,
+    "only_lead_brain": false,
+    "single_row_both": false,
+    "before_lock": false,
+    "not_cleared": false,
+    "wrong_prereg": false,
+    "short_review": false,
+    "other_review": false,
+    "stale_codehash": false,
+    "amendment_after": false,
+    "other_job": false
+   }
+  },
+  {
+   "name": "H2_driver_refuses_without_lock_and_keys_before_any_price_read",
+   "pass_": true,
+   "msg": "REFUSED: prereg/CODE-HASHES.sha256 missing (no CODE LOCK)"
+  },
+  {
+   "name": "I1_holdout_single_run_lock",
+   "pass_": true,
+   "m": [
+    "REFUSED: run train first",
+    null,
+    "REFUSED: the holdout is single-run and has already been started"
+   ]
+  },
+  {
+   "name": "J1_e2e_all_12_books_x_4_rows_x_3_blocks_measured_with_files",
+   "pass_": true,
+   "n": [
+    48,
+    96
+   ],
+   "not_measured": []
+  },
+  {
+   "name": "J2_e2e_final_report_controls_regimes_charts",
+   "pass_": true,
+   "missing": [],
+   "ctl_ok": true,
+   "reg_ok": true,
+   "ch_ok": true,
+   "lab_ok": true,
+   "cmp_ok": true,
+   "insample_label": true
+  },
+  {
+   "name": "J3_e2e_without_weekly_dow_handoff_best_days_not_measured",
+   "pass_": true
+  },
+  {
+   "name": "Z1_no_real_price_file_read",
+   "pass_": true,
+   "real": [],
+   "n_reads": 64
+  },
+  {
+   "name": "Z2_no_pycache_in_code",
+   "pass_": true
+  }
+ ],
+ "when": "2026-12-05 13:35 MST"
+}

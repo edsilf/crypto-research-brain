@@ -1,0 +1,196 @@
+{
+ "n": 24,
+ "n_pass": 24,
+ "cases": {
+  "zero_cleared_rows": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "one_combined_row_naming_both_keys": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "combined_row_plus_overseer_row": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=True, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "overseer3_only": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=True, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "lead_brain_only": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=True; a single row naming both does not count"
+   ]
+  },
+  "clearance_rows_before_code_lock": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 244) and last four-mood AMENDMENT (row 245) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "wrong_review_prefix": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "no_sources_entry": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "references/SOURCES.md has no four-mood entry (the Owner's SOURCES rule)"
+   ]
+  },
+  "no_sources_amendment_row": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "no 'four-mood SOURCES AMENDMENT' row citing the SOURCES.md entry"
+   ]
+  },
+  "not_cleared_rows": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=True; a single row naming both does not count"
+   ]
+  },
+  "holdout_before_train": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "results-train.json missing (train first)"
+   ]
+  },
+  "uncleared_rows": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "uncleared_word_in_note_poisons_row": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=True; a single row naming both does not count"
+   ]
+  },
+  "clearance_after_lock_but_before_later_amendment": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 246) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "clearance_after_later_amendment_opens": {
+   "expected_open": true,
+   "opened": true,
+   "pass_": true,
+   "reasons": []
+  },
+  "review_prefix_only_in_sha_column": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "review_prefix_only_in_path_column": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "cleared_word_only_in_note": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the last CODE LOCK (row 242) and last four-mood AMENDMENT (row 243) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count"
+   ]
+  },
+  "review_prefix_in_description_opens": {
+   "expected_open": true,
+   "opened": true,
+   "pass_": true,
+   "reasons": []
+  },
+  "selftest_sha_mismatch_vs_lock_row": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "selftest-results.json sha does not match the last CODE LOCK row"
+   ]
+  },
+  "lock_row_without_selftest_sha": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "last CODE LOCK row does not name 'selftest-results.json <sha256>'"
+   ]
+  },
+  "two_distinct_rows_after_lock_all_integrity_ok": {
+   "expected_open": true,
+   "opened": true,
+   "pass_": true,
+   "reasons": []
+  },
+  "tampered_code_and_data_hash_refused": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "code hash mismatch: code/fm_engine.py",
+    "data hash mismatch: 1h/BTC.parquet"
+   ]
+  },
+  "real_log_refuses_now": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "REFUSED:",
+    "  - CODE-HASHES.sha256 sha does not match the last CODE LOCK row",
+    "  - two distinct keys required after the last CODE LOCK (row 221) and last four-mood AMENDMENT (row 245) for review a1b2c3d4: Overseer 3 CLEARED row found=False, Lead Brain CLEARED row found=False; a single row naming both does not count",
+    "  - selftest-results.json sha does not match the last CODE LOCK row"
+   ]
+  }
+ }
+}

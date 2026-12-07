@@ -1,0 +1,54 @@
+{
+ "part": "cheat",
+ "wall_s": 1.5436687469482422,
+ "checks": [
+  {
+   "check": "trap demo: centred (non-causal) FFT window gives a fake edge on pure noise (t > 4 on every seed)",
+   "passed": true,
+   "res": {
+    "21": {
+     "n_cheat": 521,
+     "t_cheat": 11.754135194410681,
+     "n_causal": 549,
+     "t_causal": 0.13933688509987802
+    },
+    "22": {
+     "n_cheat": 495,
+     "t_cheat": 11.807010883323718,
+     "n_causal": 513,
+     "t_causal": 0.9212448605674055
+    },
+    "23": {
+     "n_cheat": 525,
+     "t_cheat": 14.16619330010146,
+     "n_causal": 534,
+     "t_causal": -0.07916032085098217
+    }
+   }
+  },
+  {
+   "check": "causal window on pure noise: |t| < 3 on every seed (no fake edge)",
+   "passed": true,
+   "res": {
+    "21": {
+     "n_cheat": 521,
+     "t_cheat": 11.754135194410681,
+     "n_causal": 549,
+     "t_causal": 0.13933688509987802
+    },
+    "22": {
+     "n_cheat": 495,
+     "t_cheat": 11.807010883323718,
+     "n_causal": 513,
+     "t_causal": 0.9212448605674055
+    },
+    "23": {
+     "n_cheat": 525,
+     "t_cheat": 14.16619330010146,
+     "n_causal": 534,
+     "t_causal": -0.07916032085098217
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,7061 @@
+{
+ "plan": "Amendment 5 (ten-year B&H, C3 in DCA reports)",
+ "run_at": "2026-12-04T13:33:27-07:00",
+ "window_end": "2026-12-04 00:00 MST",
+ "starts": {
+  "BTC": {
+   "effective_start": "2017-01-01 00:00 MST",
+   "note": "window start"
+  },
+  "ETH": {
+   "effective_start": "2017-01-01 00:00 MST",
+   "note": "window start"
+  },
+  "SOL": {
+   "effective_start": "2021-06-17 00:00 MDT",
+   "note": "first full America/Denver day after first Coinbase SOL-USD hourly bar 2021-06-16 18:00 MDT"
+  },
+  "basket": {
+   "effective_start": "2021-06-17 00:00 MDT",
+   "note": "first full America/Denver day after first Coinbase SOL-USD hourly bar 2021-06-16 18:00 MDT"
+  },
+  "basket_btceth": {
+   "effective_start": "2017-01-01 00:00 MST",
+   "note": "window start"
+  }
+ },
+ "books": {
+  "y2017": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 13797.99,
+       "net_usd": 12998.926512
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 125.153873,
+     "gross_usd": 13124.080385,
+     "net_usd": 12998.926512,
+     "equity_start": 1000.0,
+     "equity_end": 13998.926512,
+     "equity_change_pct": 1299.8927,
+     "max_dd_pct": -34.1472,
+     "sharpe": 3.1529,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 13797.99,
+       "net_usd": 13111.371696
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 64.981069,
+     "gross_usd": 13176.352764,
+     "net_usd": 13111.371696,
+     "equity_start": 1000.0,
+     "equity_end": 14111.371696,
+     "equity_change_pct": 1311.1372,
+     "max_dd_pct": -34.1472,
+     "sharpe": 3.1602,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 13797.99,
+       "net_usd": 13232.802104
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 13232.802104,
+     "net_usd": 13232.802104,
+     "equity_start": 1000.0,
+     "equity_end": 14232.802104,
+     "equity_change_pct": 1323.2802,
+     "max_dd_pct": -34.1472,
+     "sharpe": 3.1678,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 757.86,
+       "net_usd": 87136.890551
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 730.398299,
+     "gross_usd": 87867.28885,
+     "net_usd": 87136.890551,
+     "equity_start": 1000.0,
+     "equity_end": 88136.890551,
+     "equity_change_pct": 8713.6891,
+     "max_dd_pct": -59.2007,
+     "sharpe": 3.7932,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 757.86,
+       "net_usd": 87844.84124
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 372.471523,
+     "gross_usd": 88217.312764,
+     "net_usd": 87844.84124,
+     "equity_start": 1000.0,
+     "equity_end": 88844.84124,
+     "equity_change_pct": 8784.4841,
+     "max_dd_pct": -59.2007,
+     "sharpe": 3.7987,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 757.86,
+       "net_usd": 88581.560284
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 88581.560284,
+     "net_usd": 88581.560284,
+     "equity_start": 1000.0,
+     "equity_end": 89581.560284,
+     "equity_change_pct": 8858.156,
+     "max_dd_pct": -59.2007,
+     "sharpe": 3.8044,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "SOL": {
+    "pf": "not measured (asset starts after window end)",
+    "maker": "not measured (asset starts after window end)",
+    "gross": "not measured (asset starts after window end)"
+   },
+   "basket": {
+    "pf": "not measured (asset starts after window end)",
+    "maker": "not measured (asset starts after window end)",
+    "gross": "not measured (asset starts after window end)"
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 13797.99,
+       "net_usd": 6499.463256
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 757.86,
+       "net_usd": 43568.445276
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 427.776086,
+     "gross_usd": 50495.684617,
+     "net_usd": 50067.908532,
+     "equity_start": 1000.0,
+     "equity_end": 51067.908532,
+     "equity_change_pct": 5006.7909,
+     "max_dd_pct": -57.4136,
+     "sharpe": 3.7185,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 13797.99,
+       "net_usd": 6555.685848
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 757.86,
+       "net_usd": 43922.42062
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 218.726296,
+     "gross_usd": 50696.832764,
+     "net_usd": 50478.106468,
+     "equity_start": 1000.0,
+     "equity_end": 51478.106468,
+     "equity_change_pct": 5047.8106,
+     "max_dd_pct": -57.4136,
+     "sharpe": 3.7245,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 13797.99,
+       "net_usd": 6616.401052
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2018-01-01 00:00 MST",
+       "end_px": 757.86,
+       "net_usd": 44290.780142
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2018-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 50907.181194,
+     "net_usd": 50907.181194,
+     "equity_start": 1000.0,
+     "equity_end": 51907.181194,
+     "equity_change_pct": 5090.7181,
+     "max_dd_pct": -57.4134,
+     "sharpe": 3.7308,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   }
+  },
+  "y2018": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 13798.0,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 3691.35,
+       "net_usd": -736.868157
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 10.414107,
+     "gross_usd": -726.45405,
+     "net_usd": -736.868157,
+     "equity_start": 1000.0,
+     "equity_end": 263.131843,
+     "equity_change_pct": -73.6868,
+     "max_dd_pct": -80.7094,
+     "sharpe": -1.0136,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 13798.0,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 3691.35,
+       "net_usd": -734.754573
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 5.407102,
+     "gross_usd": -729.347471,
+     "net_usd": -734.754573,
+     "equity_start": 1000.0,
+     "equity_end": 265.245427,
+     "equity_change_pct": -73.4755,
+     "max_dd_pct": -80.7094,
+     "sharpe": -1.0054,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 13798.0,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 3691.35,
+       "net_usd": -732.472097
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -732.472097,
+     "net_usd": -732.472097,
+     "equity_start": 1000.0,
+     "equity_end": 267.527903,
+     "equity_change_pct": -73.2472,
+     "max_dd_pct": -80.7094,
+     "sharpe": -0.9965,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 757.86,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 133.19,
+       "net_usd": -827.089353
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 9.480539,
+     "gross_usd": -817.608814,
+     "net_usd": -827.089353,
+     "equity_start": 1000.0,
+     "equity_end": 172.910647,
+     "equity_change_pct": -82.7089,
+     "max_dd_pct": -93.8663,
+     "sharpe": -0.8972,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 757.86,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 133.19,
+       "net_usd": -825.700466
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 4.834665,
+     "gross_usd": -820.865801,
+     "net_usd": -825.700466,
+     "equity_start": 1000.0,
+     "equity_end": 174.299534,
+     "equity_change_pct": -82.57,
+     "max_dd_pct": -93.8663,
+     "sharpe": -0.8898,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 757.86,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 133.19,
+       "net_usd": -824.255139
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -824.255139,
+     "net_usd": -824.255139,
+     "equity_start": 1000.0,
+     "equity_end": 175.744861,
+     "equity_change_pct": -82.4255,
+     "max_dd_pct": -93.8663,
+     "sharpe": -0.8821,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "SOL": {
+    "pf": "not measured (asset starts after window end)",
+    "maker": "not measured (asset starts after window end)",
+    "gross": "not measured (asset starts after window end)"
+   },
+   "basket": {
+    "pf": "not measured (asset starts after window end)",
+    "maker": "not measured (asset starts after window end)",
+    "gross": "not measured (asset starts after window end)"
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 13798.0,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 3691.35,
+       "net_usd": -368.434079
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 757.86,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 133.19,
+       "net_usd": -413.544677
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 9.947323,
+     "gross_usd": -772.031432,
+     "net_usd": -781.978755,
+     "equity_start": 1000.0,
+     "equity_end": 218.021245,
+     "equity_change_pct": -78.1979,
+     "max_dd_pct": -87.9121,
+     "sharpe": -1.0462,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 13798.0,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 3691.35,
+       "net_usd": -367.377286
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 757.86,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 133.19,
+       "net_usd": -412.850233
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 5.120883,
+     "gross_usd": -775.106636,
+     "net_usd": -780.227519,
+     "equity_start": 1000.0,
+     "equity_end": 219.772481,
+     "equity_change_pct": -78.0228,
+     "max_dd_pct": -87.9121,
+     "sharpe": -1.0379,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 13798.0,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 3691.35,
+       "net_usd": -366.236049
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2018-01-01 00:00 MST",
+       "start_px": 757.86,
+       "end_bar_close_mst": "2019-01-01 00:00 MST",
+       "end_px": 133.19,
+       "net_usd": -412.12757
+      }
+     ],
+     "start_bar_open_mst": "2018-01-01 00:00 MST",
+     "end_bar_close_mst": "2019-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -778.363618,
+     "net_usd": -778.363618,
+     "equity_start": 1000.0,
+     "equity_end": 221.636382,
+     "equity_change_pct": -77.8364,
+     "max_dd_pct": -87.9116,
+     "sharpe": -1.0292,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   }
+  },
+  "y2019": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 3691.35,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 7201.46,
+       "net_usd": 918.843919
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 24.244833,
+     "gross_usd": 943.088752,
+     "net_usd": 918.843919,
+     "equity_start": 1000.0,
+     "equity_end": 1918.843919,
+     "equity_change_pct": 91.8844,
+     "max_dd_pct": -49.2388,
+     "sharpe": 1.2274,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 3691.35,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 7201.46,
+       "net_usd": 934.25687
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 12.588145,
+     "gross_usd": 946.845015,
+     "net_usd": 934.25687,
+     "equity_start": 1000.0,
+     "equity_end": 1934.25687,
+     "equity_change_pct": 93.4257,
+     "max_dd_pct": -49.2388,
+     "sharpe": 1.238,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 3691.35,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 7201.46,
+       "net_usd": 950.901432
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 950.901432,
+     "net_usd": 950.901432,
+     "equity_start": 1000.0,
+     "equity_end": 1950.901432,
+     "equity_change_pct": 95.0901,
+     "max_dd_pct": -49.2388,
+     "sharpe": 1.2492,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 133.19,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 130.0,
+       "net_usd": -39.691362
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 15.93374,
+     "gross_usd": -23.757622,
+     "net_usd": -39.691362,
+     "equity_start": 1000.0,
+     "equity_end": 960.308638,
+     "equity_change_pct": -3.9691,
+     "max_dd_pct": -63.3674,
+     "sharpe": 0.3721,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 133.19,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 130.0,
+       "net_usd": -31.977779
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 8.125518,
+     "gross_usd": -23.852262,
+     "net_usd": -31.977779,
+     "equity_start": 1000.0,
+     "equity_end": 968.022221,
+     "equity_change_pct": -3.1978,
+     "max_dd_pct": -63.3674,
+     "sharpe": 0.3817,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 133.19,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 130.0,
+       "net_usd": -23.950747
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -23.950747,
+     "net_usd": -23.950747,
+     "equity_start": 1000.0,
+     "equity_end": 976.049253,
+     "equity_change_pct": -2.3951,
+     "max_dd_pct": -63.3674,
+     "sharpe": 0.3916,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "SOL": {
+    "pf": "not measured (asset starts after window end)",
+    "maker": "not measured (asset starts after window end)",
+    "gross": "not measured (asset starts after window end)"
+   },
+   "basket": {
+    "pf": "not measured (asset starts after window end)",
+    "maker": "not measured (asset starts after window end)",
+    "gross": "not measured (asset starts after window end)"
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 3691.35,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 7201.46,
+       "net_usd": 459.42196
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 133.19,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 130.0,
+       "net_usd": -19.845681
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 20.089286,
+     "gross_usd": 459.665565,
+     "net_usd": 439.576279,
+     "equity_start": 1000.0,
+     "equity_end": 1439.576279,
+     "equity_change_pct": 43.9576,
+     "max_dd_pct": -54.5878,
+     "sharpe": 0.8563,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 3691.35,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 7201.46,
+       "net_usd": 467.128435
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 133.19,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 130.0,
+       "net_usd": -15.98889
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 10.356832,
+     "gross_usd": 461.496377,
+     "net_usd": 451.139545,
+     "equity_start": 1000.0,
+     "equity_end": 1451.139545,
+     "equity_change_pct": 45.114,
+     "max_dd_pct": -54.5878,
+     "sharpe": 0.8669,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 3691.35,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 7201.46,
+       "net_usd": 475.450716
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2019-01-01 00:00 MST",
+       "start_px": 133.19,
+       "end_bar_close_mst": "2020-01-01 00:00 MST",
+       "end_px": 130.0,
+       "net_usd": -11.975374
+      }
+     ],
+     "start_bar_open_mst": "2019-01-01 00:00 MST",
+     "end_bar_close_mst": "2020-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 463.475342,
+     "net_usd": 463.475342,
+     "equity_start": 1000.0,
+     "equity_end": 1463.475342,
+     "equity_change_pct": 46.3475,
+     "max_dd_pct": -54.5873,
+     "sharpe": 0.878,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   }
+  },
+  "y2020": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 7201.3,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 29233.94,
+       "net_usd": 2992.829545
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 41.569541,
+     "gross_usd": 3034.399086,
+     "net_usd": 2992.829545,
+     "equity_start": 1000.0,
+     "equity_end": 3992.829545,
+     "equity_change_pct": 299.283,
+     "max_dd_pct": -52.5714,
+     "sharpe": 2.3225,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 7201.3,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 29233.94,
+       "net_usd": 3024.901608
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 21.583297,
+     "gross_usd": 3046.484905,
+     "net_usd": 3024.901608,
+     "equity_start": 1000.0,
+     "equity_end": 4024.901608,
+     "equity_change_pct": 302.4902,
+     "max_dd_pct": -52.5714,
+     "sharpe": 2.334,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 7201.3,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 29233.94,
+       "net_usd": 3059.536473
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 3059.536473,
+     "net_usd": 3059.536473,
+     "equity_start": 1000.0,
+     "equity_end": 4059.536473,
+     "equity_change_pct": 305.9536,
+     "max_dd_pct": -52.5714,
+     "sharpe": 2.3463,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 130.0,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 741.06,
+       "net_usd": 4608.530965
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 54.028719,
+     "gross_usd": 4662.559684,
+     "net_usd": 4608.530965,
+     "equity_start": 1000.0,
+     "equity_end": 5608.530965,
+     "equity_change_pct": 460.8531,
+     "max_dd_pct": -58.7953,
+     "sharpe": 2.4252,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 130.0,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 741.06,
+       "net_usd": 4653.580924
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 27.552309,
+     "gross_usd": 4681.133233,
+     "net_usd": 4653.580924,
+     "equity_start": 1000.0,
+     "equity_end": 5653.580924,
+     "equity_change_pct": 465.3581,
+     "max_dd_pct": -58.7953,
+     "sharpe": 2.4346,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 130.0,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 741.06,
+       "net_usd": 4700.461538
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 4700.461538,
+     "net_usd": 4700.461538,
+     "equity_start": 1000.0,
+     "equity_end": 5700.461538,
+     "equity_change_pct": 470.0462,
+     "max_dd_pct": -58.7953,
+     "sharpe": 2.4443,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    }
+   },
+   "SOL": {
+    "pf": "not measured (asset starts after window end)",
+    "maker": "not measured (asset starts after window end)",
+    "gross": "not measured (asset starts after window end)"
+   },
+   "basket": {
+    "pf": "not measured (asset starts after window end)",
+    "maker": "not measured (asset starts after window end)",
+    "gross": "not measured (asset starts after window end)"
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 7201.3,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 29233.94,
+       "net_usd": 1496.414773
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 130.0,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 741.06,
+       "net_usd": 2304.265482
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 47.79913,
+     "gross_usd": 3848.479385,
+     "net_usd": 3800.680255,
+     "equity_start": 1000.0,
+     "equity_end": 4800.680255,
+     "equity_change_pct": 380.068,
+     "max_dd_pct": -55.6645,
+     "sharpe": 2.4276,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 7201.3,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 29233.94,
+       "net_usd": 1512.450804
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 130.0,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 741.06,
+       "net_usd": 2326.790462
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 24.567803,
+     "gross_usd": 3863.809069,
+     "net_usd": 3839.241266,
+     "equity_start": 1000.0,
+     "equity_end": 4839.241266,
+     "equity_change_pct": 383.9241,
+     "max_dd_pct": -55.6645,
+     "sharpe": 2.4382,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 7201.3,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 29233.94,
+       "net_usd": 1529.768236
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2020-01-01 00:00 MST",
+       "start_px": 130.0,
+       "end_bar_close_mst": "2021-01-01 00:00 MST",
+       "end_px": 741.06,
+       "net_usd": 2350.230769
+      }
+     ],
+     "start_bar_open_mst": "2020-01-01 00:00 MST",
+     "end_bar_close_mst": "2021-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 3879.999006,
+     "net_usd": 3879.999006,
+     "equity_start": 1000.0,
+     "equity_end": 4879.999006,
+     "equity_change_pct": 387.9999,
+     "max_dd_pct": -55.6643,
+     "sharpe": 2.4493,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    }
+   }
+  },
+  "y2021": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 29233.93,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 580.528073
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 21.418766,
+     "gross_usd": 601.946838,
+     "net_usd": 580.528073,
+     "equity_start": 1000.0,
+     "equity_end": 1580.528073,
+     "equity_change_pct": 58.0528,
+     "max_dd_pct": -53.6028,
+     "sharpe": 0.9652,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 29233.93,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 593.22353
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 11.120825,
+     "gross_usd": 604.344354,
+     "net_usd": 593.22353,
+     "equity_start": 1000.0,
+     "equity_end": 1593.22353,
+     "equity_change_pct": 59.3224,
+     "max_dd_pct": -53.6028,
+     "sharpe": 0.9747,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 29233.93,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 606.93345
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 606.93345,
+     "net_usd": 606.93345,
+     "equity_start": 1000.0,
+     "equity_end": 1606.93345,
+     "equity_change_pct": 60.6933,
+     "max_dd_pct": -53.6028,
+     "sharpe": 0.9848,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 741.07,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 3925.977315
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 48.434781,
+     "gross_usd": 3974.412097,
+     "net_usd": 3925.977315,
+     "equity_start": 1000.0,
+     "equity_end": 4925.977315,
+     "equity_change_pct": 392.5977,
+     "max_dd_pct": -59.5104,
+     "sharpe": 1.9901,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 741.07,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 3965.544731
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 24.699642,
+     "gross_usd": 3990.244374,
+     "net_usd": 3965.544731,
+     "equity_start": 1000.0,
+     "equity_end": 4965.544731,
+     "equity_change_pct": 396.5545,
+     "max_dd_pct": -59.5104,
+     "sharpe": 1.9975,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 741.07,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 4006.720013
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 4006.720013,
+     "net_usd": 4006.720013,
+     "equity_start": 1000.0,
+     "equity_end": 5006.720013,
+     "equity_change_pct": 400.672,
+     "max_dd_pct": -59.5104,
+     "sharpe": 2.0051,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 3188.700833
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 42.498343,
+     "gross_usd": 3231.199176,
+     "net_usd": 3188.700833,
+     "equity_start": 1000.0,
+     "equity_end": 4188.700833,
+     "equity_change_pct": 318.8701,
+     "max_dd_pct": -44.0583,
+     "sharpe": 2.5105,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2021-01-01 00:00 MST"
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 3222.346158
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 21.724408,
+     "gross_usd": 3244.070567,
+     "net_usd": 3222.346158,
+     "equity_start": 1000.0,
+     "equity_end": 4222.346158,
+     "equity_change_pct": 322.2346,
+     "max_dd_pct": -43.8355,
+     "sharpe": 2.5211,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2021-01-01 00:00 MST"
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 3257.530864
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 3257.530864,
+     "net_usd": 3257.530864,
+     "equity_start": 1000.0,
+     "equity_end": 4257.530864,
+     "equity_change_pct": 325.7531,
+     "max_dd_pct": -43.6025,
+     "sharpe": 2.532,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2021-01-01 00:00 MST"
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 64.487527
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 170.46799
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 1062.900278
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 27.044706,
+     "gross_usd": 1324.9005,
+     "net_usd": 1297.855795,
+     "equity_start": 1000.0,
+     "equity_end": 2297.855795,
+     "equity_change_pct": 129.7856,
+     "max_dd_pct": -34.0038,
+     "sharpe": 2.0846,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2021-01-01 00:00 MST"
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 67.682989
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 174.514723
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 1074.115386
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 13.865082,
+     "gross_usd": 1330.17818,
+     "net_usd": 1316.313099,
+     "equity_start": 1000.0,
+     "equity_end": 2316.313099,
+     "equity_change_pct": 131.6313,
+     "max_dd_pct": -34.0038,
+     "sharpe": 2.1007,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2021-01-01 00:00 MST"
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 71.133793
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 178.7259
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 1085.843621
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 1335.703315,
+     "net_usd": 1335.703315,
+     "equity_start": 1000.0,
+     "equity_end": 2335.703315,
+     "equity_change_pct": 133.5703,
+     "max_dd_pct": -34.0038,
+     "sharpe": 2.1174,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2021-01-01 00:00 MST"
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 29233.93,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 290.264036
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 741.07,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 1962.988658
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 34.926774,
+     "gross_usd": 2288.179467,
+     "net_usd": 2253.252694,
+     "equity_start": 1000.0,
+     "equity_end": 3253.252694,
+     "equity_change_pct": 225.3253,
+     "max_dd_pct": -56.644,
+     "sharpe": 1.7177,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 29233.93,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 296.611765
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 741.07,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 1982.772366
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 17.910234,
+     "gross_usd": 2297.294364,
+     "net_usd": 2279.384131,
+     "equity_start": 1000.0,
+     "equity_end": 3279.384131,
+     "equity_change_pct": 227.9384,
+     "max_dd_pct": -56.644,
+     "sharpe": 1.7262,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 29233.93,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 303.466725
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-01-01 00:00 MST",
+       "start_px": 741.07,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 2003.360006
+      }
+     ],
+     "start_bar_open_mst": "2021-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 2306.826732,
+     "net_usd": 2306.826732,
+     "equity_start": 1000.0,
+     "equity_end": 3306.826732,
+     "equity_change_pct": 230.6827,
+     "max_dd_pct": -56.6436,
+     "sharpe": 1.735,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   }
+  },
+  "y2022": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -653.905176
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 11.107125,
+     "gross_usd": -642.798051,
+     "net_usd": -653.905176,
+     "equity_start": 1000.0,
+     "equity_end": 346.094824,
+     "equity_change_pct": -65.3905,
+     "max_dd_pct": -67.136,
+     "sharpe": -1.2878,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -651.125198
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 5.766924,
+     "gross_usd": -645.358275,
+     "net_usd": -651.125198,
+     "equity_start": 1000.0,
+     "equity_end": 348.874802,
+     "equity_change_pct": -65.1125,
+     "max_dd_pct": -67.136,
+     "sharpe": -1.2758,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -648.12308
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -648.12308,
+     "net_usd": -648.12308,
+     "equity_start": 1000.0,
+     "equity_end": 351.87692,
+     "equity_change_pct": -64.8123,
+     "max_dd_pct": -67.136,
+     "sharpe": -1.2627,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -683.419906
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 10.657997,
+     "gross_usd": -672.761909,
+     "net_usd": -683.419906,
+     "equity_start": 1000.0,
+     "equity_end": 316.580094,
+     "equity_change_pct": -68.342,
+     "max_dd_pct": -75.2588,
+     "sharpe": -0.8472,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -680.877008
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 5.435117,
+     "gross_usd": -675.441891,
+     "net_usd": -680.877008,
+     "equity_start": 1000.0,
+     "equity_end": 319.122992,
+     "equity_change_pct": -68.0877,
+     "max_dd_pct": -75.2588,
+     "sharpe": -0.8382,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -678.230777
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -678.230777,
+     "net_usd": -678.230777,
+     "equity_start": 1000.0,
+     "equity_end": 321.769223,
+     "equity_change_pct": -67.8231,
+     "max_dd_pct": -75.2588,
+     "sharpe": -0.8289,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 9.78,
+       "net_usd": -944.195046
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 8.54183,
+     "gross_usd": -935.653217,
+     "net_usd": -944.195046,
+     "equity_start": 1000.0,
+     "equity_end": 55.804954,
+     "equity_change_pct": -94.4195,
+     "max_dd_pct": -94.6545,
+     "sharpe": -1.7555,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 9.78,
+       "net_usd": -943.746799
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 4.366434,
+     "gross_usd": -939.380365,
+     "net_usd": -943.746799,
+     "equity_start": 1000.0,
+     "equity_end": 56.253201,
+     "equity_change_pct": -94.3747,
+     "max_dd_pct": -94.6545,
+     "sharpe": -1.7487,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 9.78,
+       "net_usd": -943.278042
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -943.278042,
+     "net_usd": -943.278042,
+     "equity_start": 1000.0,
+     "equity_end": 56.721958,
+     "equity_change_pct": -94.3278,
+     "max_dd_pct": -94.6545,
+     "sharpe": -1.7417,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -217.968392
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -227.806635
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 9.78,
+       "net_usd": -314.731682
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 10.102317,
+     "gross_usd": -750.404392,
+     "net_usd": -760.506709,
+     "equity_start": 1000.0,
+     "equity_end": 239.493291,
+     "equity_change_pct": -76.0507,
+     "max_dd_pct": -77.1731,
+     "sharpe": -1.3488,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -217.041733
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -226.959003
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 9.78,
+       "net_usd": -314.582266
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 5.189491,
+     "gross_usd": -753.39351,
+     "net_usd": -758.583002,
+     "equity_start": 1000.0,
+     "equity_end": 241.416998,
+     "equity_change_pct": -75.8583,
+     "max_dd_pct": -77.1731,
+     "sharpe": -1.3389,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -216.041027
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -226.076926
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 9.78,
+       "net_usd": -314.426014
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -756.543966,
+     "net_usd": -756.543966,
+     "equity_start": 1000.0,
+     "equity_end": 243.456034,
+     "equity_change_pct": -75.6544,
+     "max_dd_pct": -77.1727,
+     "sharpe": -1.3284,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -326.952588
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -341.709953
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 10.882561,
+     "gross_usd": -657.77998,
+     "net_usd": -668.662541,
+     "equity_start": 1000.0,
+     "equity_end": 331.337459,
+     "equity_change_pct": -66.8663,
+     "max_dd_pct": -69.0922,
+     "sharpe": -1.1048,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -325.562599
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -340.438504
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 5.60102,
+     "gross_usd": -660.400083,
+     "net_usd": -666.001103,
+     "equity_start": 1000.0,
+     "equity_end": 333.998897,
+     "equity_change_pct": -66.6001,
+     "max_dd_pct": -69.0922,
+     "sharpe": -1.0941,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 16532.17,
+       "net_usd": -324.06154
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2023-01-01 00:00 MST",
+       "end_px": 1193.87,
+       "net_usd": -339.115389
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2023-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -663.176929,
+     "net_usd": -663.176929,
+     "equity_start": 1000.0,
+     "equity_end": 336.823071,
+     "equity_change_pct": -66.3177,
+     "max_dd_pct": -69.0921,
+     "sharpe": -1.0828,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   }
+  },
+  "y2023": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 1522.660051
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 29.288715,
+     "gross_usd": 1551.948766,
+     "net_usd": 1522.660051,
+     "equity_start": 1000.0,
+     "equity_end": 2522.660051,
+     "equity_change_pct": 152.266,
+     "max_dd_pct": -20.6042,
+     "sharpe": 2.3078,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 1542.923103
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 15.206976,
+     "gross_usd": 1558.13008,
+     "net_usd": 1542.923103,
+     "equity_start": 1000.0,
+     "equity_end": 2542.923103,
+     "equity_change_pct": 154.2923,
+     "max_dd_pct": -20.6042,
+     "sharpe": 2.3262,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 1564.805327
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 1564.805327,
+     "net_usd": 1564.805327,
+     "equity_start": 1000.0,
+     "equity_end": 2564.805327,
+     "equity_change_pct": 156.4805,
+     "max_dd_pct": -20.6042,
+     "sharpe": 2.3456,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 880.367246
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 23.474174,
+     "gross_usd": 903.84142,
+     "net_usd": 880.367246,
+     "equity_start": 1000.0,
+     "equity_end": 1880.367246,
+     "equity_change_pct": 88.0367,
+     "max_dd_pct": -27.3594,
+     "sharpe": 1.5769,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 895.471107
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 11.970813,
+     "gross_usd": 907.44192,
+     "net_usd": 895.471107,
+     "equity_start": 1000.0,
+     "equity_end": 1895.471107,
+     "equity_change_pct": 89.5471,
+     "max_dd_pct": -27.3594,
+     "sharpe": 1.5942,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 911.188729
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 911.188729,
+     "net_usd": 911.188729,
+     "equity_start": 1000.0,
+     "equity_end": 1911.188729,
+     "equity_change_pct": 91.1189,
+     "max_dd_pct": -27.3594,
+     "sharpe": 1.6119,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 9.78,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 102.36,
+       "net_usd": 9297.053295
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 92.685514,
+     "gross_usd": 9389.738809,
+     "net_usd": 9297.053295,
+     "equity_start": 1000.0,
+     "equity_end": 10297.053295,
+     "equity_change_pct": 929.7053,
+     "max_dd_pct": -46.3332,
+     "sharpe": 2.66,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 9.78,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 102.36,
+       "net_usd": 9379.763358
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 47.37921,
+     "gross_usd": 9427.142569,
+     "net_usd": 9379.763358,
+     "equity_start": 1000.0,
+     "equity_end": 10379.763358,
+     "equity_change_pct": 937.9763,
+     "max_dd_pct": -46.3332,
+     "sharpe": 2.6675,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 9.78,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 102.36,
+       "net_usd": 9466.257669
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 9466.257669,
+     "net_usd": 9466.257669,
+     "equity_start": 1000.0,
+     "equity_end": 10466.257669,
+     "equity_change_pct": 946.6258,
+     "max_dd_pct": -46.3332,
+     "sharpe": 2.6752,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 507.55335
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 293.455749
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 9.78,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 102.36,
+       "net_usd": 3099.017765
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 48.482801,
+     "gross_usd": 3948.509665,
+     "net_usd": 3900.026864,
+     "equity_start": 1000.0,
+     "equity_end": 4900.026864,
+     "equity_change_pct": 390.0027,
+     "max_dd_pct": -29.5269,
+     "sharpe": 2.6509,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 514.307701
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 298.490369
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 9.78,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 102.36,
+       "net_usd": 3126.587786
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 24.852333,
+     "gross_usd": 3964.238189,
+     "net_usd": 3939.385856,
+     "equity_start": 1000.0,
+     "equity_end": 4939.385856,
+     "equity_change_pct": 393.9386,
+     "max_dd_pct": -29.5269,
+     "sharpe": 2.6628,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 521.601776
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 303.729576
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 9.78,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 102.36,
+       "net_usd": 3155.419223
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 3980.750575,
+     "net_usd": 3980.750575,
+     "equity_start": 1000.0,
+     "equity_end": 4980.750575,
+     "equity_change_pct": 398.0751,
+     "max_dd_pct": -29.5265,
+     "sharpe": 2.6751,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 761.330026
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 440.183623
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 26.381444,
+     "gross_usd": 1227.895093,
+     "net_usd": 1201.513649,
+     "equity_start": 1000.0,
+     "equity_end": 2201.513649,
+     "equity_change_pct": 120.1514,
+     "max_dd_pct": -20.829,
+     "sharpe": 2.0275,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 771.461552
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 447.735553
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 13.588895,
+     "gross_usd": 1232.786,
+     "net_usd": 1219.197105,
+     "equity_start": 1000.0,
+     "equity_end": 2219.197105,
+     "equity_change_pct": 121.9197,
+     "max_dd_pct": -20.829,
+     "sharpe": 2.0463,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 16531.82,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 42400.9,
+       "net_usd": 782.402663
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2023-01-01 00:00 MST",
+       "start_px": 1193.88,
+       "end_bar_close_mst": "2024-01-01 00:00 MST",
+       "end_px": 2281.73,
+       "net_usd": 455.594365
+      }
+     ],
+     "start_bar_open_mst": "2023-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 1237.997028,
+     "net_usd": 1237.997028,
+     "equity_start": 1000.0,
+     "equity_end": 2237.997028,
+     "equity_change_pct": 123.7997,
+     "max_dd_pct": -20.8287,
+     "sharpe": 2.0657,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   }
+  },
+  "y2024": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 1170.094553
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 26.343615,
+     "gross_usd": 1196.438168,
+     "net_usd": 1170.094553,
+     "equity_start": 1000.0,
+     "equity_end": 2170.094553,
+     "equity_change_pct": 117.0095,
+     "max_dd_pct": -27.9938,
+     "sharpe": 1.739,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 1187.525653
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 13.677853,
+     "gross_usd": 1201.203505,
+     "net_usd": 1187.525653,
+     "equity_start": 1000.0,
+     "equity_end": 2187.525653,
+     "equity_change_pct": 118.7526,
+     "max_dd_pct": -27.9938,
+     "sharpe": 1.7532,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 1206.349629
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 1206.349629,
+     "net_usd": 1206.349629,
+     "equity_start": 1000.0,
+     "equity_end": 2206.349629,
+     "equity_change_pct": 120.635,
+     "max_dd_pct": -27.9938,
+     "sharpe": 1.7682,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 439.869348
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 19.864028,
+     "gross_usd": 459.733376,
+     "net_usd": 439.869348,
+     "equity_start": 1000.0,
+     "equity_end": 1439.869348,
+     "equity_change_pct": 43.9869,
+     "max_dd_pct": -43.9492,
+     "sharpe": 0.8871,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 451.434953
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 10.129795,
+     "gross_usd": 461.564748,
+     "net_usd": 451.434953,
+     "equity_start": 1000.0,
+     "equity_end": 1451.434953,
+     "equity_change_pct": 45.1435,
+     "max_dd_pct": -43.9492,
+     "sharpe": 0.8994,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 463.47054
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 463.47054,
+     "net_usd": 463.47054,
+     "equity_start": 1000.0,
+     "equity_end": 1463.47054,
+     "equity_change_pct": 46.3471,
+     "max_dd_pct": -43.9492,
+     "sharpe": 0.912,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 102.33,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 189.88,
+       "net_usd": 825.567044
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 23.082469,
+     "gross_usd": 848.649513,
+     "net_usd": 825.567044,
+     "equity_start": 1000.0,
+     "equity_end": 1825.567044,
+     "equity_change_pct": 82.5567,
+     "max_dd_pct": -41.7097,
+     "sharpe": 1.1217,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 102.33,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 189.88,
+       "net_usd": 840.230731
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 11.799354,
+     "gross_usd": 852.030085,
+     "net_usd": 840.230731,
+     "equity_start": 1000.0,
+     "equity_end": 1840.230731,
+     "equity_change_pct": 84.0231,
+     "max_dd_pct": -41.7097,
+     "sharpe": 1.1308,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 102.33,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 189.88,
+       "net_usd": 855.565328
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 855.565328,
+     "net_usd": 855.565328,
+     "equity_start": 1000.0,
+     "equity_end": 1855.565328,
+     "equity_change_pct": 85.5565,
+     "max_dd_pct": -41.7097,
+     "sharpe": 1.1401,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 390.031518
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 146.623116
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 102.33,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 189.88,
+       "net_usd": 275.189015
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 23.096704,
+     "gross_usd": 834.940353,
+     "net_usd": 811.843648,
+     "equity_start": 1000.0,
+     "equity_end": 1811.843648,
+     "equity_change_pct": 81.1844,
+     "max_dd_pct": -34.3085,
+     "sharpe": 1.2718,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 395.841884
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 150.478318
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 102.33,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 189.88,
+       "net_usd": 280.07691
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 11.869001,
+     "gross_usd": 838.266113,
+     "net_usd": 826.397112,
+     "equity_start": 1000.0,
+     "equity_end": 1826.397112,
+     "equity_change_pct": 82.6397,
+     "max_dd_pct": -34.3085,
+     "sharpe": 1.2843,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 402.116543
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 154.49018
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 102.33,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 189.88,
+       "net_usd": 285.188443
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 841.795166,
+     "net_usd": 841.795166,
+     "equity_start": 1000.0,
+     "equity_end": 1841.795166,
+     "equity_change_pct": 84.1795,
+     "max_dd_pct": -34.308,
+     "sharpe": 1.2974,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 585.047277
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 219.934674
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 23.103822,
+     "gross_usd": 828.085772,
+     "net_usd": 804.98195,
+     "equity_start": 1000.0,
+     "equity_end": 1804.98195,
+     "equity_change_pct": 80.4982,
+     "max_dd_pct": -35.0182,
+     "sharpe": 1.346,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 593.762826
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 225.717477
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 11.903824,
+     "gross_usd": 831.384127,
+     "net_usd": 819.480303,
+     "equity_start": 1000.0,
+     "equity_end": 1819.480303,
+     "equity_change_pct": 81.948,
+     "max_dd_pct": -35.0182,
+     "sharpe": 1.36,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 42400.9,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 93551.21,
+       "net_usd": 603.174815
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 00:00 MST",
+       "start_px": 2281.72,
+       "end_bar_close_mst": "2025-01-01 00:00 MST",
+       "end_px": 3339.23,
+       "net_usd": 231.73527
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 00:00 MST",
+     "end_bar_close_mst": "2025-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 834.910085,
+     "net_usd": 834.910085,
+     "equity_start": 1000.0,
+     "equity_end": 1834.910085,
+     "equity_change_pct": 83.491,
+     "max_dd_pct": -35.0176,
+     "sharpe": 1.3747,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 366
+    }
+   }
+  },
+  "y2025": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -80.123216
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 15.900121,
+     "gross_usd": -64.223096,
+     "net_usd": -80.123216,
+     "equity_start": 1000.0,
+     "equity_end": 919.876784,
+     "equity_change_pct": -8.0123,
+     "max_dd_pct": -32.4145,
+     "sharpe": 0.018,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -72.734384
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 8.255492,
+     "gross_usd": -64.478892,
+     "net_usd": -72.734384,
+     "equity_start": 1000.0,
+     "equity_end": 927.265616,
+     "equity_change_pct": -7.2734,
+     "max_dd_pct": -32.4145,
+     "sharpe": 0.0367,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -64.755129
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -64.755129,
+     "net_usd": -64.755129,
+     "equity_start": 1000.0,
+     "equity_end": 935.244871,
+     "equity_change_pct": -6.4755,
+     "max_dd_pct": -32.4145,
+     "sharpe": 0.0569,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -124.613579
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 15.237751,
+     "gross_usd": -109.375827,
+     "net_usd": -124.613579,
+     "equity_start": 1000.0,
+     "equity_end": 875.386421,
+     "equity_change_pct": -12.4614,
+     "max_dd_pct": -60.2932,
+     "sharpe": 0.2013,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -117.582125
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 7.770594,
+     "gross_usd": -109.811532,
+     "net_usd": -117.582125,
+     "equity_start": 1000.0,
+     "equity_end": 882.417875,
+     "equity_change_pct": -11.7582,
+     "max_dd_pct": -60.2932,
+     "sharpe": 0.212,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -110.264941
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -110.264941,
+     "net_usd": -110.264941,
+     "equity_start": 1000.0,
+     "equity_end": 889.735059,
+     "equity_change_pct": -11.0265,
+     "max_dd_pct": -60.2932,
+     "sharpe": 0.223,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 189.86,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 124.68,
+       "net_usd": -353.922145
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 13.391603,
+     "gross_usd": -340.530542,
+     "net_usd": -353.922145,
+     "equity_start": 1000.0,
+     "equity_end": 646.077855,
+     "equity_change_pct": -35.3922,
+     "max_dd_pct": -62.9317,
+     "sharpe": -0.0793,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 189.86,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 124.68,
+       "net_usd": -348.732589
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 6.845553,
+     "gross_usd": -341.887036,
+     "net_usd": -348.732589,
+     "equity_start": 1000.0,
+     "equity_end": 651.267411,
+     "equity_change_pct": -34.8733,
+     "max_dd_pct": -62.9317,
+     "sharpe": -0.0697,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 189.86,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 124.68,
+       "net_usd": -343.305594
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -343.305594,
+     "net_usd": -343.305594,
+     "equity_start": 1000.0,
+     "equity_end": 656.694406,
+     "equity_change_pct": -34.3306,
+     "max_dd_pct": -62.9317,
+     "sharpe": -0.0596,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -26.707739
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -41.53786
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 189.86,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 124.68,
+       "net_usd": -117.974048
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 14.843158,
+     "gross_usd": -171.376488,
+     "net_usd": -186.219647,
+     "equity_start": 1000.0,
+     "equity_end": 813.780353,
+     "equity_change_pct": -18.622,
+     "max_dd_pct": -49.0855,
+     "sharpe": -0.0228,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -24.244795
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -39.194042
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 189.86,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 124.68,
+       "net_usd": -116.244196
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 7.62388,
+     "gross_usd": -172.059153,
+     "net_usd": -179.683033,
+     "equity_start": 1000.0,
+     "equity_end": 820.316967,
+     "equity_change_pct": -17.9683,
+     "max_dd_pct": -49.0855,
+     "sharpe": -0.0097,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -21.585043
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -36.75498
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 189.86,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 124.68,
+       "net_usd": -114.435198
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -172.775221,
+     "net_usd": -172.775221,
+     "equity_start": 1000.0,
+     "equity_end": 827.224779,
+     "equity_change_pct": -17.2775,
+     "max_dd_pct": -49.0846,
+     "sharpe": 0.0041,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -40.061608
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -62.306789
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 15.568936,
+     "gross_usd": -86.799462,
+     "net_usd": -102.368397,
+     "equity_start": 1000.0,
+     "equity_end": 897.631603,
+     "equity_change_pct": -10.2368,
+     "max_dd_pct": -42.585,
+     "sharpe": 0.0745,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -36.367192
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -58.791063
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 8.013043,
+     "gross_usd": -87.145212,
+     "net_usd": -95.158255,
+     "equity_start": 1000.0,
+     "equity_end": 904.841745,
+     "equity_change_pct": -9.5158,
+     "max_dd_pct": -42.585,
+     "sharpe": 0.0893,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 93551.2,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 87493.28,
+       "net_usd": -32.377564
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-01-01 00:00 MST",
+       "start_px": 3339.23,
+       "end_bar_close_mst": "2026-01-01 00:00 MST",
+       "end_px": 2971.03,
+       "net_usd": -55.132471
+      }
+     ],
+     "start_bar_open_mst": "2025-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -87.510035,
+     "net_usd": -87.510035,
+     "equity_start": 1000.0,
+     "equity_end": 912.489965,
+     "equity_change_pct": -8.751,
+     "max_dd_pct": -42.5836,
+     "sharpe": 0.1048,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 365
+    }
+   }
+  },
+  "y2026": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -422.799393
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 13.03763,
+     "gross_usd": -409.761763,
+     "net_usd": -422.799393,
+     "equity_start": 1000.0,
+     "equity_end": 577.200607,
+     "equity_change_pct": -42.2799,
+     "max_dd_pct": -47.0776,
+     "sharpe": -1.1487,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -418.163078
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.76926,
+     "gross_usd": -411.393818,
+     "net_usd": -418.163078,
+     "equity_start": 1000.0,
+     "equity_end": 581.836922,
+     "equity_change_pct": -41.8163,
+     "max_dd_pct": -46.8642,
+     "sharpe": -1.1319,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -413.156286
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -413.156286,
+     "net_usd": -413.156286,
+     "equity_start": 1000.0,
+     "equity_end": 586.843714,
+     "equity_change_pct": -41.3156,
+     "max_dd_pct": -46.6356,
+     "sharpe": -1.1135,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -485.827992
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 12.277382,
+     "gross_usd": -473.55061,
+     "net_usd": -485.827992,
+     "equity_start": 1000.0,
+     "equity_end": 514.172008,
+     "equity_change_pct": -48.5828,
+     "max_dd_pct": -53.7958,
+     "sharpe": -0.9617,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -481.697957
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.260933,
+     "gross_usd": -475.437024,
+     "net_usd": -481.697957,
+     "equity_start": 1000.0,
+     "equity_end": 518.302043,
+     "equity_change_pct": -48.1698,
+     "max_dd_pct": -53.6094,
+     "sharpe": -0.947,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -477.400094
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -477.400094,
+     "net_usd": -477.400094,
+     "equity_start": 1000.0,
+     "equity_end": 522.599906,
+     "equity_change_pct": -47.74,
+     "max_dd_pct": -53.4171,
+     "sharpe": -0.9317,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 124.68,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -466.419548
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 12.467307,
+     "gross_usd": -453.95224,
+     "net_usd": -466.419548,
+     "equity_start": 1000.0,
+     "equity_end": 533.580452,
+     "equity_change_pct": -46.642,
+     "max_dd_pct": -56.737,
+     "sharpe": -0.7947,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 124.68,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -462.133615
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.373069,
+     "gross_usd": -455.760546,
+     "net_usd": -462.133615,
+     "equity_start": 1000.0,
+     "equity_end": 537.866385,
+     "equity_change_pct": -46.2134,
+     "max_dd_pct": -56.737,
+     "sharpe": -0.7805,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 124.68,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -457.651588
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -457.651588,
+     "net_usd": -457.651588,
+     "equity_start": 1000.0,
+     "equity_end": 542.348412,
+     "equity_change_pct": -45.7652,
+     "max_dd_pct": -56.737,
+     "sharpe": -0.7656,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -140.933131
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -161.942664
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 124.68,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -155.473183
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 12.594106,
+     "gross_usd": -445.754871,
+     "net_usd": -458.348977,
+     "equity_start": 1000.0,
+     "equity_end": 541.651023,
+     "equity_change_pct": -45.8349,
+     "max_dd_pct": -51.4115,
+     "sharpe": -1.0324,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -139.387693
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -160.565986
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 124.68,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -154.044538
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.467754,
+     "gross_usd": -447.530463,
+     "net_usd": -453.998217,
+     "equity_start": 1000.0,
+     "equity_end": 546.001783,
+     "equity_change_pct": -45.3998,
+     "max_dd_pct": -51.2156,
+     "sharpe": -1.0165,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -137.718762
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -159.133365
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 124.68,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -152.550529
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -449.402656,
+     "net_usd": -449.402656,
+     "equity_start": 1000.0,
+     "equity_end": 550.597344,
+     "equity_change_pct": -44.9403,
+     "max_dd_pct": -51.0101,
+     "sharpe": -0.9995,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -211.399696
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -242.913996
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 12.657506,
+     "gross_usd": -441.656186,
+     "net_usd": -454.313692,
+     "equity_start": 1000.0,
+     "equity_end": 545.686308,
+     "equity_change_pct": -45.4314,
+     "max_dd_pct": -50.3358,
+     "sharpe": -1.1003,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -209.081539
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -240.848978
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.515097,
+     "gross_usd": -443.415421,
+     "net_usd": -449.930517,
+     "equity_start": 1000.0,
+     "equity_end": 550.069483,
+     "equity_change_pct": -44.9931,
+     "max_dd_pct": -50.1355,
+     "sharpe": -1.0841,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 87491.71,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -206.578143
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2026-01-01 00:00 MST",
+       "start_px": 2971.03,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -238.700047
+      }
+     ],
+     "start_bar_open_mst": "2026-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -445.27819,
+     "net_usd": -445.27819,
+     "equity_start": 1000.0,
+     "equity_end": 554.72181,
+     "equity_change_pct": -44.5278,
+     "max_dd_pct": -49.9244,
+     "sharpe": -1.0668,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 337
+    }
+   }
+  },
+  "full_run": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 51091.668632
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 443.355509,
+     "gross_usd": 51535.024141,
+     "net_usd": 51091.668632,
+     "equity_start": 1000.0,
+     "equity_end": 52091.668632,
+     "equity_change_pct": 5109.1669,
+     "max_dd_pct": -83.5704,
+     "sharpe": 0.9212,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 51510.090519
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 230.194353,
+     "gross_usd": 51740.284872,
+     "net_usd": 51510.090519,
+     "equity_start": 1000.0,
+     "equity_end": 52510.090519,
+     "equity_change_pct": 5151.0091,
+     "max_dd_pct": -83.5704,
+     "sharpe": 0.9223,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 51961.947496
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 51961.947496,
+     "net_usd": 51961.947496,
+     "equity_start": 1000.0,
+     "equity_end": 52961.947496,
+     "equity_change_pct": 5196.1947,
+     "max_dd_pct": -83.5704,
+     "sharpe": 0.9236,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": 179569.794531
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 1487.941581,
+     "gross_usd": 181057.736112,
+     "net_usd": 179569.794531,
+     "equity_start": 1000.0,
+     "equity_end": 180569.794531,
+     "equity_change_pct": 17956.9795,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.0264,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": 181020.203204
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 758.785813,
+     "gross_usd": 181778.989017,
+     "net_usd": 181020.203204,
+     "equity_start": 1000.0,
+     "equity_end": 182020.203204,
+     "equity_change_pct": 18102.0203,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.0273,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": 182529.550827
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 182529.550827,
+     "net_usd": 182529.550827,
+     "equity_start": 1000.0,
+     "equity_end": 183529.550827,
+     "equity_change_pct": 18252.9551,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.0282,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": 642.637304
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 21.57949,
+     "gross_usd": 664.216794,
+     "net_usd": 642.637304,
+     "equity_start": 1000.0,
+     "equity_end": 1642.637304,
+     "equity_change_pct": 64.2637,
+     "max_dd_pct": -96.3364,
+     "sharpe": 0.5911,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1996,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": 655.831626
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 11.031057,
+     "gross_usd": 666.862683,
+     "net_usd": 655.831626,
+     "equity_start": 1000.0,
+     "equity_end": 1655.831626,
+     "equity_change_pct": 65.5832,
+     "max_dd_pct": -96.3364,
+     "sharpe": 0.5926,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1996,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": 669.62963
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 669.62963,
+     "net_usd": 669.62963,
+     "equity_start": 1000.0,
+     "equity_end": 1669.62963,
+     "equity_change_pct": 66.963,
+     "max_dd_pct": -96.3364,
+     "sharpe": 0.594,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1996,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 101.468954
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -122.507837
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": 214.212435
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 17.97956,
+     "gross_usd": 211.153111,
+     "net_usd": 193.173551,
+     "equity_start": 1000.0,
+     "equity_end": 1193.173551,
+     "equity_change_pct": 19.3174,
+     "max_dd_pct": -88.4741,
+     "sharpe": 0.4072,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1996,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 104.961466
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -120.814403
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": 218.610542
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 9.236561,
+     "gross_usd": 211.994166,
+     "net_usd": 202.757605,
+     "equity_start": 1000.0,
+     "equity_end": 1202.757605,
+     "equity_change_pct": 20.2758,
+     "max_dd_pct": -88.4741,
+     "sharpe": 0.4092,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1996,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 108.733057
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -119.052154
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": 223.209877
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 212.890779,
+     "net_usd": 212.890779,
+     "equity_start": 1000.0,
+     "equity_end": 1212.890779,
+     "equity_change_pct": 21.2891,
+     "max_dd_pct": -88.4739,
+     "sharpe": 0.4113,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1996,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 25545.834316
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": 89784.897265
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 965.648545,
+     "gross_usd": 116296.380126,
+     "net_usd": 115330.731582,
+     "equity_start": 1000.0,
+     "equity_end": 116330.731582,
+     "equity_change_pct": 11533.0732,
+     "max_dd_pct": -92.4998,
+     "sharpe": 0.9908,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 25755.04526
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": 90510.101602
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 494.490083,
+     "gross_usd": 116759.636945,
+     "net_usd": 116265.146862,
+     "equity_start": 1000.0,
+     "equity_end": 117265.146862,
+     "equity_change_pct": 11626.5147,
+     "max_dd_pct": -92.4998,
+     "sharpe": 0.9917,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 25980.973748
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": 91264.775414
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 117245.749162,
+     "net_usd": 117245.749162,
+     "equity_start": 1000.0,
+     "equity_end": 118245.749162,
+     "equity_change_pct": 11724.5749,
+     "max_dd_pct": -92.4996,
+     "sharpe": 0.9927,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 3624
+    }
+   }
+  },
+  "y2022_2027": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 74.866689
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 17.194804,
+     "gross_usd": 92.061493,
+     "net_usd": 74.866689,
+     "equity_start": 1000.0,
+     "equity_end": 1074.866689,
+     "equity_change_pct": 7.4867,
+     "max_dd_pct": -67.136,
+     "sharpe": 0.2819,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 83.500464
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 8.927704,
+     "gross_usd": 92.428168,
+     "net_usd": 83.500464,
+     "equity_start": 1000.0,
+     "equity_end": 1083.500464,
+     "equity_change_pct": 8.35,
+     "max_dd_pct": -67.136,
+     "sharpe": 0.285,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 92.824143
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 92.824143,
+     "net_usd": 92.824143,
+     "equity_start": 1000.0,
+     "equity_end": 1092.824143,
+     "equity_change_pct": 9.2824,
+     "max_dd_pct": -67.136,
+     "sharpe": 0.2884,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -588.279085
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 11.437733,
+     "gross_usd": -576.841352,
+     "net_usd": -588.279085,
+     "equity_start": 1000.0,
+     "equity_end": 411.720915,
+     "equity_change_pct": -58.8279,
+     "max_dd_pct": -75.2588,
+     "sharpe": 0.0803,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -584.971978
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 5.832749,
+     "gross_usd": -579.13923,
+     "net_usd": -584.971978,
+     "equity_start": 1000.0,
+     "equity_end": 415.028022,
+     "equity_change_pct": -58.4972,
+     "max_dd_pct": -75.2588,
+     "sharpe": 0.0827,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -581.530484
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -581.530484,
+     "net_usd": -581.530484,
+     "equity_start": 1000.0,
+     "equity_end": 418.469516,
+     "equity_change_pct": -58.153,
+     "max_dd_pct": -75.2588,
+     "sharpe": 0.0851,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -614.158388
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 11.253462,
+     "gross_usd": -602.904926,
+     "net_usd": -614.158388,
+     "equity_start": 1000.0,
+     "equity_end": 385.841612,
+     "equity_change_pct": -61.4158,
+     "max_dd_pct": -94.6545,
+     "sharpe": 0.2759,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -611.059153
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 5.752572,
+     "gross_usd": -605.30658,
+     "net_usd": -611.059153,
+     "equity_start": 1000.0,
+     "equity_end": 388.940847,
+     "equity_change_pct": -61.1059,
+     "max_dd_pct": -94.6545,
+     "sharpe": 0.2776,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -607.818119
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -607.818119,
+     "net_usd": -607.818119,
+     "equity_start": 1000.0,
+     "equity_end": 392.181881,
+     "equity_change_pct": -60.7818,
+     "max_dd_pct": -94.6545,
+     "sharpe": 0.2794,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 24.955563
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -196.093028
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -204.719463
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 13.295333,
+     "gross_usd": -362.561595,
+     "net_usd": -375.856928,
+     "equity_start": 1000.0,
+     "equity_end": 624.143072,
+     "equity_change_pct": -37.5857,
+     "max_dd_pct": -77.1731,
+     "sharpe": 0.1439,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 27.833488
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -194.990659
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -203.686384
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.837675,
+     "gross_usd": -364.005881,
+     "net_usd": -370.843556,
+     "equity_start": 1000.0,
+     "equity_end": 629.156444,
+     "equity_change_pct": -37.0844,
+     "max_dd_pct": -77.1731,
+     "sharpe": 0.1465,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 30.941381
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -193.843495
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 172.42,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -202.60604
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -365.508153,
+     "net_usd": -365.508153,
+     "equity_start": 1000.0,
+     "equity_end": 634.491847,
+     "equity_change_pct": -36.5508,
+     "max_dd_pct": -77.1727,
+     "sharpe": 0.1493,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 37.433344
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -294.139543
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 14.316269,
+     "gross_usd": -242.38993,
+     "net_usd": -256.706198,
+     "equity_start": 1000.0,
+     "equity_end": 743.293802,
+     "equity_change_pct": -25.6706,
+     "max_dd_pct": -69.0922,
+     "sharpe": 0.1653,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 41.750232
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -292.485989
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 7.380227,
+     "gross_usd": -243.355531,
+     "net_usd": -250.735757,
+     "equity_start": 1000.0,
+     "equity_end": 749.264243,
+     "equity_change_pct": -25.0736,
+     "max_dd_pct": -69.0922,
+     "sharpe": 0.1681,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 46982.82,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 46.412071
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2022-01-01 00:00 MST",
+       "start_px": 3710.33,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -290.765242
+      }
+     ],
+     "start_bar_open_mst": "2022-01-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -244.35317,
+     "net_usd": -244.35317,
+     "equity_start": 1000.0,
+     "equity_end": 755.64683,
+     "equity_change_pct": -24.4353,
+     "max_dd_pct": -69.0921,
+     "sharpe": 0.1712,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1798
+    }
+   }
+  },
+  "dec2025_onward": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -414.369123
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 13.108051,
+     "gross_usd": -401.261073,
+     "net_usd": -414.369123,
+     "equity_start": 1000.0,
+     "equity_end": 585.630877,
+     "equity_change_pct": -41.4369,
+     "max_dd_pct": -47.0776,
+     "sharpe": -1.0096,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -409.665093
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.805823,
+     "gross_usd": -402.85927,
+     "net_usd": -409.665093,
+     "equity_start": 1000.0,
+     "equity_end": 590.334907,
+     "equity_change_pct": -40.9665,
+     "max_dd_pct": -46.8642,
+     "sharpe": -0.994,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -404.585175
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -404.585175,
+     "net_usd": -404.585175,
+     "equity_start": 1000.0,
+     "equity_end": 595.414825,
+     "equity_change_pct": -40.4585,
+     "max_dd_pct": -46.6356,
+     "sharpe": -0.977,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -459.197707
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 12.495633,
+     "gross_usd": -446.702074,
+     "net_usd": -459.197707,
+     "equity_start": 1000.0,
+     "equity_end": 540.802293,
+     "equity_change_pct": -45.9198,
+     "max_dd_pct": -53.7958,
+     "sharpe": -0.762,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -454.853767
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.372232,
+     "gross_usd": -448.481535,
+     "net_usd": -454.853767,
+     "equity_start": 1000.0,
+     "equity_end": 545.146233,
+     "equity_change_pct": -45.4854,
+     "max_dd_pct": -53.6094,
+     "sharpe": -0.7489,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -450.333306
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -450.333306,
+     "net_usd": -450.333306,
+     "equity_start": 1000.0,
+     "equity_end": 549.666694,
+     "equity_change_pct": -45.0333,
+     "max_dd_pct": -53.4171,
+     "sharpe": -0.7353,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 126.72,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -475.009384
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 12.396732,
+     "gross_usd": -462.612653,
+     "net_usd": -475.009384,
+     "equity_start": 1000.0,
+     "equity_end": 524.990616,
+     "equity_change_pct": -47.5009,
+     "max_dd_pct": -56.737,
+     "sharpe": -0.7217,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 126.72,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -470.792449
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.336992,
+     "gross_usd": -464.455457,
+     "net_usd": -470.792449,
+     "equity_start": 1000.0,
+     "equity_end": 529.207551,
+     "equity_change_pct": -47.0792,
+     "max_dd_pct": -56.737,
+     "sharpe": -0.7089,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 126.72,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -466.382576
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -466.382576,
+     "net_usd": -466.382576,
+     "equity_start": 1000.0,
+     "equity_end": 533.617424,
+     "equity_change_pct": -46.6383,
+     "max_dd_pct": -56.737,
+     "sharpe": -0.6955,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -138.123041
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -153.065902
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 126.72,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -158.336461
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 12.666805,
+     "gross_usd": -436.8586,
+     "net_usd": -449.525405,
+     "equity_start": 1000.0,
+     "equity_end": 550.474595,
+     "equity_change_pct": -44.9525,
+     "max_dd_pct": -51.416,
+     "sharpe": -0.8883,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -136.555031
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -151.617922
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 126.72,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -156.930816
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.505016,
+     "gross_usd": -438.598754,
+     "net_usd": -445.10377,
+     "equity_start": 1000.0,
+     "equity_end": 554.89623,
+     "equity_change_pct": -44.5104,
+     "max_dd_pct": -51.2201,
+     "sharpe": -0.8739,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -134.861725
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -150.111102
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 126.72,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -155.460859
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -440.433686,
+     "net_usd": -440.433686,
+     "equity_start": 1000.0,
+     "equity_end": 559.566314,
+     "equity_change_pct": -44.0434,
+     "max_dd_pct": -51.0146,
+     "sharpe": -0.8587,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -207.184562
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -229.598853
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 12.801842,
+     "gross_usd": -423.981573,
+     "net_usd": -436.783415,
+     "equity_start": 1000.0,
+     "equity_end": 563.216585,
+     "equity_change_pct": -43.6783,
+     "max_dd_pct": -50.394,
+     "sharpe": -0.9177,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -204.832547
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -227.426883
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.589028,
+     "gross_usd": -425.670402,
+     "net_usd": -432.25943,
+     "equity_start": 1000.0,
+     "equity_end": 567.74057,
+     "equity_change_pct": -43.2259,
+     "max_dd_pct": -50.1939,
+     "sharpe": -0.9031,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 86232.25,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": -202.292588
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2025-12-01 00:00 MST",
+       "start_px": 2824.73,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -225.166653
+      }
+     ],
+     "start_bar_open_mst": "2025-12-01 00:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -427.459241,
+     "net_usd": -427.459241,
+     "equity_start": 1000.0,
+     "equity_end": 572.540759,
+     "equity_change_pct": -42.7459,
+     "max_dd_pct": -49.9831,
+     "sharpe": -0.8875,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 368
+    }
+   }
+  },
+  "pre2022_unseen": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 46661.093447
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 406.345407,
+     "gross_usd": 47067.438854,
+     "net_usd": 46661.093447,
+     "equity_start": 1000.0,
+     "equity_end": 47661.093447,
+     "equity_change_pct": 4666.1093,
+     "max_dd_pct": -83.5704,
+     "sharpe": 1.3384,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 47043.927116
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 210.97836,
+     "gross_usd": 47254.905476,
+     "net_usd": 47043.927116,
+     "equity_start": 1000.0,
+     "equity_end": 48043.927116,
+     "equity_change_pct": 4704.3927,
+     "max_dd_pct": -83.5704,
+     "sharpe": 1.3403,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 47457.352107
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 47457.352107,
+     "net_usd": 47457.352107,
+     "equity_start": 1000.0,
+     "equity_end": 48457.352107,
+     "equity_change_pct": 4745.7352,
+     "max_dd_pct": -83.5704,
+     "sharpe": 1.3423,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 430500.473859
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 3544.469529,
+     "gross_usd": 434044.943388,
+     "net_usd": 430500.473859,
+     "equity_start": 1000.0,
+     "equity_end": 431500.473859,
+     "equity_change_pct": 43050.0474,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.6422,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 433966.45792
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 1807.526068,
+     "gross_usd": 435773.983988,
+     "net_usd": 433966.45792,
+     "equity_start": 1000.0,
+     "equity_end": 434966.45792,
+     "equity_change_pct": 43396.6458,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.6437,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 437573.286052
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 437573.286052,
+     "net_usd": 437573.286052,
+     "equity_start": 1000.0,
+     "equity_end": 438573.286052,
+     "equity_change_pct": 43757.3286,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.6452,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 3188.700833
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 42.498343,
+     "gross_usd": 3231.199176,
+     "net_usd": 3188.700833,
+     "equity_start": 1000.0,
+     "equity_end": 4188.700833,
+     "equity_change_pct": 318.8701,
+     "max_dd_pct": -44.0583,
+     "sharpe": 2.5105,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 3222.346158
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 21.724408,
+     "gross_usd": 3244.070567,
+     "net_usd": 3222.346158,
+     "equity_start": 1000.0,
+     "equity_end": 4222.346158,
+     "equity_change_pct": 322.2346,
+     "max_dd_pct": -43.8355,
+     "sharpe": 2.5211,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 3257.530864
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 3257.530864,
+     "net_usd": 3257.530864,
+     "equity_start": 1000.0,
+     "equity_end": 4257.530864,
+     "equity_change_pct": 325.7531,
+     "max_dd_pct": -43.6025,
+     "sharpe": 2.532,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 64.487527
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 170.46799
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 1062.900278
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 27.044706,
+     "gross_usd": 1324.9005,
+     "net_usd": 1297.855795,
+     "equity_start": 1000.0,
+     "equity_end": 2297.855795,
+     "equity_change_pct": 129.7856,
+     "max_dd_pct": -34.0038,
+     "sharpe": 2.0846,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 67.682989
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 174.514723
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 1074.115386
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 13.865082,
+     "gross_usd": 1330.17818,
+     "net_usd": 1316.313099,
+     "equity_start": 1000.0,
+     "equity_end": 2316.313099,
+     "equity_change_pct": 131.6313,
+     "max_dd_pct": -34.0038,
+     "sharpe": 2.1007,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 71.133793
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 178.7259
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 172.43,
+       "net_usd": 1085.843621
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 1335.703315,
+     "net_usd": 1335.703315,
+     "equity_start": 1000.0,
+     "equity_end": 2335.703315,
+     "equity_change_pct": 133.5703,
+     "max_dd_pct": -34.0038,
+     "sharpe": 2.1174,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 198,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 23330.546724
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 215250.23693
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 1975.407468,
+     "gross_usd": 240556.191121,
+     "net_usd": 238580.783653,
+     "equity_start": 1000.0,
+     "equity_end": 239580.783653,
+     "equity_change_pct": 23858.0784,
+     "max_dd_pct": -92.4998,
+     "sharpe": 1.5866,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 23521.963558
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 216983.22896
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 1009.252214,
+     "gross_usd": 241514.444732,
+     "net_usd": 240505.192518,
+     "equity_start": 1000.0,
+     "equity_end": 241505.192518,
+     "equity_change_pct": 24050.5193,
+     "max_dd_pct": -92.4998,
+     "sharpe": 1.5882,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 46976.98,
+       "net_usd": 23728.676053
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2022-01-01 00:00 MST",
+       "end_px": 3710.33,
+       "net_usd": 218786.643026
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2022-01-01 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 242515.319079,
+     "net_usd": 242515.319079,
+     "equity_start": 1000.0,
+     "equity_end": 243515.319079,
+     "equity_change_pct": 24251.5319,
+     "max_dd_pct": -92.4996,
+     "sharpe": 1.5898,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1826
+    }
+   }
+  },
+  "block_A": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 42364.79564
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 370.456969,
+     "gross_usd": 42735.25261,
+     "net_usd": 42364.79564,
+     "equity_start": 1000.0,
+     "equity_end": 43364.79564,
+     "equity_change_pct": 4236.4796,
+     "max_dd_pct": -83.5704,
+     "sharpe": 1.0839,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 42713.119664
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 192.344745,
+     "gross_usd": 42905.464409,
+     "net_usd": 42713.119664,
+     "equity_start": 1000.0,
+     "equity_end": 43713.119664,
+     "equity_change_pct": 4271.312,
+     "max_dd_pct": -83.5704,
+     "sharpe": 1.0853,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 43089.277425
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 43089.277425,
+     "net_usd": 43089.277425,
+     "equity_start": 1000.0,
+     "equity_end": 44089.277425,
+     "equity_change_pct": 4308.9277,
+     "max_dd_pct": -83.5704,
+     "sharpe": 1.0869,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": 267645.04764
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 2209.771291,
+     "gross_usd": 269854.818931,
+     "net_usd": 267645.04764,
+     "equity_start": 1000.0,
+     "equity_end": 268645.04764,
+     "equity_change_pct": 26764.5048,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.2915,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": 269802.911906
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 1126.887727,
+     "gross_usd": 270929.799633,
+     "net_usd": 269802.911906,
+     "equity_start": 1000.0,
+     "equity_end": 270802.911906,
+     "equity_change_pct": 26980.2912,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.2926,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": 272048.463357
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 272048.463357,
+     "net_usd": 272048.463357,
+     "equity_start": 1000.0,
+     "equity_end": 273048.463357,
+     "equity_change_pct": 27204.8463,
+     "max_dd_pct": -93.8663,
+     "sharpe": 1.2938,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 106.67,
+       "net_usd": 1591.246986
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 29.373414,
+     "gross_usd": 1620.620401,
+     "net_usd": 1591.246986,
+     "equity_start": 1000.0,
+     "equity_end": 2591.246986,
+     "equity_change_pct": 159.1247,
+     "max_dd_pct": -96.3364,
+     "sharpe": 0.9061,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 929,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 106.67,
+       "net_usd": 1612.060922
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 15.015175,
+     "gross_usd": 1627.076096,
+     "net_usd": 1612.060922,
+     "equity_start": 1000.0,
+     "equity_end": 2612.060922,
+     "equity_change_pct": 161.2061,
+     "max_dd_pct": -96.3364,
+     "sharpe": 0.9086,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 929,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 106.67,
+       "net_usd": 1633.82716
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 10:00 MDT",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 1633.82716,
+     "net_usd": 1633.82716,
+     "equity_start": 1000.0,
+     "equity_end": 2633.82716,
+     "equity_change_pct": 163.3827,
+     "max_dd_pct": -96.3364,
+     "sharpe": 0.9113,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 929,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 28.626896
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": -19.674974
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 106.67,
+       "net_usd": 530.415662
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 20.811837,
+     "gross_usd": 560.179421,
+     "net_usd": 539.367584,
+     "equity_start": 1000.0,
+     "equity_end": 1539.367584,
+     "equity_change_pct": 53.9368,
+     "max_dd_pct": -88.4741,
+     "sharpe": 0.6171,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 929,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 31.534311
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": -17.155545
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 106.67,
+       "net_usd": 537.353641
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 10.678454,
+     "gross_usd": 562.41086,
+     "net_usd": 551.732406,
+     "equity_start": 1000.0,
+     "equity_end": 1551.732406,
+     "equity_change_pct": 55.1732,
+     "max_dd_pct": -88.4741,
+     "sharpe": 0.621,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 929,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 38715.12,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 34.67405
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2021-06-17 00:00 MDT",
+       "start_px": 2415.3,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": -14.533736
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2021-06-17 10:00 MDT",
+       "start_px": 40.5,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 106.67,
+       "net_usd": 544.609053
+      }
+     ],
+     "start_bar_open_mst": "2021-06-17 00:00 MDT",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 564.749367,
+     "net_usd": 564.749367,
+     "equity_start": 1000.0,
+     "equity_end": 1564.749367,
+     "equity_change_pct": 56.4749,
+     "max_dd_pct": -88.4739,
+     "sharpe": 0.625,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 929,
+     "effective_start_note": "starts 2021-06-17 00:00 MDT (asset start), not 2017-01-01 00:00 MST"
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 21182.39782
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": 133822.52382
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 1290.11413,
+     "gross_usd": 156295.03577,
+     "net_usd": 155004.92164,
+     "equity_start": 1000.0,
+     "equity_end": 156004.92164,
+     "equity_change_pct": 15500.4922,
+     "max_dd_pct": -92.4998,
+     "sharpe": 1.2406,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 21356.559832
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": 134901.455953
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 659.616236,
+     "gross_usd": 156917.632021,
+     "net_usd": 156258.015785,
+     "equity_start": 1000.0,
+     "equity_end": 157258.015785,
+     "equity_change_pct": 15625.8016,
+     "max_dd_pct": -92.4998,
+     "sharpe": 1.2419,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 969.45,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 42742.35,
+       "net_usd": 21544.638713
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2017-01-01 00:00 MST",
+       "start_px": 8.46,
+       "end_bar_close_mst": "2024-01-01 10:00 MST",
+       "end_px": 2309.99,
+       "net_usd": 136024.231678
+      }
+     ],
+     "start_bar_open_mst": "2017-01-01 00:00 MST",
+     "end_bar_close_mst": "2024-01-01 10:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 157568.870391,
+     "net_usd": 157568.870391,
+     "equity_start": 1000.0,
+     "equity_end": 158568.870391,
+     "equity_change_pct": 15756.887,
+     "max_dd_pct": -92.4996,
+     "sharpe": 1.2431,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 2557
+    }
+   }
+  },
+  "block_B": {
+   "BTC": {
+    "pf": {
+     "assets": "BTC",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 181.600177
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 18.086385,
+     "gross_usd": 199.686562,
+     "net_usd": 181.600177,
+     "equity_start": 1000.0,
+     "equity_end": 1181.600177,
+     "equity_change_pct": 18.16,
+     "max_dd_pct": -59.3097,
+     "sharpe": 0.3554,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "maker": {
+     "assets": "BTC",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 191.091279
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 9.390621,
+     "gross_usd": 200.481901,
+     "net_usd": 191.091279,
+     "equity_start": 1000.0,
+     "equity_end": 1191.091279,
+     "equity_change_pct": 19.1091,
+     "max_dd_pct": -59.1455,
+     "sharpe": 0.3612,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "gross": {
+     "assets": "BTC",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 201.340793
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": 201.340793,
+     "net_usd": 201.340793,
+     "equity_start": 1000.0,
+     "equity_end": 1201.340793,
+     "equity_change_pct": 20.1341,
+     "max_dd_pct": -58.9698,
+     "sharpe": 0.3675,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    }
+   },
+   "ETH": {
+    "pf": {
+     "assets": "ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -338.689578
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 13.483269,
+     "gross_usd": -325.206309,
+     "net_usd": -338.689578,
+     "equity_start": 1000.0,
+     "equity_end": 661.310422,
+     "equity_change_pct": -33.869,
+     "max_dd_pct": -67.7977,
+     "sharpe": 0.1212,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "maker": {
+     "assets": "ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -333.377669
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.875884,
+     "gross_usd": -326.501785,
+     "net_usd": -333.377669,
+     "equity_start": 1000.0,
+     "equity_end": 666.622331,
+     "equity_change_pct": -33.3378,
+     "max_dd_pct": -67.6679,
+     "sharpe": 0.1253,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "gross": {
+     "assets": "ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -327.849904
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -327.849904,
+     "net_usd": -327.849904,
+     "equity_start": 1000.0,
+     "equity_end": 672.150096,
+     "equity_change_pct": -32.785,
+     "max_dd_pct": -67.5338,
+     "sharpe": 0.1295,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    }
+   },
+   "SOL": {
+    "pf": {
+     "assets": "SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 106.67,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -376.330638
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 13.207492,
+     "gross_usd": -363.123147,
+     "net_usd": -376.330638,
+     "equity_start": 1000.0,
+     "equity_end": 623.669362,
+     "equity_change_pct": -37.6331,
+     "max_dd_pct": -77.2262,
+     "sharpe": 0.192,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "maker": {
+     "assets": "SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 106.67,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -371.321076
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 6.751438,
+     "gross_usd": -364.569638,
+     "net_usd": -371.321076,
+     "equity_start": 1000.0,
+     "equity_end": 628.678924,
+     "equity_change_pct": -37.1321,
+     "max_dd_pct": -77.2262,
+     "sharpe": 0.1955,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "gross": {
+     "assets": "SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 106.67,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -366.08231
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -366.08231,
+     "net_usd": -366.08231,
+     "equity_start": 1000.0,
+     "equity_end": 633.91769,
+     "equity_change_pct": -36.6082,
+     "max_dd_pct": -77.2262,
+     "sharpe": 0.1992,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    }
+   },
+   "basket": {
+    "pf": {
+     "assets": "BTC+ETH+SOL",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 60.533392
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -112.896526
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 106.67,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -125.443546
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 14.925715,
+     "gross_usd": -162.880965,
+     "net_usd": -177.80668,
+     "equity_start": 1000.0,
+     "equity_end": 822.19332,
+     "equity_change_pct": -17.7807,
+     "max_dd_pct": -65.1867,
+     "sharpe": 0.1702,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "maker": {
+     "assets": "BTC+ETH+SOL",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 63.697093
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -111.12589
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 106.67,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -123.773692
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 7.672648,
+     "gross_usd": -163.529841,
+     "net_usd": -171.202488,
+     "equity_start": 1000.0,
+     "equity_end": 828.797512,
+     "equity_change_pct": -17.1202,
+     "max_dd_pct": -65.0463,
+     "sharpe": 0.175,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "gross": {
+     "assets": "BTC+ETH+SOL",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 67.113598
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -109.283301
+      },
+      {
+       "asset": "SOL",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 106.67,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 67.62,
+       "net_usd": -122.027437
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -164.19714,
+     "net_usd": -164.19714,
+     "equity_start": 1000.0,
+     "equity_end": 835.80286,
+     "equity_change_pct": -16.4197,
+     "max_dd_pct": -64.8983,
+     "sharpe": 0.18,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    }
+   },
+   "basket_btceth": {
+    "pf": {
+     "assets": "BTC+ETH",
+     "row": "pf",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 90.800088
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -169.344789
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 15.784827,
+     "gross_usd": -62.759873,
+     "net_usd": -78.544701,
+     "equity_start": 1000.0,
+     "equity_end": 921.455299,
+     "equity_change_pct": -7.8545,
+     "max_dd_pct": -62.4858,
+     "sharpe": 0.2039,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "maker": {
+     "assets": "BTC+ETH",
+     "row": "maker",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 95.54564
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -166.688834
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 8.133253,
+     "gross_usd": -63.009942,
+     "net_usd": -71.143195,
+     "equity_start": 1000.0,
+     "equity_end": 928.856805,
+     "equity_change_pct": -7.1143,
+     "max_dd_pct": -62.3345,
+     "sharpe": 0.2092,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    },
+    "gross": {
+     "assets": "BTC+ETH",
+     "row": "gross",
+     "legs": [
+      {
+       "asset": "BTC",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 42738.88,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 51343.96,
+       "net_usd": 100.670397
+      },
+      {
+       "asset": "ETH",
+       "start_bar_open_mst": "2024-01-01 10:00 MST",
+       "start_px": 2309.99,
+       "end_bar_close_mst": "2026-12-04 00:00 MST",
+       "end_px": 1552.66,
+       "net_usd": -163.924952
+      }
+     ],
+     "start_bar_open_mst": "2024-01-01 10:00 MST",
+     "end_bar_close_mst": "2026-12-04 00:00 MST",
+     "cost_usd": 0.0,
+     "gross_usd": -63.254555,
+     "net_usd": -63.254555,
+     "equity_start": 1000.0,
+     "equity_end": 936.745445,
+     "equity_change_pct": -6.3255,
+     "max_dd_pct": -62.1743,
+     "sharpe": 0.2147,
+     "n_scheduled": 1,
+     "n_filled": 1,
+     "n_daily": 1068
+    }
+   }
+  }
+ }
+}

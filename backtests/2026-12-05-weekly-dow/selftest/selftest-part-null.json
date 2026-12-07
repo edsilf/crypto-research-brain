@@ -1,0 +1,18 @@
+{
+ "part": "null",
+ "wall_s": 12.70678448677063,
+ "checks": [
+  {
+   "part": "null",
+   "name": "pure random walks (8 markets x 7 weekdays = 56 variants): none passes the edge gates",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "part": "null",
+   "name": "pure random walks: share of raw sign-flip p < 0.05 is at most 0.20 (nominal 0.05)",
+   "ok": true,
+   "info": 0.089
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "meta": {
+  "written": "2026-12-05 13:08 MST",
+  "block": "A (train) only",
+  "counts_only": true,
+  "prelock": true,
+  "rule": "flag on n and on N_eff: < POWER_N UNDERPOWERED-BY-COUNT; < 1.5 x POWER_N AT-RISK; else OK-BY-COUNT",
+  "holm_m": 21,
+  "dsr_n_trials": 323
+ },
+ "FC": {
+  "FC-SIGN|BTC": {
+   "n": 21,
+   "neff_cluster": 8,
+   "neff_weeks": 21,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-SIGN|ETH": {
+   "n": 20,
+   "neff_cluster": 13,
+   "neff_weeks": 19,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-SIGN|SOL": {
+   "n": 23,
+   "neff_cluster": 14,
+   "neff_weeks": 22,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-SIGN|MAJORS3": {
+   "n": 64,
+   "neff_cluster": 5,
+   "neff_weeks": 48,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-BE30|BTC": {
+   "n": 1,
+   "neff_cluster": 1,
+   "neff_weeks": 1,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-BE30|ETH": {
+   "n": 1,
+   "neff_cluster": 1,
+   "neff_weeks": 1,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-BE30|SOL": {
+   "n": 1,
+   "neff_cluster": 1,
+   "neff_weeks": 1,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-BE30|MAJORS3": {
+   "n": 3,
+   "neff_cluster": 1,
+   "neff_weeks": 3,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-BE15|BTC": {
+   "n": 0,
+   "neff_cluster": 0,
+   "neff_weeks": 0,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-BE15|ETH": {
+   "n": 0,
+   "neff_cluster": 0,
+   "neff_weeks": 0,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-BE15|SOL": {
+   "n": 1,
+   "neff_cluster": 1,
+   "neff_weeks": 1,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-BE15|MAJORS3": {
+   "n": 1,
+   "neff_cluster": 1,
+   "neff_weeks": 1,
+   "power_n": 67,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1642377600,
+    1704128400
+   ],
+   "data": "OKX (locked)"
+  },
+  "FC-SIGN|BTC-BN": {
+   "n": 22,
+   "neff_cluster": 8,
+   "neff_weeks": 20,
+   "power_n": 138,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 1,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  },
+  "FC-SIGN|ETH-BN": {
+   "n": 17,
+   "neff_cluster": 7,
+   "neff_weeks": 16,
+   "power_n": 138,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 1,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  },
+  "FC-SIGN|TOP25-BN": {
+   "n": 680,
+   "neff_cluster": 1,
+   "neff_weeks": 160,
+   "power_n": 138,
+   "flag_n": "OK-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 128,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  },
+  "FC-BE30|BTC-BN": {
+   "n": 5,
+   "neff_cluster": 5,
+   "neff_weeks": 5,
+   "power_n": 138,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 1,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  },
+  "FC-BE30|ETH-BN": {
+   "n": 4,
+   "neff_cluster": 4,
+   "neff_weeks": 4,
+   "power_n": 138,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 1,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  },
+  "FC-BE30|TOP25-BN": {
+   "n": 163,
+   "neff_cluster": 2,
+   "neff_weeks": 49,
+   "power_n": 138,
+   "flag_n": "AT-RISK",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 82,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  },
+  "FC-BE15|BTC-BN": {
+   "n": 3,
+   "neff_cluster": 3,
+   "neff_weeks": 3,
+   "power_n": 138,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 1,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  },
+  "FC-BE15|ETH-BN": {
+   "n": 2,
+   "neff_cluster": 2,
+   "neff_weeks": 2,
+   "power_n": 138,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 1,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  },
+  "FC-BE15|TOP25-BN": {
+   "n": 115,
+   "neff_cluster": 3,
+   "neff_weeks": 31,
+   "power_n": 138,
+   "flag_n": "UNDERPOWERED-BY-COUNT",
+   "flag_neff": "UNDERPOWERED-BY-COUNT",
+   "block": [
+    1577923200,
+    1704128400
+   ],
+   "data": "Binance Vision (FC-1)",
+   "coins_with_runs": 74,
+   "coins_not_measured_incomplete_download": [
+    "XMRUSDT",
+    "XPLUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "YFIIUSDT",
+    "YFIUSDT",
+    "ZBTUSDT",
+    "ZECUSDT",
+    "ZENUSDT",
+    "ZILUSDT",
+    "ZROUSDT",
+    "ZRXUSDT",
+    "\u5e01\u5b89\u4eba\u751fUSDT"
+   ]
+  }
+ }
+}

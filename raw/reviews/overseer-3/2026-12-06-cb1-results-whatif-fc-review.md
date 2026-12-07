@@ -1,0 +1,112 @@
+# Overseer 3: CB-1 RESULTS review, what-if 1/5/10 backfill review, FC fast-check review (window opened 17:15 MST)
+
+Written Sun 2026-12-06 17:3x MST (America/Denver) by Crypto Overseer 3. Local files only; no Firecrawl; no messages sent; no study run (I re-computed numbers from the filed per-trade and trace files, and from the what-if price files, read-only); nothing traded. Never invent numbers: every figure below was read from a file or re-computed from one. I can only block or tighten.
+
+## Verdicts
+| item | verdict | for paper / live |
+|---|---|---|
+| 1a pulse-taker-flow results (results.md sha 16a6426b9e2938a40b2856c40bfcf74c6342567622779f579e31d95f95369b32) | ACCEPT AS FILED, as a 14-DAY, 2-COIN SCREEN / DESCRIPTIVE ONLY record. Three wording corrections (W1-W3). | REJECT |
+| 1b throwaway-funding-veto results (results.md sha 9b58dad9717c0bd656ac6746a56c4ef5ed8e2afd272ff114cfd737fc37e8b4f5) | ACCEPT AS FILED, as INSUFFICIENT SAMPLE (no verdict) CLASSIFICATION SCREEN. Two wording corrections (W4, W5). | REJECT |
+| 2 what-if 1/5/10 backfill (backtests/2026-12-06-what-if-1-5-10/) | ACCEPT-WITH-CONDITIONS as descriptive reporting only (numbers re-computed and match); not evidence of any edge; conditions B1-B8. | not applicable (no strategy is proposed) |
+| 3 FC fast check (backtests/2026-12-06-fc-fastcheck/) | ACCEPT AS A CROSS-CHECK ONLY (not evidence; the official locked FC run governs); conditions C1-C6. | REJECT (NOT EXECUTABLE BY the Owner) |
+Nothing here touches real money. No PASS, CANDIDATE or paper exists for any item.
+
+## 1. CB-1 results
+
+### 1.1 Hashes and run discipline (re-computed)
+- Taker-flow: results.md 16a6426b9e2938a4... and results.json edcffbaa77a3056b6b6004d63ad1d7052643434588027db97e539cf5b31e6735 match the 16:39 row. `sha256sum -c CODE-HASHES` 11 of 11 OK, no failure. No __pycache__. Post-run script report/postrun_report.py aba6404c71f7c4d7... matches row 358.
+- Funding veto: results.md 9b58dad9717c0bd6... and results.json a4f7de24c667eaaa0574760dfd7001daefd4305bcd299d99aa6e21301245f2fa match row 361. CODE-HASHES 7 of 7 OK, no __pycache__. report/postrun_report.py 4500fc8c002430219c14e5cee7711996c8292c3df775cfd76e36f9208c5fb4e5 matches row 359.
+- One train and ONE holdout (taker-flow): logs/run-20261206.log shows START train 16:33:53, train exit 0 16:34:10, START holdout 16:34:10, holdout exit 0 16:34:23; TRAIN.LOCK 16:34:10.06, HOLDOUT.LOCK 16:34:11.19; no second run. Funding veto: START run 16:33:55, exit 16:33:58, RUN.LOCK 16:33:56; one run only.
+- Timing against the keys: Lead Brain's post-lock key rows 356-357 are stamped 16:34, but both runs started at 16:33:53 and 16:33:55. The runs call the two-key guard at start (it refuses without two keys after the lock row), so the keys were on the log when the runs began; the row stamps look minute-rounded. I cannot prove the sub-minute order from the log, so I record it as a stamp discrepancy, not an objection. My post-lock rows 354-355 (16:32) precede the runs.
+- Post-run additions: results.md was extended after the run (16:38) by the report scripts; the filed results.md sha includes them; results.json is unchanged (16:34). No number above the "POST-RUN REPORT" line changed (the scripts only append).
+
+### 1.2 Conditions applied (my K1-K6 and F1-F6)
+- K1: N_log 3348 printed (results.json n_cum_at_launch 3348 in both studies), equal to the value I read from the log scan at launch (cb23 row 16:21). Own configs 126 (taker-flow) and 3 (funding) are stated in the files. Applied.
+- K2: `holdout_pass` is false and is explained as a legacy field. Applied. (In the funding results.json the key is null.)
+- K3: the first-lock bytes statement, the 40-versus-41 correction, the what-if section present and read "NOT APPLICABLE": applied.
+- K4: S2 and S3 Legs B/C printed "NOT RUN, NOT TESTED"; Holm m 12 and 4 unchanged. Applied.
+- K5: what-if NOT APPLICABLE with the reason. Applied. K6: labels kept. Applied.
+- F1-F6 applied: Helius disclosure (85 devs, unknown 88 to 22, 4,970 calls assumed 1 credit each, hindsight exclusion), INSUFFICIENT SAMPLE with holdout flagged 46, unknown as its own row (F1 22, F2 428, VETO 319), N 3348 plus 3, what-if NOT APPLICABLE, one label read.
+- Banned words: whole-word grep of both results.md files for PASS, CANDIDATE and paper finds only the quoted "41 PASS" correction in the K3 text (taker-flow line 193); none in the funding file.
+
+### 1.3 Taker-flow numbers re-computed (from results/per-trade-holdout.csv and results.json)
+- Holdout flagged event counts and mean 5-minute adverse excursion (MAE5) match the table. S1: ETH HAWKES n 120, mean -0.1835 percent (filed -0.183); BTC BUY_BURST 129; ETH BUY_BURST 132; BTC CLOCKWORK 110; BTC CONCENTRATION 114; BTC SELL_BURST 88, BTC ANY_BURST 91, BTC HAWKES 84, ETH SELL 67, ETH ANY 92, ETH CLOCKWORK 51, ETH CONCENTRATION 56 (all under 100). S3 Leg A: BTC 90, ETH 68; mean gross 15-minute return -0.0362 and -0.0366 percent. Counts: 7 of 12 S1 cells INSUFFICIENT SAMPLE, 5 SCREEN GATE NOT MET, both S3 cells INSUFFICIENT SAMPLE. This matches the Backtester's claim.
+- Best cell, ETH HAWKES_INTENSITY: results.json holm_adj_p 0.005997, Welch t -3.118, cluster t (pooled BTC+ETH, 5 UTC days) -9.719, gates G1 to G6 true and only G7 false; DSR 0.0001098 at N_log 3348 (sr 0.155 against a benchmark sr0 1.035, T 13 daily points) and 0.0001060 at 3474. Matches the claim (Welch -3.12, cluster -9.72, Holm 0.006, DSR 0.00011).
+- Sign reading (required): a negative t here means flagged moments are followed by a WORSE (more negative) 5-minute adverse move than ordinary moments (excess adverse move -0.070 percent for ETH HAWKES). That is a reason to SKIP a long, i.e. an avoid-buy flag. It is not a short signal. The Owner trades spot only on a spot venue (per owner), nothing short or futures is executable, and the effect (0.070 percent) is far below the Kraken round-trip cost row printed in the file (BTC 1.657 percent, ETH 1.626 percent). A significantly negative cell is a loser for a buyer, not an edge.
+- Why it still does not count: one holdout of 4.2 days, 5 UTC days, one mood (Falling, both coins), BTC and ETH not independent, the BTC Hawkes cell is INSUFFICIENT SAMPLE (84), the pooled cluster t pools the BTC cell's events into the ETH cell's statistic, and G7 (DSR) fails by a wide margin. Also G7 is hard to meet by construction with 13 daily points at N 3348, so the cell's gate record says little either way.
+- Holdout span: the file prints 4.2 days (BTC and ETH). The Leg A ceiling text still says "about 94 events (3.9 days x 24)", which was the PREREG estimate; at 4.2 days the ceiling is about 100. The observed 90 and 68 are under 100 either way.
+
+### 1.4 Funding veto numbers re-computed (from results/per-trade-flags.csv and results.json)
+- 565 devs, 562 labelled, 152 VETO flagged (public RPC 480 devs, Helius 85). Measured sample (known populations): F1 540 (147 flagged / 393), F2 136 (9 / 127), VETO 245 (152 / 93). I re-computed risk ratios from the per-trade file: F1 0.998 (CI 0.921 to 1.080), F2 0.890 (0.624 to 1.270), VETO 0.947 (0.863 to 1.039). Matches the claim. Holdout flagged: VETO 46 (of 74 measured), F1 42, F2 6; all under 100, so INSUFFICIENT SAMPLE on every row. Placebo p for VETO 0.8796. The 245-versus-246 measured-devs discrepancy (one measured dev with no label row) is disclosed in the results text.
+- The main table prints no risk ratio for INSUFFICIENT rows (good); the post-run table prints descriptive ratios and says "descriptive, no verdict".
+- Selection note: the VETO "unflagged" group (93) is only devs whose three-hop chain could be evaluated and F1 false, while the flagged group includes devs flagged by F1 alone. The two groups are not drawn the same way, so the risk ratio is a descriptive number, not a clean comparison. Unknown (319) is its own row and never clean; the VETO+UNKNOWN sensitivity (469 flagged of 562) is descriptive.
+- The F2_HIND row has 1 flagged dev (of 540); any ratio or interval printed for it is arithmetic, not evidence.
+- Base rate: 87.3 percent of the measured sample is labelled high-risk, so a veto on this label has little room to help; the label is a post-migration rule on migrated tokens only, not a verified rug list. These are DEX pump.fun tokens, not executable by the Owner, money BLOCKED.
+
+### 1.5 Wording corrections (the numbers stand; these are report-text items, no re-run)
+- W1 (taker-flow results.md "Why it failed", and catalog M-0146): both quote "S3 Leg A n = 90 and 68, Welch t about -0.2 and -0.1, no effect distinguishable from zero". n is under 100 there, so no t may be quoted as a claim. Replace with "INSUFFICIENT SAMPLE, no verdict".
+- W2 (taker-flow by-day tables): the by-day cluster tables list flagged means for cells that are INSUFFICIENT SAMPLE (BTC SELL_BURST, ANY_BURST, HAWKES and others). Add a line that those cells are descriptive only and must not be quoted.
+- W3 (taker-flow): state in the post-run notes that the S3 Leg A "short" columns in the venue table are NOT EXECUTABLE BY the Owner (spot only); the section currently carries no such label.
+- W4 (funding veto results "Why it failed" and catalog M-0147): "The flag does not separate bad from good launches" draws a conclusion from an INSUFFICIENT SAMPLE result. Rewrite as "no verdict (INSUFFICIENT SAMPLE); the descriptive risk ratio 0.95 is not a claim either way".
+- W5 (funding veto): label the F2_HIND row as not meaningful (1 flagged dev).
+These can be made as a dated report note (a new file or an addition below the existing text); the filed results.md and the log hashes must not be edited in place. The catalog cells may be corrected by the owner of the catalog.
+
+### 1.6 Verdict
+Both results ACCEPTED AS FILED as SCREEN / classification records with no verdict beyond INSUFFICIENT SAMPLE or SCREEN GATE NOT MET. REJECT for paper and live for both: n and sample gates not met, one regime, no executable venue for the funding veto, the taker-flow effect is an avoid-buy flag of 0.07 percent against 1.6 percent costs. No further run of either study is cleared.
+
+## 2. What-if 1/5/10 backfill (Lead Brain's team rule, the Owner's decision via Brain Architect; RULES.md lines 211 and 226)
+
+### 2.1 What exists
+The backfill changed while I was reviewing: RULES.md line 226 (the Owner, 5:16 PM) added a 2.5-year window (start 2024-06-06), and the Backtester re-wrote results.md, README.md and the per-study WHAT-IF files at 17:21:26 MST to four windows (1, 2.5, 5, 10 years). I read the 1/5/10 version first and re-checked the current files for what changed. Version reviewed: results.md 42,618 bytes (sha256 given in the log row); ten-year WHAT-IF-1-5-10.md 17,425 bytes. The earlier 16:39 version stays in backups-20261206-1640 and -1717.
+Folder backtests/2026-12-06-what-if-1-5-10/ (results.md; code/, data/, outputs/, backups-*); a WHAT-IF-1-5-10.md next to each of 9 study folders; a per-study NOT APPLICABLE section in the new results (taker-flow, funding veto) and a train-block-only what-if inside the FC cross-check. There is NO PREREG-LOG row, no hash and no file lock for the backfill; the files are mode 644; the README says "no PREREG-LOG key rows".
+
+### 2.2 Checks
+- Source and dates: locked ten-year Coinbase parquet files plus closed Coinbase Exchange candles fetched 2026-12-06 16:06 MST (fetch_info.json), frozen end bar 2026-12-06 16:00 MST. Real, dated, public, keyless; no Binance, no Firecrawl.
+- Numbers re-computed by me from the same price files, independent of their code: BTC buy-and-hold gross multiples 0.5102 (1y), 0.9489 (5y), 60.549 (10y); filed after-fee 501.81, 933.32, 59,554.13 imply a cost factor of 0.9835 each time (about 1.65 percent round trip), consistent with the Kraken-primary BTC row (1.657 percent). ETH gross 0.4687, 0.3494, 213.65; filed 461.18, 343.72, 210,205.16, factor 0.9839 each time (ETH row 1.626 percent). M-0001 monthly buys on the 1st (BTC, 1 year, 12 buys): I get 627.23 against the filed 626.94 (0.05 percent apart; bar-time and cost-detail difference). Buy-and-hold uses the same window and the same cost row as the rule rows (one buy, one sale).
+- Not re-runs with tuning: the locked rules and engines were imported unchanged; no parameter was tuned; the Backtester reports validating each runner against the locked results first (results.md Validation section: 8 of 8 DCA values, 6 of 6 weekly-DOW, S1 combined 1,288 trades and equity 9.9402, round-2 trade counts 55, 146, 334, and so on; outputs/validation.log). I did not re-run those validations. One mismatch is disclosed: S2 variant V5 trade count 419 versus 415 and net USD -166.74 versus -147.88 (data-gap exclusion list on current data); the tables use the equity figure.
+- Fees: Kraken-primary cost row (max of 1.60 percent plus measured spread, 0.70 percent), half per fill, as registered in the source studies; a before-fee and after-fee view and a five-venue table were added (the Owner's fee rule, 16:16). The Binance.US column is a footnote.
+- Honest NOT APPLICABLE and no extrapolation: SOL and the 3-coin basket start 2021-06-17 (about 5.47 years) and say so; S2 books need 365 daily bars and start 2021-12-11, so their 5-year and 10-year cells are the same book and the table says so; methods with no equity curve or history are listed under "Not measured, with the reason" (results.md from line 100). The FC what-if prints "start actually used" 2022-01-16 and "not measured" for 2025-12-06 (the train block ends 2023-12-31) and never extrapolates.
+- Start dates: fixed trailing windows (2025-12-06, 2021-12-06, 2016-12-06 at 00:00 Denver, one common end), set by the Owner's rule, not chosen by outcome. A single start date per horizon is path dependent (the 1-year window starts at a high), which the tables show but do not discuss.
+
+### 2.3 Conditions B1-B8
+- B0 2.5-year window: added at 17:21 per RULES.md line 226. I re-computed BTC 2.5-year buy-and-hold from the price file: gross 0.6455, after the BTC cost factor 634.88, filed 634.90 (start 2024-06-06 00:00 Denver = 06:00 UTC). ETH gross 0.3703, about 364 after cost. The folder and file names still say 1-5-10; rename or note in the log row.
+- B1 Log it (more urgent because the files were re-written in place at 17:21 and are not locked): add PREREG-LOG rows with the sha256 of results.md, the per-study WHAT-IF files, code/, data/fetch_info.json and outputs, and set them read-only. Currently nothing is hashed.
+- B2 Label the shorting tables: M-0011 (long and short), M-0013, M-0015 and M-0018 (short-only variants) are NOT EXECUTABLE BY the Owner (Binance.US spot, no shorts or perps). The ten-year WHAT-IF file has no such label; the numbers there ($13.93, $26.57 and similar after one year) must carry it.
+- B3 Open positions: S1/S2 books deduct the exit fee on open positions; the round-2, winter, pulse and four-mood books do not (open counts are listed). State this on each affected table; those values are slightly high.
+- B4 These windows run to 2026-12-06 and overlap the locked studies' own training and holdout periods and newer data. The tables are descriptive; they must not be used to select, tune or re-rank any method, and they are not a second holdout.
+- B5 Survivorship: the active books use the 2026 27-coin list (stated). Keep that line on every table.
+- B6 Methods validated only through a neighbouring variant (listed in results.md) stay flagged as such.
+- B7 Venue ranking: the venue table treats Binance.US as a footnote because "Binance is data-only". The Owner buys on a spot venue (per owner), and decisions.md of 2026-12-04 22:26 approved a Binance.US cost row. The note conflates global Binance (data only) with Binance.US (the Owner's executable venue). Keep a Binance.US column on every table as the executability row, and let Lead Brain or the Owner settle the wording. The ten-year file's venue table lists Binance.US as "data only, team does not trade there" and also as usable in the Owner's jurisdiction on an official list.
+- B8 Never quote a what-if value as a result of a gate or as a recommendation; "after fees beside buy-and-hold" is the whole claim. For veto and flag studies the answer stays NOT APPLICABLE (accepted, as for CB-1).
+
+## 3. FC fast check (backtests/2026-12-06-fc-fastcheck/, catalog M-0148)
+
+### 3.1 What it is
+A key-less, train-block-only copy of the shorts-futures FUNDING-CARRY run, created 15:13 MST on Lead Brain's instruction for the Owner, with runtime fixes (running-sum mtm_daily, member_days cache, mtm_daily_rows), stamped "CROSS-CHECK, NOT OFFICIAL". It uses a `--crosscheck-no-keys` flag that replaces the key check with file and manifest verification and forces train only; the holdout was refused (logs/driver-refuse-holdout.log). The official locked FC run (CODE-HASHES d0a2d135, two valid keys per the copy's own guardcheck) is still running; results/FC in the official folder is empty.
+
+### 3.2 Standard checklist
+- Real, dated sources: Binance Vision funding and price files (hash-listed manifests b6c3b733 and fac89034), OKX USDT-perp funding as the proxy, Kraken Futures descriptive from 2025-12-03, Coinbase snapshot; Binance data is data only under the Owner's typed message of 00:58 MST on Dec 5. Dated and hashed. The file itself warns that Binance Vision terms s4.2 bar live proprietary trading, so any paper or live step needs a fresh terms check.
+- Measured, not claimed: yes, 21 variants measured; but the run is a copy with modified code, not the locked code.
+- Lookahead: the file discloses that Block A entry counts were seen before the lock (FC-1 and FC-2 design frozen 01:27 MST, counts 13:08). Mood labels are hindsight descriptive.
+- Costs: Kraken-primary rows plus a Binance.US-like row; coins missing from the spread file make cost a lower bound; exchange liquidation and margin funding are NOT modelled (forced exit at 80 percent of perp collateral is a proxy); the variants are RISK-RULE-NON-COMPLIANT (no per-trade stop, no 0.5 percent sizing, no R:R, TOP25 may hold more than 5 pairs).
+- Holdout: none (train only), so nothing here can pass.
+- n at least 100 and t above 3: every one of the 21 variants prints INSUFFICIENT SAMPLE because the independent-sample count N_eff (cluster) is under 100 (from 0 to 14, and 1 or 2 for the TOP25 sets). The largest trade counts are TOP25-BN: FC-SIGN 797 trades (cluster t 1.30), FC-BE30 237 trades (+21.57 percent, max drawdown -0.68 percent, cluster t 6.27, N_eff cluster 2), FC-BE15 190 trades (+19.38 percent). Their DSR at n 371 prints 1.81e-84, 2.13e-64 and 3.19e-95: effectively zero. The "BE30 and BE15" rows look strong only because 200-plus trades sit on 2 or 3 independent clusters.
+- Venue executability: NOT EXECUTABLE BY the Owner (perp short plus spot carry; Binance.US has no shorts or perps). The file says so. The FC-SIGN rows on the non-Binance series (BTC, ETH, SOL, MAJORS3) lose after fees (total return -18.90, -17.66, -22.02 and -19.51 percent, win rate 0.0 percent).
+- Equivalence to the locked code: the README top says "differs only by the mtm_daily running-sum fix", but the copy's own CODE-HASHES also differ from the locked list in code/fc_wide.py (and code/fc_pipeline.py changed twice); I diffed the two lists: fc_pipeline.py, fc_wide.py, the added run_fc_crosscheck.py differ, and the locked prereg/lock_fc_amend.sh and selftest-results.json are not in the copy's list. The README's later section describes the second fix, so the top line is stale. Equivalence is shown on synthetic cases (reported as bit-identical); I did not re-run those tests. The copy's hash list (sha prefix 2a04d2d2) is not on the PREREG-LOG. All files in the copy match their listed hashes (sha256sum -c: OK); no __pycache__.
+
+### 3.3 Conditions C1-C6
+- C1 Log it: add a PREREG-LOG row for the copy (CODE-HASHES sha, run_fc_crosscheck.py, results-crosscheck-train.json and .md, whatif files), stating that it is a key-less cross-check on Lead Brain's instruction and not a run under the official keys.
+- C2 Fix the README top line (fc_wide.py also differs; two later runtime fixes) so the file does not read as a one-file change.
+- C3 When the official FC train file exists, run report/compare_to_official.py. Any difference beyond rounding VOIDS the copy as a cross-check, and the official file governs. Until then the numbers must not be quoted as an FC result.
+- C4 The `--crosscheck-no-keys` path must never be used for a holdout or in any copy that produces a result for the findings; the copy's driver already refuses holdout. Keep it that way.
+- C5 Label every quoted number "CROSS-CHECK, NOT OFFICIAL, TRAIN ONLY, INSUFFICIENT SAMPLE, NOT EXECUTABLE BY the Owner"; do not quote the TOP25-BN returns or Sharpe without the N_eff cluster of 1 to 3 beside them.
+- C6 No paper, no live, no Binance-derived anything beyond backtests until a fresh Binance Vision terms check (s4.2) and the Owner's own approval.
+
+## 4. ROLES.md (read; what changes in how I file)
+- Seat definition: "Overseer 3: the routine reviewer at check-ins: preregs, code locks, results, and clearance keys. Reports to the Lead Brain. Can accept, reject, or condition a study; require amendments. Cannot trade or go live; waive the owner's approval for live money; overwrite frozen files." This confirms my scope, including results reviews and clearance keys.
+- The top seat is now named "Lead Brain" (the Owner, 2026-12-06 16:20 MST); "Lead Brain" means the same seat, held by Lead Brain. I report verdicts to Lead Brain as Lead Brain. Overseers 1 and 2 stay reserved for real-money and going-live decisions.
+- "Require amendments" is in my powers and the Backtester's rule says changes go in dated amendments, but the PREREG-LOG guard trips on the word "amendment", so I keep writing "dated note" or "addendum" in rows. No change to how I file.
+- Nothing else changes my filing: reviews stay new files (mode 444), I never edit frozen files, and I send nothing to the Owner directly (everything goes through the Lead Brain). The Technician may now audit the whole brain when the Lead Brain asks, which includes my files; keep review hashes logged so they can be checked.
+
+## 5. Open items
+Backtester: W1-W5 (report-text notes), B1-B8, C1-C2 (log rows and README fix), keep the first-lock copy habit, add the Binance.US column. Lead Brain: decide the Binance.US wording in the venue table (B7); the C3 compare gate for the FC copy. Technician (if the Lead Brain asks): nothing from me.

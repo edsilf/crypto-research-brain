@@ -1,0 +1,21 @@
+# Terms check: Farside BTC ETF flow table (`farside.co.uk/btc/`)
+
+Written: 2026-12-04 08:10 MST (box clock America/Denver). Author: Crypto Researcher, Lead Brain 8 AM MST check-in follow-up. Paper / research only. The data table itself was not pulled in this check (robots, privacy, and attempted terms/legal paths only). Not legal advice.
+Authority cited: `decisions/2026-12-04-lead-brain-written-approvals.md` sha256 `1e807d002a0e62d69f6272951ffe882b8f209a38dd0d3c506612567b4a27bddc` (verified 2026-12-04 08:08 MST; Lead Brain prefix 1e807d00…). Items 8–16: (8) PatternPlus coverage-only, CC BY 4.0; (9) macro W2 primary, W1 descriptive; (10) GeckoTerminal dropped (robots binding), MEV BLOCKED, 2%/side DEX floor binds; (11) Bitstamp/Gemini/OKX US keyless top-of-book may be logged as labelled descriptive context only, never a cost source, never decides a Kraken verdict, Crypto.com and Deribit and data.binance.vision stay off-limits; (12) 2026-12-09 is a no-entry day (whole calendar day, jurisdiction) until the FOMC release time is verified from an official Federal Reserve source and logged; (13) Binance.US hold — superseded by item 14; (14) the Owner approved Binance.US as background info (08:07 MST); item 13 hold lifted; global Binance remains banned; Binance.US keyless data is labelled background/descriptive (tighten-only only via the item 16 path); (15) any other free keyless public source may be logged as labelled BACKGROUND/descriptive context after a logged terms check (skip any whose terms or robots bar automated collection; respect rate limits); (16) the Owner clarified 08:07 MST: background sources (including Binance.US) MAY inform a verdict only through a pre-registered spec that states exactly how, with Overseer review before use; they are never used for pass/fail costs (costs stay Kraken-primary) and never for trades. Default remains descriptive context.
+
+Our use in `scripts/daily-pulls/daily_pull.py` (`fetch_farside`): a plain HTTP GET of `https://farside.co.uk/btc/` and a parse of the HTML table, once per daily run. There is no published Farside API. This file does not edit `daily_pull.py`.
+
+## Pages read (snapshots under `references/snapshots/2026-12-04-terms-checks/`)
+| URL | Fetched (America/Denver) | HTTP | sha256 | Note |
+|---|---|---|---|---|
+| https://farside.co.uk/robots.txt | 2026-12-04 08:06:39 MST | 200 | `b6805128e10dfea0167276a088d35f06169f35da7e800b90f5353d198d62a5a0` | Only rule: `User-agent: Twitterbot` / `Disallow:` (empty). No `User-agent: *` group. Our client is not Twitterbot, so no robots rule applies to it; `/btc/` is not disallowed. |
+| https://farside.co.uk/privacy-policy/ | 2026-12-04 08:07:22 MST | 200 | `816764dd58ec1cd6b941fee1cea3135238a9517cd9417f323cee56f6be344562` | GDPR / personal-data notice. No licence to copy the ETF flow table. |
+| https://farside.co.uk/terms/ | 2026-12-04 08:07:26 MST | 404 | (archived) | No terms-of-use page at this path. |
+| https://farside.co.uk/disclaimer/ | 2026-12-04 08:07:30 MST | 404 | (archived) | No disclaimer page at this path. |
+| https://farside.co.uk/legal/ | 2026-12-04 08:07:33 MST | 301 then 200 | `c29779a9b897b7e8561df0b3ae7cf2fbd6931e8b64add1e793ee3ac0b8496c56` | Redirects to a Craig Wright / COPA legal notice, not a site terms of use. |
+
+Footer on the privacy page (and on other Farside pages previously archived by the team): "© 2025 Farside Investors. All rights reserved." Footer links seen: Privacy Policy, Complaints. No "Terms of Use" link was found.
+
+## Verdict: FLAG — not terms-cleared; recommend disable in daily_pull.py
+Robots.txt does not forbid a GET of `/btc/`. No published terms page grants a licence to automatically copy the HTML table. The only reuse language found is "All rights reserved." Item 15 says skip any source whose terms or robots bar automated collection; here the terms of automated HTML reuse are **not published**, so automated collection is **not cleared**.
+**Source to disable (do not disable in this block):** `fetch_farside` in `scripts/daily-pulls/daily_pull.py` (URL `https://farside.co.uk/btc/`). Until a published licence or terms page allows automated reading, or Lead Brain/Overseers approve a different basis, this source should be paused. This file does not change the script.

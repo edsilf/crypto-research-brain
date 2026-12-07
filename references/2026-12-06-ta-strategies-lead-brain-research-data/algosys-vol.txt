@@ -1,0 +1,161 @@
+One of the most common rules in trading textbooks: a breakout is reliable only if volume confirms it. Above-average volume means money backed the breakout, while a breakout on a thin market is more likely to fail. In the manual for our 
+volume
+ portal we tested this rule briefly. Below is a breakdown by volume group, by breakout size and separately for the large coins.
+On 
+Binance
+ futures over two years the rule did not hold. The heavier the volume on the breakout day, the harder the coin pulled back in the following days: a week later the median was −1.6% on below-average volume and −7.6% on volume 5 times the usual or more. Breakouts on volume closed back under the broken level less often, but only because they moved further from it. At the same breakout size, volume helped neither to hold above the level nor to rise further.
+HOW WE COUNTED
+Coins: 514 Binance 
+perpetual futures
+ on cryptocurrencies trading on December 1, 2026. Candles: daily, UTC, from December 1, 2024 to December 1, 2026.
+A breakout: the daily candle closed above the highest close of the previous 20 days. The level was taken from closes; intraday wicks were not counted. There were 20,980 such days. If a coin set new highs several days in a row, each day counted as a separate breakout.
+Volume: the breakout day's dollar (USDT) turnover divided by the average turnover of the previous 20 days. "2×" means twice the usual amount traded on the breakout day.
+Outcome: the price change from the breakout-day close after 1, 7 and 30 days. For 30 days only breakouts with a full month behind them count: 20,755 of 20,980. Separately we checked whether the coin closed below the broken level within the next 7 days, and the change in excess of Bitcoin: if a coin fell 5% and Bitcoin 1%, the excess is −4%. Everything was compared with any day of the same coins.
+Limitations: the coins come from today's Binance list, so delisted coins are missing. In both years altcoins mostly fell: an ordinary week gave a coin −2.4%, an ordinary month −8.6%. So the thing to look at is the gap to an ordinary day and between volume groups.
+What happened after a 20-day-high breakout
+After 7 days
+After 30 days
+Back under the level
+Same breakout size
+Large coins
+Median after 7 days by breakout-day volume. Dashed line: any day.
+Any day
+−2.4%
+under 1× usual
+−1.6%
+1–1.5×
+−1.8%
+1.5–2×
+−2.7%
+2–3×
+−3.5%
+3–5×
+−4.6%
+5× and more
+−7.6%
+Breakout: a close above the 20-day closing high; volume against the 20-day average. 514 Binance futures, 2024-12-01 — 2026-12-01.
+THE RESULT
+Breakout-day volume
+Breakouts
+Above the level, median
+After 1 day
+After 7 days
+After 30 days
+Back under the level within a week
+Any day
+292,622
+—
+−0.3%
+−2.4%
+−8.6%
+—
+Under 1× usual
+5,373
+1.5%
+0.0%
+−1.6%
+−7.1%
+73.6%
+1⁠–⁠1.5×
+4,729
+2.3%
+−0.1%
+−1.8%
+−7.4%
+67.5%
+1.5⁠–⁠2×
+2,885
+3.1%
+−0.3%
+−2.7%
+−8.4%
+65.9%
+2⁠–⁠3×
+2,801
+4.2%
+−0.7%
+−3.5%
+−9.4%
+65.9%
+3⁠–⁠5×
+2,072
+5.9%
+−1.5%
+−4.6%
+−10.6%
+62.2%
+5× or more
+3,120
+11.2%
+−2.8%
+−7.6%
+−16.6%
+56.6%
+All changes are medians. "Above the level" is how far the breakout-day close was above the broken high.
+The pattern is steady: each step up in volume gave a worse result. On breakouts under 1.5× the usual volume the week was almost ordinary, −1.6 to −1.8% against −2.4%. On volume 5× or more the weekly median was −7.6% and the monthly −16.6%, twice as bad as an ordinary month. In excess of Bitcoin it is the same: −1.7% over the week on below-usual volume (under 1×) and −7.5% on volume 5× or more. So it is not that the whole market was falling on the days of big breakouts.
+WHY BREAKOUTS ON VOLUME FELL BACK UNDER THE LEVEL LESS OFTEN
+At first glance the rule partly works: after a breakout on volume 5× or more the coin closed under the level within a week in 56.6% of cases, on volume under 1× in 73.6%. But on heavy volume price moved further from the level on the breakout day: a median 11.2% against 1.5%. When price has moved 11% above the level, getting back under it is harder than after a 1.5% move.
+We split breakouts by size, that is how far the close was above the level, and within each group compared volume below and above 1.5× the usual.
+Close above the level
+Volume
+Breakouts
+After 7 days
+Back under the level
+Up to 2%
+under 1.5×
+5,367
+−1.3%
+77.2%
+Up to 2%
+1.5× or more
+2,436
+−2.5%
+78.8%
+2⁠–⁠5%
+under 1.5×
+3,292
+−2.2%
+68.4%
+2⁠–⁠5%
+1.5× or more
+2,911
+−3.4%
+69.8%
+5⁠–⁠10%
+under 1.5×
+1,168
+−2.1%
+53.1%
+5⁠–⁠10%
+1.5× or more
+2,580
+−4.6%
+59.8%
+10% or more
+under 1.5×
+275
+−1.4%
+46.9%
+10% or more
+1.5× or more
+2,951
+−8.3%
+44.3%
+At the same breakout size the share of returns under the level hardly depended on volume, and a week later breakouts on volume were worse in every group. The gap is largest for the sharpest breakouts: with a close 10% or more above the level, the median was −8.3% on volume against −1.4% without it. There are only 275 sharp breakouts on low volume, though.
+MEDIAN AND MEAN
+The median is the result of a typical breakout, right in the middle of the list. The mean also counts the rare coins that shot up tens of percent. Mean changes are closer to zero than medians: a week later the mean across all breakouts was +0.1%, across breakouts on volume 5× or more −0.9%. The mean is pulled up by rare coins that kept rising tens of percent after the breakout. A typical breakout on heavy volume pulled back, but occasionally such a breakout was the start of a strong rally, and volume gives no way to tell it apart in advance.
+LARGE COINS
+BTC, ETH, SOL, XRP, BNB and DOGE had 367 breakouts over two years. After 7 days the median was −0.4% on volume under 1.5× and −0.9% on volume 1.5× or more; after 30 days +0.9% and −2.8%. Breakouts on volume closed back under the level less often, 49.5% against 65%, but they also moved further from it. The difference points the same way as for the whole market, only smaller, and there are too few breakouts for a firm conclusion.
+An example: on August 20, 2026 XRP closed 14.7% above its 20-day high on volume 6.5 times the usual and gained another 14.6% over the following week. On May 30, 2026 BNB broke its high on volume 4.7 times the usual and a week later was 20.1% lower.
+A CHECK ON FIRST BREAKOUTS
+Runs where one coin set new highs several days in a row could skew the result. We kept only first breakouts, when the coin's previous breakout was more than 20 days earlier. There are 4,170 of them. The picture is the same: a week later the median was −0.8% on volume under 1.5× and −4.2% on volume 1.5× or more.
+WHAT IT MEANS FOR A TRADER
+Do not treat volume as confirmation of a breakout. In this data a volume spike on a breakout more often turned into a pullback than into continuation, especially when price had already moved far from the level.
+The sharper the breakout and the heavier the volume, the more caution. A close 10% above the level on volume 1.5× or more gave a median −8.3% a week later.
+Low volume on its own did not make a breakout worse. Such breakouts often fell back under the level, but breakouts on volume of the same size did so just as often.
+If you do enter on a breakout, keep a stop. In almost every group the coin closed back under the broken level within a week more than half the time.
+Market turnover, the futures-to-spot ratio and the top coins by volume are on the 
+volume
+ portal. Coins with strong daily moves and volume spikes are in the 
+derivatives screener
+.

@@ -1,0 +1,364 @@
+
+Judge orders Kalshi cease numerous Washington operations | Washington State
+An official website of the WA State Office of the Attorney General. 
+Here's how you know
+. 
+The .gov means its official. 
+WA state government websites often end in 
+.wa.gov
+. Before sharing sensitive information, make sure you're on a government site. 
+The site is secure. 
+The 
+https://
+ ensures that you're connecting to the official website and that any information you provide is encrypted and sent securely.
+Washington State
+										Office of the Attorney General
+Attorney General
+Nick Brown
+ADA Accessibility
+Other Languages
+Search
+                Home
+                News
+Toggle submenu
+                Media Contacts
+                News Releases
+                RSS News Feed
+                Social Media
+                Email Updates
+                Bluesky
+                Facebook
+                Instagram
+                LinkedIn
+                X.com
+                YouTube
+                Office Information
+Toggle submenu
+                About Nick Brown
+                Mission, Vision & Values
+                Contact Us
+                Office Divisions
+                Office Locations
+                Annual Reports
+                Budget
+                History
+                Washington's Attorneys General - Past and Present
+                Roles of the Office
+                Task Forces
+                FAQs
+                Procurements & Contracts
+                Technology
+                Privacy Notice
+                Rulemaking Activity
+                Tribal Consent & Consultation Policy
+                Serve The People
+Toggle submenu
+                Economic Justice & Consumer Protection
+                Safeguarding Consumers
+                Antitrust/Unfair Trade Practices
+                Medicaid Fraud Control
+                Lemon Law
+                Protecting Ratepayers - Public Counsel
+                Protecting Youth
+                Protecting Seniors
+                Social Justice & Civil Rights
+                Civil Rights Division
+                Environmental Protection Division
+                Hanford Litigation
+                Hate Crimes & Bias Incidents Hotline
+                Veteran and Military Resources
+                Campaign Finance Law Enforcement
+                Criminal Justice & Public Safety
+                Washington State Tribal Warrants Act
+                Crime & Safety
+                Criminal Justice
+                Sexually Violent Predators
+                Homicide Investigation Tracking System (HITS)
+                Financial Crimes Unit
+                Firearms
+                Automated License Plate Reader (ALPR)
+                Initiatives
+Toggle submenu
+                Federal Litigation Tracker
+                Open Government
+                Wing Luke Civil Rights Division
+                Environmental Justice
+                Human Trafficking
+                Sexual Assault Kit Initiative
+                Combating Dark Money/Campaign Finance Unit
+                Opioid Settlements
+                Student Loans/Debt Adjustment and Collection
+                Immigration Services Fraud
+                Vulnerable Adult Abuse
+                Robocall and Telemarketing Scams
+                Missing and Murdered Indigenous Women and People
+                Resources
+Toggle submenu
+                Know Your Rights
+                Consumer Scam Alerts
+                File a Complaint
+                Executive Ethics Board
+                Sign up for Newsletter Emails
+                Avoiding Unconstitutional Taking
+                Publications & Reports
+                Student Loan Survival Guide
+                Open Government Resource Manual
+                Data Breach Resources
+                Immigrant Worker Protection Act (IWPA)
+                Keep Washington Working Act FAQ for Law Enforcement
+                WA Voting Rights Act Preclearance
+                State Agency Healthcare Reporting Portal 
+                AG Opinions
+Toggle submenu
+                Opinions by Year
+                Opinions by Topic
+                Opinion Requests
+                Employment
+Toggle submenu
+                Experience Excellence
+                Attorneys & Law Clerks
+                General Employment Opportunities
+                Exempt Positions
+                WA Management Service
+                Internship Opportunities
+                Diversity
+                Office Locations
+                Recruitment Inquiries
+Breadcrumb
+Home
+News
+News Releases
+                  Judge orders Kalshi cease numerous Washington operations
+							Judge orders Kalshi cease numerous Washington operations
+ FOR IMMEDIATE RELEASE:
+Aug 13 2026
+A King County Superior Court judge issued a final order requiring KalshiEX (Kalshi) to cease many of its Washington operations after finding that Kalshi likely violated the Washington Gambling Act and the Consumer Protection Act by running an illegal gambling operation in Washington.
+The order requires Kalshi to stop offering, accepting, or facilitating wagers on sports, elections, politics, entertainment, culture, tech and science, or mentions in Washington. Kalshi must implement an IP address and residency based geofence by August 19 and a multi-source geofencing solution by September 2. This does not include all the wagers offered on Kalshi, but it includes a substantial part of their business, which in recent years has been increasingly driven by sports wagers. 
+“Kalshi has gotten rich promoting wagers on sports, elections, natural disasters, events related to the Iran War, and more. Under this order, Kalshi is banned from offering wagers on most of those topics in Washington,” said Attorney General Nick Brown. “As this case moves forward, we will continue to enforce Washington law and hold Kalshi accountable for misleading consumers.”
+The order is part of a preliminary injunction the court granted in 
+July 2026
+ where the judge found that Kalshi was likely violating the law and that “substantial injury to Washington consumers” was likely to occur without an injunction to stop Kalshi’s activities. Kalshi asked the Washington Court of Appeals to stay this injunction, but the court denied their request.
+The definition of gambling under Washington law is “staking or risking something of value upon the outcome of a contest of chance or a future contingent event,” and Kalshi’s activities fall squarely within that definition. Each Kalshi bet risks money, relies in part on chance, and promises a payout to winners. Kalshi’s website and app show consumers a range of events that they can bet on and the odds for those various events, which dictate how much the bettor will be paid out if the event occurs. This is exactly how sportsbooks and other gambling operations function.
+Kalshi is also banned from advertising to Washington consumers about the wagers covered by this injunction like sports and elections. The court ruled that “Kalshi’s provision, marketing, and advertising of illegal gambling activities constitute unfair and/or deceptive acts or practices.” Kalshi has previously 
+advertised
+ that they allow consumers to “bet on anything” by simply calling their service trading on a “prediction market” rather than “gambling.” In one Kalshi advertisement, one person texts another that they “found a way to bet on the NFL even though we live in Washington,” which seems to acknowledge that Kalshi knows that they are attempting to skirt state law. The AG’s office argued that this is a deceptive practice, because Kalshi is implying that its service is legal when it is not. 
+The Court also banned Kalshi from offering bets on “mentions,” where users can bet on whether a public figure will say particular words. In addition to violating Washington's gambling laws, this type of betting is rife with potential for cheating by people close to the source. Such bets are particularly unfair to consumers. 
+From the beginning, when Washington became a state in 1889, its constitution prohibited gambling on state lands, and the state continues to carefully regulate gambling activities to protect and safeguard the public to this day. In 2006, the Legislature amended the 1973 Gambling Act to make it clear that internet gambling is prohibited under Washington law. The AG’s office will continue to enforce that law.
+Read the order.
+If you or someone you know is suffering from gambling addiction or gaming disorder, please contact the Washington State Problem Gambling Helpline at 1-800-547-6133. Other resources can also be accessed 
+here
+.
+Consumers wanting to file a complaint with the Consumer Protection Division should call 1-800-551-4636 or 1-800-833-6384 for the hearing impaired or visit the AG web site at 
+https://www.atg.wa.gov/file-complaint
+.
+-30-
+Washington’s Attorney General serves the people and the state of Washington. As the state’s largest law firm, the Attorney General’s Office provides legal representation to every state agency, board, and commission in Washington. Additionally, the Office serves the people directly by enforcing consumer protection, civil rights, and environmental protection laws. The Office also prosecutes elder abuse, Medicaid fraud, and handles sexually violent predator cases in 38 of Washington’s 39 counties. Visit 
+www.atg.wa.gov
+ to learn more.
+Media Contact:
+Email: 
+[email redacted]
+Phone: (360) 753-2727
+General contacts: 
+Click here
+Media Resource Guide & Attorney General’s Office FAQ
+News Releases 2026
+News Releases 2025
+News Releases 2024
+News Releases 2023
+News Releases 2022
+News Releases 2021
+News Releases 2020
+News Releases 2019
+News Releases 2018
+News Releases 2017
+News Releases 2016
+News Releases 2015
+News Releases 2014
+News Releases 2013
+News Releases 2012
+News Releases 2011
+News Releases 2010
+News Releases 2009
+News Releases 2008
+News Releases 2007
+News Releases 2006
+News Releases 2005
+News Releases 2004
+News Releases 2003
+News Releases 2002
+News Releases 2001
+News Releases 2000
+News Releases 1999
+News Releases 1998
+News Releases 1997
+News Releases 1996
+News Release Search
+Search
+Advanced Search
+Topic:
+AGO
+Marijuana
+Policy
+Campaign Finance
+Elections
+Civil Rights
+Marriage Equality
+Consumer Protection
+Antitrust
+Banking
+Consumer Alert
+Mortgage
+Retail
+Tobacco
+Courts
+US Supreme Court
+WA Supreme Court
+Crime
+Domestic Violence
+Gangs
+Human Trafficking
+Sexually Violent Predators
+Environment
+Firearms
+Health
+Medicaid
+Opioids
+Prescription Drugs
+Housing
+Immigration
+Labor and Worker's Rights
+Hanford
+Labor
+No-poach initiative
+Worker Safety
+Legislature
+Legislative & Policy
+MMIWP
+Open Government
+Other Languages
+Chinese (Simplified)
+Chinese (Traditional)
+En Español
+Russian
+Vietnamese
+Scams
+Charities
+Identity Theft
+Medicaid Fraud
+Veterans
+Seniors
+Student loans
+Technology
+Utilities
+Energy
+Public Counsel
+Youth
+News
+Media Contacts
+News Releases
+RSS News Feed
+Social Media
+Email Updates
+Bluesky
+Facebook
+Instagram
+LinkedIn
+X.com
+YouTube
+Office Information
+About Nick Brown
+Mission, Vision & Values
+Contact Us
+Office Divisions
+Office Locations
+Annual Reports
+Budget
+History
+Washington's Attorneys General - Past and Present
+Roles of the Office
+Task Forces
+FAQs
+Procurements & Contracts
+Technology
+Privacy Notice
+Rulemaking Activity
+Tribal Consent & Consultation Policy
+Serve The People
+Economic Justice & Consumer Protection
+Safeguarding Consumers
+Antitrust/Unfair Trade Practices
+Medicaid Fraud Control
+Lemon Law
+Protecting Ratepayers - Public Counsel
+Protecting Youth
+Protecting Seniors
+Social Justice & Civil Rights
+Civil Rights Division
+Environmental Protection Division
+Hanford Litigation
+Hate Crimes & Bias Incidents Hotline
+Veteran and Military Resources
+Campaign Finance Law Enforcement
+Criminal Justice & Public Safety
+Washington State Tribal Warrants Act
+Crime & Safety
+Criminal Justice
+Sexually Violent Predators
+Homicide Investigation Tracking System (HITS)
+Financial Crimes Unit
+Firearms
+Automated License Plate Reader (ALPR)
+Initiatives
+Federal Litigation Tracker
+Open Government
+Wing Luke Civil Rights Division
+Environmental Justice
+Human Trafficking
+Sexual Assault Kit Initiative
+Combating Dark Money/Campaign Finance Unit
+Opioid Settlements
+Student Loans/Debt Adjustment and Collection
+Immigration Services Fraud
+Vulnerable Adult Abuse
+Robocall and Telemarketing Scams
+Missing and Murdered Indigenous Women and People
+Resources
+Know Your Rights
+Consumer Scam Alerts
+File a Complaint
+Executive Ethics Board
+Sign up for Newsletter Emails
+Avoiding Unconstitutional Taking
+Publications & Reports
+Student Loan Survival Guide
+Open Government Resource Manual
+Data Breach Resources
+Immigrant Worker Protection Act (IWPA)
+Keep Washington Working Act FAQ for Law Enforcement
+WA Voting Rights Act Preclearance
+State Agency Healthcare Reporting Portal 
+AG Opinions
+Opinions by Year
+Opinions by Topic
+Opinion Requests
+Employment
+Experience Excellence
+Attorneys & Law Clerks
+General Employment Opportunities
+Exempt Positions
+WA Management Service
+Internship Opportunities
+Diversity
+Office Locations
+Recruitment Inquiries
+Footer Menu
+Contact Us
+Privacy Notice
+Accessibility Policy
+Employee Resources
+Rulemaking Activity
+Access Washington
+Contact Webmaster
+1125 Washington St SE • PO Box 40100 • Olympia, WA 98504 • 360-753-6200
+OFFICE HOURS: 8:00 AM - 5:00 PM Monday - Friday  Closed Weekends & State Holidays

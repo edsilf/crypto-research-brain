@@ -1,0 +1,29 @@
+{
+ "part": "plateau",
+ "written": "2026-12-05T11:20:42-07:00",
+ "elapsed_s": 27.9,
+ "n_checks": 1,
+ "n_pass": 1,
+ "checks": [
+  {
+   "name": "k_plateau_walkforward_pbo_machinery_edge_vs_no_edge",
+   "pass_": true,
+   "edge_base_t": 7.605831210311559,
+   "edge_n_configs": 30,
+   "edge_plateau_pass": true,
+   "edge_median_t": 7.605831210311559,
+   "edge_wf_pass": true,
+   "edge_wf_oos_t": 6.933337834614012,
+   "edge_pbo": 0.2386169386169386,
+   "no_edge_base_t": 0.5523949943586005,
+   "no_edge_n_configs": 30,
+   "no_edge_plateau_pass": false,
+   "no_edge_median_t": 0.5523949943586005,
+   "no_edge_wf_pass": false,
+   "no_edge_wf_oos_t": 0.6257908921613815,
+   "no_edge_pbo": 0.5174048174048174
+  }
+ ],
+ "extra": {},
+ "synthetic_only": true
+}

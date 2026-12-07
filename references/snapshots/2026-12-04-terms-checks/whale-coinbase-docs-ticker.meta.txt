@@ -1,0 +1,1 @@
+url=https://docs.cdp.coinbase.com/exchange/reference/exchangerestapi_getproductticker fetched=2026-12-04 21:44:33 MST sha256=2d26db252497a5b6287bb0a2bf5b3b256795cdbd526cc4f890123a4a94414a70

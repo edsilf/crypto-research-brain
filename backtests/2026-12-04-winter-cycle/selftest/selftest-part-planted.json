@@ -1,0 +1,37 @@
+{
+ "part": "planted",
+ "wall_s": 436.3241877555847,
+ "checks": [
+  {
+   "check": "planted phi cycle: WC-1d-200-PHI-HALF mean net > 0 and every gating control p <= 0.05",
+   "passed": true,
+   "n": 445,
+   "mean": 0.014136367125541291,
+   "t": 16.417399105908036,
+   "ps": {
+    "primary_placebo": 0.004975124378109453,
+    "random_entry": 0.004975124378109453,
+    "shuffle": 0.004975124378109453,
+    "phase_surrogate": 0.004975124378109453
+   },
+   "gross": 0.015884329523472754,
+   "dsurr": null,
+   "wall": 219.75447130203247
+  },
+  {
+   "check": "planted phi cycle: WC-1d-200-STRONG-HALF mean net > 0 and every gating control p <= 0.05",
+   "passed": true,
+   "n": 454,
+   "mean": 0.01404072324622524,
+   "t": 16.462343156489233,
+   "ps": {
+    "phase_surrogate": 0.004975124378109453,
+    "random_entry": 0.004975124378109453,
+    "shuffle": 0.004975124378109453
+   },
+   "gross": 0.01578767694810556,
+   "dsurr": null,
+   "wall": 216.45584297180176
+  }
+ ]
+}

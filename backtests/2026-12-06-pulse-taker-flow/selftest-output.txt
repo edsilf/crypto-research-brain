@@ -1,0 +1,52 @@
+PASS guard: lock row then both keys -> allowed
+PASS guard: keys with no CODE LOCK row -> refused
+PASS guard: a key filed BEFORE the lock does not count
+PASS guard: lock row quoting a different CODE-HASHES sha -> refused
+PASS guard: 8-hex review prefix is too short (needs 16)
+PASS guard: only O3 -> refused
+PASS guard: only Lead Brain -> refused
+PASS guard: NOT CLEARED rows refused
+PASS guard: one row naming both is not two keys
+PASS guard: different review prefixes refused
+PASS guard: wrong prereg sha refused
+PASS guard: live log refuses train today
+PASS cost: BTC Kraken pass/fail ~1.657% RT and 2x ~3.314%
+PASS cost: ETH ~1.626% RT
+PASS holm: padded to m=12 (0.001 -> 0.012, 0.02 -> 0.22)
+PASS shuffle: random flags give p not tiny
+PASS shuffle: flags placed on bad outcomes give p ~ 0
+planted S1 holdout t/p: [('BUY_BURST', 0.06865832976286176, 0.4892553723138431, 0.38830584707646176, 0.16991504247876063), ('SELL_BURST', -1.1358835889906493, 0.06146926536731634, 0.06046976511744128, 0.015492253873063468), ('ANY_BURST', -16.369487450360694, 0.0004997501249375312, 0.0004997501249375312, 0.0004997501249375312), ('CLOCKWORK', -0.10639428131533346, 0.27886056971514245, 0.16541729135432284, 0.29535232383808097), ('HAWKES_INTENSITY', -15.375700069752165, 0.0004997501249375312, 0.0004997501249375312, 0.0004997501249375312), ('CONCENTRATION', 3.0779811240274912, 1.0, 1.0, 1.0)] passing (n>=20 variant of G1-G4): ['ANY_BURST', 'HAWKES_INTENSITY']
+PASS planted edge: at least one burst condition passes t, hour, vol, shuffled and count controls on holdout
+random S1 holdout t/p: [('BUY_BURST', 0.09074856514055885, 0.5882058970514743, 0.5502248875562219, 0.4847576211894053), ('SELL_BURST', -0.49245043513902487, 0.17491254372813594, 0.17791104447776113, 0.111944027986007), ('ANY_BURST', 2.2148361632274933, 0.9580209895052474, 0.95952023988006, 0.967016491754123), ('CLOCKWORK', -0.4720246576334593, 0.24287856071964017, 0.29535232383808097, 0.13243378310844578), ('HAWKES_INTENSITY', -0.2525793090763447, 0.24287856071964017, 0.29485257371314344, 0.39280359820089955), ('CONCENTRATION', -0.8556074967067052, 0.10444777611194403, 0.051974012993503245, 0.1329335332333833)] passing (n>=20 variant of G1-G4): []
+PASS random control: no condition passes the controls
+PASS lookahead: deleting all data after t changes no feature at decisions <= t (7 features, 18908 decisions)
+PASS manifest: intact file accepted, tampered file refused
+PASS manifest: the live MANIFEST.tsv has 28 entries and every file verifies
+PASS runner contains no glob of the data folder (P8)
+PASS cluster t: noise |t|<3 and a -5 shift gives t<-3, 10 clusters
+PASS manifest loader returns the same orders as the Dec 3 engine loader (ETH, 482140 orders)
+train done (SCREEN only): {'XBTUSD': (6, True), 'ETHUSD': (6, True)}
+SCREEN GATE MET for at least one hypothesis (information only)
+e2e planted-burst gates_all_met: [('S1', 'XBTUSD:ANY_BURST'), ('S1', 'XBTUSD:HAWKES_INTENSITY'), ('S1', 'ETHUSD:ANY_BURST')] | S1 (n, welch t, cluster t, clusters): {'XBTUSD:BUY_BURST': (41, -2.81, -3.08, 4), 'XBTUSD:SELL_BURST': (39, -3.35, -4.1, 4), 'XBTUSD:ANY_BURST': (120, -18.34, -145.7, 4), 'XBTUSD:CLOCKWORK': (81, -1.9, -5.15, 4), 'XBTUSD:HAWKES_INTENSITY': (120, -17.61, -44.43, 4), 'XBTUSD:CONCENTRATION': (201, 3.37, 5.42, 4), 'ETHUSD:BUY_BURST': (52, -2.73, -3.08, 4), 'ETHUSD:SELL_BURST': (57, -0.72, -4.1, 4), 'ETHUSD:ANY_BURST': (112, -22.64, -145.7, 4), 'ETHUSD:CLOCKWORK': (52, -1.25, -5.15, 4), 'ETHUSD:HAWKES_INTENSITY': (109, -22.38, -44.43, 4), 'ETHUSD:CONCENTRATION': (95, 1.26, 5.42, 4)} | S3: {'XBTUSD': (50, -1.7, -3.16, 4, 0.0195), 'ETHUSD': (50, -2.85, -3.16, 4, 0.002)}
+PASS e2e planted-burst: results.md carries the P1 label and no banned words (PASS, CANDIDATE, confirmed, works, paper)
+PASS e2e planted-burst: cluster t, cluster count and by-day table present
+PASS e2e planted-burst: train + holdout run end to end, results.json keys present, per-trade files written
+PASS e2e planted-burst: second holdout refused
+PASS e2e planted-burst: at least one S1 hypothesis meets G2-G4 (G1 n>=100 not reachable on the 6-day synthetic set)
+train done (SCREEN only): {'XBTUSD': (6, True), 'ETHUSD': (6, True)}
+INSUFFICIENT SAMPLE for at least one hypothesis; remaining hypotheses: SCREEN GATE NOT MET (information only)
+e2e planted-fade gates_all_met: [] | S1 (n, welch t, cluster t, clusters): {'XBTUSD:BUY_BURST': (118, 0.3, 0.65, 4), 'XBTUSD:SELL_BURST': (61, 0.97, 1.28, 4), 'XBTUSD:ANY_BURST': (183, -0.19, -0.87, 4), 'XBTUSD:CLOCKWORK': (161, -0.48, -4.12, 4), 'XBTUSD:HAWKES_INTENSITY': (151, -0.47, -0.94, 4), 'XBTUSD:CONCENTRATION': (77, 0.25, 2.7, 4), 'ETHUSD:BUY_BURST': (56, 0.65, 0.65, 4), 'ETHUSD:SELL_BURST': (68, 0.62, 1.28, 4), 'ETHUSD:ANY_BURST': (184, -0.73, -0.87, 4), 'ETHUSD:CLOCKWORK': (164, -0.46, -4.12, 4), 'ETHUSD:HAWKES_INTENSITY': (137, -0.43, -0.94, 4), 'ETHUSD:CONCENTRATION': (69, 0.98, 2.7, 4)} | S3: {'XBTUSD': (54, -2.55, -3.34, 4, 0.002), 'ETHUSD': (52, -2.76, -3.34, 4, 0.002)}
+PASS e2e planted-fade: results.md carries the P1 label and no banned words (PASS, CANDIDATE, confirmed, works, paper)
+PASS e2e planted-fade: cluster t, cluster count and by-day table present
+PASS e2e planted-fade: train + holdout run end to end, results.json keys present, per-trade files written
+PASS e2e planted-fade: second holdout refused
+PASS e2e planted-fade: S3 fading flag: Welch t < -2, cluster t < -3, G3 and G4 met on a planted fade edge (n >= 100 not reachable on the synthetic set)
+train done (SCREEN only): {'XBTUSD': (6, True), 'ETHUSD': (6, True)}
+INSUFFICIENT SAMPLE for at least one hypothesis; remaining hypotheses: SCREEN GATE NOT MET (information only)
+e2e random gates_all_met: [] | S1 (n, welch t, cluster t, clusters): {'XBTUSD:BUY_BURST': (75, 0.62, -0.78, 4), 'XBTUSD:SELL_BURST': (75, 1.12, 1.04, 4), 'XBTUSD:ANY_BURST': (98, 0.06, -1.1, 4), 'XBTUSD:CLOCKWORK': (57, 0.41, -0.32, 4), 'XBTUSD:HAWKES_INTENSITY': (229, 0.47, -1.06, 4), 'XBTUSD:CONCENTRATION': (101, 1.21, 3.31, 4), 'ETHUSD:BUY_BURST': (142, -1.26, -0.78, 4), 'ETHUSD:SELL_BURST': (109, 0.18, 1.04, 4), 'ETHUSD:ANY_BURST': (86, -0.95, -1.1, 4), 'ETHUSD:CLOCKWORK': (142, -1.22, -0.32, 4), 'ETHUSD:HAWKES_INTENSITY': (92, -1.16, -1.06, 4), 'ETHUSD:CONCENTRATION': (71, 1.15, 3.31, 4)} | S3: {'XBTUSD': (60, -0.02, 1.09, 4, 1.0), 'ETHUSD': (62, 0.54, 1.09, 4, 1.0)}
+PASS e2e random: results.md carries the P1 label and no banned words (PASS, CANDIDATE, confirmed, works, paper)
+PASS e2e random: cluster t, cluster count and by-day table present
+PASS e2e random: train + holdout run end to end, results.json keys present, per-trade files written
+PASS e2e random: second holdout refused
+PASS e2e random: nothing passes every gate
+SELFTEST PASS

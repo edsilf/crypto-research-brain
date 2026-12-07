@@ -1,0 +1,25 @@
+horizon,row,segment,n,gross bps,net bps,net t,week-block 95% CI (net bps),win,total return,max DD,Sharpe
+1h (supplement),BUS,fit (signals from first 180d warm-up end through 2025-12-31; none for Kraken),0,not measured,not measured,not measured,not measured to not measured,not measured%,0.00%,0.00%,not measured
+1h (supplement),BUS,holdout 2026,693,1.0,-69.0,-33.94,-72.7 to -65.1,6.3%,-99.18%,-99.18%,-10.03
+1h (supplement),BUS,2026-09+,89,4.6,-65.4,-7.55,-79.2 to -50.8,9.0%,-44.38%,-44.38%,-9.60
+1h (supplement),KT1,fit (signals from first 180d warm-up end through 2025-12-31; none for Kraken),0,not measured,not measured,not measured,not measured to not measured,not measured%,0.00%,0.00%,not measured
+1h (supplement),KT1,holdout 2026,693,1.0,-163.9,-80.65,-167.6 to -160.0,2.0%,-100.00%,-100.00%,-10.44
+1h (supplement),KT1,2026-09+,89,4.6,-160.3,-18.50,-174.2 to -145.8,4.5%,-76.34%,-76.34%,-10.26
+4h (supplement),BUS,fit (signals from first 180d warm-up end through 2025-12-31; none for Kraken),0,not measured,not measured,not measured,not measured to not measured,not measured%,0.00%,0.00%,not measured
+4h (supplement),BUS,holdout 2026,273,2.8,-67.2,-11.44,-80.1 to -53.9,17.6%,-84.33%,-85.17%,-8.62
+4h (supplement),BUS,2026-09+,47,12.2,-57.8,-3.04,-98.9 to -7.6,14.9%,-24.15%,-28.21%,-5.04
+4h (supplement),KT1,fit (signals from first 180d warm-up end through 2025-12-31; none for Kraken),0,not measured,not measured,not measured,not measured to not measured,not measured%,0.00%,0.00%,not measured
+4h (supplement),KT1,holdout 2026,273,2.8,-162.1,-27.60,-175.0 to -148.9,4.8%,-98.86%,-98.89%,-11.12
+4h (supplement),KT1,2026-09+,47,12.2,-152.8,-8.04,-193.8 to -102.5,10.6%,-51.69%,-52.95%,-9.37
+8h (supplement),BUS,fit (signals from first 180d warm-up end through 2025-12-31; none for Kraken),0,not measured,not measured,not measured,not measured to not measured,not measured%,0.00%,0.00%,not measured
+8h (supplement),BUS,holdout 2026,188,2.3,-67.7,-6.09,-87.0 to -48.2,20.2%,-72.70%,-73.87%,-5.68
+8h (supplement),BUS,2026-09+,38,-2.9,-72.9,-2.11,-105.5 to -42.0,15.8%,-24.91%,-24.92%,-4.16
+8h (supplement),KT1,fit (signals from first 180d warm-up end through 2025-12-31; none for Kraken),0,not measured,not measured,not measured,not measured to not measured,not measured%,0.00%,0.00%,not measured
+8h (supplement),KT1,holdout 2026,188,2.3,-162.6,-14.64,-182.0 to -143.1,9.0%,-95.52%,-95.58%,-9.82
+8h (supplement),KT1,2026-09+,38,-2.9,-167.9,-4.85,-200.5 to -136.9,13.2%,-47.89%,-47.89%,-8.13
+24h (primary),BUS,fit (signals from first 180d warm-up end through 2025-12-31; none for Kraken),0,not measured,not measured,not measured,not measured to not measured,not measured%,0.00%,0.00%,not measured
+24h (primary),BUS,holdout 2026,106,-2.1,-72.1,-3.07,-120.4 to -26.6,32.1%,-54.95%,-59.25%,-3.12
+24h (primary),BUS,2026-09+,27,-79.1,-149.1,-3.30,-215.0 to -84.0,18.5%,-33.84%,-36.13%,-5.82
+24h (primary),KT1,fit (signals from first 180d warm-up end through 2025-12-31; none for Kraken),0,not measured,not measured,not measured,not measured to not measured,not measured%,0.00%,0.00%,not measured
+24h (primary),KT1,holdout 2026,106,-2.1,-167.0,-7.12,-215.3 to -121.5,22.6%,-83.74%,-85.03%,-6.46
+24h (primary),KT1,2026-09+,27,-79.1,-244.1,-5.41,-309.9 to -179.0,11.1%,-49.07%,-50.38%,-8.10

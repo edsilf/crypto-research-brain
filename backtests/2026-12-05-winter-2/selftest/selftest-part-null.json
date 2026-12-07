@@ -1,0 +1,145 @@
+{
+ "part": "null",
+ "wall_s": 386.8765194416046,
+ "checks": [
+  {
+   "part": "null",
+   "name": "W2-A-DCA-PHASE on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 924,
+    "mean": -0.001325434248566076,
+    "ps": {
+     "random_day": 0.36633663366336633,
+     "phase_surrogate": 0.12871287128712872,
+     "shuffle": 0.2376237623762376
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-B-FIBGAP-13 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 2160,
+    "mean": -0.0027044718744497287,
+    "ps": {
+     "random_day_month": 0.594059405940594,
+     "anchor_offset": 0.009900990099009901
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-B-FIBGAP-21 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 1332,
+    "mean": -0.003772997795997755,
+    "ps": {
+     "random_day_month": 0.6336633663366337,
+     "anchor_offset": 0.7821782178217822
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-B-FIBGAP-34 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 828,
+    "mean": -0.005365798029225094,
+    "ps": {
+     "random_day_month": 0.9207920792079208,
+     "anchor_offset": 0.8217821782178217
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-B-FIBGAP-55 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 516,
+    "mean": -0.0036122459753214113,
+    "ps": {
+     "random_day_month": 0.21782178217821782,
+     "anchor_offset": 0.5742574257425742
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-C-FW-STRONG on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 152,
+    "mean": -0.0012656709595876587,
+    "ps": {
+     "phase_surrogate": 0.6633663366336634,
+     "random_entry": 0.36633663366336633,
+     "shuffle": 0.38613861386138615
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-C-FW-PHI on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 0,
+    "mean": null,
+    "ps": {
+     "primary_placebo": 1.0,
+     "random_entry": 1.0,
+     "shuffle": 1.0,
+     "phase_surrogate": 1.0
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-D-RANK-TOP3 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 271,
+    "mean": -0.001456763806138728,
+    "ps": {
+     "random_rank": 1.0,
+     "phase_surrogate": 0.5247524752475248,
+     "random_entry": 0.9405940594059405,
+     "shuffle": 0.801980198019802
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-D-RANK-TOP5 on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 415,
+    "mean": -0.001277393413301192,
+    "ps": {
+     "random_rank": 1.0,
+     "phase_surrogate": 0.4158415841584158,
+     "random_entry": 0.7326732673267327,
+     "shuffle": 0.6336633663366337
+    }
+   }
+  },
+  {
+   "part": "null",
+   "name": "W2-E-COMP-4h on pure random walks does not pass G5 (some gating control p > 0.05 or no trades)",
+   "ok": true,
+   "info": {
+    "n": 14,
+    "mean": 0.00019498574845171912,
+    "ps": {
+     "primary_placebo": 0.36633663366336633,
+     "random_entry": 0.07920792079207921,
+     "shuffle": 0.10891089108910891
+    }
+   }
+  }
+ ]
+}

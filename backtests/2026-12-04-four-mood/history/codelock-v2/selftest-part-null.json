@@ -1,0 +1,627 @@
+{
+ "part": "null",
+ "written": "2026-12-04T22:57:02-07:00",
+ "elapsed_s": 29.8,
+ "n_checks": 1,
+ "n_pass": 1,
+ "checks": [
+  {
+   "name": "h_null_multi_seed_false_positive_rate",
+   "pass_": true,
+   "cells": 60,
+   "full_passes": 0,
+   "t_gate_gt3": 0,
+   "t_gate_cells": 56,
+   "theory_t_gt3_one_sided": 0.0013498980316300933,
+   "p_rand_n": 46,
+   "p_rand_share_le_005": 0.08695652173913043,
+   "p_rand_ks_uniform_p": 0.09974821641422471,
+   "note": "C1 p on driftless data with a regime-selected entry set; KS reported as information"
+  }
+ ],
+ "extra": {
+  "null": [
+   {
+    "seed": 21,
+    "member": "FM-FULL|AAA",
+    "trades": 123,
+    "t_gate": -1.226075863510273,
+    "screen": false,
+    "p_rand": 0.6318407960199005,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 21,
+    "member": "FM-CALM|AAA",
+    "trades": 55,
+    "t_gate": 0.38070912840014814,
+    "screen": false,
+    "p_rand": 0.39800995024875624,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 21,
+    "member": "FM-RANGE|AAA",
+    "trades": 63,
+    "t_gate": -1.8365830775401006,
+    "screen": false,
+    "p_rand": 0.6467661691542289,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 21,
+    "member": "FM-NERV|AAA",
+    "trades": 4,
+    "t_gate": -4.398623381775696,
+    "screen": false,
+    "p_rand": 0.9900497512437811,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 21,
+    "member": "FM-FULL|BASKET",
+    "trades": 353,
+    "t_gate": -0.7418400979321487,
+    "screen": false,
+    "p_rand": 0.40298507462686567,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 21,
+    "member": "RF-HOLD|AAA",
+    "trades": 263,
+    "t_gate": -2.1991635284212765,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 22,
+    "member": "FM-FULL|AAA",
+    "trades": 131,
+    "t_gate": 0.9624286786544873,
+    "screen": false,
+    "p_rand": 0.22388059701492538,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 22,
+    "member": "FM-CALM|AAA",
+    "trades": 72,
+    "t_gate": 1.3018647799302354,
+    "screen": false,
+    "p_rand": 0.24378109452736318,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 22,
+    "member": "FM-RANGE|AAA",
+    "trades": 55,
+    "t_gate": 0.7570960914482533,
+    "screen": false,
+    "p_rand": 0.2736318407960199,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 22,
+    "member": "FM-NERV|AAA",
+    "trades": 4,
+    "t_gate": -16.697774650611176,
+    "screen": false,
+    "p_rand": 0.9850746268656716,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 22,
+    "member": "FM-FULL|BASKET",
+    "trades": 374,
+    "t_gate": -0.4395187390561411,
+    "screen": false,
+    "p_rand": 0.24378109452736318,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 22,
+    "member": "RF-HOLD|AAA",
+    "trades": 225,
+    "t_gate": -1.2573087077238874,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 23,
+    "member": "FM-FULL|AAA",
+    "trades": 122,
+    "t_gate": -1.2630829865071702,
+    "screen": false,
+    "p_rand": 0.6169154228855721,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 23,
+    "member": "FM-CALM|AAA",
+    "trades": 67,
+    "t_gate": -1.2294014336859884,
+    "screen": false,
+    "p_rand": 0.6218905472636815,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 23,
+    "member": "FM-RANGE|AAA",
+    "trades": 56,
+    "t_gate": -0.17499990433614454,
+    "screen": false,
+    "p_rand": 0.36318407960199006,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 23,
+    "member": "FM-NERV|AAA",
+    "trades": 2,
+    "t_gate": null,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 23,
+    "member": "FM-FULL|BASKET",
+    "trades": 365,
+    "t_gate": -0.9628412500021835,
+    "screen": false,
+    "p_rand": 0.48756218905472637,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 23,
+    "member": "RF-HOLD|AAA",
+    "trades": 284,
+    "t_gate": -1.0946741776485363,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 24,
+    "member": "FM-FULL|AAA",
+    "trades": 116,
+    "t_gate": 0.31744482619579434,
+    "screen": false,
+    "p_rand": 0.13930348258706468,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 24,
+    "member": "FM-CALM|AAA",
+    "trades": 58,
+    "t_gate": 0.9471961899940831,
+    "screen": false,
+    "p_rand": 0.05970149253731343,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 24,
+    "member": "FM-RANGE|AAA",
+    "trades": 67,
+    "t_gate": -1.15987450577529,
+    "screen": false,
+    "p_rand": 0.5572139303482587,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 24,
+    "member": "FM-NERV|AAA",
+    "trades": 1,
+    "t_gate": null,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 24,
+    "member": "FM-FULL|BASKET",
+    "trades": 394,
+    "t_gate": 1.3864244681032174,
+    "screen": false,
+    "p_rand": 0.009950248756218905,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 24,
+    "member": "RF-HOLD|AAA",
+    "trades": 241,
+    "t_gate": -0.17606362058892097,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 25,
+    "member": "FM-FULL|AAA",
+    "trades": 98,
+    "t_gate": 1.0232199781233982,
+    "screen": false,
+    "p_rand": 0.01990049751243781,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 25,
+    "member": "FM-CALM|AAA",
+    "trades": 47,
+    "t_gate": 1.6220794046158333,
+    "screen": false,
+    "p_rand": 0.03482587064676617,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 25,
+    "member": "FM-RANGE|AAA",
+    "trades": 48,
+    "t_gate": -1.7690597179437504,
+    "screen": false,
+    "p_rand": 0.6417910447761194,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 25,
+    "member": "FM-NERV|AAA",
+    "trades": 4,
+    "t_gate": 0.4349202435163949,
+    "screen": false,
+    "p_rand": 0.05472636815920398,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 25,
+    "member": "FM-FULL|BASKET",
+    "trades": 321,
+    "t_gate": 0.5009345445495724,
+    "screen": false,
+    "p_rand": 0.0845771144278607,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 25,
+    "member": "RF-HOLD|AAA",
+    "trades": 265,
+    "t_gate": 0.799837691577626,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 26,
+    "member": "FM-FULL|AAA",
+    "trades": 110,
+    "t_gate": -0.27027193733068444,
+    "screen": false,
+    "p_rand": 0.4925373134328358,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 26,
+    "member": "FM-CALM|AAA",
+    "trades": 70,
+    "t_gate": -1.6857619863684377,
+    "screen": false,
+    "p_rand": 0.7064676616915423,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 26,
+    "member": "FM-RANGE|AAA",
+    "trades": 39,
+    "t_gate": -2.186977879851397,
+    "screen": false,
+    "p_rand": 0.8109452736318408,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 26,
+    "member": "FM-NERV|AAA",
+    "trades": 3,
+    "t_gate": 2.3335433138631068,
+    "screen": false,
+    "p_rand": 0.014925373134328358,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 26,
+    "member": "FM-FULL|BASKET",
+    "trades": 346,
+    "t_gate": 0.003498762435204378,
+    "screen": false,
+    "p_rand": 0.32338308457711445,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 26,
+    "member": "RF-HOLD|AAA",
+    "trades": 239,
+    "t_gate": -1.39829215151445,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 27,
+    "member": "FM-FULL|AAA",
+    "trades": 120,
+    "t_gate": -2.0308715651878066,
+    "screen": false,
+    "p_rand": 0.6616915422885572,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 27,
+    "member": "FM-CALM|AAA",
+    "trades": 42,
+    "t_gate": -0.07419428173786771,
+    "screen": false,
+    "p_rand": 0.4427860696517413,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 27,
+    "member": "FM-RANGE|AAA",
+    "trades": 75,
+    "t_gate": -2.574857957177601,
+    "screen": false,
+    "p_rand": 0.7213930348258707,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 27,
+    "member": "FM-NERV|AAA",
+    "trades": 3,
+    "t_gate": -2.409272900548878,
+    "screen": false,
+    "p_rand": 0.9552238805970149,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 27,
+    "member": "FM-FULL|BASKET",
+    "trades": 335,
+    "t_gate": 0.22064620955755135,
+    "screen": false,
+    "p_rand": 0.18407960199004975,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 27,
+    "member": "RF-HOLD|AAA",
+    "trades": 267,
+    "t_gate": -0.18626372849657474,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 28,
+    "member": "FM-FULL|AAA",
+    "trades": 110,
+    "t_gate": -0.15002951197570968,
+    "screen": false,
+    "p_rand": 0.34328358208955223,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 28,
+    "member": "FM-CALM|AAA",
+    "trades": 53,
+    "t_gate": 0.5107528572448686,
+    "screen": false,
+    "p_rand": 0.23383084577114427,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 28,
+    "member": "FM-RANGE|AAA",
+    "trades": 55,
+    "t_gate": -1.1122782515442655,
+    "screen": false,
+    "p_rand": 0.5174129353233831,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 28,
+    "member": "FM-NERV|AAA",
+    "trades": 1,
+    "t_gate": null,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 28,
+    "member": "FM-FULL|BASKET",
+    "trades": 336,
+    "t_gate": -0.5349630315462897,
+    "screen": false,
+    "p_rand": 0.3582089552238806,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 28,
+    "member": "RF-HOLD|AAA",
+    "trades": 271,
+    "t_gate": -0.8380863088559389,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 29,
+    "member": "FM-FULL|AAA",
+    "trades": 104,
+    "t_gate": -1.3623049225156736,
+    "screen": false,
+    "p_rand": 0.5771144278606966,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 29,
+    "member": "FM-CALM|AAA",
+    "trades": 46,
+    "t_gate": 0.07993565339509948,
+    "screen": false,
+    "p_rand": 0.35323383084577115,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 29,
+    "member": "FM-RANGE|AAA",
+    "trades": 63,
+    "t_gate": -2.5906282200814874,
+    "screen": false,
+    "p_rand": 0.7064676616915423,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 29,
+    "member": "FM-NERV|AAA",
+    "trades": 1,
+    "t_gate": null,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 29,
+    "member": "FM-FULL|BASKET",
+    "trades": 353,
+    "t_gate": -2.2828040609995353,
+    "screen": false,
+    "p_rand": 0.736318407960199,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 29,
+    "member": "RF-HOLD|AAA",
+    "trades": 253,
+    "t_gate": -0.660444620182921,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 30,
+    "member": "FM-FULL|AAA",
+    "trades": 112,
+    "t_gate": -1.1442315500072802,
+    "screen": false,
+    "p_rand": 0.47761194029850745,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 30,
+    "member": "FM-CALM|AAA",
+    "trades": 63,
+    "t_gate": -1.2416009286081593,
+    "screen": false,
+    "p_rand": 0.5522388059701493,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 30,
+    "member": "FM-RANGE|AAA",
+    "trades": 49,
+    "t_gate": -1.4531215495276335,
+    "screen": false,
+    "p_rand": 0.5323383084577115,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 30,
+    "member": "FM-NERV|AAA",
+    "trades": 3,
+    "t_gate": 2.5789727802781623,
+    "screen": false,
+    "p_rand": 0.1044776119402985,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 30,
+    "member": "FM-FULL|BASKET",
+    "trades": 361,
+    "t_gate": -1.2105303314547664,
+    "screen": false,
+    "p_rand": 0.4079601990049751,
+    "p_combined": null,
+    "full_pass": false
+   },
+   {
+    "seed": 30,
+    "member": "RF-HOLD|AAA",
+    "trades": 243,
+    "t_gate": 0.4116500382705016,
+    "screen": false,
+    "p_rand": null,
+    "p_combined": null,
+    "full_pass": false
+   }
+  ]
+ },
+ "synthetic_only": true
+}

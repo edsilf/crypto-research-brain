@@ -1,0 +1,175 @@
+{
+ "measured_at": "2026-12-03T22:18:27.479971-07:00",
+ "method": "20 snapshots 5s apart of public L2 books (Kraken GET /0/public/Depth count=500; Coinbase Exchange GET /products/<p>/book?level=2 (top 50 levels/side)); spread = (best ask - best bid)/mid (full, bps); slippage per side = (VWAP of walking the book for the notional - best touch)/mid (bps); notional $1,000 and $10,000",
+ "venues": {
+  "kraken_BTC": {
+   "n": 20,
+   "spread_bps_median": 0.019400110014032447,
+   "spread_bps_p90": 1.94910826939417,
+   "spread_bps_max": 2.405879659451897,
+   "slip_side_bps": {
+    "1000": {
+     "median": 0.37039400067420836,
+     "p90": 0.8686071914459098,
+     "n_valid": 20
+    },
+    "10000": {
+     "median": 0.8917628975021585,
+     "p90": 1.5036510591103047,
+     "n_valid": 20
+    }
+   }
+  },
+  "kraken_ETH": {
+   "n": 20,
+   "spread_bps_median": 0.06350355465238616,
+   "spread_bps_p90": 0.660330872222097,
+   "spread_bps_max": 2.856843568769275,
+   "slip_side_bps": {
+    "1000": {
+     "median": 0.0,
+     "p90": 0.47776901322172194,
+     "n_valid": 20
+    },
+    "10000": {
+     "median": 0.48461278720355805,
+     "p90": 0.9678116954138781,
+     "n_valid": 20
+    }
+   }
+  },
+  "coinbase_BTC": {
+   "n": 20,
+   "spread_bps_median": 0.0019344131780574636,
+   "spread_bps_p90": 0.0019373079768653,
+   "spread_bps_max": 0.20108477502110872,
+   "slip_side_bps": {
+    "1000": {
+     "median": 0.14351946443300642,
+     "p90": 0.45349993778064956,
+     "n_valid": 20
+    },
+    "10000": {
+     "median": 0.3725452165861006,
+     "p90": 0.7568127169255237,
+     "n_valid": 20
+    }
+   }
+  },
+  "coinbase_ETH": {
+   "n": 20,
+   "spread_bps_median": 1.0182359824511917,
+   "spread_bps_p90": 1.4011373717313123,
+   "spread_bps_max": 1.4018721365170312,
+   "slip_side_bps": {
+    "1000": {
+     "median": 3.616994452078534e-13,
+     "p90": 0.5654972951994265,
+     "n_valid": 20
+    },
+    "10000": {
+     "median": 0.36626886424882876,
+     "p90": 0.8075583438236885,
+     "n_valid": 20
+    }
+   }
+  }
+ },
+ "cost_rows": {
+  "binance_us|BTC|$1000": {
+   "fee_rt_bps": 4.0,
+   "spread_bps": 1.94910826939417,
+   "slip_rt_bps": 1.7372143828918196,
+   "total_rt_bps": 7.686322652285989,
+   "basis": "fee table (taker-taker) + p90 full spread + 2 x p90 per-side slippage, measured on Kraken book (proxy for Binance.US)"
+  },
+  "binance_us|BTC|$10000": {
+   "fee_rt_bps": 4.0,
+   "spread_bps": 1.94910826939417,
+   "slip_rt_bps": 3.0073021182206094,
+   "total_rt_bps": 8.95641038761478,
+   "basis": "fee table (taker-taker) + p90 full spread + 2 x p90 per-side slippage, measured on Kraken book (proxy for Binance.US)"
+  },
+  "kraken_t1|BTC|$1000": {
+   "fee_rt_bps": 160.0,
+   "spread_bps": 1.94910826939417,
+   "slip_rt_bps": 1.7372143828918196,
+   "total_rt_bps": 163.68632265228598,
+   "basis": "fee table (taker-taker) + p90 full spread + 2 x p90 per-side slippage, measured on Kraken book"
+  },
+  "kraken_t1|BTC|$10000": {
+   "fee_rt_bps": 160.0,
+   "spread_bps": 1.94910826939417,
+   "slip_rt_bps": 3.0073021182206094,
+   "total_rt_bps": 164.9564103876148,
+   "basis": "fee table (taker-taker) + p90 full spread + 2 x p90 per-side slippage, measured on Kraken book"
+  },
+  "binance_us|ETH|$1000": {
+   "fee_rt_bps": 4.0,
+   "spread_bps": 0.660330872222097,
+   "slip_rt_bps": 0.9555380264434439,
+   "total_rt_bps": 5.615868898665541,
+   "basis": "fee table (taker-taker) + p90 full spread + 2 x p90 per-side slippage, measured on Kraken book (proxy for Binance.US)"
+  },
+  "binance_us|ETH|$10000": {
+   "fee_rt_bps": 4.0,
+   "spread_bps": 0.660330872222097,
+   "slip_rt_bps": 1.9356233908277563,
+   "total_rt_bps": 6.595954263049854,
+   "basis": "fee table (taker-taker) + p90 full spread + 2 x p90 per-side slippage, measured on Kraken book (proxy for Binance.US)"
+  },
+  "kraken_t1|ETH|$1000": {
+   "fee_rt_bps": 160.0,
+   "spread_bps": 0.660330872222097,
+   "slip_rt_bps": 0.9555380264434439,
+   "total_rt_bps": 161.61586889866552,
+   "basis": "fee table (taker-taker) + p90 full spread + 2 x p90 per-side slippage, measured on Kraken book"
+  },
+  "kraken_t1|ETH|$10000": {
+   "fee_rt_bps": 160.0,
+   "spread_bps": 0.660330872222097,
+   "slip_rt_bps": 1.9356233908277563,
+   "total_rt_bps": 162.59595426304983,
+   "basis": "fee table (taker-taker) + p90 full spread + 2 x p90 per-side slippage, measured on Kraken book"
+  }
+ },
+ "coinbase_advanced": "Intro 0.50% maker / 0.90% taker verified 2026-12-03 (snapshots/2026-12-03-2222MST-coinbase_fees.txt sha256 10362695eb5dcc2b56d7c2848179457240c429c4267ca663490f13e8ec363b91 and official page https://www.coinbase.com/advanced-vip snapshot 2026-12-03-2258MST-coinbase-advanced-vip.html sha256 c9fb1a5857125e7646a84554fa81e337217ef9a85bd7c5e66aad448e8d95f7f2). Sensitivity only; never pass/fail. Buy/Convert remains not measured.",
+ "excluded": "instant-buy/Kraken+/OCBS routes excluded; old 0.70% default and 10bps+5bps default not used",
+ "fee_verification": {
+  "verified_at": "2026-12-03 22:58 MST",
+  "note": "Official public fee pages fetched with curl (UA crypto-backtester-research/1.0), HTTP 200. Citation record only; does not change pass/fail costs. Buy/Convert remains not measured. Nothing here loosens the 70 bps floor or the 2x hurdle.",
+  "binance_us": {
+   "page": "https://www.binance.us/fees",
+   "snapshot": "references/snapshots/2026-12-03-2258MST-binanceus-fees.html",
+   "sha256": "94a7884db8c4fe7c2da27e1ed51eeea10f438dc32268fece26f73d42e4ca1bff",
+   "confirmed": "0% maker and 0.02% taker on all other pairs (non-Tier-0, includes BTC/ETH); taker-taker 0.04% RT"
+  },
+  "kraken_pro_t1": {
+   "page": "https://www.kraken.com/pro/fees",
+   "snapshot": "references/snapshots/2026-12-03-2258MST-kraken-pro-fees.html",
+   "sha256": "ad117b429d9f0e054da1b6f95c6039b416e274c542dae1fcfb55fc1dff394c6b",
+   "confirmed": "Spot fees, Tier 1: 0.40% maker, 0.80% taker; taker-taker 1.60% RT"
+  },
+  "coinbase_advanced_intro": {
+   "pages": [
+    {
+     "source": "live-tier snapshot",
+     "path": "references/snapshots/2026-12-03-2222MST-coinbase_fees.txt",
+     "sha256": "10362695eb5dcc2b56d7c2848179457240c429c4267ca663490f13e8ec363b91",
+     "confirmed": "Intro, maker 0.50%, taker 0.90%, no promotion, 30-day volume 0"
+    },
+    {
+     "source": "official public table",
+     "page": "https://www.coinbase.com/advanced-vip",
+     "path": "references/snapshots/2026-12-03-2258MST-coinbase-advanced-vip.html",
+     "sha256": "c9fb1a5857125e7646a84554fa81e337217ef9a85bd7c5e66aad448e8d95f7f2",
+     "confirmed": "Intro >= $0: Spot Maker 0.5000%, Spot Taker 0.9000%"
+    }
+   ],
+   "label": "verified; the previous 'unverified' label is dropped"
+  },
+  "buy_convert": "not measured",
+  "verification_note": "references/snapshots/2026-12-03-2258MST-fee-verification-note.md",
+  "verification_note_sha256": "c37166e6709d82ec0be44eb869a33b9e6181fa2c2731c03c269e44bf9971344a"
+ }
+}

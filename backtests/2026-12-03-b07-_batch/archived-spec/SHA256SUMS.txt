@@ -1,0 +1,2 @@
+2958bbcc1b7075e827456251579b51f6bd8315f17ceaed09a10b43c5c0c7d32e  <brain-root>/backtests/2026-12-03-b07-_batch/archived-spec/2026-12-03-batch-07-broad-sweep.DRAFT-2958bbcc.md
+9ac5a11a7de515202e8f2926deff8e9fd3d2c323f4f50ae21d8e591f3dfe13e1  <brain-root>/backtests/2026-12-03-b07-_batch/archived-spec/2026-12-03-batch-07-broad-sweep.LIVE-at-archive.md

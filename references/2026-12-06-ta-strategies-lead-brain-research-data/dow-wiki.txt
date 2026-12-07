@@ -1,0 +1,539 @@
+
+From Wikipedia, the free encyclopedia
+Stock market trading theory
+The 
+Dow theory
+ on stock price movement is the precursor to 
+technical analysis
+ and is also part of modern technical analysis.
+[
+1
+]
+ The theory was derived from 255 editorials in 
+The Wall Street Journal
+ written by 
+Charles H. Dow
+ (1851–1902), journalist, founder and first editor of  
+The Wall Street Journal
+ and co-founder of 
+Dow Jones & Company
+.
+[
+2
+]
+ Following Dow's death,  
+William Peter Hamilton
+, Robert Rhea and E. George Schaefer organized and collectively represented Dow theory, based on Dow's editorials. Dow himself never used the term 
+Dow theory
+ nor presented it as a trading system.
+The six basic tenets of Dow theory as summarized by Hamilton, Rhea, and Schaefer are described below.
+Six basic tenets of Dow theory
+[
+edit
+]
+The market has three movements
+[
+3
+]
+(
+1
+) The "main movement", primary movement or major trend may last from less than a year to several years.  It can be bullish or bearish.
+(
+2
+) The "medium swing", secondary reaction or intermediate reaction may last from ten days to three months and generally retraces from 33% to 66% of the primary price change since the previous medium swing or start of the main movement.
+(
+3
+) The "short swing" or minor movement varies with opinion from hours to a month or more.  The three movements may be simultaneous, for instance, a daily minor movement in a bearish secondary reaction in a bullish primary movement.
+Market trends
+ have three phases
+[
+4
+]
+Dow theory asserts that major market trends are composed of three phases: an accumulation phase, a public participation (or absorption) phase, and a distribution phase.  The accumulation phase (
+phase 1
+) is a period when investors "in the know" are actively buying (selling) stock against the general opinion of the market. During this phase, the stock price does not change much because these investors are in the minority demanding (absorbing) stock that the market at large is supplying (releasing). Eventually, the market catches on to these astute investors and a rapid price change occurs (
+phase 2
+). This occurs when trend followers and other technically oriented investors participate. This phase continues until rampant speculation occurs. At this point, the astute investors begin to distribute their holdings to the market (
+phase 3
+).
+The stock market discounts all news
+[
+5
+]
+Stock prices quickly incorporate new information as soon as it becomes available. Once news is released, stock prices will change to reflect this new information. On this point, Dow theory agrees with one of the premises of the 
+efficient-market hypothesis
+.
+Stock market averages must confirm each other
+[
+6
+]
+In Dow's  time, the US was a growing industrial power. The US had population centers but factories were scattered throughout the country. Factories had to ship their goods to market, usually by rail. Dow's first stock averages were an index of industrial (manufacturing) companies and rail companies. To Dow, a bull market in industrials could not occur unless the railway average rallied as well, usually first. According to this logic, if manufacturers' profits are rising, it follows that they are producing more. If they produce more, then they have to ship more goods to consumers. Hence, if an investor is looking for signs of health in manufacturers, he or she should look at the performance of the companies that ship their output to market, the railroads. The two averages should be moving in the same direction. When the performance of the averages diverges, it is a warning that change is in the air.
+Both 
+Barron's Magazine
+ and 
+The Wall Street Journal
+ still publish the daily performance of the 
+Dow Jones Transportation Average
+ in chart form.  The index contains major railroads, shipping companies, and air freight carriers in the US.
+Trends are confirmed by volume
+[
+6
+]
+Dow believed that volume confirmed price trends. When prices move on low volume, there could be many different explanations. An overly aggressive seller could be present for example. But when price movements are accompanied by high volume, Dow believed this represented the "true" market view. If many participants are active in a particular security, and the price moves significantly in one direction, Dow maintained that this was the direction in which the market anticipated continued movement. To him, it was a signal that a trend is developing.
+Trends exist until definitive signals prove that they have ended
+[
+7
+]
+Dow believed that trends existed despite "market noise". Markets might temporarily move in the direction opposite to the trend, but they will soon resume the prior move. The trend should be given the benefit of the doubt during these reversals. Determining whether a reversal is the start of a new trend or a temporary movement in the current trend is not easy. Dow Theorists often disagree in this determination. Technical analysis tools attempt to clarify this but they can be interpreted differently by different investors.
+Analysis
+[
+edit
+]
+Alfred Cowles
+ in a study in 
+Econometrica
+ in 1934 showed that trading based upon the editorial advice would have resulted in earning less than a buy-and-hold strategy using a well diversified 
+portfolio
+. Cowles concluded that a buy-and-hold strategy produced 15.5% annualized returns from 1902 to 1929 while the Dow theory strategy produced annualized returns of 12%.
+After numerous studies supported Cowles over the following years, many academics stopped studying Dow theory believing Cowles's results were conclusive. In recent years Cowles' conclusions have been revisited.  William Goetzmann, Stephen Brown, and Alok Kumar believe that Cowles' study was incomplete
+[
+8
+]
+[
+9
+]
+ and that 
+W.P. Hamilton's
+ application of the Dow theory from 1902 to 1929 produced excess risk-adjusted returns.
+[
+10
+]
+  Specifically, the study from Goetzman and Brown found the return of a buy-and-hold strategy was higher than that of a Dow theory portfolio by 2%, but the riskiness and 
+volatility
+ of the Dow theory portfolio was lower, so that the Dow theory portfolio produced higher risk-adjusted returns according to their study.
+[
+10
+]
+See also
+[
+edit
+]
+William Peter Hamilton
+– Fourth editor of 
+The Wall Street Journal
+, stock-market analyst
+References
+[
+edit
+]
+↑
+"Dow Theory | Principles & Uses in Technical Analysis | Britannica Money"
+. 
+Encyclopedia Britannica
+. Retrieved 
+2025-11-01
+.
+↑
+"Dow theory: Meaning, Criticisms & Real-World Uses"
+. 
+Diversification.com
+. Retrieved 
+2025-11-01
+.
+↑
+Murphy, John J. (1999). 
+Technical Analysis of the Financial Markets
+ (Revised
+ed.). Penguin Group USA. p.
+25. 
+ISBN
+978-0735200661
+.
+↑
+Murphy, John J. (1999). 
+Technical Analysis of the Financial Markets
+ (Revised
+ed.). Penguin Group USA. p.
+26. 
+ISBN
+978-0735200661
+.
+↑
+Murphy, John J. (1999). 
+Technical Analysis of the Financial Markets
+ (Revised
+ed.). Penguin Group USA. p.
+24. 
+ISBN
+978-0735200661
+.
+1
+2
+Murphy, John J. (1999). 
+Technical Analysis of the Financial Markets
+ (Revised
+ed.). Penguin Group USA. p.
+27. 
+ISBN
+978-0735200661
+.
+↑
+Murphy, John J. (1999). 
+Technical Analysis of the Financial Markets
+ (Revised
+ed.). Penguin Group USA. p.
+28. 
+ISBN
+978-0735200661
+.
+↑
+"
+"More Proof For the Dow Theory", The New York Times, 9/6/98"
+. Archived from 
+the original
+ on 2010-11-24
+. Retrieved 
+2006-07-16
+.
+↑
+Hulbert, Mark (6 September 1998). 
+"VIEWPOINT; More Proof for the Dow Theory"
+. 
+The New York Times
+.
+1
+2
+"The Dow Theory: William Peter Hamilton's Record Reconsidered"
+. Archived from 
+the original
+ on 2010-10-27
+. Retrieved 
+2007-12-07
+.
+Further reading
+[
+edit
+]
+Scott Peterson
+: 
+The Wall Street Journal
+,
+Technically, A Challenge for Blue Chips
+, Vol. 250, No. 122, November 23, 2007.
+External links
+[
+edit
+]
+Principles of the Dow Theory
+Review of the Dow Theory
+Goetzmann's Dow Page
+   Includes a link to Dow's editorials and links to numerous articles describing support of Dow Theory
+Richard Russell's Dow Theory letters
+ weekly newsletter and charts.
+Record of Dow Theory Signals
+Dow Theory blog and definition
+Dow Theory blog with evaluation of the Rhea's and Schannep's Dow Theory outperformance versus buy and hold since 1896
+Books by Dow theorists
+[
+edit
+]
+Dow Theory for the 21st Century, by Jack Schannep 
+Dow Theory Today, by Richard Russell 
+The Dow Theory, by Robert Rhea 
+v
+t
+e
+Technical analysis
+Concepts
+Breakout
+Dead cat bounce
+Dow theory
+Elliott wave principle
+Market trend
+Charts
+Candlestick
+Renko
+Kagi
+Line
+Open-high-low-close
+Point and figure
+Line break
+Patterns
+Chart
+Broadening top
+Cup and handle
+Double top and double bottom
+Flag and pennant
+Gap
+Head and shoulders
+Island reversal
+Price channels
+Triangle
+Triple top and triple bottom
+Wedge pattern
+Candlestick
+Simple
+Doji
+Complex
+Hikkake pattern
+Morning star
+Three black crows
+Three white soldiers
+Point and figure
+Bull trap
+Bear trap
+Indicators
+Support 
+&
+resistance
+Fibonacci retracement
+Pivot point
+ (PP)
+Trend
+Average directional index
+ (A.D.X.)
+Commodity channel index
+ (CCI)
+Detrended price oscillator
+ (DPO)
+Know sure thing oscillator
+ (KST)
+Ichimoku Kinkō Hyō
+Moving average convergence/divergence
+ (MACD)
+Mass index
+Moving average
+ (MA)
+Parabolic SAR
+ (SAR)
+Smart money index
+ (SMI)
+Trend line
+Trix
+Vortex indicator
+ (VI)
+Momentum
+Money flow index
+ (MFI)
+Relative strength index
+ (RSI)
+Stochastic oscillator
+True strength index
+ (TSI)
+Ultimate oscillator
+Williams %R
+ (%R)
+Volume
+Accumulation/distribution line
+Ease of movement
+ (EMV)
+Force index
+ (FI)
+Negative volume index
+ (NVI)
+On-balance volume
+ (OBV)
+Put/call ratio
+ (PCR)
+Volume–price trend
+ (VPT)
+Volatility
+Average true range
+ (ATR)
+Bollinger Bands
+ (BB)
+Donchian channel
+Keltner channel
+CBOE Market Volatility Index
+ (VIX)
+VolDex
+Standard deviation
+ (σ)
+Breadth
+Advance–decline line
+ (ADL)
+Arms index
+ (TRIN)
+McClellan oscillator
+Other
+Coppock curve
+Ulcer index
+Analysts
+John Bollinger
+Ned Davis
+Charles Dow
+Ralph Nelson Elliott
+Bob Farrell
+John Murphy
+Mark Hulbert
+v
+t
+e
+Financial markets
+Types of 
+markets
+Primary market
+Secondary market
+Third market
+Fourth market
+Types of 
+stocks
+Common stock
+Golden share
+Preferred stock
+Restricted stock
+Tracking stock
+Share capital
+Authorised capital
+Issued shares
+Shares outstanding
+Treasury stock
+Participants
+Broker
+Floor broker
+Inter-dealer broker
+Broker-dealer
+Market maker
+Trader
+Floor trader
+Proprietary trader
+Quantitative analyst
+Investor
+Hedger
+Speculator
+Arbitrager
+Scalper
+Regulator
+Trading venues
+Exchange
+List of major stock exchanges
+Over-the-counter
+ (off-exchange)
+Alternative trading system
+ (ATS)
+Multilateral trading facility
+ (MTF)
+Electronic communication network
+ (ECN)
+Direct market access
+ (DMA)
+Straight-through processing
+ (STP)
+Dark pool
+ (private exchange)
+Crossing network
+Liquidity aggregator
+Stock valuation
+Alpha
+Arbitrage pricing theory
+ (APT)
+Beta
+Buffett indicator
+ (Cap-to-GDP)
+Book value
+ (BV)
+Capital asset pricing model
+ (CAPM)
+Capital market line
+ (CML)
+Dividend discount model
+ (DDM)
+Dividend yield
+Earnings yield
+EV/EBITDA
+Fed model
+Net asset value
+ (NAV)
+Security characteristic line
+Security market line
+ (SML)
+T-model
+Trading theories
+ and 
+strategies
+Algorithmic trading
+Buy and hold
+Contrarian investing
+Dollar cost averaging
+Efficient-market hypothesis
+ (EMH)
+Fundamental analysis
+Growth stock
+Market timing
+Modern portfolio theory
+ (MPT)
+Momentum investing
+Mosaic theory
+Pairs trade
+Post-modern portfolio theory
+ (PMPT)
+Random walk hypothesis
+ (RMH)
+Sector rotation
+Style investing
+Swing trading
+Technical analysis
+Trend following
+Value averaging
+Value investing
+Quantitative analysis (finance)
+Related terms
+Bid–ask spread
+Block trade
+Cross listing
+Dividend
+Dual-listed company
+DuPont analysis
+Efficient frontier
+Financial law
+Flight-to-quality
+Government bond
+Greenspan put
+Haircut
+Initial public offering
+ (IPO)
+Long
+Mandatory offer
+Margin
+Market anomaly
+Market capitalization
+Market depth
+Market manipulation
+Market trend
+Mean reversion
+Momentum
+Open outcry
+Order book
+Position
+Public float
+Public offering
+Rally
+Returns-based style analysis
+Reverse stock split
+Share repurchase
+Shareholder value
+Short selling
+Short squeeze
+Slippage
+Speculation
+Squeeze-out
+Stock dilution
+Stock exchange
+Stock market index
+Stock split
+Stock swap
+Trade
+Tender offer
+Uptick rule
+Volatility
+Voting interest
+Yield
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Dow_theory&oldid=1374792957
+"
+Category
+: 
+Technical analysis
+Hidden categories: 
+Articles with short description
+Short description is different from Wikidata

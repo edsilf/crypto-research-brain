@@ -1,0 +1,1 @@
+Hours since last write (2026-12-06 18:50:01 MST): pulse_L1 0.00h (0 min), pulse_depth10 0.00h (0 min), spread_logger 0.08h (5 min), depth_logger 0.05h (3 min), item1_defillama 3.79h, whale_snapshot 10.51h, live_macro 43.57h.

@@ -1,0 +1,92 @@
+
+	Bitcoin’s Range Holds Ahead of Two Major Tests - Bitfinex blog
+	Skip to content
+								Scan to download
+the Bitfinex app							
+								More Info							
+						Log in					
+						Sign up					
+												English
+														Español
+														Tiếng Việt
+														繁體中文
+						Log in					
+						Sign up					
+											English										
+											Español										
+											Tiếng Việt										
+											繁體中文										
+						All					
+							Industry News						
+							Bitfinex Alpha						
+							Products						
+							Announcements						
+							Education						
+							Bitfinex Securities						
+Bitcoin’s Range Holds Ahead of Two Major Tests
+		02 December, 2026	
+		Share
+			Share on Facebook
+			Share on X
+			Share on LinkedIn
+Two sessions into the week, bitcoin remains in a narrow band within the $55,450 to $63,020 range we outlined in Monday’s Bitfinex Alpha. Since 24 November, bitcoin has traded between the 25 November low of $57,336 and the 27 November high of $62,250, and volatility has fallen to its lowest level in six weeks. November closed at $59,610, down 23.2 percent on the month.
+We do not expect this calm to last much longer. The November jobs report on 4 December and the Federal Reserve decision on 9 December are the next major events that could change the outlook for interest rates, and options are pricing in a wider range around these events. 
+In this week’s Intelligence Update, we ask: how is the selling pressure evolving, and what would move bitcoin out of its range in either direction?
+Figure 1. Bitfinex BTC/USD daily chart with the short-term holder cost basis and the realised price (Source: Bitfinex)
+Market Structure: Temporary Resilience Under Pressure
+Monday’s report identified three conditions that would support our base case of further range trading with risks skewed towards a retest of the 21 November low of $55,501. Currently, the market situation is as follows:
+Further outflows from ETFs, with open interest (OI) rising. This condition has been met. US spot bitcoin ETFs recorded net outflows on 30 November and 1 December, and futures OI remains above the level reported on Monday, despite declining over the past 24 hours.
+A move below $57,336, the bottom of the current range, with long liquidations above $400 million in a day. This has not happened. The lowest price since Monday is $57,850, and BTC long liquidations have stayed below $75 million a day.
+Stable rate expectations and Treasury yields before Friday’s jobs report. This condition has been partially met. A rate hike at the 9 December meeting remains fully priced, so expectations for that decision are unchanged. Treasury yields, which also reflect the expected path of rates beyond December, have risen: the 2-year yield rose by more than 10 basis points on 1 December to 4.84 percent after stronger job openings data. Bitcoin closed that session 0.1 percent higher.
+The second condition above is the one that matters from here. Selling has continued and yields have risen, yet price has not broken lower. The following sections examine why this selling pressure has had less effect than its size would suggest.
+ETF Flows: Selling Is Concentrated in One Fund
+ETF selling has not slowed, but it has become more concentrated. There have been 10 consecutive sessions of net outflows, from 17 November to 1 December, totalling $4.18 billion. That is the largest net outflow over any 10-session period since the ETFs launched in January 2024. Only one outflow streak has lasted longer: the 13 sessions between 15 May and 3 June 2026.
+BlackRock’s iShares Bitcoin Trust (IBIT) accounts for $3.59 billion of that total, or 86 percent, although it holds about 61 percent of the bitcoin held by the ETFs. On 1 December, IBIT recorded net outflows of $398.4 million while the other 11 funds combined took in $84.0 million, their first net inflow since 9 November. One session is not a trend, but the concentration of outflows in a single fund suggests that selling may be becoming less widespread across the ETF market. 
+Figure 2. US spot bitcoin ETF daily net flows, iShares Bitcoin Trust against all other funds combined (Source: Farside Investors)
+History offers some guidance on what could follow. There have been 10 earlier instances of seven or more consecutive outflow sessions. A week after the final outflow session, bitcoin was higher in seven of them, with a median gain of 4.0 percent. The record in 2026 is less encouraging: bitcoin was lower a week later after two of this year’s three runs.
+Figure 3. Bitcoin’s change seven, 30 and 60 days after runs of seven or more consecutive ETF outflow sessions (Source: Farside Investors; Bitfinex)
+Ten cases, however, provide too small a sample on which to base a forecast. There is also a risk of mistaking a temporary interruption in outflows for a recovery in demand. The outflow streak that ended on 13 November was broken by a single inflow of $7.9 million, and outflows resumed the next day. We would therefore want to see sustained net inflows across a broader range of ETF providers. 
+Positioning: Leverage Builds as Institutions Unwind Positions
+Leverage has continued to build while price has remained range-bound. Aggregate OI rose from 632,100 BTC on 24 November to 712,900 BTC on 2 December, an increase of 80,800 BTC that took it to its highest level since late August. OI alone does not indicate the directional bias of this build-up in positioning. 
+Much of this increase, however, has been concentrated on a single offshore exchange, accounting for 56,700 BTC of the increase, or 70 percent. Its OI has roughly doubled in eight days. Excluding this exchange, OI is up 4.2 percent.
+Figure 4. Aggregate bitcoin futures open interest, and CME open interest, in BTC terms (Source: Coinglass; Bitfinex)
+The build-up in OI suggests that a move out of the range is likely to be amplified by liquidations of long positions below $57,336 and of short positions above $62,250. Neither scenario has yet been tested, as long and short liquidations have each stayed below $75 million a day this week.
+Institutional positioning is moving in the opposite direction. OI on the Chicago Mercantile Exchange (CME), the venue most used by US institutions, has fallen to 84,800 BTC, the lowest level since October 2023. Part of that decline may be linked to the ETF outflows. Some hedge funds hold ETF shares and sell CME futures against them, a position known as the basis trade, and closing it means selling the ETF shares and buying back the futures.
+Commodity Futures Trading Commission (CFTC) data show that leveraged funds cut their short positions in CME bitcoin futures from 65,900 BTC on 6 October to 30,000 BTC on 24 November, the smallest since March 2023. That reduction of 35,900 BTC is equal to about 41 percent of the 86,700 BTC that left the ETFs over the same period. Not every closed short was part of a basis trade, so 41 percent is an upper estimate. Even so, it suggests that a meaningful share of the ETF selling may reflect the unwinding of market-neutral positions rather than a negative view on bitcoin, and we would expect selling associated with these trades to fade as the remaining short position shrinks.
+Figure 5. Bitcoin realised losses (rolling seven-day sum) and the short-term holder spent output profit ratio (Source: Checkonchain)
+On-Chain: Bitcoin Is Absorbing Selling Pressure
+Spot holders are still selling at a loss. Realised losses totalled $8.1 billion in the seven days to 1 December, or about $1.2 billion a day. The market has absorbed this selling without setting a new low, which suggests that there is demand near $60,000.
+On-chain data indicate where part of that supply came from. Supply held by short-term holders, meaning coins that last moved within the past 155 days, rose by about 58,000 BTC between 24 November and 1 December, while supply held by long-term holders fell by about 56,000 BTC. This suggests that coins that had not moved for more than five months were being spent at around $60,000. Not all of them will have gone to new investors, because the measure also captures transfers between wallets and coins leaving ETF custody. All of them, however, now carry an on-chain cost basis close to the current price, so a move below the range would quickly leave recent buyers with losses.
+The short-term holder spent output profit ratio (STH-SOPR) compares the price at which recently bought coins are sold with the price paid for them. It has been below 1 for 26 consecutive days. A sustained return above 1 would be an early on-chain sign that demand is recovering.
+Options: Friday’s Expiry Settles Before the Jobs Report
+Options traders expect the range to widen, and the timing of the expiries matters this week. Options that expire on Friday 4 December settle at 08:00 UTC, five and a half hours before the jobs report at 13:30 UTC. The range they imply, $57,760 to $61,950, therefore covers only the period before the release.
+The 11 December expiry is the first to capture both the jobs report and the Fed decision, and it implies a range of $55,400 to $64,300. Across all strikes for that expiry, OI in put options is 1.32 times that in call options on aggregate. This suggests traders are likely exercising caution against a decline around the two events. The larger 25 December expiry leans the other way, with 0.72 puts for every call, suggesting that caution is concentrated in the week of the Fed decision.
+Figure 6. Price ranges and implied volatility (IV) for the 4, 11 and 25 December 2026 options expiries (Source: Deribit; Bitfinex)
+Altcoins: A Stronger Rebound From a Deeper Decline
+Altcoins have rebounded more strongly than bitcoin since the low. Across 15 large altcoins on Bitfinex, the median gain from the 21 November low to the 1 December close was 11.3 percent, against 7.5 percent for bitcoin. Eleven of the 15 outperformed, including SOL and XRP. Ether lagged with a gain of 7.3 percent, as ether ETFs recorded their 11th consecutive session of net outflows, taking the total to $724 million.
+Figure 7. Bitcoin and 15 large altcoins in November 2026 and since the 21 November low (Source: Bitfinex)
+This relative strength may partly reflect the heavier losses sustained by altcoins in October. Between 6 and 31 October, the median altcoin fell 19.4 percent against 9.4 percent for bitcoin. In November, the two fell almost in step, by 24.7 and 23.2 percent respectively, which suggests that much of the leverage in altcoins may already have been unwound. We expect altcoins to continue to outperform only while bitcoin holds its range. If bitcoin breaks lower, we would expect them to fall at least as much as bitcoin, as they did in both October and November.
+Cross-Asset: Bitcoin Has Missed the Equity Rebound
+Equities have recovered sharply, but bitcoin has not followed. Since the close on 20 November, the Nasdaq 100 has gained 10.0 percent and the Philadelphia Semiconductor Index 17.5 percent, while the VIX, a measure of expected equity volatility, has fallen from 35.9 to 19.3. Bitcoin has gained 0.9 percent over the same period.
+Figure 8. Nasdaq 100 and bitcoin indexed to 20 November, and the US 10-year Treasury yield (Source: Bitfinex; Yahoo Finance)
+This is consistent with the pattern since early October. In the 16 sessions since 6 October in which the Nasdaq 100 rose, its average gain was 1.7 percent and bitcoin’s was 0.4 percent. In the 23 sessions in which it fell, its average loss was 1.7 percent and bitcoin’s was 1.8 percent. Bitcoin has, in other words, captured about a quarter of the upside and all of the downside. Unless ETF demand returns, we would expect a further equity rally to give bitcoin limited support, while a reversal in equities would still weigh on it.
+Treasury yields and the dollar are other macroeconomic factors to watch. Gold fell 6.0 percent in November while the dollar index rose 2.5 percent, which suggests that bitcoin’s decline may also have reflected a stronger dollar and not only to events within crypto. That pressure increased on 1 December, when stronger job openings and manufacturing data lifted the 10-year Treasury yield by 13 basis points to 5.05 percent. A strong jobs report on Friday could put further upward pressure on yields.
+Outlook: Bitcoin’s Range Faces Two Major Tests
+We expect bitcoin to remain in its recent range of $57,336 to $62,250 until the Fed decision on 9 December, with the jobs report on 4 December representing the first test. The 11 December options expiry implies a wider trading range of $55,400 to $64,300. Risks remain skewed to the downside, because ETF outflows have not stopped and recent buyers have a cost basis close to the current price.
+A move below $57,336, with long liquidations above $400 million in a day, would confirm that view, particularly if the jobs report is strong and Treasury yields rise further. Three consecutive sessions of broad-based ETF inflows, with bitcoin holding above $61,300, the cost basis of coins bought in July, would challenge it. Until then, IBIT’s net flows and the behaviour of price at $57,336 are the two things to watch.
+		Share
+			Share on Facebook
+			Share on X
+			Share on LinkedIn
+	Light mode
+				Enjoying this article?			
+				You might also like this article from Bitfinex Alpha			
+				Wall Street Bought at $80,000. What Now? 
+				Read more			
+	Back to top
+Trading Starts Here
+			Master your financial future.
+			Use the best tools to succeed		
+				Log in			
+				Sign up			
+We use cookies to ensure that we give you the best experience on our website. If you continue to use this site we will assume that you are happy with it.Ok

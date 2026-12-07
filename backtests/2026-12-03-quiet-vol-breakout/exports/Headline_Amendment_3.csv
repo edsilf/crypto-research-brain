@@ -1,0 +1,5 @@
+asset,L,segment,n,gross bps,BUS net bps,BUS t,S_BA14 net bps (sensitivity),S_BA14 t (sensitivity),KT1 net bps,KT1 t,verdict
+BTC,20,development (first 70%),33,147.3,77.3,0.86,133.3,1.49,-17.7,-0.20,(tuning sample)
+BTC,20,holdout (last 30%),18,-58.0,-128.0,-2.09,-72.0,-1.17,-223.0,-3.63,"REJECT (insufficient sample, unproven)"
+ETH,10,development (first 70%),46,71.2,1.2,0.02,57.2,0.72,-91.4,-1.15,(tuning sample)
+ETH,10,holdout (last 30%),22,53.6,-16.4,-0.25,39.6,0.60,-109.0,-1.67,"REJECT (insufficient sample, unproven)"

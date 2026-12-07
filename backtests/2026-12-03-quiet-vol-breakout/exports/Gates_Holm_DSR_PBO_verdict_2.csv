@@ -1,0 +1,5 @@
+test,p,Holm adjusted p,reject at 0.05
+quiet breakout ETH (long-only),0.2921,1.0000,False
+"funding fade ETH (Hyperliquid, best side x2 Bonferroni)",0.4928,1.0000,False
+quiet breakout BTC (long-only),0.7824,1.0000,False
+"funding fade BTC (Hyperliquid, best side x2 Bonferroni)",1.0000,1.0000,False

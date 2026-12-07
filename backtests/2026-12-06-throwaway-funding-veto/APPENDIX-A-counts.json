@@ -1,0 +1,14 @@
+{
+ "traced_devs": 376,
+ "measured_first_funding": 320,
+ "high_activity_not_traced": 53,
+ "no_sol_increasing_tx": 3,
+ "rpc_error": 0,
+ "three_wallets_traced_ok": 2,
+ "F1_flagged": 94,
+ "F2_flagged": 1,
+ "F1_or_F2_flagged": 95,
+ "power_note": "F1 or F2 flags < 100: INSUFFICIENT SAMPLE (pass bar needs >= 100 flagged)",
+ "trace_sha256": "6550500c589b23dfb9e71898fd9489ee63a24e5586a0e07d6deb5f9f46e64852",
+ "labels_read": false
+}

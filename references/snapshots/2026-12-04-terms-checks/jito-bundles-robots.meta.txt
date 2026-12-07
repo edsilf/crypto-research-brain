@@ -1,0 +1,6 @@
+url=https://bundles.jito.wtf/robots.txt
+fetch_utc=2026-12-04T15:06:30Z
+fetch_mst=2026-12-04 08:06:30 MST (America/Denver)
+curl_result=404 https://bundles.jito.wtf/robots.txt
+c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f  <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-bundles-robots.body
+21 <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-bundles-robots.body

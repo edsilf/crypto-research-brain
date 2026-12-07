@@ -1,0 +1,57 @@
+dataset,asset,row,kind,RT bps,segment,n,net bps,net t
+hyperliquid,BTC,BUS2x,2x hurdle,140.00,fit,201,-108.9,-5.70
+hyperliquid,BTC,BUS2x,2x hurdle,140.00,holdout,119,-137.1,-6.31
+hyperliquid,BTC,KT12x,2x hurdle,329.91,fit,201,-298.8,-15.66
+hyperliquid,BTC,KT12x,2x hurdle,329.91,holdout,119,-327.0,-15.05
+hyperliquid,BTC,S_BA14,sensitivity only,14.00,fit,201,17.1,0.90
+hyperliquid,BTC,S_BA14,sensitivity only,14.00,holdout,119,-11.1,-0.51
+hyperliquid,BTC,S_KT1_maker,sensitivity only,84.96,fit,201,-53.8,-2.82
+hyperliquid,BTC,S_KT1_maker,sensitivity only,84.96,holdout,119,-82.1,-3.78
+hyperliquid,BTC,S_KT1_mixed,sensitivity only,124.96,fit,201,-93.8,-4.92
+hyperliquid,BTC,S_KT1_mixed,sensitivity only,124.96,holdout,119,-122.1,-5.62
+hyperliquid,BTC,S_CBA_intro,sensitivity only,181.52,fit,201,-150.4,-7.88
+hyperliquid,BTC,S_CBA_intro,sensitivity only,181.52,holdout,119,-178.6,-8.22
+hyperliquid,BTC,S_BCONV,sensitivity only,null (not measured),fit,201,not measured,not measured
+hyperliquid,BTC,S_BCONV,sensitivity only,null (not measured),holdout,119,not measured,not measured
+hyperliquid,ETH,BUS2x,2x hurdle,140.00,fit,228,-164.7,-6.70
+hyperliquid,ETH,BUS2x,2x hurdle,140.00,holdout,114,-132.9,-4.66
+hyperliquid,ETH,KT12x,2x hurdle,325.19,fit,228,-349.9,-14.23
+hyperliquid,ETH,KT12x,2x hurdle,325.19,holdout,114,-318.1,-11.16
+hyperliquid,ETH,S_BA14,sensitivity only,14.00,fit,228,-38.7,-1.57
+hyperliquid,ETH,S_BA14,sensitivity only,14.00,holdout,114,-6.9,-0.24
+hyperliquid,ETH,S_KT1_maker,sensitivity only,82.60,fit,228,-107.3,-4.36
+hyperliquid,ETH,S_KT1_maker,sensitivity only,82.60,holdout,114,-75.5,-2.65
+hyperliquid,ETH,S_KT1_mixed,sensitivity only,122.60,fit,228,-147.3,-5.99
+hyperliquid,ETH,S_KT1_mixed,sensitivity only,122.60,holdout,114,-115.5,-4.05
+hyperliquid,ETH,S_CBA_intro,sensitivity only,183.02,fit,228,-207.7,-8.45
+hyperliquid,ETH,S_CBA_intro,sensitivity only,183.02,holdout,114,-175.9,-6.17
+hyperliquid,ETH,S_BCONV,sensitivity only,null (not measured),fit,228,not measured,not measured
+hyperliquid,ETH,S_BCONV,sensitivity only,null (not measured),holdout,114,not measured,not measured
+kraken,BTC,BUS2x,2x hurdle,140.00,fit,0,not measured,not measured
+kraken,BTC,BUS2x,2x hurdle,140.00,holdout,106,-142.1,-6.06
+kraken,BTC,KT12x,2x hurdle,329.91,fit,0,not measured,not measured
+kraken,BTC,KT12x,2x hurdle,329.91,holdout,106,-332.0,-14.16
+kraken,BTC,S_BA14,sensitivity only,14.00,fit,0,not measured,not measured
+kraken,BTC,S_BA14,sensitivity only,14.00,holdout,106,-16.1,-0.68
+kraken,BTC,S_KT1_maker,sensitivity only,84.96,fit,0,not measured,not measured
+kraken,BTC,S_KT1_maker,sensitivity only,84.96,holdout,106,-87.0,-3.71
+kraken,BTC,S_KT1_mixed,sensitivity only,124.96,fit,0,not measured,not measured
+kraken,BTC,S_KT1_mixed,sensitivity only,124.96,holdout,106,-127.0,-5.42
+kraken,BTC,S_CBA_intro,sensitivity only,181.52,fit,0,not measured,not measured
+kraken,BTC,S_CBA_intro,sensitivity only,181.52,holdout,106,-183.6,-7.83
+kraken,BTC,S_BCONV,sensitivity only,null (not measured),fit,0,not measured,not measured
+kraken,BTC,S_BCONV,sensitivity only,null (not measured),holdout,106,not measured,not measured
+kraken,ETH,BUS2x,2x hurdle,140.00,fit,0,not measured,not measured
+kraken,ETH,BUS2x,2x hurdle,140.00,holdout,120,-135.1,-4.79
+kraken,ETH,KT12x,2x hurdle,325.19,fit,0,not measured,not measured
+kraken,ETH,KT12x,2x hurdle,325.19,holdout,120,-320.3,-11.35
+kraken,ETH,S_BA14,sensitivity only,14.00,fit,0,not measured,not measured
+kraken,ETH,S_BA14,sensitivity only,14.00,holdout,120,-9.1,-0.32
+kraken,ETH,S_KT1_maker,sensitivity only,82.60,fit,0,not measured,not measured
+kraken,ETH,S_KT1_maker,sensitivity only,82.60,holdout,120,-77.7,-2.75
+kraken,ETH,S_KT1_mixed,sensitivity only,122.60,fit,0,not measured,not measured
+kraken,ETH,S_KT1_mixed,sensitivity only,122.60,holdout,120,-117.7,-4.17
+kraken,ETH,S_CBA_intro,sensitivity only,183.02,fit,0,not measured,not measured
+kraken,ETH,S_CBA_intro,sensitivity only,183.02,holdout,120,-178.1,-6.31
+kraken,ETH,S_BCONV,sensitivity only,null (not measured),fit,0,not measured,not measured
+kraken,ETH,S_BCONV,sensitivity only,null (not measured),holdout,120,not measured,not measured

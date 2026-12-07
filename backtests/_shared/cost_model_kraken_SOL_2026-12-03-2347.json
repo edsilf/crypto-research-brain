@@ -1,0 +1,160 @@
+{
+ "measured_at": "2026-12-03T23:48:33.671375-07:00",
+ "method": "12 snapshots ~5s apart of public Kraken GET /0/public/Depth pair=SOLUSD count=500; spread=(ask-bid)/mid bps; slippage per side = (VWAP of walking $10k - touch)/mid bps; also depth within 10 bps of mid",
+ "venue": "kraken_SOL",
+ "n": 12,
+ "spread_bps_median": 2.2095116780577935,
+ "spread_bps_p90": 2.9493305250596378,
+ "spread_bps_max": 2.949852507374044,
+ "slip_side_bps_10k": {
+  "median": 0.7289962403881716,
+  "p90": 1.9873448361696808,
+  "n_valid": 12
+ },
+ "snapshots": [
+  {
+   "utc": "2026-12-04T06:47:32.201176+00:00",
+   "mid": 68.045,
+   "spread_bps": 1.4696156954942914,
+   "slip_side_bps_10k": 0.7688549808140354,
+   "bid_depth10_usd": 268570.75557000004,
+   "ask_depth10_usd": 365990.26854,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:47:37.371908+00:00",
+   "mid": 68.025,
+   "spread_bps": 1.47004777655349,
+   "slip_side_bps_10k": 0.0,
+   "bid_depth10_usd": 391870.07591,
+   "ask_depth10_usd": 390903.43187,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:47:42.551215+00:00",
+   "mid": 68.035,
+   "spread_bps": 1.4698317042706133,
+   "slip_side_bps_10k": 0.10696611895190682,
+   "bid_depth10_usd": 379430.54791,
+   "ask_depth10_usd": 375157.58438,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:47:47.713930+00:00",
+   "mid": 67.92,
+   "spread_bps": 2.9446407538295394,
+   "slip_side_bps_10k": 2.122732597875863,
+   "bid_depth10_usd": 122413.69113,
+   "ask_depth10_usd": 210760.95937,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:47:52.799189+00:00",
+   "mid": 67.83,
+   "spread_bps": 2.9485478401902157,
+   "slip_side_bps_10k": 3.340401230524468,
+   "bid_depth10_usd": 156783.11617,
+   "ask_depth10_usd": 38778.13843,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:47:57.961798+00:00",
+   "mid": 67.80000000000001,
+   "spread_bps": 2.949852507374044,
+   "slip_side_bps_10k": 0.7366983523898473,
+   "bid_depth10_usd": 252022.60354999997,
+   "ask_depth10_usd": 365862.89736,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:48:03.003055+00:00",
+   "mid": 67.84,
+   "spread_bps": 2.9481132075465832,
+   "slip_side_bps_10k": 0.0,
+   "bid_depth10_usd": 274588.7268,
+   "ask_depth10_usd": 427001.00583000004,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:48:08.092973+00:00",
+   "mid": 67.81,
+   "spread_bps": 2.9494174900451293,
+   "slip_side_bps_10k": 0.5168999209066464,
+   "bid_depth10_usd": 223227.13906,
+   "ask_depth10_usd": 294217.5897,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:48:13.263177+00:00",
+   "mid": 67.83500000000001,
+   "spread_bps": 1.474165253925719,
+   "slip_side_bps_10k": 0.764284264659981,
+   "bid_depth10_usd": 297183.34391,
+   "ask_depth10_usd": 316747.94002000004,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:48:18.423577+00:00",
+   "mid": 67.82499999999999,
+   "spread_bps": 1.4743826022860476,
+   "slip_side_bps_10k": 0.7364414668972992,
+   "bid_depth10_usd": 298495.52605,
+   "ask_depth10_usd": 448194.33770999993,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:48:23.586949+00:00",
+   "mid": 67.83,
+   "spread_bps": 2.9485478401902157,
+   "slip_side_bps_10k": 0.0,
+   "bid_depth10_usd": 287448.02557,
+   "ask_depth10_usd": 489222.56518000003,
+   "n_bids": 500,
+   "n_asks": 500
+  },
+  {
+   "utc": "2026-12-04T06:48:28.671166+00:00",
+   "mid": 67.83500000000001,
+   "spread_bps": 1.474165253925719,
+   "slip_side_bps_10k": 0.7215510138790439,
+   "bid_depth10_usd": 303385.75497999997,
+   "ask_depth10_usd": 543969.19929,
+   "n_bids": 500,
+   "n_asks": 500
+  }
+ ],
+ "measured_spread_plus_2x_p90_slip_rt_bps": 6.924020197398999,
+ "implied_PF_max_160_plus_measured_or_70": 166.924020197399,
+ "note": "Record only; spent batch-07 holdouts were not recosted (still used the 160 bps fee-only lower bound). Short-session sample (12 snaps ~5s apart at 23:47 MST) is thinner than the 20-snap BTC/ETH cost_model from 22:18 MST.",
+ "percentile_convention": "numpy.percentile (linear, same as _shared/measure_costs.py / cost_model.json)",
+ "depth10_log_kraken_SOL": {
+  "source": "backtests/2026-12-03-b07-_batch/forward/depth10_log.csv",
+  "n": 5,
+  "first": "2026-12-04 06:24:58",
+  "last": "2026-12-04 06:44:58",
+  "spread_bps_median": 1.492,
+  "spread_bps_p90": 2.35934,
+  "spread_bps_max": 2.9373,
+  "note": "Logger stores touch spread and 10-bps dollar depth, not $10k slippage, so PF cannot be taken from the log alone. Live Depth walks above supply slippage."
+ },
+ "holdouts_not_recosted": true,
+ "depth10_log_kraken_SOL_updated": {
+  "file": "backtests/_shared/cost_model_kraken_SOL_depth10_log_2026-12-03-2352.json",
+  "n": 6,
+  "spread_bps_median": 1.4878,
+  "spread_bps_p90": 2.21485,
+  "spread_bps_max": 2.9373,
+  "asof": "2026-12-03T23:53:11.916281-07:00",
+  "note": "n=6 is the pre-restart log (one more snap than the n=5 field recorded when the 12-snap walk was taken). 12-snap PF 166.924 is unchanged. Holdouts not recosted."
+ }
+}

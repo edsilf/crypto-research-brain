@@ -1,0 +1,117 @@
+{
+  "source_url": "https://www.okx.com/en-us/fees",
+  "fetched_at": "2026-12-03 23:40:51 MST",
+  "note": "Extracted from official /en-us/fees HTML embedded JSON (assetType 6 / tradeType 6). Fees stored as decimals in source (0.002 = 0.20%). Volume units as published in the page JSON; the public page labels Regular as $0-100k assets or 30-day volume.",
+  "rows": [
+    {
+      "levelName": "Regular user",
+      "lowerAssetVolume": 0,
+      "upperAssetVolume": 100000,
+      "lowerTradeVolume": 0,
+      "upperTradeVolume": 100000,
+      "makerFee": 0.002,
+      "takerFee": 0.0035,
+      "makerPct": "0.2000%",
+      "takerPct": "0.3500%"
+    },
+    {
+      "levelName": "VIP 1",
+      "lowerAssetVolume": 100001,
+      "upperAssetVolume": 200000,
+      "lowerTradeVolume": 100001,
+      "upperTradeVolume": 250000,
+      "makerFee": 0.001,
+      "takerFee": 0.002,
+      "makerPct": "0.1000%",
+      "takerPct": "0.2000%"
+    },
+    {
+      "levelName": "VIP 2",
+      "lowerAssetVolume": 200001,
+      "upperAssetVolume": 2000000,
+      "lowerTradeVolume": 250001,
+      "upperTradeVolume": 500000,
+      "makerFee": 0.00075,
+      "takerFee": 0.0015,
+      "makerPct": "0.0750%",
+      "takerPct": "0.1500%"
+    },
+    {
+      "levelName": "VIP 3",
+      "lowerAssetVolume": 2000001,
+      "upperAssetVolume": 5000000,
+      "lowerTradeVolume": 500001,
+      "upperTradeVolume": 1000000,
+      "makerFee": 0.0006,
+      "takerFee": 0.00125,
+      "makerPct": "0.0600%",
+      "takerPct": "0.1250%"
+    },
+    {
+      "levelName": "VIP 4",
+      "lowerAssetVolume": 5000001,
+      "upperAssetVolume": 20000000,
+      "lowerTradeVolume": 1000001,
+      "upperTradeVolume": 2500000,
+      "makerFee": 0.0005,
+      "takerFee": 0.001,
+      "makerPct": "0.0500%",
+      "takerPct": "0.1000%"
+    },
+    {
+      "levelName": "VIP 5",
+      "lowerAssetVolume": 20000001,
+      "upperAssetVolume": 50000000,
+      "lowerTradeVolume": 2500001,
+      "upperTradeVolume": 5000000,
+      "makerFee": 0.00045,
+      "takerFee": 0.0008,
+      "makerPct": "0.0450%",
+      "takerPct": "0.0800%"
+    },
+    {
+      "levelName": "VIP 6",
+      "lowerAssetVolume": 50000001,
+      "upperAssetVolume": 100000000,
+      "lowerTradeVolume": 5000001,
+      "upperTradeVolume": 50000000,
+      "makerFee": 0.0004,
+      "takerFee": 0.0007,
+      "makerPct": "0.0400%",
+      "takerPct": "0.0700%"
+    },
+    {
+      "levelName": "VIP 7",
+      "lowerAssetVolume": 100000001,
+      "upperAssetVolume": 250000000,
+      "lowerTradeVolume": 50000001,
+      "upperTradeVolume": 75000000,
+      "makerFee": -1e-05,
+      "takerFee": 0.00023,
+      "makerPct": "-0.0010%",
+      "takerPct": "0.0230%"
+    },
+    {
+      "levelName": "VIP 8",
+      "lowerAssetVolume": 250000001,
+      "upperAssetVolume": 500000000,
+      "lowerTradeVolume": 75000001,
+      "upperTradeVolume": 125000000,
+      "makerFee": -2.5e-05,
+      "takerFee": 0.0002,
+      "makerPct": "-0.0025%",
+      "takerPct": "0.0200%"
+    },
+    {
+      "levelName": "VIP 9",
+      "lowerAssetVolume": 500000001,
+      "upperAssetVolume": -1,
+      "lowerTradeVolume": 125000001,
+      "upperTradeVolume": -1,
+      "makerFee": -5e-05,
+      "takerFee": 0.00015,
+      "makerPct": "-0.0050%",
+      "takerPct": "0.0150%"
+    }
+  ]
+}

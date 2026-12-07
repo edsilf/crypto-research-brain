@@ -1,0 +1,130 @@
+{
+  "title": "Polymarket US public gateway endpoints frozen for prediction-markets-crypto-forward logging",
+  "frozen_at": "2026-12-06 17:20 MST",
+  "timezone": "America/Denver",
+  "parent_prereg": "backtests/preregs/prediction-markets-crypto-forward-prereg-20261204.md",
+  "parent_prereg_sha256": "d07be7c0e5e5e0fd2ac64a7cc116114a7474a373522f682e8a8848950394b24d",
+  "access_report": "references/2026-12-04-us-derivatives-prediction-markets-access.md",
+  "access_report_sha256": "418a1a36176a785185c375e3bb98c02d50663d524d84ae85c76602cf43ed2dfc",
+  "terms_check": "references/2026-12-04-polymarket-terms-check.md",
+  "terms_check_sha256": "791ba3bf7f1114c0262267da285dd68f81abed1ac7df037a2fabf7844ea8df98",
+  "lead_brain_ruling": "PASS WITH CONDITIONS, 2026-12-05 00:07 MST, six conditions in backtests/preregs/prediction-markets-crypto-forward-prereg-amendment-20261205-0008.md",
+  "o3_review": "raw/reviews/overseer-3/2026-12-06-prediction-markets-review.md",
+  "o3_review_sha256": "ef3c3f2d623edb0e8869a80e3e624dda555e44345176a33a14d63b826e3ff754",
+  "gateway_base": "https://gateway.polymarket.us",
+  "docs_index": "https://docs.polymarket.us/llms.txt",
+  "docs_read": [
+    "https://docs.polymarket.us/api-reference/markets/get-markets",
+    "https://docs.polymarket.us/api-reference/markets/get-market-bbo",
+    "https://docs.polymarket.us/api-reference/markets/get-market-book",
+    "https://docs.polymarket.us/api-reference/markets/get-market-settlement",
+    "https://docs.polymarket.us/api-reference/events/get-events",
+    "https://docs.polymarket.us/faqs/crypto-faqs.md",
+    "https://docs.polymarket.us/trader-guide/crypto-schema.md",
+    "https://docs.polymarket.us/api-reference/rate-limits.md",
+    "https://docs.polymarket.us/changelog.md"
+  ],
+  "method": "GET only, keyless, no sign-in, no account, no orders, no WebSocket, no POST",
+  "rate_and_cache": {
+    "max_requests_per_second": 2,
+    "identical_response_cache_seconds": 30,
+    "on_http_429": "stop, wait at least 1 second, exponential backoff, at most 3 retries",
+    "operator_note": "Lead Brain condition 3 is stricter than the public documented Retail general limit"
+  },
+  "endpoints_called_by_this_logger": [
+    {
+      "id": "list_markets",
+      "method": "GET",
+      "url": "https://gateway.polymarket.us/v1/markets",
+      "path": "/v1/markets",
+      "query_params_used": {
+        "categories": "crypto",
+        "closed": "false for a snapshot poll; true may be used on a settle pass to look up a previously logged market that has since closed",
+        "limit": "100",
+        "offset": "0, then 100, 200, ... until a page shorter than limit"
+      },
+      "other_documented_query_params_not_used": ["orderBy", "orderDirection", "id", "slug", "archived", "active", "volumeNumMin", "volumeNumMax", "startDateMin", "startDateMax", "endDateMin", "endDateMax", "relatedTags", "gameId", "sportsMarketTypes", "marketTypes", "includeHidden", "tagIds"],
+      "doc": "https://docs.polymarket.us/api-reference/markets/get-markets",
+      "doc_also": "https://docs.polymarket.us/faqs/crypto-faqs.md (filter: GET /v1/markets?categories=crypto&closed=false)"
+    },
+    {
+      "id": "get_market_book",
+      "method": "GET",
+      "url": "https://gateway.polymarket.us/v1/markets/{slug}/book",
+      "path": "/v1/markets/{slug}/book",
+      "path_params": {"slug": "market slug from list_markets"},
+      "query_params_used": {},
+      "doc": "https://docs.polymarket.us/api-reference/markets/get-market-book",
+      "use": "best bid and size are the highest bids[].px / bids[].qty; best ask and size are the lowest offers[].px / offers[].qty"
+    },
+    {
+      "id": "get_market_settlement",
+      "method": "GET",
+      "url": "https://gateway.polymarket.us/v1/markets/{slug}/settlement",
+      "path": "/v1/markets/{slug}/settlement",
+      "path_params": {"slug": "market slug"},
+      "query_params_used": {},
+      "doc": "https://docs.polymarket.us/api-reference/markets/get-market-settlement",
+      "use": "separate --settle pass only; called only when the market's settlement instant T is at least 45 minutes in the past"
+    }
+  ],
+  "endpoints_documented_but_not_called_by_this_logger": [
+    {
+      "id": "get_market_bbo",
+      "method": "GET",
+      "url": "https://gateway.polymarket.us/v1/markets/{slug}/bbo",
+      "path": "/v1/markets/{slug}/bbo",
+      "doc": "https://docs.polymarket.us/api-reference/markets/get-market-bbo",
+      "reason_not_called": "The book endpoint already supplies the BBO and the best-level sizes. This path is frozen as a documented public GET so a later amendment can add it; this logger does not call it."
+    },
+    {
+      "id": "list_events",
+      "method": "GET",
+      "url": "https://gateway.polymarket.us/v1/events",
+      "path": "/v1/events",
+      "doc": "https://docs.polymarket.us/api-reference/events/get-events",
+      "reason_not_called": "In-scope markets are identified from list_markets assetPriceTerms. Frozen as a documented public GET; this logger does not call it."
+    },
+    {
+      "id": "get_price_history",
+      "method": "GET",
+      "url": "https://gateway.polymarket.us/v1/price-history",
+      "path": "/v1/price-history",
+      "doc": "https://docs.polymarket.us/api-reference/markets/get-price-history",
+      "reason_not_called": "Overseer 3 condition 4: poll-time timestamps only; the price-history endpoint must not be used to backfill or replace a missed snapshot and must not be used to build a historical calibration."
+    }
+  ],
+  "companion_sources_not_polymarket": [
+    {
+      "id": "kraken_ticker",
+      "method": "GET",
+      "url": "https://api.kraken.com/0/public/Ticker",
+      "query_params_used": {"pair": "XBTUSD"},
+      "terms": "references/2026-12-04-whale-kraken-coinbase-ticker-terms-check.md (PASS WITH CONDITIONS)"
+    },
+    {
+      "id": "kraken_ohlc",
+      "method": "GET",
+      "url": "https://api.kraken.com/0/public/OHLC",
+      "query_params_used": {"pair": "XBTUSD", "interval": "1"},
+      "terms": "same Kraken public-OHLC terms check as above"
+    }
+  ],
+  "in_scope_identification": {
+    "do_not_parse_slug_or_symbol_to_classify": true,
+    "source": "https://docs.polymarket.us/trader-guide/crypto-schema.md and Retail assetPriceTerms on GET /v1/markets",
+    "asset": "assetPriceTerms.asset.symbol == btc and assetPriceTerms.asset.assetClass == ASSET_CLASS_CRYPTO",
+    "UD60": "assetPriceTerms.marketType == ASSET_PRICE_MARKET_TYPE_UP_DOWN and assetPriceTerms.horizon is the 60-minute window enum (documented Institutional value 1h). Other Up/Down horizons (for example 1d) are recorded as seen but are out of this prereg family.",
+    "ABD": "assetPriceTerms.marketType == ASSET_PRICE_MARKET_TYPE_ABOVE_BELOW and assetPriceTerms.horizon == daily. Weekly Above/Below is out of this prereg family.",
+    "settlement_instant_T": "assetPriceTerms.windowEnd when present; otherwise not inferred from the slug. Crypto schema: interval_end / window end is the settlement instant; instrument expiration is 30 minutes after settlement.",
+    "price_to_beat_or_strike": "UD60: assetPriceTerms.priceToBeat; ABD: assetPriceTerms.strike",
+    "out_of_scope": "Kalshi (terms FAIL). Polymarket international. RANGE, ONE_TOUCH, hand-listed markets with assetPriceTerms null, and non-BTC symbols. Global Binance and Deribit."
+  },
+  "excluded_hosts": [
+    "https://polymarket.com",
+    "https://gamma-api.polymarket.com",
+    "https://clob.polymarket.com",
+    "https://api.kalshi.com",
+    "https://trading-api.kalshi.com"
+  ]
+}

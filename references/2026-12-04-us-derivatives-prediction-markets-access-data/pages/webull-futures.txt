@@ -1,0 +1,262 @@
+
+Trade Futures for Less - Webull
+Products
+Trading
+Stocks
+ETFs
+Options
+Crypto
+Futures
+Predict
+Perpetuals
+New
+Index Options
+OTC
+Investing
+Cash Management
+-- APY
+Money Market Funds
+Mutual Funds
+Bonds
+Recurring Investing
+Accounts & Services
+Individual Brokerage
+Retirement Accounts (IRAs)
+Webull Advisors
+Premium Membership
+Margin
+Platforms
+Platforms
+Desktop
+Mobile App
+Download the Mobile App
+Intelligence
+Vega
+Agentic AI
+Developers
+Overview
+New
+Open API
+Third-Party Platforms
+Tools
+paperTrade
+Charts
+Calendar
+Screener
+Heatmap
+Markets
+Quotes
+Free
+Overview
+Stocks
+ETFs
+Options
+Market Insights
+Data Subscription
+Overview
+Nasdaq TotalView
+Orderflow Chart
+Pricing
+Promotions
+Institution
+Overview
+Explore Institutional
+Clients
+Introducing Brokers
+Hedge Funds
+Proprietary Trading
+Wealth Platforms
+Products
+Broker Portal
+Market Data API
+Trading API
+Connect API
+Broker API
+White-Label Solution
+Embedded Solution
+Developers
+REST API Docs
+FIX Protocol Guide
+WebSocket Streams
+Sample Programs
+Quick Start Guide
+Why Webull
+Company
+About Us
+Careers
+Investor Relations
+Partners
+X
+Nasdaq
+Cboe
+TradingView
+State Street
+CME Group
+More
+Help Center
+Courses
+Webinars
+Webtrade
+Download
+Sign up/Log in
+Trade Futures for Less
+Access the most popular Futures markets with Webull's powerful suite of trading platforms. Benefit from low commissions, low margins, and free access to platforms, data, and our Paper Trading simulator.
+Open Account
+Clear Savings for Futures Traders
+Key Features
+Webull
+Interactive
+Brokers
+TradeStation
+Charles
+Schwab
+E*Trade
+Commissions
+Micro:
+$0.25
+ per contract
+Mini:
+$0.70
+ per contract
+Regular:
+$1.25
+ per contract
+Micro:
+$0.25
+ per contract
+Mini FX:
+$0.50
+ per contract
+Regular:
+$0.85
+ per contract
+Micro:
+$0.50
+ per contract
+Non-micro:
+$1.50
+ per contract
+$2.25
+ per contract
+for all types
+$1.50
+ per contract
+for all types
+Margin Amount
+E-Micro S&P 500 used as an example
+$96
+$1,021
+$130
+No intraday margin offered
+50% of initial margin for all products except for cryptos which do not have intraday
+Intraday Margin
+Hours
+8:00 am to 3:15 pm CT
+8:30 am to 3:15 pm CT
+8:30 am to 3:00 pm CT
+/
+5:00 pm to 4:00 pm CT
+Please note futures trading involves substantial risk and is not suitable for all investors. Please read the FCM Risk Disclosure statement ( 
+https://www.webull.com/fcm-disclosures
+) prior to signing up for Futures Trading. More info: 
+www.webull.com/policy
+Information on competing brokerages is based on each brokerage’s website as of July 2024. The competing brokerages may have different rates for different tiers. Please visit their websites to see details.
+Trade Futures Across a Variety of Markets
+Stock Indices
+E-mini S&P 500, E-mini Nasdaq 100, E-mini Russell 2000, E-mini Dow Jones Index
+Micros
+Micro E-mini S&P, Micro Nasdaq 100, Micro Crude Oil, Micro Bitcoin
+Cryptos, Currencies, & Interest Rates
+Bitcoin, Ether, Euro, Japanese Yen, 30-Year Bond, U.S. 10-Year Note
+Metals, Energies, & Agriculture
+Gold, silver, crude oil, natural gas, corn, soybean, wheat
+The Benefits of Trading Futures with Webull​
+Low Trading Cost
+Get started with commissions as low as $0.25 per Micro contract.
+Advanced Trading Tools
+Become a potentially better trader with professional trading tools and take on the futures markets with speed and efficiency.
+Trade Futures Anywhere
+Leverage our trading platforms to trade futures on your mobile device, PC or Mac.
+Free CME Market Data
+Access leading market data and enhance your trading decisions at no additional cost.
+Unlimited Paper Trading
+Explore Webull Paper Trading that allows you to practice futures trading any time - without risking your real money.
+Live Support
+Call us at 888-816-0040 to interact with our support team. 
+Power Your Futures Trading with Webull Platforms
+With a TurboTrader entry, price ladder trading, and fully customizable charting, you can trade futures with confidence.
+Open Account
+Products
+Products
+Stocks
+ETFs
+Options
+Predict
+Crypto
+Margin
+Premium
+Resources
+Resources
+FINRA’s BrokerCheck
+Customer Relationship Summaries (CRS)
+Business Continuity Plan
+Connect & Socials
+Connect & Socials
+Contact us
+[email redacted]
++1 (888) 828-0618
+Business Inquiries
+[email redacted]
+Follow us on
+Legal & Privacy
+Legal & Privacy
+Privacy and Security
+Disclosures
+Data Disclaimer
+Your Privacy Choices
+Securities trading is offered to self-directed customers by Webull Financial LLC, a broker dealer registered with the Securities and Exchange Commission (SEC). Webull Financial LLC is a member of the Financial Industry Regulatory Authority (
+FINRA
+), Securities Investor Protection Corporation (
+SIPC
+), The New York Stock Exchange (
+NYSE
+), 
+NASDAQ
+ and Cboe EDGX Exchange, Inc (
+CBOE EDGX
+).
+Futures and cleared swaps trading is offered by Webull Futures LLC, a CFTC registered Futures Commission Merchant with the Commodity Futures Trading Commission (CFTC) and a Member of the National Futures Association(
+NFA
+). Futures and cleared swaps trading involves substantial risk and is not suitable for all investors. Please read the Risk Disclosure Statement and other relevant Futures Disclosures located at 
+www.webull.com/fcm-disclosures
+ prior to trading futures or cleared swaps products. Futures accounts are not protected by the Securities Investor Protection Corporation (SIPC).
+Advisory accounts and services are provided by Webull Advisors LLC (also known as "Webull Advisors"). Webull Advisors is an Investment Advisor registered with and regulated by the SEC under the Investment Advisors Act of 1940. Registration does not imply a level of skill or training. See additional information on the Disclosures webpage. Trades in your Webull Advisors account are executed by Webull Financial LLC.
+Account Protection: SIPC and Excess SIPC Coverage
+Client securities accounts at Webull Financial LLC are protected by the Securities Investor Protection Corporation ("SIPC") for a maximum coverage of $500,000 (with a cash sublimit of $250,000). In addition, Webull offers clients Excess SIPC coverage based on the clearing arrangement: For securities accounts under the omnibus clearing relationship with Apex, Webull carries an excess SIPC policy with certain underwriters at Lloyd's of London, which extends per account coverage for securities and cash up to an aggregate of $100 million, subject to a maximum limit of $1,900,000 for any one customer’s cash. Securities positions are not subject to any per account sublimit. (ii) For securities accounts that are fully-disclosed to the clearing firm, Apex has purchased an additional insurance policy. The coverage limits provide protection for securities and cash up to an aggregate of $150 million, subject to maximum limits of $37.5 million for any one customer's securities and $900,000 for any one customer's cash.
+For the purpose of determining a Webull Financial LLC covered account, accounts with like names and titles are combined, but accounts with different titles are not (e.g. Individual/John Doe and IRA/John Doe). Futures and other assets held outside the securities account are not covered. SIPC and Excess SIPC Protections do not protect against a loss in the market value of securities.
+SIPC is a non-profit, membership corporation funded by broker-dealers that are members of SIPC. For more information about SIPC and answers to frequently asked questions please refer to the following websites:  (i)  
+http://www.SIPC.org
+ (ii) 
+https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-bulletin-sipc-protection-part-1-sipc-basics
+Options trading entails significant risk and is not appropriate for all investors. Option investors can rapidly lose the value of their investment in a short period of time and incur permanent loss by expiration date. Losses can potentially exceed the initial required deposit. You need to complete an options trading application and get approval on eligible accounts. Please read the 
+Characteristics and Risks of Standardized Options
+ before trading options.
+All investments involve risk, and not all risks are suitable for every investor. The value of securities may fluctuate and as a result, clients may lose more than their original investment. The past performance of a security, or financial product does not guarantee future results or returns. Keep in mind that while diversification may help spread risk, it does not assure a profit or protect against loss in a down market.  There is always the potential of losing money when you invest in securities or other financial products. Investors should consider their investment objectives and risks carefully before investing.
+Diversification does not eliminate the risk of experiencing investment losses. Margin trading increases risk of loss and includes the possibility of a forced sale if account equity drops below required levels. Margin is not available in all account types. Margin trading privileges are subject to Webull Financial, LLC review and approval. Leverage carries a high level of risk and is not suitable for all investors. Greater leverage creates greater losses in the event of adverse market movements.
+Investors should be aware that system response, execution price, speed, liquidity, market data, and account access times are affected by many factors, including market volatility, size and type of order, market conditions, system performance, and other factors. Market volatility, volume and system availability may delay account access and trade executions.
+Free trading of stocks, ETFs, and options refers to $0 commissions for Webull Financial LLC self-directed individual cash or margin brokerage accounts and IRAs that trade U.S. listed securities via mobile devices, desktop or website products. A $0.50 per contract fee applies for certain index options and a $0.10 per contract fee applies for oversized option orders. Relevant regulatory and exchange fees may apply. Please refer to our 
+Fee Schedule
+ for more details.
+No content on the Webull Financial LLC website shall be considered as a recommendation or solicitation for the purchase or sale of securities, options, or other investment products. All information and data on the website is for reference only and no historical data shall be considered as the basis for judging future trends.
+© 2026 Webull Financial LLC, All rights reserved. Member 
+FINRA
+/
+SIPC
+/
+NYSE
+/
+NASDAQ
+/
+CBOE EDGX
+/
+NFA

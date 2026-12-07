@@ -1,0 +1,142 @@
+Findings
+Funding and open interest
+Does rising open interest predict a bitcoin move?
+Page 
+Actions
+Share
+Copy link
+Page permalink
+On this page
+By 
+Patrick & Godric Team
+·
+Published 
+Nov 6, 2026
+Data through 
+Dec 6, 2026
+ · 3 min read
+The finding
+Copy citation
+After the tenth of days since July 2020 when Bybit's bitcoin open interest had risen most over the previous 30 days (
+227
+ days), bitcoin's median change over the next 30 days was 
++3.8%
+, and it was higher 30 days on 
+56%
+ of the time. After the tenth when it had fallen most, 
++1.9%
+, higher 
+56%
+ of the time; after any day, 
++1.6%
+, higher 
+55%
+. Rising open interest came before slightly better months than usual, falling open interest before ordinary ones, and neither changed how often the month ended higher. Data to Dec 6, 2026.
+Citation and source files
+Patrick & Godric Team. “Does rising open interest predict a bitcoin move?” Godric. Published Nov 6, 2026. Figures through Dec 6, 2026. 
+https://godric.io/does-rising-open-interest-predict-a-bitcoin-move#citation
+after open interest rose most
++3.8%
+after it fell most
++1.9%
+after any day
++1.6%
+Source data
+bitcoin open interest (JSON)
+Study figure
+Plot
+Data
+Median 30-day bitcoin return after open interest moves
+Median change, next 30 days
+The tenth of days when open interest had risen most over 30 days
+227 days
++3.8%
+The tenth when it had fallen most
+229 days
++1.9%
+Any day
+2,256 days
++1.6%
+Observation
+Series
+Value
+Observations
+The tenth of days when open interest had risen most over 30 days
+Median change, next 30 days
+↑
++3.8%
+227 days
+The tenth when it had fallen most
+Median change, next 30 days
+↑
++1.9%
+229 days
+Any day
+Median change, next 30 days
+↑
++1.6%
+2,256 days
+Bybit open interest over the prior 30 days, from July 2020. The extreme groups each contain a tenth of eligible days.
+Download figure CSV
+Figure link
+Copy figure link
+On Dec 6, 2026, $23.4 billion was open in bitcoin perpetual futures across 17 exchanges, about 507,560 BTC at Kraken's close: Binance held 31%, MEXC 20%, OKX 9%, Bybit 8% and Gate.io 6%. Bybit's BTCUSDT contract, the one with a published history, held 34,566 BTC on Dec 6, 2026, higher than on 96% of days since July 2020 and −1.8% over the last 30 days; its record was 37,863 BTC on Nov 6, 2024. Each exchange's figure, the chart and the files are on 
+Bitcoin open interest
+.
+What bitcoin did over the next 30 days
+Table 1
+3 rows
+Table link
+Copy table link
+After
+Days
+Median change, next 30 days
+Higher 30 days on
+The tenth of days when open interest had risen most over 30 days
+227
+↑
++3.8%
+56%
+The tenth when it had fallen most
+229
+↑
++1.9%
+56%
+Any day
+2,256
+↑
++1.6%
+55%
+Bybit's BTCUSDT open interest at each day's end since July 2020, halved because Bybit counts both sides, against Kraken's BTC/USD close 30 days later, to Dec 6, 2026. The rise and fall lines are the top and bottom tenth of the 30-day change over the whole record; the lines themselves are on the tool page. The days overlap.
+Source chart
+Bitcoin open interest
+Open chart
+$23.4 billion
+across 17 exchanges now
+Dec 6, 2026 · Binance, Bybit, OKX, Bitget, Hyperliquid and 12 more
+What it means
+Open interest counts the contracts still open, and every contract has a buyer and a seller, so a rise means more money in the market with leverage on both sides, not a bet one way. The record reads that way. After the biggest rises, the next 30 days were a little better than usual, a median of +3.8% against +1.6%; after the biggest falls, the same as usual, +1.9%; and the share of months that ended higher was the same after all three kinds of day, 56%, 56% and 55%.
+The small edge after rises is mostly the trend. Open interest rises when traders add exposure, which they do as the price moves, so "after a big rise in open interest" overlaps with "during a rally". The rally carries the extra points, and it says nothing about the next turn.
+What a rise in open interest does change is how much can be forced to close. More open leverage means a larger wave of forced selling or buying when the price moves against it, which is a statement about the size of a move, not its direction, and this record measures direction and the typical change, not the tails. Bybit's contract is at 34,566 BTC, higher than on 96% of its days, and the five-exchange total of $23.4 billion is one hour's reading, with Binance holding nearly half.
+What it does not mean
+It is not a forecast. The tenths are of one contract's days, Bybit's, since July 2020, not of the market.
+Overlapping 30-day windows. The rise days cluster in the big run-ups, so a few stretches carry that row.
+The live total is five exchanges' perpetuals, one side, converted at Kraken's close. Other venues and the CME futures are not in it.
+A median change and a share of up months say nothing about the size of the worst month after a rise.
+Method
+Now: every bitcoin perpetual on Binance, Bybit, OKX, Bitget, Hyperliquid, MEXC, Gate.io, Deribit, KuCoin, BingX, Bitfinex, HTX, Crypto.com, Aster, Lighter, Coinbase and dYdX from our recorders (every 5 minutes), one side, in dollars, and in bitcoin at the median mark price of those perpetuals in the same snapshot. A week and a year earlier: the same exchanges' total at the same hour, only where our recordings reach (they start on Nov 2, 2026). History: Bybit's published BTCUSDT open interest at each day's end, halved because Bybit counts both sides. After: for each day, the change in Bybit's open interest over the previous 30 days, ranked over the whole record; the top tenth are the rises and the bottom tenth the falls; bitcoin's change in Kraken's BTC/USD close over the next 30 days, the median across those days and the share that were higher. The figures update daily. Data: 
+bitcoin-open-interest.json
+ and 
+bitcoin-open-interest.csv
+.
+Sources
+Binance, Bybit, OKX, Bitget and Hyperliquid, their perpetuals' open interest as they report it: the live figure.
+Bybit, its published BTCUSDT open interest: the history.
+Kraken BTC/USD daily closes.
+Changes
+November 6, 2026: first published.
+The publisher holds and trades crypto.
+More findings
+What happens when bitcoin funding goes negative?
+Bitcoin vs gold: which has done better?
+How safe is Bitcoin from quantum computers?

@@ -1,0 +1,8 @@
+"""Builds the required results.json top-level skeleton (steering schema). Anything unmeasured = None. verdict logic: BLOCKED if required fields are missing/unmeasurable."""
+REQUIRED = ["method", "category", "status", "test_window", "trade_count", "win_rate", "total_return_pct", "max_drawdown_pct", "sharpe", "t_stat", "baseline_return_pct", "holdout_pass", "equity_curve", "venue", "cost_model", "dsr", "pbo", "n_trials"]
+def make_base(method, category, status, start, end, venue, cost_model, n_trials, verdict, blocked_reasons, classification_verdict=None, holdout_pass=None, cost_passfail=None, cost_sensitivity=None, dsr_pbo_reason="filter/veto study: no strategy return series, so DSR/PBO do not apply", **extra):
+    b = dict(method=method, category=category, status=status, test_window=dict(start=start, end=end), trade_count=None, win_rate=None, total_return_pct=None, max_drawdown_pct=None, sharpe=None, t_stat=None,
+             baseline_return_pct=None, holdout_pass=holdout_pass, equity_curve=dict(strategy=[], baseline=[]), venue=venue, cost_model=cost_model, cost_passfail=cost_passfail, cost_sensitivity=cost_sensitivity, dsr=None, pbo=None, dsr_pbo_null_reason=dsr_pbo_reason, n_trials=n_trials,
+             verdict=verdict, verdict_note="vs pre-registered bar; pending Overseer review (never self-approved)", blocked_reasons=blocked_reasons, classification_verdict=classification_verdict,
+             not_applicable_trade_metrics="null = not applicable to a filter/veto study (no strategy trades); equity_curve empty until a paper/shadow run appends to 'runs'")
+    b.update(extra); return b

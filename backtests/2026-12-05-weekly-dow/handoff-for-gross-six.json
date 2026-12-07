@@ -1,0 +1,20 @@
+{
+ "best_weekly": {
+  "weekday": "Sun",
+  "hour": 1,
+  "tz": "America/Denver",
+  "period_days": 7,
+  "selected_on": "block_A"
+ },
+ "best_biweekly": {
+  "weekday": "Sun",
+  "hour": 1,
+  "tz": "America/Denver",
+  "period_days": 14,
+  "anchor": 1483257600,
+  "selected_on": "block_A"
+ },
+ "source_results": "backtests/2026-12-05-weekly-dow/results/picks-train.json",
+ "source_results_sha256": "329e00e6aea66280408bb17c2c3b0ce61778f5757ef41a09f59ab68254a42ce1",
+ "note": "built by gross-six/prereg/build_handoff_gs.py; Block A picks only; anchor = first Sun 01:00 America/Denver on/after 2017-01-01 00:00 MST = 2017-01-01T01:00:00-07:00; Block B first Sun on/after the split = 2024-01-07 = 2562 days later (183 x 14)"
+}

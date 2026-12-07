@@ -1,0 +1,9 @@
+# name	liveness (pid:<pidfile> | pgrep:<pattern> | -)	fresh_file	max_age_s	active_until (YYYY-MM-DD MST or -)
+pulse_logger	pid:<workspace>/backup-pulse-logger/logger.pid	<workspace>/backup-pulse-logger/status.json	180	-
+spread_logger	pid:<brain-root>/backtests/_shared/spread_logger.pid	<brain-root>/backtests/_shared/spread_log.csv	900	-
+depth_logger	pid:<brain-root>/backtests/2026-12-03-b07-_batch/forward/depth_logger.pid	<brain-root>/backtests/2026-12-03-b07-_batch/forward/depth10_log.csv	900	2027-02-11
+collectors_loop	pgrep:/collectors_loop.sh	<brain-root>/backtests/2026-12-03-b07-_batch/forward/collectors_loop.last_iter	300	-
+live_macro_loop	pgrep:/live_macro_loop.sh	<brain-root>/backtests/2026-12-03-macro-fomc-cpi-nfp/live_macro_loop.last_iter	300	2026-12-10
+paper_fleet_loop	pgrep:/fleet_loop.sh	<brain-root>/backtests/paper-fleet/logs/fleet_loop.log	4500	-
+# DISABLED 2026-12-04 11:14 MST (Technician) per Lead Brain ruling R3: Coin Metrics failed terms check; puller stopped, not to be restarted. Original row kept below. Backup: targets.tsv.bak-20261204c
+# coinmetrics_puller	pid:<workspace>/coinmetrics-vintage-puller/supervisor.pid	<workspace>/coinmetrics-vintage-puller/status.json	90000	-

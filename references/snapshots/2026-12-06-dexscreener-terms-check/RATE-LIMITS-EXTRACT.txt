@@ -1,0 +1,25 @@
+Extracted published rate limits from official DexScreener docs.
+Written 2026-12-06 17:45 MST (America/Denver). Not a terms page; extract only.
+Sources: openapi-spec.yml.body (linked from https://docs.dexscreener.com/api/reference) and the same summaries as visible in api-reference.body HTML.
+OpenAPI info.title: DEX Screener API; info.version: 1.0.0; servers.url: https://api.dexscreener.com
+No securitySchemes or root security block in this OpenAPI file.
+
+From openapi-spec.yml.body (GET summaries):
+  GET /token-profiles/latest/v1 — Get the latest token profiles (rate-limit 60 requests per minute)
+  GET /community-takeovers/latest/v1 — Get the latest token community takeovers (rate-limit 60 requests per minute)
+  GET /ads/latest/v1 — Get the latest ads (rate-limit 60 requests per minute)
+  GET /token-boosts/latest/v1 — Get the latest boosted tokens (rate-limit 60 requests per minute)
+  GET /token-boosts/top/v1 — Get the tokens with most active boosts (rate-limit 60 requests per minute)
+  GET /orders/v1/{chainId}/{tokenAddress} — Check paid orders for a token (rate-limit 60 requests per minute)
+  GET /latest/dex/pairs/{chainId}/{pairId} — Get one or multiple pairs by chain and pair address (rate-limit 300 requests per minute)
+  GET /tokens/v1/{chainId}/{tokenAddresses} — Get one or multiple pairs by token address (rate-limit 300 requests per minute)
+  GET /token-pairs/v1/{chainId}/{tokenAddress} — Get the pools of a given token address (rate-limit 300 requests per minute)
+  GET /latest/dex/search — Search for pairs matching query (rate-limit 300 requests per minute)
+
+Also listed on the API reference HTML (api-reference.body) and/or api-reference.md.body, and not all of these appear in this OpenAPI file:
+  GET /token-profiles/recent-updates/v1 — Get recently updated token profiles (rate-limit 60 requests per minute)  [HTML + reference.md; not in this OpenAPI file]
+  GET /metas/trending/v1 — Get trending metas (rate-limit 60 requests per minute)  [HTML + reference.md; not in this OpenAPI file]
+  GET /metas/meta/v1/{slug} — Get meta information for a given slug (rate-limit 60 requests per minute)  [HTML + reference.md; not in this OpenAPI file]
+
+The endpoint previously used by the paper fleet is GET /tokens/v1/{chainId}/{tokenAddresses}:
+  summary: Get one or multiple pairs by token address (rate-limit 300 requests per minute)

@@ -1,0 +1,6 @@
+# four-mood data sources
+- Prices: Coinbase Exchange public candles (1h, 1d; 27 coins) from raw/history10y (fetch details in raw/history10y/DATA-SOURCES.md; Kraken is a report-only cross-check there). Snapshot: data-snapshot/ built by code/make_snapshot.py; MANIFEST.tsv sha 914c5ad089f5fcd3782a4ca81af41faf59de6aca280d34a060f80527081c25ff (content-identical to round-2 data-snapshot-10y; parquet bytes differ only by encoding).
+- Per-coin starts: raw/history10y/coin-start-dates.csv (sha 650d56e5...05c8). SOL before 2021-06-17 not measured. No back-fill.
+- Costs: Kraken Pro Tier 1 0.40% maker / 0.80% taker (COST-RULE-2026-12-03-2326, sha 1660d5a2...650c); measured Kraken spread/slippage from paper-fleet/data/kraken_touch_spread_2026-12-03.csv (sha fa3f74b7...1581; copy in data-snapshot/aux). Hyperliquid 0.045% / 0.015% from 2026-12-04-lowfee-scalping/fees/HL-fees-snapshot-2026-12-04.md (sha 946712cb...4fbe), sensitivity only.
+- Reused code: lookback-2026/lookback.py (sha 355ae3fb...1657) copied into code/fm_s1s2.py by code/build_s1s2_copy.py; round2-2026-12/code/stats.py copied verbatim as code/r2_stats_copy.py (sha 8b8c6efe...1031).
+- No Binance or Binance.US data, no Firecrawl, no paid data.

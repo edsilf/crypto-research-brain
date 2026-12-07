@@ -1,0 +1,6 @@
+# Deviations / clarifications (logged, plan unchanged)
+1. Cohort dates are in MELT's calendar: 2025-02-15..2025-02-28 (the fresh_token amendment text in the fading folder writes 2026 by mistake; the correct year is 2025).
+2. Spec-3 label WT1 defined as >=1 MELT 'zero' record (empty trader_map, net-zero token movement) in the first 60 minutes. Result: label is degenerate (>=99.8% positive). Reported as such; AUC under that label not interpretable. An EXPLORATORY graded label (zero-record share >= training median) was added AFTER seeing the degeneracy; it is post-hoc and excluded from verdicts.
+3. 'Unrounded' size test implemented as: gross SOL (|sol_amount| + fee) is within 0.0002 SOL of a multiple of 0.01 SOL = rounded (tolerance needed for float/fee rounding). Netting share = wallets with buys and sells within 2% / all wallets that traded in the 15 min window.
+4. Spec-5 rule D logistic target = NOT high-risk (post-migration MELT label) on training tokens (target unspecified in the plan; chosen before running as the positive-outcome proxy since returns are unmeasurable).
+5. Buy gaps use whole-second MELT timestamps; modal gap = most frequent integer gap (smallest on ties); if the mode is 0 s, metronome share = share of exactly-0 gaps.

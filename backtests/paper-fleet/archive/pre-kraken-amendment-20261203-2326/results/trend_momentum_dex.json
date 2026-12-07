@@ -1,0 +1,171 @@
+{
+ "method": "trend_momentum_dex",
+ "version": "v1",
+ "category": "standard",
+ "status": "paper",
+ "segment": "dex",
+ "stub": false,
+ "description": "Donchian breakout with EMA trend filter, long and paper-short, all coins (CEX + Solana memecoins). [DEX segment: Solana memecoins, GROSS P&L only]",
+ "venue": "solana-dex (DexScreener mid; Jupiter public quote for cost measurement)",
+ "cost_model": "PASS/FAIL = max(measured all-in incl. swap fee, priority/gas, tips, MEV, slippage; 2% per side) -> NULL: priority/gas, tips and MEV are not measured. Gross (mid-to-mid) logged separately; dex_floor = P&L at max(Jupiter quote swap fee + impact, 2%/side) is an UPPER BOUND on net.",
+ "cost_rule": {
+  "file": "backtests/COST-RULE-2026-12-03-2220.md",
+  "sha256": "924edd281658997dfa71ba6cddf911a2bc60c8eca1f45a55177cc95d19c64b6b"
+ },
+ "test_window": {
+  "start": "2026-12-04T05:27:08Z",
+  "end": "2026-12-04T05:27:08Z"
+ },
+ "trade_count": 0,
+ "open_trades": 0,
+ "win_rate": null,
+ "total_return_pct": null,
+ "total_return_pct_2x": null,
+ "gross_return_pct": 0.0,
+ "max_drawdown_pct": null,
+ "sharpe": null,
+ "t_stat": null,
+ "baseline_return_pct": null,
+ "random_control_return_pct": null,
+ "random_control_trade_count": 0,
+ "random_control_open": 0,
+ "holdout_pass": null,
+ "dsr": null,
+ "dsr_note": "pass/fail net returns not measurable (DEX)",
+ "pbo": null,
+ "pbo_note": "fleet-level CSCV (S=8) across CEX methods' per-run pass/fail returns; null until >=2 methods have 30+ closed trades and >=64 aligned runs",
+ "n_trials": 11,
+ "cost_passfail": {
+  "rule": "max(measured all-in incl. priority/gas, tips, MEV; 2%/side): NULL - priority/gas, tips, MEV not measured",
+  "total_return_pct": null,
+  "baseline_return_pct": null,
+  "random_control_return_pct": null,
+  "closed_trade_pnl_usd": null,
+  "at_2x": {
+   "rule": "2 x pass/fail: NULL (pass/fail not measurable)",
+   "total_return_pct": null,
+   "baseline_return_pct": null,
+   "random_control_return_pct": null,
+   "closed_trade_pnl_usd": null
+  }
+ },
+ "cost_sensitivity": {
+  "gross": {
+   "label": "GROSS: mid to mid, no costs (labelled gross)",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -1.1102230246251565e-14,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  },
+  "dex_floor": {
+   "label": "UPPER BOUND on net: round trip max(Jupiter quote swap fee + price impact entry+exit, 4% = 2%/side); priority/gas, tips, MEV excluded",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -2.000000000000035,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  }
+ },
+ "equity_curve": {
+  "strategy": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "passfail": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "passfail_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "passfail_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "passfail_2x": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "passfail_2x_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "passfail_2x_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "sens_dex_floor": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_dex_floor_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    980.0
+   ]
+  ],
+  "sens_dex_floor_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ]
+ },
+ "equity_curve_label": "strategy/baseline/random = GROSS (mid to mid, no costs; pass/fail net not measurable); dex_floor = upper bound on net",
+ "definitions": {
+  "total_return_pct": "marked equity under the PASS/FAIL cost vs $1,000 (null when not measurable, e.g. DEX)",
+  "max_drawdown_pct": "largest peak-to-trough fall of the strategy curve, negative %, null until 2 points",
+  "sharpe": "per-trade Sharpe (mean/stdev of closed-trade pass/fail P&L / equity at entry), NOT annualized; null until 10 closed trades",
+  "t_stat": "mean/(stdev/sqrt(n)) of the same per-trade returns; null until 10 closed trades",
+  "dsr": "Deflated Sharpe Ratio on per-trade pass/fail returns, null until 30 closed trades; n_trials = registered non-stub method versions in the fleet"
+ },
+ "not_measured": [
+  "DEX priority/gas",
+  "DEX tips",
+  "DEX MEV",
+  "pass/fail net P&L (therefore null)"
+ ],
+ "preregistration": "preregistration/trend_momentum_dex.md",
+ "rules_sha256": "e5d3e8e8b2928490b6351a6f237b42f4b585140594b80dda82426422b248ec68",
+ "prereg_file_sha256": "cdde081996ed245c0504e011d768736b0bf827e6f15f2ee2b215bc9e9b4b5e66",
+ "amendments": [],
+ "last_run": "2026-12-04T05:27:08Z",
+ "data_notes": [
+  "data failures this run: ANSEM"
+ ],
+ "approval": "none - paper results are never self-approved; Overseers and the Owner decide",
+ "paper_only": true,
+ "verdict": "BLOCKED",
+ "blocked_reasons": [
+  "pass/fail cost not measurable for DEX (priority/gas, tips, MEV): total_return_pct is null; gross and dex_floor are logged"
+ ],
+ "days_of_paper": 0.0
+}

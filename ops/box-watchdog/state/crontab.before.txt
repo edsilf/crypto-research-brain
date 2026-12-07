@@ -1,0 +1,4 @@
+MAILTO=""
+CRON_TZ=America/Denver
+
+0 6 * * * TZ=America/Denver <brain-root>/scripts/daily-pulls/run-daily-pull.sh >> <brain-root>/scripts/daily-pulls/logs/cron.log 2>&1

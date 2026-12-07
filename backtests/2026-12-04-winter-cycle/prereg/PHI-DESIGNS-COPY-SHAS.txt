@@ -1,0 +1,5 @@
+cc450c956eaceb21938b138475f3760c3afe860b178b6ac838c6f64b00635ddc  ../2026-12-04-phi-designs/code/phi_common.py
+d3219df64f39d430971240ea08f06dbc19d170fc9e17023e6fe651b2b1c86fb6  ../2026-12-04-phi-designs/code/phi_signals.py
+f504e44eb959c51881aeabdce4c7587fcf8d01400be63f73b8202a3f2ba2f513  ../2026-12-04-phi-designs/PREREG.md
+cc450c956eaceb21938b138475f3760c3afe860b178b6ac838c6f64b00635ddc  code/phi_common.py
+d3219df64f39d430971240ea08f06dbc19d170fc9e17023e6fe651b2b1c86fb6  code/phi_signals.py

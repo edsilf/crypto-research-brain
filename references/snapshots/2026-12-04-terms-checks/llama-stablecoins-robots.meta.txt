@@ -1,0 +1,6 @@
+url=https://stablecoins.llama.fi/robots.txt
+fetch_utc=2026-12-04T15:06:48Z
+fetch_mst=2026-12-04 08:06:48 MST (America/Denver)
+curl_result=404 https://stablecoins.llama.fi/robots.txt
+76349265e5506d1eba164f3909bd48be1be581943493355b3aad7ddc8ad908b7  <brain-root>/references/snapshots/2026-12-04-terms-checks/llama-stablecoins-robots.body
+149 <brain-root>/references/snapshots/2026-12-04-terms-checks/llama-stablecoins-robots.body

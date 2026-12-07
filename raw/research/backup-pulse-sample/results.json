@@ -1,0 +1,319 @@
+[
+ {
+  "file": "coinbase_BONK-USD_20261204T0449Z.csv",
+  "venue": "coinbase",
+  "product": "BONK-USD",
+  "prints": 10000,
+  "span_min": 6124.6,
+  "start_utc": "2026-11-29T22:44:13.070225Z",
+  "end_utc": "2026-12-04T04:48:46.554984Z",
+  "share_prints_same_ts_as_prev": 0.2143,
+  "taker_events": 7860,
+  "prints_per_event_mean": 1.272,
+  "max_prints_in_one_event": 26,
+  "buy_events": 4095,
+  "sell_events": 3765,
+  "buy_gap_median_s": 7.8666,
+  "buy_gap_mean_s": 89.62,
+  "buy_gap_CV_all": 2.19,
+  "buy_gap_share_under_10ms": 0.0769,
+  "median_price": 2.09e-06,
+  "buy_size_top3(size,count,share,approx_usd)": [
+   [
+    41000000.0,
+    527,
+    0.1287,
+    85.69
+   ],
+   [
+    42000000.0,
+    120,
+    0.0293,
+    87.78
+   ],
+   [
+    91870000.0,
+    35,
+    0.0085,
+    192.01
+   ]
+  ],
+  "windows_10s": 36746,
+  "window_labels": {
+   "silent": 34224,
+   "too_few(<4)": 2372,
+   "middle": 76,
+   "ragged": 60,
+   "clockwork": 14
+  },
+  "buy_events_per_10s_mean": 0.111,
+  "buy_events_per_10s_sd": 0.548,
+  "fano_10s": 2.7,
+  "burst_episodes(first window of each run)": 662,
+  "burst_episode_fwd60s_bps_mean": -0.65,
+  "burst_episode_fwd60s_t(naive)": -0.81,
+  "burst_threshold_buys_per_10s": 1.76,
+  "burst_windows": 856,
+  "burst_fwd60s_bps_mean": -0.95,
+  "burst_fwd60s_n": 856,
+  "all_fwd60s_bps_mean": -0.0,
+  "all_fwd60s_bps_sd": 19.95,
+  "minutes": 2491,
+  "corr_TFI_same_minute_return": 0.222,
+  "corr_TFI_next_minute_return": -0.112,
+  "perm_p_next_minute(|corr|,2000 shuffles)": 0.0
+ },
+ {
+  "file": "coinbase_BTC-USD_20261204T0449Z.csv",
+  "venue": "coinbase",
+  "product": "BTC-USD",
+  "prints": 40000,
+  "span_min": 27.7,
+  "start_utc": "2026-12-04T04:21:26.728695Z",
+  "end_utc": "2026-12-04T04:49:06.440111Z",
+  "share_prints_same_ts_as_prev": 0.57,
+  "taker_events": 17200,
+  "prints_per_event_mean": 2.326,
+  "max_prints_in_one_event": 162,
+  "buy_events": 8221,
+  "sell_events": 8979,
+  "buy_gap_median_s": 0.0413,
+  "buy_gap_mean_s": 0.2019,
+  "buy_gap_CV_all": 1.726,
+  "buy_gap_share_under_10ms": 0.3926,
+  "median_price": 51881.01,
+  "buy_size_top3(size,count,share,approx_usd)": [
+   [
+    0.00019392,
+    918,
+    0.1117,
+    10.06
+   ],
+   [
+    0.00038784,
+    533,
+    0.0648,
+    20.12
+   ],
+   [
+    0.0002,
+    508,
+    0.0618,
+    10.38
+   ]
+  ],
+  "windows_10s": 165,
+  "window_labels": {
+   "ragged": 152,
+   "middle": 13
+  },
+  "buy_events_per_10s_mean": 49.388,
+  "buy_events_per_10s_sd": 27.944,
+  "fano_10s": 15.81,
+  "burst_episodes(first window of each run)": 1,
+  "burst_episode_fwd60s_bps_mean": 21.87,
+  "burst_episode_fwd60s_t(naive)": null,
+  "burst_threshold_buys_per_10s": 133.22,
+  "burst_windows": 2,
+  "burst_fwd60s_bps_mean": 8.03,
+  "burst_fwd60s_n": 2,
+  "all_fwd60s_bps_mean": 0.306,
+  "all_fwd60s_bps_sd": 13.81,
+  "minutes": 27,
+  "corr_TFI_same_minute_return": 0.284,
+  "corr_TFI_next_minute_return": -0.165,
+  "perm_p_next_minute(|corr|,2000 shuffles)": 0.419
+ },
+ {
+  "file": "coinbase_ETH-USD_20261204T0449Z.csv",
+  "venue": "coinbase",
+  "product": "ETH-USD",
+  "prints": 20000,
+  "span_min": 111.7,
+  "start_utc": "2026-12-04T02:57:38.469405Z",
+  "end_utc": "2026-12-04T04:49:20.961713Z",
+  "share_prints_same_ts_as_prev": 0.2724,
+  "taker_events": 14552,
+  "prints_per_event_mean": 1.374,
+  "max_prints_in_one_event": 62,
+  "buy_events": 7472,
+  "sell_events": 7080,
+  "buy_gap_median_s": 0.4816,
+  "buy_gap_mean_s": 0.8971,
+  "buy_gap_CV_all": 1.268,
+  "buy_gap_share_under_10ms": 0.1523,
+  "median_price": 1588.5,
+  "buy_size_top3(size,count,share,approx_usd)": [
+   [
+    0.001,
+    239,
+    0.032,
+    1.59
+   ],
+   [
+    1e-08,
+    80,
+    0.0107,
+    0.0
+   ],
+   [
+    3.409,
+    57,
+    0.0076,
+    5415.2
+   ]
+  ],
+  "windows_10s": 670,
+  "window_labels": {
+   "ragged": 321,
+   "middle": 328,
+   "too_few(<4)": 15,
+   "clockwork": 5,
+   "silent": 1
+  },
+  "buy_events_per_10s_mean": 11.148,
+  "buy_events_per_10s_sd": 6.585,
+  "fano_10s": 3.89,
+  "burst_episodes(first window of each run)": 10,
+  "burst_episode_fwd60s_bps_mean": 4.08,
+  "burst_episode_fwd60s_t(naive)": 0.95,
+  "burst_threshold_buys_per_10s": 30.9,
+  "burst_windows": 11,
+  "burst_fwd60s_bps_mean": 4.85,
+  "burst_fwd60s_n": 11,
+  "all_fwd60s_bps_mean": -0.836,
+  "all_fwd60s_bps_sd": 11.53,
+  "minutes": 111,
+  "corr_TFI_same_minute_return": 0.281,
+  "corr_TFI_next_minute_return": 0.046,
+  "perm_p_next_minute(|corr|,2000 shuffles)": 0.625
+ },
+ {
+  "file": "coinbase_WIF-USD_20261204T0449Z.csv",
+  "venue": "coinbase",
+  "product": "WIF-USD",
+  "prints": 10000,
+  "span_min": 2465.4,
+  "start_utc": "2026-12-02T11:43:27.248348Z",
+  "end_utc": "2026-12-04T04:48:49.341651Z",
+  "share_prints_same_ts_as_prev": 0.131,
+  "taker_events": 8690,
+  "prints_per_event_mean": 1.151,
+  "max_prints_in_one_event": 32,
+  "buy_events": 4442,
+  "sell_events": 4248,
+  "buy_gap_median_s": 9.5278,
+  "buy_gap_mean_s": 33.2261,
+  "buy_gap_CV_all": 1.939,
+  "buy_gap_share_under_10ms": 0.1594,
+  "median_price": 0.13526,
+  "buy_size_top3(size,count,share,approx_usd)": [
+   [
+    687.12,
+    193,
+    0.0434,
+    92.94
+   ],
+   [
+    15.2,
+    170,
+    0.0383,
+    2.06
+   ],
+   [
+    1000.0,
+    89,
+    0.02,
+    135.26
+   ]
+  ],
+  "windows_10s": 14791,
+  "window_labels": {
+   "silent": 12051,
+   "too_few(<4)": 2534,
+   "ragged": 116,
+   "clockwork": 6,
+   "middle": 84
+  },
+  "buy_events_per_10s_mean": 0.3,
+  "buy_events_per_10s_sd": 0.828,
+  "fano_10s": 2.28,
+  "burst_episodes(first window of each run)": 330,
+  "burst_episode_fwd60s_bps_mean": 3.55,
+  "burst_episode_fwd60s_t(naive)": 2.14,
+  "burst_threshold_buys_per_10s": 2.78,
+  "burst_windows": 370,
+  "burst_fwd60s_bps_mean": 4.64,
+  "burst_fwd60s_n": 370,
+  "all_fwd60s_bps_mean": -0.061,
+  "all_fwd60s_bps_sd": 19.26,
+  "minutes": 1942,
+  "corr_TFI_same_minute_return": 0.283,
+  "corr_TFI_next_minute_return": -0.026,
+  "perm_p_next_minute(|corr|,2000 shuffles)": 0.234
+ },
+ {
+  "file": "kraken_XBTUSD_20261204T0450Z.csv",
+  "venue": "kraken",
+  "product": "XBTUSD",
+  "prints": 9786,
+  "span_min": 61.1,
+  "start_utc": "2026-12-04T03:49:46.692936Z",
+  "end_utc": "2026-12-04T04:50:53.404353Z",
+  "share_prints_same_ts_as_prev": 0.5307,
+  "taker_events": 4593,
+  "prints_per_event_mean": 2.131,
+  "max_prints_in_one_event": 40,
+  "buy_events": 2548,
+  "sell_events": 2045,
+  "buy_gap_median_s": 0.451,
+  "buy_gap_mean_s": 1.4394,
+  "buy_gap_CV_all": 1.536,
+  "buy_gap_share_under_10ms": 0.2273,
+  "median_price": 51866.0,
+  "buy_size_top3(size,count,share,approx_usd)": [
+   [
+    0.0002,
+    52,
+    0.0204,
+    10.37
+   ],
+   [
+    0.0001,
+    36,
+    0.0141,
+    5.19
+   ],
+   [
+    0.0004,
+    33,
+    0.013,
+    20.75
+   ]
+  ],
+  "windows_10s": 366,
+  "window_labels": {
+   "middle": 123,
+   "too_few(<4)": 111,
+   "ragged": 117,
+   "silent": 8,
+   "clockwork": 7
+  },
+  "buy_events_per_10s_mean": 6.954,
+  "buy_events_per_10s_sd": 8.129,
+  "fano_10s": 9.5,
+  "burst_episodes(first window of each run)": 7,
+  "burst_episode_fwd60s_bps_mean": 4.55,
+  "burst_episode_fwd60s_t(naive)": 0.83,
+  "burst_threshold_buys_per_10s": 31.34,
+  "burst_windows": 8,
+  "burst_fwd60s_bps_mean": 3.37,
+  "burst_fwd60s_n": 8,
+  "all_fwd60s_bps_mean": -1.533,
+  "all_fwd60s_bps_sd": 12.61,
+  "minutes": 60,
+  "corr_TFI_same_minute_return": 0.322,
+  "corr_TFI_next_minute_return": -0.21,
+  "perm_p_next_minute(|corr|,2000 shuffles)": 0.104
+ }
+]

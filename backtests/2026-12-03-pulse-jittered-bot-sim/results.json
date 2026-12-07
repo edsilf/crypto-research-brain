@@ -1,0 +1,580 @@
+{
+ "method": "Monte Carlo jittered-bot vs human-null false-flag test of CV<0.35 & metronome>30% rule",
+ "category": "experimental",
+ "status": "backtested",
+ "venue": "n/a (simulation)",
+ "cost_model": "none (no returns scored)",
+ "test_window": {
+  "start": null,
+  "end": null
+ },
+ "trade_count": null,
+ "win_rate": null,
+ "total_return_pct": null,
+ "max_drawdown_pct": null,
+ "sharpe": null,
+ "t_stat": null,
+ "baseline_return_pct": null,
+ "holdout_pass": null,
+ "equity_curve": {
+  "strategy": [],
+  "baseline": []
+ },
+ "dsr": null,
+ "pbo": null,
+ "dsr_pbo_null_reason": "simulation of a flag rule; no return series",
+ "n_trials": 42,
+ "verdict": "FAIL",
+ "verdict_note": "vs locked spec-4 bar; pending Overseer review",
+ "blocked_reasons": [],
+ "summary": {
+  "min_bot_flag_rate_sigma_le_0p15_6wallets_size_0_1pct": 0.104,
+  "bot_flag_rate_sigma_0p15_6wallets": [
+   0.108,
+   0.104,
+   0.124,
+   0.12
+  ],
+  "poisson_flag_rate": 0.0,
+  "hawkes_flag_rate": 0.0,
+  "rule_usable_as_skip_flag": false,
+  "evades_at_sigma_0p15": true
+ },
+ "bot_flag_by_sigma_6wallets": {
+  "0": 1.0,
+  "0.05": 1.0,
+  "0.15": 0.11399999999999999,
+  "0.3": 0.0,
+  "0.5": 0.0
+ },
+ "results_note": "filter/flag simulation: trade metrics not applicable (null)",
+ "runs": [
+  {
+   "date": "2026-12-03T22:10:21.705876-07:00",
+   "cells": {
+    "bot": {
+     "sigma=0|wallets=6|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.0,
+      "median_metronome_share": 1.0
+     },
+     "sigma=0|wallets=6|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.0,
+      "median_metronome_share": 1.0
+     },
+     "sigma=0|wallets=6|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.0,
+      "median_metronome_share": 1.0
+     },
+     "sigma=0|wallets=6|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.0,
+      "median_metronome_share": 1.0
+     },
+     "sigma=0|wallets=20|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.0,
+      "median_metronome_share": 1.0
+     },
+     "sigma=0|wallets=20|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.0,
+      "median_metronome_share": 1.0
+     },
+     "sigma=0|wallets=20|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.0,
+      "median_metronome_share": 1.0
+     },
+     "sigma=0|wallets=20|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.0,
+      "median_metronome_share": 1.0
+     },
+     "sigma=0.05|wallets=6|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.049928927964297175,
+      "median_metronome_share": 0.6482412060301508
+     },
+     "sigma=0.05|wallets=6|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.05007995051070726,
+      "median_metronome_share": 0.6582914572864321
+     },
+     "sigma=0.05|wallets=6|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.05030607413832816,
+      "median_metronome_share": 0.6532663316582915
+     },
+     "sigma=0.05|wallets=6|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.049960726010983475,
+      "median_metronome_share": 0.6532663316582915
+     },
+     "sigma=0.05|wallets=20|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.049801627971018295,
+      "median_metronome_share": 0.6582914572864321
+     },
+     "sigma=0.05|wallets=20|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.04979034239099388,
+      "median_metronome_share": 0.6532663316582915
+     },
+     "sigma=0.05|wallets=20|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.05023599056977089,
+      "median_metronome_share": 0.6532663316582915
+     },
+     "sigma=0.05|wallets=20|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 1.0,
+      "flag_ci95": [
+       0.9923753814690965,
+       0.9999999999999998
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 1.0,
+      "median_cv": 0.049982019929192566,
+      "median_metronome_share": 0.6582914572864321
+     },
+     "sigma=0.15|wallets=6|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 0.108,
+      "flag_ci95": [
+       0.08372241545896647,
+       0.13825528546926177
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 0.108,
+      "median_cv": 0.15098272472966295,
+      "median_metronome_share": 0.2663316582914573
+     },
+     "sigma=0.15|wallets=6|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 0.104,
+      "flag_ci95": [
+       0.08019382152134363,
+       0.13384487635513181
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 0.104,
+      "median_cv": 0.15017654739877878,
+      "median_metronome_share": 0.2663316582914573
+     },
+     "sigma=0.15|wallets=6|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 0.124,
+      "flag_ci95": [
+       0.09794566312958619,
+       0.15578805000565316
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 0.124,
+      "median_cv": 0.1505356868726692,
+      "median_metronome_share": 0.2663316582914573
+     },
+     "sigma=0.15|wallets=6|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 0.12,
+      "flag_ci95": [
+       0.09437448030757052,
+       0.15142022977591604
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 0.12,
+      "median_cv": 0.15071840693845617,
+      "median_metronome_share": 0.2663316582914573
+     },
+     "sigma=0.15|wallets=20|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 0.1,
+      "flag_ci95": [
+       0.0766771866247201,
+       0.1294225082000026
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 0.1,
+      "median_cv": 0.15100661149323297,
+      "median_metronome_share": 0.2663316582914573
+     },
+     "sigma=0.15|wallets=20|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 0.106,
+      "flag_ci95": [
+       0.08195666053446124,
+       0.13605153886789062
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 0.106,
+      "median_cv": 0.15035641754602747,
+      "median_metronome_share": 0.2663316582914573
+     },
+     "sigma=0.15|wallets=20|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 0.102,
+      "flag_ci95": [
+       0.07843397139617729,
+       0.1316352249544218
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 0.102,
+      "median_cv": 0.1503581618001313,
+      "median_metronome_share": 0.2613065326633166
+     },
+     "sigma=0.15|wallets=20|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 0.132,
+      "flag_ci95": [
+       0.10511627994905025,
+       0.16449543928969462
+      ],
+      "cv_only_rate": 1.0,
+      "metronome_only_rate": 0.132,
+      "median_cv": 0.15046085065343962,
+      "median_metronome_share": 0.271356783919598
+     },
+     "sigma=0.3|wallets=6|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.984,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.30557416915020663,
+      "median_metronome_share": 0.1507537688442211
+     },
+     "sigma=0.3|wallets=6|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.99,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.3059090050692611,
+      "median_metronome_share": 0.1507537688442211
+     },
+     "sigma=0.3|wallets=6|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.982,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.3072608191547927,
+      "median_metronome_share": 0.1507537688442211
+     },
+     "sigma=0.3|wallets=6|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.97,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.30508192978741866,
+      "median_metronome_share": 0.1507537688442211
+     },
+     "sigma=0.3|wallets=20|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.996,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.3064481094723949,
+      "median_metronome_share": 0.1507537688442211
+     },
+     "sigma=0.3|wallets=20|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.982,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.30571548538071824,
+      "median_metronome_share": 0.1507537688442211
+     },
+     "sigma=0.3|wallets=20|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.986,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.3059728069616289,
+      "median_metronome_share": 0.1507537688442211
+     },
+     "sigma=0.3|wallets=20|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.988,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.30523229782324374,
+      "median_metronome_share": 0.1507537688442211
+     },
+     "sigma=0.5|wallets=6|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.5256014332393056,
+      "median_metronome_share": 0.10050251256281408
+     },
+     "sigma=0.5|wallets=6|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.5280016508864762,
+      "median_metronome_share": 0.10050251256281408
+     },
+     "sigma=0.5|wallets=6|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.5245834138888998,
+      "median_metronome_share": 0.10050251256281408
+     },
+     "sigma=0.5|wallets=6|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.5245807899954036,
+      "median_metronome_share": 0.10050251256281408
+     },
+     "sigma=0.5|wallets=20|size_jitter=0": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.5245300033255831,
+      "median_metronome_share": 0.10050251256281408
+     },
+     "sigma=0.5|wallets=20|size_jitter=0.01": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.5241274348366505,
+      "median_metronome_share": 0.10050251256281408
+     },
+     "sigma=0.5|wallets=20|size_jitter=0.05": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.5273711626804856,
+      "median_metronome_share": 0.10050251256281408
+     },
+     "sigma=0.5|wallets=20|size_jitter=0.1": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.5303742173349109,
+      "median_metronome_share": 0.10050251256281408
+     }
+    },
+    "human": {
+     "poisson": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 0.9948567633665801,
+      "median_metronome_share": 0.06030150753768844
+     },
+     "hawkes_n0.5_2s": {
+      "n_runs": 500,
+      "flag_rate": 0.0,
+      "flag_ci95": [
+       0.0,
+       0.007624618530903363
+      ],
+      "cv_only_rate": 0.0,
+      "metronome_only_rate": 0.0,
+      "median_cv": 1.5201618744734402,
+      "median_metronome_share": 0.04522613065326633
+     }
+    }
+   },
+   "summary": {
+    "min_bot_flag_rate_sigma_le_0p15_6wallets_size_0_1pct": 0.104,
+    "bot_flag_rate_sigma_0p15_6wallets": [
+     0.108,
+     0.104,
+     0.124,
+     0.12
+    ],
+    "poisson_flag_rate": 0.0,
+    "hawkes_flag_rate": 0.0,
+    "rule_usable_as_skip_flag": false,
+    "evades_at_sigma_0p15": true
+   },
+   "rerun": "bash run.sh"
+  }
+ ]
+}

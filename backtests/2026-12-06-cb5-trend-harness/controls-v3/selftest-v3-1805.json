@@ -1,0 +1,371 @@
+{
+ "n_checks": 72,
+ "n_pass": 72,
+ "failed": [],
+ "v2_checks_rerun": 41,
+ "pipeline_seconds": 4,
+ "seconds": 7,
+ "checks": [
+  {
+   "name": "U1 r2_stats_copy is byte-identical to round2 stats.py (sha 8b8c6efe...)",
+   "passed": true,
+   "detail": "8b8c6efe1fa9a31b7a2c6d30df517733043e1eedbfe293e74af0aa0a1bb41031"
+  },
+  {
+   "name": "U2 cost rule: fee-only 1.60% RT; with 4.248 bps measured 1.64248% RT",
+   "passed": true,
+   "detail": "0.0164248"
+  },
+  {
+   "name": "U3 cost rule floor 0.70% never below",
+   "passed": true,
+   "detail": "0.007"
+  },
+  {
+   "name": "U4 bar_net per-bar arithmetic",
+   "passed": true,
+   "detail": "[0.0, 0.09000000000000001, 0.2, -0.01]"
+  },
+  {
+   "name": "U5 trade net = exact compounding with entry and exit cost",
+   "passed": true,
+   "detail": "[0.2937319999999999]"
+  },
+  {
+   "name": "U6 trade gross",
+   "passed": true,
+   "detail": "[0.32000000000000006]"
+  },
+  {
+   "name": "U7 flip: exit leg to the old trade, entry leg to the new one",
+   "passed": true,
+   "detail": "[0.0781099999999999, 0.024204499999999962]"
+  },
+  {
+   "name": "U8 open trade at block end flagged right-censored",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U9 same-sign resize cost stays in the open trade",
+   "passed": true,
+   "detail": "([0.23032985853680032], 0.23032985853680032)"
+  },
+  {
+   "name": "U10 permute_bars keeps first bar, final close and the multisets of gaps / intra-bar moves",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U11 permute_bars actually changes the path",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U12 permute_bars(start=800) leaves bars <= 800 untouched, changes later ones",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U13 grid sizes EMA 50, DON 14, TSMOM 10 (74 trials)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U14 Holm m=3",
+   "passed": true,
+   "detail": "[0.03, 0.2, 0.08]"
+  },
+  {
+   "name": "U15 DSR falls when n_trials rises",
+   "passed": true,
+   "detail": "(0.9284813945640846, 0.06060781759519139)"
+  },
+  {
+   "name": "U18 RANDSIGN grid on a prefix equals the prefix of the full-length result and is finite",
+   "passed": true,
+   "detail": "0.09850552534841062"
+  },
+  {
+   "name": "L1 lookahead: hold[k] unchanged by truncation and by perturbing closes with index >= k (all families, both sides)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "L2 flat during warm-up (EMA slow 100, DON 120, TSMOM 365)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U16 TSMOM size within [0,1] long/flat",
+   "passed": true,
+   "detail": "(np.float64(0.0), np.float64(1.0))"
+  },
+  {
+   "name": "U17 circ_shift_p returns a valid p",
+   "passed": true,
+   "detail": "0.9801980198019802"
+  },
+  {
+   "name": "G1 both keys after lock pass",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G2 missing Lead Brain key refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G3 missing Overseer 3 key refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G4 keys before the lock refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G5 one row naming both refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G6 8-hex review prefix refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G7 wrong PREREG prefix refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G8 NOT CLEARED refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G9 lock row must quote current CODE-HASHES",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G10 another job's keys refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G11 key rows before a later amendment row refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G12 a key row that says 'amendment' is not treated as an amendment",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G13 no review prefix refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G14 real PREREG-LOG.md: no cb5 keys -> refused",
+   "passed": true,
+   "detail": "[\"no 'cb5 CODE LOCK' row in PREREG-LOG.md\"]"
+  },
+  {
+   "name": "E1 e2e: family_block_a returns pick, permutation p, DSR, PBO, trades",
+   "passed": true,
+   "detail": "('EMA10/40-LS', 0.024390243902439025, 0.9299759998271199, 0.27024087024087023, 68)"
+  },
+  {
+   "name": "E2 e2e: planted coins give a small pooled permutation p at B=40 (<= 0.1)",
+   "passed": true,
+   "detail": "0.024390243902439025"
+  },
+  {
+   "name": "E3 e2e: team_gates evaluates (T1..T6 keys present)",
+   "passed": true,
+   "detail": "['T1_n>=100', 'T2_t>3', 'T3_net>0_pf_and_2x', 'T4_holm<0.05', 'T5_dsr>=0.95', 'T6_pbo<=0.5', 'passed']"
+  },
+  {
+   "name": "E4 team bar: n=99 fails T1, t=2.9 fails T2",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 pooled timing control and buy-and-hold baseline run",
+   "passed": true,
+   "detail": "({'p': 0.0967741935483871, 'actual_sharpe': 2.4178727653212513, 'n': 30}, {'sharpe': 1.5260802545300851, 'total_return': 0.7028806644369567, 'max_dd': -0.22135874272496855, 'days': 470})"
+  },
+  {
+   "name": "E7 a coin with no Block A bars is skipped in Block A",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "E5 Block A and Block B pooled days do not overlap in listed-coin bars",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N1a Holm: one p = 1/2001 gives 15/2001",
+   "passed": true,
+   "detail": "[0.0074962518740629685]"
+  },
+  {
+   "name": "N1b Holm: ranks, multipliers 15 and 14, None enters as 1",
+   "passed": true,
+   "detail": "[0.0075, 0.014, 1.0]"
+  },
+  {
+   "name": "N1c Holm: more than 15 tests refused (m never changes)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N1d Holm: monotone (adjusted of larger p never below adjusted of smaller p)",
+   "passed": true,
+   "detail": "[0.014, 0.0075]"
+  },
+  {
+   "name": "N2a cost per side at the rule cost 0.00828414 = c_side(rt_cost(5.6828))",
+   "passed": true,
+   "detail": "0.00828414"
+  },
+  {
+   "name": "N2b cost per side at the sensitivity cost 0.00838932 = c_side(rt_cost(7.7864))",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N3 permutation note attached to every printed p",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N4a one chain at p = 1/2001 on both gates passes the Holm rule (thr 0.01)",
+   "passed": true,
+   "detail": "{'g1': True, 'p2_raw': 0.0004997501249375312, 'p2_adj': 0.0074962518740629685, 'g2_adj_pass': True, 'g3': True, 'p4_raw': 0.0004997501249375312, 'p4_adj': 0.0074962518740629685, 'thr4': 0.01, 'g4_adj_pass': True, 'raw_chain_pass': True, 'passed_all_adjusted': True, 'stopped_at': None, 'm': 15}"
+  },
+  {
+   "name": "N4b one chain at p2 = 2/2001 fails (15 x 2/2001 = 0.015)",
+   "passed": true,
+   "detail": "{'g1': True, 'p2_raw': 0.0009995002498750624, 'p2_adj': 0.014992503748125937, 'g2_adj_pass': False, 'g3': True, 'p4_raw': None, 'p4_adj': 1.0, 'thr4': 0.01, 'g4_adj_pass': False, 'raw_chain_pass': True, 'passed_all_adjusted': False, 'stopped_at': None, 'm': 15}"
+  },
+  {
+   "name": "N4c failed or missing chains enter as p = 1; short OOS uses threshold 0.05",
+   "passed": true,
+   "detail": "{'a': {'g1': True, 'p2_raw': 0.0004997501249375312, 'p2_adj': 0.0074962518740629685, 'g2_adj_pass': True, 'g3': True, 'p4_raw': 0.0004997501249375312, 'p4_adj': 0.0074962518740629685, 'thr4': 0.05, 'g4_adj_pass': True, 'raw_chain_pass': True, 'passed_all_adjusted': True, 'stopped_at': None, 'm': 15}, 'b': {'g1': False, 'p2_raw': None, 'p2_adj': 1.0, 'g2_adj_pass': False, 'g3': None, 'p4_raw': None"
+  },
+  {
+   "name": "N4d adjusted p equals min(1, 15 x raw p) for a single chain",
+   "passed": true,
+   "detail": "(0.24590163934426232, 0.01639344262295082)"
+  },
+  {
+   "name": "N5 buy-and-hold baseline: with exit = 0.99 x 0.99 - 1, entry only = -1%, equals the harness figure",
+   "passed": true,
+   "detail": "({'sharpe': -2.715601184989866, 'total_return': -0.01990000000000003, 'max_dd': -0.01990000000000003, 'days': 100, 'with_exit': True}, {'sharpe': -1.9104973174542808, 'total_return': -0.010000000000000009, 'max_dd': -0.010000000000000009, 'days': 100, 'with_exit': False}, {'sharpe': -1.9104973174542808, 'total_return': -0.010000000000000009, 'max_dd': -0.010000000000000009, 'days': 100})"
+  },
+  {
+   "name": "N6a what-if buy-and-hold on a flat series: $980.10 after fees, $1,000.00 before fees; 10-year window starts at 2017-01-01",
+   "passed": true,
+   "detail": "({'status': 'ok', 'value': 980.1, 'days': 100, 'start': '2017-01-01', 'end': '2017-04-10', 'n_series': 1, 'open_end': 1}, {'status': 'ok', 'value': 1000.0, 'days': 100, 'start': '2017-01-01', 'end': '2017-04-10', 'n_series': 1, 'open_end': 1})"
+  },
+  {
+   "name": "N6b a window after the series end reads NOT APPLICABLE",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N6c single coin first bar after a 5-year start reads NOT APPLICABLE; the 10-year row starts at its first bar",
+   "passed": true,
+   "detail": "{'status': 'NOT APPLICABLE', 'why': 'F first bar 2025-03-20 is after the window start 2021-12-06'}"
+  },
+  {
+   "name": "N7a jurisdiction-usable venues ranked by fee, Binance.US first",
+   "passed": true,
+   "detail": "['Binance.US Advanced', 'Kraken Pro', 'Coinbase Advanced', 'Fidelity Crypto', 'Gemini ActiveTrader']"
+  },
+  {
+   "name": "N7b Binance.US labelled 'status per owner'; Kraken is the pass/fail venue",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N7c net total return does not rise with the fee; fee 0 equals the before-fee row",
+   "passed": true,
+   "detail": "[20.13726151993329, 19.929751771010213, 13.237523386806158, 10.680219076987004]"
+  },
+  {
+   "name": "N8 no venue or Binance reference in the selection, gate or holdout code",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N9a driver refuses without PYTHONDONTWRITEBYTECODE=1",
+   "passed": true,
+   "detail": "REFUSED: PYTHONDONTWRITEBYTECODE=1 is required\n"
+  },
+  {
+   "name": "N9b own pycache cleanup removes __pycache__ and leaves no .pyc",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N10a keys_ok accepts both keys quoting the conditions prefix",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N10b keys_ok refuses a key row that does not quote the conditions prefix",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N11 log_max_n reads N figures",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "N12 regime label: Sideways on a flat series, Unlabeled before 91 bars",
+   "passed": true,
+   "detail": "['Sideways', 'Sideways', 'Unlabeled']"
+  },
+  {
+   "name": "P1 train runs end to end on synthetic coins (3 families, 9 chains with m = 15)",
+   "passed": true,
+   "detail": "['S1', 'S2', 'S3']"
+  },
+  {
+   "name": "P2 every chain carries the permutation note and Holm-adjusted p",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "P3 holdout runs once, the marker is written, a second call is refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "P4 results.md written with the permutation note, the Binance.US label, the what-if and the venue tables",
+   "passed": true,
+   "detail": "35348"
+  },
+  {
+   "name": "P5 results.md never says 'data-only for the team'",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "P6 per-trade csv files and the chart exist",
+   "passed": true,
+   "detail": "['per-trade-holdout-EMA.csv', 'per-trade-train-EMA.csv', 'per-trade-train-TSMOM.csv', 'results.md', 'HOLDOUT-STARTED', 'per-trade-holdout-TSMOM.csv', 'equity-train-TSMOM.json', 'per-trade-holdout-DON.csv', 'train.json', 'holdout.json', 'per-trade-train-DON.csv', 'results.json', 'equity-train-EMA.json', 'equity-train-DON.json']"
+  }
+ ],
+ "started": "2026-12-06 18:05:01 MST"
+}

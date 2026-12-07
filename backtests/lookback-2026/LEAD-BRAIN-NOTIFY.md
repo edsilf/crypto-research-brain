@@ -1,0 +1,5 @@
+# Lead Brain notify list (added 2026-12-04 11:36 MST)
+When lookback results arrive, Lead Brain sends Brain Architect ([agent-id]) a PRIORITY note: strategy, window covered, net after fees, holdout pass/fail, file path. Also report to the Owner in Lead Brain's chat as usual. Send ETA to Brain Architect once Backtester gives one.
+- The Owner t205u (11:39 MST): the lookback is finished only once data covers the full Jan 1, 2026 to Jan 1, 2027 window. Until then, runs are interim updates extended as December fills in. The final run happens after Jan 1, 2027.
+- The Owner t206u (11:40 MST): wants at least a full year of history, slightly longer is fine. Start Dec 1, 2025; Jan 1, 2026 to Jan 1, 2027 stays the headline year; runs happen whenever they're ready. A five-year backtest may come later, after this year is filled in.
+- The Owner via Brain Architect (11:53 MST): standing window is now FIVE years, Jan 1 2022 to Jan 1 2027, with a 2026-only slice. Send Brain Architect a PRIORITY note with ETA and results.

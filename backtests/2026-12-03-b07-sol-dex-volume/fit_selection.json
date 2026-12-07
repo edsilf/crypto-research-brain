@@ -1,0 +1,8 @@
+{
+ "selected_at": "2026-12-03T23:24:22.935177-07:00",
+ "rule": "highest fit GROSS t (COMMON plan)",
+ "fit_gross_t": {
+  "solana_dexvol_7d": 1.8837184919839056
+ },
+ "primary": "solana_dexvol_7d"
+}

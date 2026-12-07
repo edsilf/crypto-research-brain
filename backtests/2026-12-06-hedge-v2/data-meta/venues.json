@@ -1,0 +1,77 @@
+{
+ "source": "backtests/2026-12-06-what-if-1-5-10/outputs/venue_values.json (venues list only, copied unchanged)",
+ "venues": [
+  [
+   "Binance.US Advanced",
+   0.0002,
+   0.0,
+   "all VIP levels below $500M; other pairs",
+   "binance.us/fees, fetched 2026-12-06 16:27 MST",
+   "yes (official list)"
+  ],
+  [
+   "Kraken Pro",
+   0.008,
+   0.004,
+   "Tier 1 ($0+ spot)",
+   "kraken.com/pro/fees, fetched 2026-12-06 16:27 MST",
+   "yes (official list)"
+  ],
+  [
+   "Coinbase Advanced",
+   0.009,
+   0.005,
+   "Intro ($0+)",
+   "coinbase.com/advanced-fees saved page of 2026-12-04 23:28 MST (not readable today)",
+   "yes (from the team fees study; no jurisdiction list found)"
+  ],
+  [
+   "Fidelity Crypto",
+   0.01,
+   0.01,
+   "single rate, 1% buy and sell",
+   "team catalog entry 2026-12-04 (page returned HTTP 400 today)",
+   "yes (official list)"
+  ],
+  [
+   "Gemini ActiveTrader",
+   0.012,
+   0.006,
+   "lowest tier (>= $0)",
+   "gemini.com ActiveTrader schedule, fetched 2026-12-06 16:27 MST",
+   "yes (official list)"
+  ],
+  [
+   "OKX US",
+   0.0035,
+   0.002,
+   "Regular tier",
+   "team catalog entry 2026-12-04 (page has no figures in HTML)",
+   "NOT CONFIRMED"
+  ],
+  [
+   "Bitstamp USA",
+   0.004,
+   0.003,
+   "base tier (schedule valid from 2026-12-01)",
+   "team catalog entry 2026-12-04 (browser check today)",
+   "NOT CONFIRMED"
+  ],
+  [
+   "Crypto.com Exchange",
+   0.005,
+   0.0025,
+   "base tier",
+   "team ranking file 2026-12-05 (page has no figures in HTML)",
+   "app confirmed; Exchange product NOT CONFIRMED"
+  ]
+ ],
+ "columns": [
+  "venue",
+  "taker_per_side",
+  "maker_per_side",
+  "tier",
+  "fee_source_and_date",
+  "jurisdiction_usable"
+ ]
+}

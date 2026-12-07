@@ -1,0 +1,191 @@
+
+Home
+ / 
+Pattern Reality Check
+ / Support and resistance bounce
+PATTERN REALITY CHECK · SMART MONEY AND LEVELS · TESTED 8 OCT 2026
+Support and resistance bounce: does it work after costs?
+A level that price touched several times. Courses say it will hold again.
+Loses money after costs
+Verdict
+Loses money after costs
+Applied mechanically to 29 coins, this rule lost money after costs, by a margin larger than luck would explain.
+Average per trade
+-12.4%
+-0.124R
+of the amount risked, after costs and funding. 95% range: -18.3% to -6.2%.
+Trades tested
+2,740
+29 coins
+2020-06-09 to 2026-09-20, 4-hour candles.
+Trades won
+31%
+needs 36% to break even
+Wins averaged +1.909R, losses -1.052R.
+Against random entries
+1%
+of random runs beaten
+Random entries averaged -6.1%, because costs hit every trade. Beating them is not enough: the average must also be clearly above zero.
+Percentages are % of the amount risked per trade. New to R? 
+Read this first
+.
+What courses teach
+The idea
+The most basic chart idea of all: price bounces at levels where it turned before. The more touches, the stronger the level is said to be.
+Hand-drawn schematic, not real data. It shows the shape, and where our frozen rules place the entry (black dot), the stop (red) and the target (green).
+The rules we froze
+These numbers are the usual textbook values. They were written before we saw a single result and were not changed afterwards.
+Part
+Rule, fixed before the test
+Signal
+A level touched by at least 3 confirmed swings within 0.5 ATR of each other over the last 200 candles, then a candle that tests it and closes back away from it with a rejection wick.
+Entry
+Market order at the close of the signal candle.
+Stop
+The level itself, plus 0.25 ATR. At least 1 ATR from entry.
+Target
+Twice the distance to the stop (2R).
+Time limit
+Closed after 60 candles (10 days) if neither stop nor target was hit.
+Costs
+0.14% round trip plus real funding, charged on every trade.
+What it looks like
+Examples, good and bad
+Two real trades picked by a fixed rule, not for being pretty, and six drawn at random from the held-back period (the most recent two years). 3 of the 6 won. Examples show the rule, they are not results: the results are the numbers further down.
+Results
+Trade after trade
+All 2,740 trades added up, with the three periods shaded. The right axis shows euros if you risked €100 on each trade. The dashed line is what random entries would have done.
+By period
+The same average, split by period. The black bars are the 95% range: if they cross zero, we cannot tell the result from luck.
+Period
+Trades
+Average per trade
+Trades won
+95% range
+Build
+1,302
+-12.7%
+-0.127R
+31.2%
+-20.9% to -3.9%
+Validation
+946
+-16.2%
+-0.162R
+30.1%
+-27.2% to -4.7%
+Held-back
+492
+-4.3%
+-0.043R
+34.1%
+-19.5% to +10.5%
+Reading the bars.
+ No period is above zero here, so there is nothing green to over-read.
+By version
+Version
+Trades
+Average per trade
+Trades won
+Long
+1,531
+-16.2%
+-0.162R
+30.4%
+Short
+1,209
+-7.6%
+-0.076R
+32.6%
+How the trades ended
+The honest yardstick
+Compared with entering at random
+A pattern should beat luck, not zero. We ran 1,000 simulations that enter at random times on the same coins and periods, in the same direction, with the same stop distance, target and time limit.
+In plain words
+Why the numbers look like this
+Random entries lose too.
+ Entering at random times with the same stops and targets averaged 
+-6.1%
+ per trade (-0.061R) because of fees, funding and spread. The pattern averaged 
+-12.4%
+ and did better than 1% of 1,000 random runs. That is the honest comparison: not zero, but what luck plus costs produce.
+Before costs: -6.5%. After costs: -12.4%.
+ Fees, funding and slippage took 5.9% of the amount risked from every trade, on average. 
+Win rate versus break-even.
+ It won 31.4% of trades. With average wins of +1.909R and losses of -1.052R, it needed 35.5% to break even. The win rate is below what it needs.
+Opposite side, same stops.
+ Taking the opposite direction on every signal, with the same stop distance, averaged 
++1.0%
+. If the pattern carried real information, the pattern direction should beat its mirror by a clear margin. Here the gap is 13.4 percentage points.
+Consistency across time.
+ The average was positive in 0 of 3 periods. A real edge should not depend on which period you look at.
+Sensitivity.
+ Across 32 variations of the rule, 1 were positive and 31 negative. The best variation (+4.0%, 187 trades) is not a result: with 32 variations, a few green cells appear by chance. We look for a broad green region.
+Stress tests
+Does it survive changes?
+Changing the pattern shape
+Each cell is the same test with a different setting. The outlined cell is the rule we froze. Green is positive, red negative. We do not pick the best cell: we look for a broad region.
+Why green cells do not mean a good setting.
+ 1 of the 32 cells are positive and 31 are negative. Picking the greenest cell after seeing the results is hindsight: with this many cells, a few always look good by chance, and they usually have the fewest trades (the best one has 187). A real edge looks like a wide green area around the rule we froze, not a single bright cell. We did not move the rule to a green cell, because that would only fit the past.
+Changing the exits
+Same idea for the target and the stop.
+Changing the costs
+Costs
+Average per trade
+No costs, funding only
+-6.4%
+-0.064R
+Half the costs
+-9.4%
+-0.094R
+Our costs (0.14% + funding)
+-12.4%
+-0.124R
+Double costs
+-18.3%
+-0.183R
+Triple costs
+-24.3%
+-0.243R
+Another timeframe
+On daily candles the same rule gave 
+-26.9%
+ over 407 trades.
+Coin by coin
+5 of 29 coins had a positive average. With a few dozen trades per coin, some are always positive by chance.
+Limits
+What this does not say
+It does not say support and resistance bounce never works. It says this version of the rule, applied to every case, shows 
+loses money after costs
+ in this data.
+It is a simulation. Real fills, delays and emotions make results worse.
+The market may change. Results from the past are not a forecast.
+We publish tests of popular patterns, we do not publish or comment on strategies we use ourselves.
+Method: 
+how we test
+ · Errors: 
+corrections
+ · Education only, not investment advice.
+Questions
+Questions about support and resistance bounce
+Does support and resistance bounce work in crypto?
+In our test of 2,740 trades on 29 crypto perpetuals, with real costs and funding, the average result was -0.124R per trade (-12.4% of the amount risked). Verdict: loses money after costs. This applies to the textbook rule defined on this page, not to every way of using it.
+Why do I see charts where support and resistance bounce worked?
+Because any rule produces winning examples. A chart that shows a winner says nothing about how often the same rule fails. The test above applies the rule to every case, with costs, without picking.
+What would make this result change?
+A different timeframe or market, different exits, or filters that add information the pattern does not contain. We tested a second timeframe and 32 variations of the rule; the numbers are on this page.
+How should I read the percentages?
+They are percentages of the amount you risk per trade, not of your account or of the coin price. -12.4% means -12.4% of the amount risked, on average. See 
+what is R
+.
+Published by Trading Education Platform, an independent educational publication with no ads and no affiliate links. Compiled with AI tools and automated data collection; edited and approved by the publisher. Facts dated 8 Oct 2026. 
+Editorial policy
+ · 
+Corrections
+More in this section
+Triangles: Does It Work? Backtest on 29 Crypto Coins
+Patterns
+Rising and falling wedges: Does It Work? Crypto Backtest
+Patterns
+What Is R in Trading? Risk Units Explained Simply
+Patterns

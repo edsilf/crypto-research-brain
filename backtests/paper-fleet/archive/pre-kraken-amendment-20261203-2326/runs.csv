@@ -1,0 +1,2 @@
+run_start,run_end,duration_s,coins_ok,coins_failed,strategy_rows_open,strategy_rows_closed,errors,calls,http_failures,rotation_id
+2026-12-04T05:27:08Z,2026-12-04T05:29:34Z,146.2,25,ANSEM,2,0,1,"{""api.exchange.coinbase.com"": 38, ""api.dexscreener.com"": 1, ""api.geckoterminal.com"": 22, ""api.mainnet-beta.solana.com"": 7, ""lite-api.jup.ag"": 36}","{""api.geckoterminal.com"": 1}",2026-12-04

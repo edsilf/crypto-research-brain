@@ -1,0 +1,144 @@
+# Pre-registration: pulse_fade v1 (experimental, segment cex)
+
+- Registered: 2026-12-04T05:27:08Z UTC (2026-12-03 22:27 MST), before any code ran for this method.
+- Rules SHA-256: `b7b0c704e627c995ba7d4327fc1374fb7f0733e82e6edd0634cb30700b0c3d98` (sha256 of the canonical JSON below, sort_keys=True)
+- Module source SHA-256 (informational): `387d949f458ccdcf17b5746e31836751dbeed375026865f894b576df4782c49c`
+- PAPER ONLY. No real orders; public market-data endpoints only; no Binance price data.
+- IMMUTABLE: this file is read-only and its file hash is in backtests/PREREG-LOG.md. Changes go in a dated amendment (preregistration/amendments/) or a new method version.
+
+## Description
+trend_momentum entries; LONGS skipped and open longs exited when buy-to-buy gaps are lengthening (Overseer 2 'fading' definition, clause 1). Skip/exit only, never an entry.
+
+## Exact rules (canonical spec)
+```json
+{
+  "category": "experimental",
+  "description": "trend_momentum entries; LONGS skipped and open longs exited when buy-to-buy gaps are lengthening (Overseer 2 'fading' definition, clause 1). Skip/exit only, never an entry.",
+  "extra_books": [],
+  "method": "pulse_fade",
+  "rules": {
+    "base_signal": {
+      "fill": "market at decision time: CEX = measured VWAP from walking the live public L2 book for the paper size (+ taker fee rows); DEX = DexScreener mid (gross), Jupiter quote cost logged",
+      "long_entry": "last closed close > highest high of the previous N closed bars (N = donchian, excluding the signal bar) AND last close > EMA(ema) of closes",
+      "params": {
+        "cex": {
+          "atr": 14,
+          "donchian": 48,
+          "ema": 100,
+          "max_hold_h": 48,
+          "min_bars": 120,
+          "stop_atr": 2.0,
+          "target_atr": 3.0
+        },
+        "meme": {
+          "atr": 14,
+          "donchian": 24,
+          "ema": 48,
+          "max_hold_h": 24,
+          "min_bars": 50,
+          "stop_atr": 2.0,
+          "target_atr": 3.0
+        }
+      },
+      "short_entry": "last closed close < lowest low of the previous N closed bars AND last close < EMA(ema) (paper short)",
+      "signal_freshness": "signal bar must be the latest closed bar and have closed <= 2 h before the decision; each bar acted on once per coin",
+      "stop": "stop_atr x ATR(14) from the fill",
+      "target": "target_atr x ATR(14) from the fill (R:R 1.5)",
+      "time_stop": "max_hold_h hours after entry (fires at the first run >= deadline - 10 min)",
+      "timeframe": "1h bars, closed bars only (bar open + 3600 s <= decision time); decision at each run"
+    },
+    "exit": "each run, every open long is checked; fading true -> market exit at the run price",
+    "fading": {
+      "clause_2": "EWMA intensity < 40% of peak since first trade: NOT MEASURED (needs full token history)",
+      "coverage": "if fetched trades do not cover the trailing 10 min -> not measured -> no skip/exit",
+      "definition": "OLS slope of ln(buy-to-buy gap seconds) on time (minutes) over the trailing 10 min, >= 20 gaps, buys after collapsing same-timestamp records into one order; fading if slope > 0.10/min",
+      "params": {
+        "min_gaps": 20,
+        "slope_per_min": 0.1,
+        "window_s": 600
+      },
+      "source": "raw/research/2026-12-03-pulse-backtest-specs.md section (7), clause 1"
+    },
+    "sides": [
+      "long",
+      "short (paper)"
+    ],
+    "skip": "a long base signal is skipped when fading is true; shorts are taken as in the base signal",
+    "universe": "the method segment: cex = Coinbase/Kraken list; dex = rotating Solana memecoins"
+  },
+  "shared": {
+    "cex_universe": {
+      "alts": [
+        "XRP",
+        "DOGE",
+        "ADA",
+        "AVAX",
+        "LINK",
+        "LTC",
+        "DOT",
+        "BCH",
+        "UNI",
+        "AAVE",
+        "SUI",
+        "XLM",
+        "BONK",
+        "WIF",
+        "TRUMP",
+        "PEPE"
+      ],
+      "majors": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "pricing": "Coinbase Exchange public candles/book; Kraken public fallback; never Binance price data"
+    },
+    "controls": {
+      "baseline": "equal-weight buy-and-hold of the method's universe from its first run (costs per the segment model on entry); for DEX, re-formed only when the memecoin rotation changes",
+      "random_control": "for every strategy entry, one entry on a uniformly random coin of the same universe (seed = sha256(trade_id)), same side, same stop and target distance in %, same max holding time, same 0.5% risk sizing on its own $1,000 book"
+    },
+    "costs": {
+      "binding_rule_file": "backtests/COST-RULE-2026-12-03-2220.md",
+      "binding_rule_sha256": "924edd281658997dfa71ba6cddf911a2bc60c8eca1f45a55177cc95d19c64b6b",
+      "book_depth": "if the visible book (Coinbase 50 levels) cannot fill the size, the remainder is priced at the last level and flagged",
+      "excluded": "instant-buy / Kraken+ / simple-app routes as pass/fail; Coinbase Exchange table; fees.md line 467 ignored per the cost rule",
+      "fills": "gross at the reference (CEX market: live book mid; stop/target fills: the level; DEX: DexScreener mid); each profile charges its own round-trip cost, half booked at entry (entry leg measured twice) and trued up at exit with both measured legs",
+      "model": "PASS/FAIL = max(Binance.US taker fee both legs 0.04% + full bid-ask spread + size-aware slippage measured by walking the live Coinbase Exchange L2 book (Kraken Depth fallback) for the paper size at each fill, 0.70% RT); must also pass at 2x. Sensitivity rows (never pass/fail): binanceus_advanced (0.14%/0.18% RT defaults or measured if larger, + 2x), binanceus_buy_convert (null), kraken_t1 taker/mixed/maker, coinbase_adv_intro. Venue basis vs Binance.US not measured (no Binance data used).",
+      "profiles": {
+        "binanceus_advanced": "SENSITIVITY: Binance.US Advanced: max(0.14% RT BTC/ETH | 0.18% RT SOL, 0.04% fees + measured); other pairs 0.04% + measured pair walk",
+        "binanceus_advanced_2x": "SENSITIVITY: 2 x binanceus_advanced",
+        "binanceus_buy_convert": "SENSITIVITY: Binance.US simple Buy/Convert: NULL until Overseer 2's spread-measurement spec lands",
+        "coinbase_adv_intro": "SENSITIVITY: Coinbase Advanced US Intro 0.50% maker / 0.90% taker per side, taker-taker 1.80% RT + measured",
+        "kraken_t1_maker": "SENSITIVITY: Kraken Pro T1 maker-maker 0.80% RT + measured (maker fills not demonstrated)",
+        "kraken_t1_mixed": "SENSITIVITY: Kraken Pro T1 maker-in/taker-out 1.20% RT + measured (maker fills not demonstrated)",
+        "kraken_t1_taker": "SENSITIVITY: Kraken Pro T1 taker-taker 1.60% RT + measured spread/slippage",
+        "passfail": "max(Binance.US taker both legs 0.04% + measured spread + size slippage, 0.70% RT)",
+        "passfail_2x": "2 x pass/fail cost (Overseer 2 hurdle)"
+      },
+      "stop_fill_note": "stop/target fills found in a bar scan are costed with the book snapshot taken at the processing run (logged book_ts)"
+    },
+    "no_lookahead": "decisions use closed 1h bars (open + 3600 <= decision time) and prices/books/trades observed at decision time only",
+    "risk": {
+      "bankroll_usd": 1000.0,
+      "daily_loss_stop": 0.02,
+      "max_exposure_x_equity": 1.0,
+      "max_open": 5,
+      "min_notional_usd": 10.0,
+      "min_reward_risk": 1.5,
+      "risk_per_trade": 0.005,
+      "sizing": "size = 0.5% x marked equity (primary fee row; gross for DEX) / |reference price - stop|, cut to fit the 1x exposure cap",
+      "stops": "every trade has a stop; closed bars after entry are scanned stop-first; a bar opening beyond a level fills at its open; the run price is also checked each run"
+    },
+    "segment": "cex",
+    "verdict_bar": {
+      "BLOCKED": "a required results field is missing or not measurable (e.g. DEX net costs, stubs)",
+      "approval": "paper results are never self-approved; Overseers and the Owner decide",
+      "fail": "closed trades >= 100 and any pass condition false",
+      "pass": "closed trades >= 100 AND t_stat > 3 (pass/fail cost) AND pass/fail net return > baseline AND > random control AND net return at 2x cost > 0, > baseline and > random control AND DSR >= 0.95 AND >= 30 days of paper",
+      "pending": "otherwise"
+    }
+  },
+  "stub": false,
+  "version": "v1"
+}
+```

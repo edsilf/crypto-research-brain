@@ -1,0 +1,26 @@
+# SHA256 manifest for batch-04 v2, amendment, and related frozen files
+# Written 2026-12-03 after the amendment sensitivity run. This manifest is a catalog, not a pre-registration.
+# Do not use this file to edit any hashed prereg. Times below are America/Denver from file mtimes.
+
+## Pre-registrations (also in <brain-root>/backtests/PREREG-LOG.md)
+00670a2e6559201869bf61cd15bc06b3a1fa65f2e5edff8fc7e756777e2ad3a5  archive/prereg-v1.md
+c24b25b27c93d5888aac8fb5fb9a0ff949c3842af3c4a2c7bf530eb88d8dfbe9  v2/prereg-v2.md
+1e8c1860356b820641722f4370ebd618e8f0ed1bb3ebcc9fbc9c432234d67795  archive/prereg-v2.sha256
+ec4319fadcf5fbb88feb569cffcf24549ca1dd43b46bd56f2da091505d872e3a  v2/AMENDMENT-2026-12-03-sol-placeholders-and-partial-bar.md
+32945505a4cd4d8437f337a5c6750ccd3f86bcc46d342f737b0e3634938c8ee3  backtest-specs.md
+
+## Frozen v2 code and results (do not overwrite)
+f51240b07e62a677a8bfdc6a3f9da651e0b1152031536c99f0570b03bacda841  v2/phi_test_v2.py
+f9a158c713917652991948bdf114c7a422f41aa93a8459b25a94b8d3db42c7a3  v2/results.json
+97d47dc46ab059d70a978b6ec6792676577737ac76b465fef5fb17446bd9f060  v2/results_summary.csv
+8de61142620d450045fff28c63da2157d24a102bf46495fac92116bf0c126ede  v2/run.log
+a420bfbc05f2f00b661382007edd4d5cb803cd64c455853cd7d8a7fb59db0b8d  v2/chart_holdout_1d.png
+e6cc8261ec87997155405d57d635cb3c8249be097efabc6dbf86a1f3e2102dfd  v2/chart_holdout_1h.png
+
+## Amendment sensitivity (writes only under amendment-2026-12-03-sol-placeholders/)
+6b9e69ccbc4ae9455dbda39c6565f4edb35887566f7473f124c77e23950eaf0c  v2/amendment-2026-12-03-sol-placeholders/run_amendment.py
+756e071d939a4ee2e8cf69ababbf389324f4c7ecafa45ea1975cfebc756f5c84  v2/amendment-2026-12-03-sol-placeholders/results.json
+16efc7fefae79ff5b7e3d1e02997ce2f837e2460cce03044ba8a5f5eff8ac5cb  v2/amendment-2026-12-03-sol-placeholders/results_summary.csv
+2843d6d3bb834dc90e313304297538d9bccdd4ffc05b0a6311f8d7ecc8123b5e  v2/amendment-2026-12-03-sol-placeholders/run.log
+dd4016ea58f89fe98733f9e8659f0a51f335b2a1fabf39f1f69f1f2306bd66a4  v2/amendment-2026-12-03-sol-placeholders/chart_holdout_1d.png
+a7fc9afa2a5a745c3c2df3827ad184c10ff43f3e2b4ec4c5a498b0e8428ddb21  v2/amendment-2026-12-03-sol-placeholders/chart_holdout_1h.png

@@ -1,0 +1,13 @@
+win rates 0.29411764705882354 0.267515923566879
+1d X 0.1 HOLD T1 fib 0.446 null 0.448 p 0.475 touches 213 | T3 p 0.060 n 207| T4 n 61 gross 1.03 net 0.33 plac 1.02 p 0.496
+1d X 0.15 HOLD T1 fib 0.487 null 0.477 p 0.409 touches 115 | T3 p 0.669 n 113| T4 n 34 gross 2.24 net 1.54 plac -0.09 p 0.059
+1d X 0.2 HOLD T1 fib 0.508 null 0.461 p 0.278 touches 63 | T3 p 0.547 n 74| T4 n 17 gross 1.54 net 0.84 plac -1.20 p 0.184
+   train legs 388
+1d X 0.25 HOLD T1 fib 0.475 null 0.412 p 0.233 touches 40 | T3 p 0.478 n 38| T4 n 14 gross 0.38 net -0.32 plac -2.87 p 0.278
+1d X 0.3 HOLD T1 fib 0.438 null 0.356 p 0.207 touches 32 | T3 p 0.470 n 29| T4 n 10 gross 2.80 net 2.10 plac -3.88 p 0.135
+1h X 0.03 HOLD T1 fib 0.464 null 0.477 p 0.886 touches 2083 | T3 p 0.262 n 2000| T4 n 628 gross -0.01 net -0.71 plac -0.04 p 0.369
+   train legs 10453
+1h X 0.05 HOLD T1 fib 0.488 null 0.504 p 0.955 touches 921 | T3 p 0.219 n 866| T4 n 265 gross -0.21 net -0.91 plac -0.21 p 0.471
+1h X 0.08 HOLD T1 fib 0.471 null 0.500 p 0.870 touches 393 | T3 p 0.613 n 359| T4 n 124 gross 0.12 net -0.58 plac -0.01 p 0.380
+1d T3 density-matched holdout obs 0.135 null mean 0.135 p 0.565 n 74
+1h T3 density-matched holdout obs 0.140 null mean 0.103 p 0.055 n 2000

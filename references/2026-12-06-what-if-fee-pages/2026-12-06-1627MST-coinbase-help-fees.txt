@@ -1,0 +1,2 @@
+[NOTE added by the Crypto Backtester: fetched 2026-12-06 16:33 MST (file name carries the 16:27 batch stamp) from https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees with curl; the site answered HTTP 403 with a bot-check page, so this is the block page text, not Coinbase's fee schedule. No fee figures in it.]
+Just a moment... Enable JavaScript and cookies to continue

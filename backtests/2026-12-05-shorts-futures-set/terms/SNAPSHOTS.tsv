@@ -1,0 +1,15 @@
+name	url	http	bytes	sha256	fetched
+coinbase-us-perps-overview	https://help.coinbase.com/en/coinbase/derivatives/us-perpetual-futures-overview	403	5386	26dddd9aa4f2987d2b364b7f05bdf5eb725d341f5ad10349079aa61fab2eecba	2026-12-05 00:02 MST
+coinbase-blog-us-perps	https://www.coinbase.com/blog/perpetual-futures-have-arrived-in-the-us	403	5346	96992781c1e4ae40bd830817efca297df7d3d53dda323958781a57f27c98d6f1	2026-12-05 00:02 MST
+kraken-derivatives-eligibility	https://support.kraken.com/articles/360023786632-kraken-derivatives-eligibility	200	856795	46da37deb80de80b4c5e46e51c0c67a8f9c8d3d99b28e3d6b50417306c7777f1	2026-12-05 00:02 MST
+kraken-us-futures-101	https://support.kraken.com/articles/us-futures-101	200	928166	c522c9b3b6ad69fb338d813713277f5d3cd1b18eba34ff13605ed8ba6ba2148e	2026-12-05 00:02 MST
+kraken-licensed-regulated	https://support.kraken.com/articles/where-is-kraken-licensed-or-regulated	200	1230536	52ec66a85ffb4d5abf6b1e50b77f82940100474254d21dad899a23757430387a	2026-12-05 00:02 MST
+kraken-margin-fees	https://support.kraken.com/articles/206161568-what-are-the-fees-opening-and-rollover-for-trading-using-margin-	200	4694526	760cc87dbb84712b2bdc1784bc30238e00f74407e17f5ea51e98bee3612c7d4f	2026-12-05 00:02 MST
+kraken-us-margin-fees	https://support.kraken.com/articles/us-margin-fees	200	840884	9a2452ece8b451e094c5bb0a3a844d5575750b70d7dbc78a1c92d9759594ad1f	2026-12-05 00:02 MST
+kraken-pro-fees	https://www.kraken.com/pro/fees	200	2619830	daafb0021bacf42b4b7e4710cf4e783fff997b90900019d5dca202319f742021	2026-12-05 00:02 MST
+hyperliquid-terms	https://hyperliquid.xyz/terms	403	111	a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938	2026-12-05 00:02 MST
+kalshi-home	https://kalshi.com/	429	25123	9810ca7cf641d866aa958c2bbbaf0a11f4e96f041e3effc412dc58442d56ba59	2026-12-05 00:02 MST
+okx-terms	https://www.okx.com/help/terms-of-service	200	216344	34807c188572c998da79559f2ee0b4169f5f8bd65bf6aabda4dc0c7b88dcf5c9	2026-12-05 00:02 MST
+hyperliquid-app-terms	https://app.hyperliquid.xyz/terms	200	8483	7db4be14c25de078128bb933900583ba17a51bcdb1f373b92dd2a69eb0ba4947	2026-12-05 00:02 MST
+cftc-kalshi-dcm	https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/42993	200	33309	8240a22a9d12d05f5503fb157ebc22d6e8bb6d1faf26c36cb1fa31fc746026b3	2026-12-05 00:02 MST
+kraken-us-perps	https://support.kraken.com/articles/us-perpetual-futures	200	885003	97f5cf1eaf365fcd5fa85b1441eea59e33f8de7fef9f027115d9575d6a6414a0	2026-12-05 00:02 MST

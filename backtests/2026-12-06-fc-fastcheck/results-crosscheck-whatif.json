@@ -1,0 +1,1363 @@
+{
+ "STAMP": "CROSS-CHECK, NOT OFFICIAL",
+ "valuation": "last train-block decision-day mark, PF fees already in daily_eq / buy_hold",
+ "timezone": "America/Denver midnights as requested; decision days are UTC midnights; the first decision day on or after the start is used",
+ "rows": [
+  {
+   "variant": "FC-SIGN|BTC",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 810.9893478220049,
+    "ret": -0.18901065217799506,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 965.5520936037547,
+    "ret": -0.0344479063962454,
+    "coins": [
+     "BTC"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-SIGN|BTC",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 810.9893478220049,
+    "ret": -0.18901065217799506,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 965.5520936037547,
+    "ret": -0.0344479063962454,
+    "coins": [
+     "BTC"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-SIGN|BTC",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-SIGN|ETH",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 823.4416350171836,
+    "ret": -0.1765583649828164,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 670.7896199430596,
+    "ret": -0.32921038005694037,
+    "coins": [
+     "ETH"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-SIGN|ETH",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 823.4416350171836,
+    "ret": -0.1765583649828164,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 670.7896199430596,
+    "ret": -0.32921038005694037,
+    "coins": [
+     "ETH"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-SIGN|ETH",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-SIGN|SOL",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 779.7930104584599,
+    "ret": -0.22020698954154017,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 676.2466202892148,
+    "ret": -0.3237533797107852,
+    "coins": [
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-SIGN|SOL",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 779.7930104584599,
+    "ret": -0.22020698954154017,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 676.2466202892148,
+    "ret": -0.3237533797107852,
+    "coins": [
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-SIGN|SOL",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-SIGN|MAJORS3",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 804.888747062383,
+    "ret": -0.195111252937617,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 770.8627779453429,
+    "ret": -0.22913722205465703,
+    "coins": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-SIGN|MAJORS3",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 804.888747062383,
+    "ret": -0.195111252937617,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 770.8627779453429,
+    "ret": -0.22913722205465703,
+    "coins": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-SIGN|MAJORS3",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE30|BTC",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 965.5520936037547,
+    "ret": -0.0344479063962454,
+    "coins": [
+     "BTC"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE30|BTC",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 965.5520936037547,
+    "ret": -0.0344479063962454,
+    "coins": [
+     "BTC"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE30|BTC",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE30|ETH",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 670.7896199430596,
+    "ret": -0.32921038005694037,
+    "coins": [
+     "ETH"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE30|ETH",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 670.7896199430596,
+    "ret": -0.32921038005694037,
+    "coins": [
+     "ETH"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE30|ETH",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE30|SOL",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 995.3357124531005,
+    "ret": -0.004664287546899404,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 676.2466202892148,
+    "ret": -0.3237533797107852,
+    "coins": [
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE30|SOL",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 995.3357124531005,
+    "ret": -0.004664287546899404,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 676.2466202892148,
+    "ret": -0.3237533797107852,
+    "coins": [
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE30|SOL",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE30|MAJORS3",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 998.4586421750794,
+    "ret": -0.0015413578249205973,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 770.8627779453429,
+    "ret": -0.22913722205465703,
+    "coins": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE30|MAJORS3",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 998.4586421750794,
+    "ret": -0.0015413578249205973,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 770.8627779453429,
+    "ret": -0.22913722205465703,
+    "coins": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE30|MAJORS3",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE15|BTC",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 965.5520936037547,
+    "ret": -0.0344479063962454,
+    "coins": [
+     "BTC"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE15|BTC",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 965.5520936037547,
+    "ret": -0.0344479063962454,
+    "coins": [
+     "BTC"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE15|BTC",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE15|ETH",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 670.7896199430596,
+    "ret": -0.32921038005694037,
+    "coins": [
+     "ETH"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE15|ETH",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 670.7896199430596,
+    "ret": -0.32921038005694037,
+    "coins": [
+     "ETH"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE15|ETH",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE15|SOL",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 676.2466202892148,
+    "ret": -0.3237533797107852,
+    "coins": [
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE15|SOL",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 676.2466202892148,
+    "ret": -0.3237533797107852,
+    "coins": [
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE15|SOL",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE15|MAJORS3",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 770.8627779453429,
+    "ret": -0.22913722205465703,
+    "coins": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE15|MAJORS3",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1642377600,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 770.8627779453429,
+    "ret": -0.22913722205465703,
+    "coins": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2021-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2022-01-16 17:00 America/Denver (2022-01-17 00:00 UTC)",
+   "used_start": 1642377600
+  },
+  {
+   "variant": "FC-BE15|MAJORS3",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1642377600,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-SIGN|BTC-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1058.7114214802577,
+    "ret": 0.058711421480257764,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 5775.203985319346,
+    "ret": 4.775203985319346,
+    "coins": [
+     "BTCUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-SIGN|BTC-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 922.4597276069113,
+    "ret": -0.0775402723930887,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 824.4318187270859,
+    "ret": -0.17556818127291407,
+    "coins": [
+     "BTCUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-SIGN|BTC-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-SIGN|ETH-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1164.7529095335433,
+    "ret": 0.16475290953354338,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 17173.51771347236,
+    "ret": 16.17351771347236,
+    "coins": [
+     "ETHUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-SIGN|ETH-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 944.9944792695604,
+    "ret": -0.05500552073043952,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 516.362527919069,
+    "ret": -0.483637472080931,
+    "coins": [
+     "ETHUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-SIGN|ETH-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-SIGN|TOP25-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1076.4367159668202,
+    "ret": 0.07643671596682022,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": null,
+    "ret": null,
+    "coins": [],
+    "reason": "buy-and-hold had no coins with a bar in the first 7 days"
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-SIGN|TOP25-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 897.071225060952,
+    "ret": -0.10292877493904806,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 319.8093845466019,
+    "ret": -0.6801906154533981,
+    "coins": [
+     "1000SHIBUSDT",
+     "ADAUSDT",
+     "ALICEUSDT",
+     "AVAXUSDT",
+     "AXSUSDT",
+     "BNBUSDT",
+     "BTCUSDT",
+     "CHRUSDT",
+     "DOGEUSDT",
+     "DOTUSDT",
+     "ETHUSDT",
+     "FTMUSDT",
+     "GALAUSDT",
+     "IOTXUSDT",
+     "LINKUSDT",
+     "LRCUSDT",
+     "LTCUSDT",
+     "LUNAUSDT",
+     "MANAUSDT",
+     "MATICUSDT",
+     "OMGUSDT",
+     "SANDUSDT",
+     "SOLUSDT",
+     "TLMUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-SIGN|TOP25-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE30|BTC-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1232.7325986723406,
+    "ret": 0.23273259867234053,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 5775.203985319346,
+    "ret": 4.775203985319346,
+    "coins": [
+     "BTCUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-BE30|BTC-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.9504425201799,
+    "ret": 0.0009504425201798394,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 824.4318187270859,
+    "ret": -0.17556818127291407,
+    "coins": [
+     "BTCUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-BE30|BTC-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE30|ETH-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1313.657805868958,
+    "ret": 0.31365780586895786,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 17173.51771347236,
+    "ret": 16.17351771347236,
+    "coins": [
+     "ETHUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-BE30|ETH-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1001.0373550562788,
+    "ret": 0.001037355056278777,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 516.362527919069,
+    "ret": -0.483637472080931,
+    "coins": [
+     "ETHUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-BE30|ETH-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE30|TOP25-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1215.700458449149,
+    "ret": 0.2157004584491491,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": null,
+    "ret": null,
+    "coins": [],
+    "reason": "buy-and-hold had no coins with a bar in the first 7 days"
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-BE30|TOP25-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 996.9275493669534,
+    "ret": -0.0030724506330467305,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 319.8093845466019,
+    "ret": -0.6801906154533981,
+    "coins": [
+     "1000SHIBUSDT",
+     "ADAUSDT",
+     "ALICEUSDT",
+     "AVAXUSDT",
+     "AXSUSDT",
+     "BNBUSDT",
+     "BTCUSDT",
+     "CHRUSDT",
+     "DOGEUSDT",
+     "DOTUSDT",
+     "ETHUSDT",
+     "FTMUSDT",
+     "GALAUSDT",
+     "IOTXUSDT",
+     "LINKUSDT",
+     "LRCUSDT",
+     "LTCUSDT",
+     "LUNAUSDT",
+     "MANAUSDT",
+     "MATICUSDT",
+     "OMGUSDT",
+     "SANDUSDT",
+     "SOLUSDT",
+     "TLMUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-BE30|TOP25-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE15|BTC-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1164.3719942138687,
+    "ret": 0.1643719942138686,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 5775.203985319346,
+    "ret": 4.775203985319346,
+    "coins": [
+     "BTCUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-BE15|BTC-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 824.4318187270859,
+    "ret": -0.17556818127291407,
+    "coins": [
+     "BTCUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-BE15|BTC-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE15|ETH-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1253.9174702562134,
+    "ret": 0.2539174702562135,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": 17173.51771347236,
+    "ret": 16.17351771347236,
+    "coins": [
+     "ETHUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-BE15|ETH-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1000.0,
+    "ret": 0.0,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 516.362527919069,
+    "ret": -0.483637472080931,
+    "coins": [
+     "ETHUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-BE15|ETH-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  },
+  {
+   "variant": "FC-BE15|TOP25-BN",
+   "ask": "2016-12-06",
+   "t_req": 1481007600,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 1193.8084860068839,
+    "ret": 0.19380848600688383,
+    "start_ts": 1577923200,
+    "end_ts": 1704067200,
+    "i": 0
+   },
+   "bh": {
+    "value": null,
+    "ret": null,
+    "coins": [],
+    "reason": "buy-and-hold had no coins with a bar in the first 7 days"
+   },
+   "start_note": "requested 2016-12-06 00:00 America/Denver is before this unit's train/data start; used earliest train date 2020-01-01 17:00 America/Denver (2020-01-02 00:00 UTC)",
+   "used_start": 1577923200
+  },
+  {
+   "variant": "FC-BE15|TOP25-BN",
+   "ask": "2021-12-06",
+   "t_req": 1638774000,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": {
+    "value": 998.5590546527717,
+    "ret": -0.001440945347228273,
+    "start_ts": 1638835200,
+    "end_ts": 1704067200,
+    "i": 705
+   },
+   "bh": {
+    "value": 319.8093845466019,
+    "ret": -0.6801906154533981,
+    "coins": [
+     "1000SHIBUSDT",
+     "ADAUSDT",
+     "ALICEUSDT",
+     "AVAXUSDT",
+     "AXSUSDT",
+     "BNBUSDT",
+     "BTCUSDT",
+     "CHRUSDT",
+     "DOGEUSDT",
+     "DOTUSDT",
+     "ETHUSDT",
+     "FTMUSDT",
+     "GALAUSDT",
+     "IOTXUSDT",
+     "LINKUSDT",
+     "LRCUSDT",
+     "LTCUSDT",
+     "LUNAUSDT",
+     "MANAUSDT",
+     "MATICUSDT",
+     "OMGUSDT",
+     "SANDUSDT",
+     "SOLUSDT",
+     "TLMUSDT"
+    ],
+    "reason": null
+   },
+   "start_note": null,
+   "used_start": 1638835200
+  },
+  {
+   "variant": "FC-BE15|TOP25-BN",
+   "ask": "2025-12-06",
+   "t_req": 1765004400,
+   "block_a": 1577923200,
+   "block_b": 1704128400,
+   "end_ts": 1704067200,
+   "strategy": "not measured",
+   "bh": "not measured",
+   "reason": "not measured: 2025-12-06 00:00 America/Denver is on or after the train-block end (2024-01-01 10:00 America/Denver (2024-01-01 17:00 UTC)); this copy does not run holdout"
+  }
+ ]
+}

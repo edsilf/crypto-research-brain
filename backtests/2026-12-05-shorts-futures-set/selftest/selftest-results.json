@@ -1,0 +1,717 @@
+{
+ "when": "2026-12-05 13:49:23 MST",
+ "passed": 52,
+ "total": 52,
+ "wall_s": 161.9,
+ "synthetic_only": true,
+ "results": [
+  {
+   "name": "A1 locked-source copies byte-identical to COPY-SHAS",
+   "ok": true,
+   "info": {
+    "bad": []
+   }
+  },
+  {
+   "name": "A2 builders reproduce the built copies byte-for-byte",
+   "ok": true,
+   "info": {
+    "errs": []
+   }
+  },
+  {
+   "name": "B lb: SA copy with hooks off == locked original on synthetic data",
+   "ok": true,
+   "info": {
+    "n": 784,
+    "err": ""
+   }
+  },
+  {
+   "name": "B r2: SA copy with hooks off == locked original on synthetic data",
+   "ok": true,
+   "info": {
+    "n": 23,
+    "err": ""
+   }
+  },
+  {
+   "name": "B fm: SA copy with hooks off == locked original on synthetic data",
+   "ok": true,
+   "info": {
+    "n": 66,
+    "err": ""
+   }
+  },
+  {
+   "name": "C1 perp short: settlement at entry excluded, at t included, positive rate received",
+   "ok": true,
+   "info": {
+    "c1": -0.19999999999999996
+   }
+  },
+  {
+   "name": "C2 long legs carry nothing in the SA engines",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "C3 Kraken margin: opening fee + one rollover per full 4 h (9 h -> 2 rolls), default gate rate 0.04%",
+   "ok": true,
+   "info": {
+    "c3": 0.12
+   }
+  },
+  {
+   "name": "C4 incremental carry calls sum to the one-shot amount",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "C5 coverage rule: needs a record within 24 h and >= 1 day of history",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "D1 FC constant prices: gross = sum of funding, net_GROSS = gross/2, censored when open at block end",
+   "ok": true,
+   "info": {
+    "n_settle": 126
+   }
+  },
+  {
+   "name": "D2 FC cost legs: spot max(1.6%+meas,0.7%), perp max(0.1%+meas,0.7%), 2X doubles, BUS needs the fee file",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "D3 APR7 is None when funding coverage fails (no lookahead fill)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "D4 BE30 threshold = RT_total x 365 / 30; SIGN enters above 0",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "D5 forced margin exit when the perp loss at a 1 h high reaches 80% of collateral",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "D6 FC mask on day d uses settlements <= d only (truncation invariant)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "E1 hedge mask lags the regime by one bar (signal at close of g-1, fill at open of g)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "E2 hedge during NERVOUS cuts the crash drawdown (planted)",
+   "ok": true,
+   "info": {
+    "mdd_h": 0.0,
+    "mdd_u": -0.4
+   }
+  },
+  {
+   "name": "E3 hedge funding: settlements in (entry, exit] at the swap mark, short receives positive rate",
+   "ok": true,
+   "info": {
+    "n_settle": 9
+   }
+  },
+  {
+   "name": "E4 random-timed hedge keeps the same total hedged time",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "F1 ShortSim: target hit at the gap open, funding over (entry, exit]",
+   "ok": true,
+   "info": {
+    "v": 0.1
+   }
+  },
+  {
+   "name": "F2 ShortSim funding equals the engines' due() on the same path",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "F3 planted short edge detected by random / shift / direction controls",
+   "ok": true,
+   "info": {
+    "p": {
+     "random": 0.0033222591362126247,
+     "shift": 0.0033222591362126247,
+     "direction": 0.0033222591362126247
+    }
+   }
+  },
+  {
+   "name": "F4 random short entries are not flagged by all controls",
+   "ok": true,
+   "info": {
+    "p": {
+     "random": 0.7242524916943521,
+     "shift": 0.6146179401993356,
+     "direction": 0.946843853820598
+    }
+   }
+  },
+  {
+   "name": "G1 FC null (iid zero-mean funding): no G2/G5 pass",
+   "ok": true,
+   "info": {
+    "t": -63.81758267038317,
+    "p": {
+     "random": 0.16393442622950818,
+     "shift": 0.09836065573770492,
+     "block7": 0.03278688524590164
+    },
+    "n": 55
+   }
+  },
+  {
+   "name": "G2 FC planted persistent funding regimes: mean net > 0 and every control p <= 0.05 (B = 60)",
+   "ok": true,
+   "info": {
+    "mean": 0.26173024764169167,
+    "p": {
+     "random": 0.01639344262295082,
+     "shift": 0.01639344262295082,
+     "block7": 0.01639344262295082
+    },
+    "n": 7
+   }
+  },
+  {
+   "name": "H1 Holm pads to m with p = 1 slots (m = 20, 12, 8)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "H2 family sizes and DSR count (FC-2: FC m = 21 = 12 locked + 9 BN; DSR >= 323, set to the log max at lock by FC-3)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "H3 BUS base taker parsed from BINANCEUS-FEES.md machine line = 0.02 %",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "H4 gates: all must hold; one failing control fails G5",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "I1 W/P/F short mirrors: signals before a cut are unchanged when later bars are removed",
+   "ok": true,
+   "info": {
+    "counts": {
+     "W": [
+      52,
+      52
+     ],
+     "P": [
+      0,
+      0
+     ],
+     "F": [
+      134,
+      134
+     ],
+     "P_inverted": [
+      65,
+      65
+     ]
+    }
+   }
+  },
+  {
+   "name": "I2 four-mood mirrored intents and regimes truncation invariant; negatives present; FREE FALL never opens",
+   "ok": true,
+   "info": {
+    "n_short_intents": 1318
+   }
+  },
+  {
+   "name": "D7 S2 short mirror picks the bottom quintile (k = ceil(n/5)) of the same eligible set",
+   "ok": true,
+   "info": {
+    "lo": [
+     "C00",
+     "C01",
+     "C02"
+    ],
+    "hi": [
+     "C14",
+     "C13",
+     "C12"
+    ]
+   }
+  },
+  {
+   "name": "K driver smoke (synthetic): SA / FC / HG work functions, evaluate and set stats run end to end",
+   "ok": true,
+   "info": {
+    "smoke": {
+     "SA": {
+      "ok": true,
+      "n": {
+       "SA-S1": 613,
+       "SA-V1": 604,
+       "SA-S2-LS": 0,
+       "SA-W-4h": 47,
+       "SA-F-1d": 21,
+       "SA-P-4h": 0,
+       "SA-FM-FULL|BTC": 115
+      },
+      "n_short": {
+       "SA-S1": 267,
+       "SA-V1": 604,
+       "SA-S2-LS": 0,
+       "SA-W-4h": 28,
+       "SA-F-1d": 12,
+       "SA-P-4h": 0,
+       "SA-FM-FULL|BTC": 60
+      }
+     },
+     "FC": {
+      "ok": true,
+      "n": {
+       "FC-SIGN|BTC": 23,
+       "FC-BE30|MAJORS3": 34
+      },
+      "n_short": {
+       "FC-SIGN|BTC": null,
+       "FC-BE30|MAJORS3": null
+      }
+     },
+     "HG": {
+      "ok": true,
+      "n": {
+       "HG-NF|BTC": 40,
+       "HG-FF|BASKET": 110
+      },
+      "n_short": {
+       "HG-NF|BTC": null,
+       "HG-FF|BASKET": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "L Appendix A counts run end to end on synthetic data; every study has entries; no outcome field",
+   "ok": true,
+   "info": {
+    "counts": {
+     "SA:SA-S1": {
+      "long_signals": 1989,
+      "short_signals_okx_covered": 1922,
+      "note": "raw S1 signals before book limits and V filters",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-V2": {
+      "long_signals": 1989,
+      "short_signals_okx_covered": 1922,
+      "note": "raw S1 signals before book limits and V filters",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-V3": {
+      "long_signals": 1989,
+      "short_signals_okx_covered": 1922,
+      "note": "raw S1 signals before book limits and V filters",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-V4": {
+      "long_signals": 1989,
+      "short_signals_okx_covered": 1922,
+      "note": "raw S1 signals before book limits and V filters",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-V1": {
+      "short_signals_okx_covered": 1922,
+      "note": "raw S1 short signals before book limits and V filters",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-V6": {
+      "short_signals_okx_covered": 1922,
+      "note": "raw S1 short signals before book limits and V filters",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-S2-LS": {
+      "long_picks": 0,
+      "short_picks_okx_covered": 0,
+      "note": "weekly picks (J1K1); V5 biweekly takes about half",
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-V5-LS": {
+      "long_picks_weekly": 0,
+      "short_picks_weekly": 0,
+      "note": "biweekly rebalance uses every second rank date",
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-W-4h": {
+      "long_signals": 29,
+      "short_signals_okx_covered": 38,
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-W-1d": {
+      "long_signals": 3,
+      "short_signals_okx_covered": 7,
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-W-1w": {
+      "long_signals": 0,
+      "short_signals_okx_covered": 0,
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-F-4h": {
+      "long_signals": 121,
+      "short_signals_okx_covered": 113,
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-F-1d": {
+      "long_signals": 24,
+      "short_signals_okx_covered": 17,
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-F-1w": {
+      "long_signals": 1,
+      "short_signals_okx_covered": 3,
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-P-4h": {
+      "long_signals": 0,
+      "short_signals_okx_covered": 0,
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-P-1d": {
+      "long_signals": 0,
+      "short_signals_okx_covered": 0,
+      "short_flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "SA:SA-FM-FULL|BTC": {
+      "long_intent_runs": 186,
+      "short_intent_runs": 178,
+      "note": "runs of intent bars; FREE FALL opens nothing",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-FM-FULL|ETH": {
+      "long_intent_runs": 149,
+      "short_intent_runs": 159,
+      "note": "runs of intent bars; FREE FALL opens nothing",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-FM-FULL|SOL": {
+      "long_intent_runs": 176,
+      "short_intent_runs": 160,
+      "note": "runs of intent bars; FREE FALL opens nothing",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "SA:SA-FM-FULL|BASKET": {
+      "long_intent_runs": 511,
+      "short_intent_runs": 497,
+      "note": "runs of intent bars; FREE FALL opens nothing",
+      "short_flag": "OK-BY-COUNT"
+     },
+     "FC:FC-SIGN|BTC": {
+      "entries": 24,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-SIGN|ETH": {
+      "entries": 23,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-SIGN|SOL": {
+      "entries": 26,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-SIGN|MAJORS3": {
+      "entries": 73,
+      "flag": "AT-RISK"
+     },
+     "FC:FC-BE30|BTC": {
+      "entries": 12,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-BE30|ETH": {
+      "entries": 11,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-BE30|SOL": {
+      "entries": 13,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-BE30|MAJORS3": {
+      "entries": 36,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-BE15|BTC": {
+      "entries": 3,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-BE15|ETH": {
+      "entries": 0,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-BE15|SOL": {
+      "entries": 1,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "FC:FC-BE15|MAJORS3": {
+      "entries": 4,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "HG:HG-NF|BTC": {
+      "hedge_segments": 40,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "HG:HG-NF|ETH": {
+      "hedge_segments": 26,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "HG:HG-NF|SOL": {
+      "hedge_segments": 45,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "HG:HG-NF|BASKET": {
+      "hedge_segments": 111,
+      "flag": "OK-BY-COUNT"
+     },
+     "HG:HG-FF|BTC": {
+      "hedge_segments": 40,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "HG:HG-FF|ETH": {
+      "hedge_segments": 26,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "HG:HG-FF|SOL": {
+      "hedge_segments": 44,
+      "flag": "UNDERPOWERED-BY-COUNT"
+     },
+     "HG:HG-FF|BASKET": {
+      "hedge_segments": 110,
+      "flag": "OK-BY-COUNT"
+     }
+    }
+   }
+  },
+  {
+   "name": "W1 Binance readers: header and no-header files, spot microseconds -> seconds, funding-time jitter rounded to the hour",
+   "ok": true,
+   "info": {
+    "n_spot": 60624,
+    "n_fund": 7578
+   }
+  },
+  {
+   "name": "W2 membership-aware rule mask with permission all-true == locked fc_engine.rule_mask (all three rules)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "W3 membership blocks new entries but never forces an exit (held pair exits by the locked rule; flat non-member days -1)",
+   "ok": true,
+   "info": {
+    "runs": 52
+   }
+  },
+  {
+   "name": "W4 mismatch guard: entry needs both opens at the fill bar and |perp/spot - 1| <= 5%",
+   "ok": true,
+   "info": {
+    "okb": [
+     true,
+     false,
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "name": "W5 universe: point-in-time 30-day volume rank, top-N cap, stablecoin and no-spot perps excluded, x1000 mapping, delisted coin enters only while listed",
+   "ok": true,
+   "info": {
+    "months": 82,
+    "distinct": 4,
+    "first_ddd": 1651363200
+   }
+  },
+  {
+   "name": "W6 single-coin BN book == the locked per-coin mark-to-market book; TOP25 active-set book runs",
+   "ok": true,
+   "info": {
+    "n_trades": 51
+   }
+  },
+  {
+   "name": "W7 N_eff cluster: overlaps and starts within 7 days of the cluster end merge (6 runs -> 3 clusters); distinct weeks",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "W8 design effect: identical funding across coins -> rho 1, deff = k_bar; Newey-West t finite",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "K2 FC-W driver smoke (synthetic): 21-variant family, BN work function, evaluate, set stats (Holm 21), Appendix FC-W counts with N_eff and flags",
+   "ok": true,
+   "info": {
+    "n": {
+     "FC-SIGN|BTC": 23,
+     "FC-SIGN|BTC-BN": 51,
+     "FC-BE30|TOP25-BN": 65,
+     "FC-SIGN|TOP25-BN": 146
+    },
+    "neff": {
+     "FC-SIGN|BTC": 12,
+     "FC-SIGN|BTC-BN": 27,
+     "FC-BE30|TOP25-BN": 16,
+     "FC-SIGN|TOP25-BN": 3
+    },
+    "counts": {
+     "FC-SIGN|BTC-BN": [
+      52,
+      27,
+      "UNDERPOWERED-BY-COUNT"
+     ],
+     "FC-SIGN|ETH-BN": [
+      46,
+      19,
+      "UNDERPOWERED-BY-COUNT"
+     ],
+     "FC-SIGN|TOP25-BN": [
+      149,
+      2,
+      "AT-RISK"
+     ],
+     "FC-BE30|BTC-BN": [
+      22,
+      20,
+      "UNDERPOWERED-BY-COUNT"
+     ],
+     "FC-BE30|ETH-BN": [
+      22,
+      21,
+      "UNDERPOWERED-BY-COUNT"
+     ],
+     "FC-BE30|TOP25-BN": [
+      67,
+      17,
+      "UNDERPOWERED-BY-COUNT"
+     ],
+     "FC-BE15|BTC-BN": [
+      2,
+      2,
+      "UNDERPOWERED-BY-COUNT"
+     ],
+     "FC-BE15|ETH-BN": [
+      2,
+      2,
+      "UNDERPOWERED-BY-COUNT"
+     ],
+     "FC-BE15|TOP25-BN": [
+      10,
+      9,
+      "UNDERPOWERED-BY-COUNT"
+     ]
+    }
+   }
+  },
+  {
+   "name": "R1 regime label rule: +20% Rising, 0% Sideways, -16.7% Falling, NaN (placeholder) bar Unlabeled, first 91 days Unlabeled, unknown coin Unlabeled",
+   "ok": true,
+   "info": {
+    "got": {
+     "U": "Rising",
+     "S": "Sideways",
+     "F": "Falling",
+     "N": "Unlabeled"
+    },
+    "early": "Unlabeled"
+   }
+  },
+  {
+   "name": "R2 split arithmetic: buckets sum to the total, n < 30 marked too few, means = column means, compounded total = product, unscored excluded",
+   "ok": true,
+   "info": {
+    "n": 49
+   }
+  },
+  {
+   "name": "R3 per-trade mapping: FC gross = gross / 2 with net_PF and BUS row; SA net = ret, gross = GROSS run; HG gross = (net + cost) / notional; Binance.US-like = gross - 0.10%; missing gross stays empty",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "R4 split end to end (synthetic): per-trade CSVs, JSON, markdown block and chart written; Coinbase-snapshot and Binance-spot label sources both used; results object unchanged; a failing label source raises to the driver's isolation",
+   "ok": true,
+   "info": {
+    "files": [
+     "per-trade-train-FC-SIGN_BTC-BN.csv",
+     "per-trade-train-FC-SIGN_TOP25-BN.csv"
+    ],
+    "sources": [
+     "binance-spot-1h",
+     "coinbase-snapshot"
+    ]
+   }
+  },
+  {
+   "name": "R5 lock-time DSR scan: maximum figure on table rows (371), never below the 323 floor, non-table lines ignored",
+   "ok": true,
+   "info": {
+    "mx": 371,
+    "floor": 323
+   }
+  },
+  {
+   "name": "J1 guard: two distinct CLEARED rows after the CODE LOCK, same review sha, right study",
+   "ok": true,
+   "info": {
+    "cases": {
+     "no keys": true,
+     "only O3": true,
+     "both": true,
+     "one row names both": true,
+     "keys before lock": true,
+     "wrong review": true,
+     "NOT CLEARED": true,
+     "other study key": true
+    }
+   }
+  },
+  {
+   "name": "J3 FC guard: FC-1, FC-2 and FC-3 rows logged, CLEARED rows quote PREREG + FC-1 + FC-2 + FC-3 prefixes, only after the newest CODE LOCK; driver amendment list = FC-1, FC-2, FC-3",
+   "ok": true,
+   "info": {
+    "cases": {
+     "both after new lock": true,
+     "keys between old and new lock": true,
+     "no FC-2 row": true,
+     "no FC-3 row": true,
+     "key lacks FC-3 prefix": true,
+     "key lacks amendment prefixes": true,
+     "no keys": true
+    }
+   }
+  },
+  {
+   "name": "J2 real driver REFUSES now (no clearance rows)",
+   "ok": true,
+   "info": {
+    "out": "REFUSED: hash mismatch ['code/fc_pipeline.py', 'code/run_sf.py', 'code/selftest_sf.py', 'code/sf_params.py', 'code/synth_sf.py', 'selftest/selftest-results.json']\n"
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/api/api-terms-and-conditions.md
+fetch_utc=2026-12-07T00:43:04Z
+fetch_mst=2026-12-06 17:43:04 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/api/api-terms-and-conditions.md
+size_download=5576
+bytes=5576
+sha256=7fadc42677f4025da0615e0822f1a2bef3439a2a5996d4e85f16f8088cc7cba8

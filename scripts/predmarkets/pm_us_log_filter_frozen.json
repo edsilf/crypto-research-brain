@@ -1,0 +1,27 @@
+{
+  "title": "Locked log filter for prediction-markets-crypto-forward (volume floor)",
+  "frozen_at": "2026-12-06 17:23 MST",
+  "timezone": "America/Denver",
+  "parent_prereg": "backtests/preregs/prediction-markets-crypto-forward-prereg-20261204.md",
+  "parent_prereg_sha256": "d07be7c0e5e5e0fd2ac64a7cc116114a7474a373522f682e8a8848950394b24d",
+  "dry_run_dir": "forward/predmarkets/dry-run-not-counted/2026-12-06T1721MST",
+  "dry_run_snapshot_sha256": "ff93d5145b844b2508f6ba914b29f19e2e7c9a61f06b9cf31384ae5a2220e9bb",
+  "rule_kind": "volume floor (no spread cap locked from this dry run)",
+  "volume_floor_best_size": 100,
+  "spread_cap": null,
+  "pass_condition": "A listed in-scope market (UD60 or ABD as identified in pm_us_endpoints_frozen.json) meets the log filter when the best bid size and the best ask size on GET /v1/markets/{slug}/book are both present and each is at least 100. Sizes are the quantity at the best bid level and the best offer level, not the sum of the side.",
+  "justification": "The parent prereg already uses 100 as the paper lot L and as the displayed-size condition on a paper entry. Overseer 3 (review ef3c3f2d, 2026-12-06 15:03 MST) required the same 100-size figure on both sides of a T1 unit and required a spread cap or volume floor to be locked from a dry run before the paper clock. This dry run of 100 in-scope ABD books (UD60 was not listed) showed two-sided spreads of 0.01, 0.02 or 0.03 only (n=97; min 0.01, median 0.01, p90 0.02, max 0.03) and three one-sided books with no ask. Median best-ask size among two-sided books was 0.1. A spread cap at or above 0.03 would not have dropped any two-sided book and would not have dropped the thin books. The volume floor of 100 on both sides would have been met by 10 of the 100 in-scope books in this dry run. No new size number is introduced.",
+  "dry_run_counts": {
+    "open_crypto_markets_listed": 1185,
+    "in_scope_UD60": 0,
+    "in_scope_ABD": 100,
+    "two_sided_books": 97,
+    "one_sided_or_empty": 3,
+    "book_http_errors": 0,
+    "gateway_non_200": 0,
+    "meets_volume_floor_100_both_sides": 10,
+    "spread_values_two_sided": {"0.01": 61, "0.02": 31, "0.03": 5}
+  },
+  "note_on_ABD_mid_filter": "The parent prereg section 4 already drops ABD strikes whose mid is outside 0.05-0.95 for model use. That filter is not restated here as a log cap. Of the 10 books that met the volume floor in this dry run, 5 also had mid in [0.05, 0.95] inclusive.",
+  "note_on_UD60": "No BTC Up/Down market with a 60-minute horizon was listed on the production gateway in this dry run. One BTC Up/Down market with horizon 1d was listed and is out of this prereg family."
+}

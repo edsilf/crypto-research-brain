@@ -1,0 +1,89 @@
+{
+ "_note": "FROZEN config for whale-forward-paper-prereg-20261204. Values set from pre-start data only; no outcome (return) data was used. Changes only by dated prereg amendment before any outcome exists.",
+ "signal1": {
+  "cex_slugs": [
+   "okx",
+   "Bybit",
+   "bitfinex",
+   "robinhood",
+   "bitget",
+   "Gate",
+   "gemini",
+   "htx",
+   "bitstamp"
+  ],
+  "required_btc": [
+   "okx",
+   "Bybit",
+   "bitfinex",
+   "robinhood",
+   "bitget",
+   "Gate",
+   "gemini",
+   "htx",
+   "bitstamp"
+  ],
+  "required_eth": [
+   "okx",
+   "Bybit",
+   "bitget",
+   "Gate",
+   "htx"
+  ],
+  "thresholds": {
+   "BTC": {
+    "p10": -1608.7500900000273,
+    "p90": 1841.5691299999462
+   },
+   "ETH": {
+    "p10": -3874.741130000004,
+    "p90": 4866.147019999994
+   }
+  },
+  "threshold_source": "frozen/signal1_thresholds_20261204.json (P10/P90 of 366 daily aggregate balance deltas ending 2026-12-05 00:00Z)"
+ },
+ "signal2": {
+  "status": "PAUSED 2026-12-04: pending HL terms ruling",
+  "wallet_file": null,
+  "wallet_file_sha256": null,
+  "min_wallet_net_buy_usd": 100000,
+  "min_wallets": null,
+  "min_wallets_rule": "max(2, ceil(0.30*N)) where N = frozen wallet count; N must be >= 5 else signal 2 is BLOCKED",
+  "note": "wallet_file/sha/min_wallets are set only by a dated prereg amendment after selection (select_signal2_wallets.py) is run under a PASS ruling"
+ },
+ "signal3": {
+  "cohort_size": 25,
+  "min_account_value": 1000000,
+  "min_alltime_volume": 10000000,
+  "tilt_threshold": 0.3,
+  "min_holders": 5,
+  "min_gross_usd": 20000000,
+  "status": "PAUSED 2026-12-04: pending HL terms ruling"
+ },
+ "signal4": {
+  "exchanges": [
+   "Coinbase",
+   "Kraken",
+   "Bitstamp",
+   "Bitfinex",
+   "Gemini",
+   "OKX",
+   "Bybit",
+   "KuCoin",
+   "Huobi",
+   "HTX",
+   "Bitget",
+   "Gate.io",
+   "MEXC",
+   "Robinhood",
+   "Upbit",
+   "Bithumb",
+   "BinanceUS",
+   "Binance.US"
+  ],
+  "net_usd_threshold": {
+   "BTC": 100000000,
+   "ETH": 50000000
+  }
+ }
+}

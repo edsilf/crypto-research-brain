@@ -1,0 +1,490 @@
+{
+ "code_hashes_sha": "27cb20c9661a120560bf9326ab894d4b2e7c664262c425d41a71c98b3001e285",
+ "synthetic_only": true,
+ "n_checks": 46,
+ "n_pass": 46,
+ "parts": {
+  "units": {
+   "written": "2026-12-05T11:19:14-07:00",
+   "elapsed_s": 0.1,
+   "n": 18,
+   "n_pass": 18
+  },
+  "amend4": {
+   "written": "2026-12-05T11:19:16-07:00",
+   "elapsed_s": 0.5,
+   "n": 15,
+   "n_pass": 15
+  },
+  "lookahead": {
+   "written": "2026-12-05T11:19:25-07:00",
+   "elapsed_s": 7.4,
+   "n": 1,
+   "n_pass": 1
+  },
+  "parity": {
+   "written": "2026-12-05T11:19:40-07:00",
+   "elapsed_s": 13.5,
+   "n": 3,
+   "n_pass": 3
+  },
+  "driver": {
+   "written": "2026-12-05T11:20:13-07:00",
+   "elapsed_s": 31.5,
+   "n": 1,
+   "n_pass": 1
+  },
+  "plateau": {
+   "written": "2026-12-05T11:20:42-07:00",
+   "elapsed_s": 27.9,
+   "n": 1,
+   "n_pass": 1
+  },
+  "planted": {
+   "written": "2026-12-05T11:31:58-07:00",
+   "elapsed_s": 674.5,
+   "n": 6,
+   "n_pass": 6
+  },
+  "null": {
+   "written": "2026-12-05T11:32:30-07:00",
+   "elapsed_s": 30.5,
+   "n": 1,
+   "n_pass": 1
+  }
+ },
+ "checks": [
+  {
+   "name": "b_classifier_priority_and_boundaries",
+   "pass_": true,
+   "n_cases": 14,
+   "mismatches": "[]"
+  },
+  {
+   "name": "c_hysteresis_noisy_bars_never_flip_three_do",
+   "pass_": true,
+   "sequence_ok": true,
+   "transitions_tested": 60
+  },
+  {
+   "name": "b_features_equal_manual_formulas",
+   "pass_": true,
+   "max_abs_diff": 7.416289804496046e-14
+  },
+  {
+   "name": "d_K1_drawdown_15pct_halt_720_bars_and_peak_reset",
+   "pass_": true,
+   "no_trigger_above": true,
+   "trigger_at_085": true,
+   "halted_at_720": true,
+   "resumed_721_peak_reset": true
+  },
+  {
+   "name": "d_K2_daily_loss_2pct_until_next_denver_day_DST",
+   "pass_": true,
+   "k_daily": 0.02,
+   "denver_days": [
+    "2026-03-08",
+    "2026-03-09",
+    "2026-03-07",
+    "2026-03-08",
+    "2026-11-01",
+    "2026-11-02"
+   ],
+   "no_trigger_at_0985": true,
+   "trigger_at_098": true,
+   "blocked_same_day": true,
+   "open_next_day": true,
+   "fallback_day_no_trigger_0985": true,
+   "fallback_day_trigger_098": true
+  },
+  {
+   "name": "d_K3_three_losses_pause_24_bars_streak_reset",
+   "pass_": true,
+   "win_resets": true,
+   "pause_set": true,
+   "blocked_then_open": true
+  },
+  {
+   "name": "d_K4_cap_three_open",
+   "pass_": true
+  },
+  {
+   "name": "f_cost_arithmetic_every_row_equals_hand_value",
+   "pass_": true,
+   "detail": "[('KRK_PF', 'time', 3.552713678800501e-15), ('KRK_PF_2X', 'time', 7.105427357601002e-15), ('KRK_PF_2X_D1', 'time', 0.0), ('KRK_MAKER', 'time', 0.0), ('HL_TT', 'time', 0.0), ('HL_MM', 'time', 0.0), ('BUS_TT', 'time', 0.0), ('BUS_TT_2X', 'time', 2.220446049250313e-16), ('GROSS', 'time', 0.0)]",
+   "note": "AAA has no Kraken measurement -> fee-only RT (PREREG: lower bound)"
+  },
+  {
+   "name": "f_BUS_TT_is_4bps_plus_measured_Kraken_RT_and_2X_is_double",
+   "pass_": true,
+   "bus": {
+    "BTC": 0.00096828,
+    "ETH": 0.00065796,
+    "SOL": 0.0006984000000000001,
+    "AAA": 0.0004
+   }
+  },
+  {
+   "name": "g_one_bar_delay_shifts_fill_by_one_bar",
+   "pass_": true
+  },
+  {
+   "name": "e_cooldown_6_bars_after_exit",
+   "pass_": true,
+   "entries": [
+    101,
+    121
+   ]
+  },
+  {
+   "name": "e_scan_gap_through_and_stop_before_target",
+   "pass_": true,
+   "cases": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "e_trailing_stop_ratchets_up_and_fills_at_trail",
+   "pass_": true,
+   "exit_reason": "stop",
+   "exit": 119.63202207180913,
+   "initial_stop": 101.41099233334978,
+   "expected_trail": 119.63202207180913
+  },
+  {
+   "name": "e_range_fill_outside_bracket_skipped",
+   "pass_": true,
+   "skips": {
+    "fill_outside_bracket": 1
+   }
+  },
+  {
+   "name": "d_K5_stale_placeholder_bar_blocks_entry",
+   "pass_": true,
+   "skips_signal_bar": {
+    "K5_stale": 1,
+    "already_open": 1
+   },
+   "skips_prior_bar": {
+    "K5_stale": 1,
+    "already_open": 1
+   }
+  },
+  {
+   "name": "d_K1_engine_flatten_next_open_no_entry_720_bars",
+   "pass_": true,
+   "trigger_bar": 161,
+   "flatten_bar": 162,
+   "next_entry": null
+  },
+  {
+   "name": "d_K2_engine_flatten_and_no_entry_same_denver_day",
+   "pass_": true,
+   "events": 1
+  },
+  {
+   "name": "d_K4_engine_max_three_open_alphabetical",
+   "pass_": true,
+   "skips": {
+    "K4_cap": 1
+   }
+  },
+  {
+   "name": "A4_1_K_DAILY_binding_2pct_and_3pct_sensitivity_only",
+   "pass_": true,
+   "k_daily": 0.02,
+   "sens": 0.03
+  },
+  {
+   "name": "A4_1_engine_K2_no_flatten_at_1p9pct_flatten_at_2p1pct",
+   "pass_": true,
+   "events_1p9": 0,
+   "events_2p1": 1
+  },
+  {
+   "name": "A4_2_risk_sizing_notional_equals_min_formula_cap_not_binding",
+   "pass_": true,
+   "notional": 992.063492063492,
+   "expected": 992.063492063492,
+   "stop_fraction": 0.00040000000000020466,
+   "risk_frac": 0.00039682539682559984,
+   "cut": false,
+   "below_unit": false
+  },
+  {
+   "name": "A4_2_risk_sizing_notional_equals_min_formula_cap_binding",
+   "pass_": true,
+   "notional": 49.99999999997442,
+   "expected": 49.99999999997442,
+   "stop_fraction": 0.10000000000005116,
+   "risk_frac": 0.005,
+   "cut": true,
+   "below_unit": true
+  },
+  {
+   "name": "A4_2_nervous_half_size_still_caps",
+   "pass_": true,
+   "notional": 500.0,
+   "risk_frac": 1.0000000003174136e-07
+  },
+  {
+   "name": "A4_2_synthetic_book_every_entry_risk_le_0p5pct_and_never_above_unit",
+   "pass_": true,
+   "trades": 61,
+   "n": 61,
+   "median_risk_pct": 0.5,
+   "max_risk_pct": 0.5000000000000001,
+   "share_cut_by_risk_cap": 0.6885245901639344,
+   "share_below_1_unit": 0.6885245901639344
+  },
+  {
+   "name": "A4_3_ranging_skip_unless_rr_ge_1p5_at_fill",
+   "pass_": true,
+   "cases": "{'rr2p0_enter': (1, 0), 'rr1p5_exact_enter': (1, 0), 'rr_just_below_skip': (0, 1), 'rr1p2_skip': (0, 1)}",
+   "E": 100.0,
+   "stop": 95.0
+  },
+  {
+   "name": "A4_SAW_source_as_written_book_3pct_full_equity_no_rr_check",
+   "pass_": true,
+   "rr1p2_team_trades": 0,
+   "rr1p2_saw_trades": 1,
+   "saw_notional": 992.063492063492,
+   "full_unit": 992.063492063492,
+   "saw_k2_at_2p5pct": 0,
+   "saw_k2_at_3p1pct": 1
+  },
+  {
+   "name": "A4_5_family_25_m25_rfhold_noncompliant_label",
+   "pass_": true,
+   "n": 25
+  },
+  {
+   "name": "A4_5_rfhold_worst_p01_segment_and_maxdd",
+   "pass_": true,
+   "n_segments": 4,
+   "worst_segment_ret": -0.2,
+   "p01_segment_ret": -0.1943,
+   "max_dd_pct": -20.0
+  },
+  {
+   "name": "A4_6_s1_side_split_and_label_rule",
+   "pass_": true,
+   "split": "{'long': {'n': 2, 'mean_net_ret': -0.005, 'total_net_usd': -1.0}, 'short': {'n': 1, 'mean_net_ret': 0.05, 'total_net_usd': 5.0}}"
+  },
+  {
+   "name": "A4_7_holdout_G3_needs_t_gt_3",
+   "pass_": true,
+   "t2p5_G3": false,
+   "t3p5_G3": true
+  },
+  {
+   "name": "A4_8_DSR_gate_at_m25_and_cumulative_raise_only_floor_314",
+   "pass_": true,
+   "cli100": 314,
+   "cli400": 400,
+   "effective_all45": 1414,
+   "dsr_m25": 0.9917550761549564,
+   "dsr_cum": 0.9303780403847643,
+   "G9": false
+  },
+  {
+   "name": "A4_9_loss_days_ge_2pct_and_screen_pass_wording",
+   "pass_": true,
+   "loss_days": 2
+  },
+  {
+   "name": "A4_4_R_multiples_exit_shares_cost_in_R_hand_values",
+   "pass_": true,
+   "n": 3,
+   "mean_win_R": 2.25,
+   "mean_loss_R": -1.0,
+   "payoff_ratio": 2.25,
+   "exit_share": "{'stop': 0.3333333333333333, 'time': 0.3333333333333333, 'trail': 0.3333333333333333}",
+   "median_cost_in_R": 0.8
+  },
+  {
+   "name": "a_no_lookahead_perturb_after_k_leaves_past_unchanged",
+   "pass_": true,
+   "ks": [
+    12000,
+    20000,
+    27000
+   ],
+   "arrays_and_variants_checked": "features, raw, conf, intents, FM-FULL/CALM/RANGE/NERV trades+hourly equity (0.5% sizing, 2% K2, R:R rule on), RF-HOLD hourly equity, FM-FULL source-as-written book trades+hourly equity",
+   "mismatches": "[]"
+  },
+  {
+   "name": "i_S1_copy_reproduces_lookback_exactly_filter_off",
+   "pass_": true,
+   "signals_equal": true,
+   "trades": 800,
+   "filter_all_false_trades": 0
+  },
+  {
+   "name": "i_S2_copy_reproduces_lookback_exactly_filter_off",
+   "pass_": true,
+   "trades": 230
+  },
+  {
+   "name": "a_S1_copy_signals_no_lookahead",
+   "pass_": true,
+   "k": 6000
+  },
+  {
+   "name": "j_driver_smoke_synthetic_25_members_9_rows_holm_m25_reports_both_books",
+   "pass_": true,
+   "s1rf_btc_trades": 255,
+   "s2rf_trades": 38,
+   "reports_present": true,
+   "source_as_written_on_16_FM_members_no_gate_no_holm": true,
+   "rf_hold_p1_and_noncompliant_label": true,
+   "md_verdict_lines_all_labels_and_side_by_side": true,
+   "n_md_verdict_lines": 25,
+   "n_side_by_side_lines": 16,
+   "n_trials_cum_gate": 330,
+   "effective_trials": 41,
+   "verdicts": {
+    "FM-FULL|BTC": "INSUFFICIENT SAMPLE",
+    "FM-CALM|BTC": "INSUFFICIENT SAMPLE",
+    "FM-RANGE|BTC": "INSUFFICIENT SAMPLE",
+    "FM-NERV|BTC": "INSUFFICIENT SAMPLE",
+    "S1+RF|BTC": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "RF-HOLD|BTC": "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing) / info-only: FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)"
+   },
+   "screen_passes": 0
+  },
+  {
+   "name": "k_plateau_walkforward_pbo_machinery_edge_vs_no_edge",
+   "pass_": true,
+   "edge_base_t": 7.605831210311559,
+   "edge_n_configs": 30,
+   "edge_plateau_pass": true,
+   "edge_median_t": 7.605831210311559,
+   "edge_wf_pass": true,
+   "edge_wf_oos_t": 6.933337834614012,
+   "edge_pbo": 0.2386169386169386,
+   "no_edge_base_t": 0.5523949943586005,
+   "no_edge_n_configs": 30,
+   "no_edge_plateau_pass": false,
+   "no_edge_median_t": 0.5523949943586005,
+   "no_edge_wf_pass": false,
+   "no_edge_wf_oos_t": 0.6257908921613815,
+   "no_edge_pbo": 0.5174048174048174
+  },
+  {
+   "name": "h_planted_edge_detected_FM_FULL_BASKET",
+   "pass_": true,
+   "trades": 618,
+   "mean": 0.01618142136046883,
+   "t_gate": 12.125070184253778,
+   "screen": true,
+   "controls": {
+    "p_rand": 0.000999000999000999,
+    "p_shuf": 0.000999000999000999,
+    "p": 0.000999000999000999,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": 0.004453097429569687,
+    "p_rand_regime_stratified_info": 0.000999000999000999
+   }
+  },
+  {
+   "name": "h_planted_edge_detected_FM_CALM_single_coin",
+   "pass_": true,
+   "trades": 152,
+   "mean": 0.0234756153149717,
+   "t_gate": 7.605831210311559,
+   "screen": true,
+   "controls": {
+    "p_rand": 0.000999000999000999,
+    "p_shuf": 0.000999000999000999,
+    "p": 0.000999000999000999,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": 0.010275081275436975,
+    "p_rand_regime_stratified_info": 0.000999000999000999
+   }
+  },
+  {
+   "name": "h_no_edge_arm_does_not_pass_FM_FULL_BASKET",
+   "pass_": true,
+   "trades": 345,
+   "mean": 0.0002965273901685843,
+   "t_gate": 0.4174039674956182,
+   "screen": false,
+   "controls": {
+    "p_rand": 0.23976023976023977,
+    "p_shuf": 0.7132867132867133,
+    "p": 0.7132867132867133,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": 0.0013281695820811063,
+    "p_rand_regime_stratified_info": 0.056943056943056944
+   }
+  },
+  {
+   "name": "h_no_edge_arm_does_not_pass_FM_CALM",
+   "pass_": true,
+   "trades": 48,
+   "mean": 0.0018482087970846089,
+   "t_gate": 0.5523949943586005,
+   "screen": false,
+   "controls": {
+    "p_rand": 0.3066933066933067,
+    "p_shuf": 0.5154845154845155,
+    "p": 0.5154845154845155,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": 0.006570442685911505,
+    "p_rand_regime_stratified_info": 0.059940059940059943
+   }
+  },
+  {
+   "name": "h_no_edge_arm_does_not_pass_RF_HOLD",
+   "pass_": true,
+   "trades": 240,
+   "mean": -0.0017300454185884887,
+   "t_gate": -1.78503441069938,
+   "screen": false,
+   "controls": {
+    "p_rand": 0.8701298701298701,
+    "p_shuf": 0.8721278721278721,
+    "p": 0.8721278721278721,
+    "B_rand": 1000,
+    "B_shuf": 1000,
+    "rand_p95": -0.00043008834820460476
+   }
+  },
+  {
+   "name": "h_planted_mean_reversion_INFO_FM_RANGE",
+   "pass_": true,
+   "info_only": true,
+   "detected": false,
+   "trades": 95,
+   "mean": 0.0022867354955515,
+   "t_gate": 3.0135134423178935,
+   "screen": false,
+   "controls": null
+  },
+  {
+   "name": "h_null_multi_seed_false_positive_rate",
+   "pass_": true,
+   "cells": 60,
+   "full_passes": 0,
+   "t_gate_gt3": 0,
+   "t_gate_cells": 56,
+   "theory_t_gt3_one_sided": 0.0013498980316300933,
+   "p_rand_n": 46,
+   "p_rand_share_le_005": 0.08695652173913043,
+   "p_rand_ks_uniform_p": 0.09974821641422471,
+   "note": "C1 p on driftless data with a regime-selected entry set; KS reported as information"
+  }
+ ],
+ "written": "2026-12-05T11:38:50-07:00"
+}

@@ -1,0 +1,27 @@
+PASS flags(): ast identical to the function in code/fetch_trace_v2.py
+PASS fetch_trace_v2.py: no open/read call names a label file; token table read limited to mint, dev, mint_ts
+PASS fetch_trace_v2.py: stop-rule counts come from flags() on trace records only
+PASS synthetic throwaway chain: F1 and F2 both fire
+PASS lookahead: 40 added post-mint signatures per wallet do not change F1 or F2
+PASS lookahead: moving a signature to after mint changes neither flag
+PASS lookahead: funding after mint is F1 = False whether 100 s or 100,000 s late (no post-mint information used)
+PASS F2 needs <= 15 signatures at mint (16 -> not flagged); >15 only after mint is fine
+PASS incomplete (high-activity) wallets are never flagged F2 and are unknown, not clean
+planted VETO: {'n': 1905, 'flagged': 552, 'unflagged': 1353, 'risk_ratio': 1.427585353201924, 'rr_ci': [np.float64(1.3729694064063027), np.float64(1.4843738914846272)], 'placebo_p': 0.0004997501249375312} holm 0.0014992503748125937 holdout 151 421
+PASS planted edge: VETO classification gates met on synthetic frame
+random VETO: {'n': 1897, 'flagged': 595, 'risk_ratio': 0.9623443537999141, 'rr_ci': [np.float64(0.9195593544212579), np.float64(1.0071200416132322)], 'placebo_p': 0.9700149925037481}
+PASS random control: VETO gates not met
+PASS unknown never counted clean: VETO unflagged count excludes unknown devs
+PASS VETO+UNKNOWN row counts every unknown as flagged
+PASS small sample prints INSUFFICIENT SAMPLE
+PASS results.md: T1 label header, no banned words, no net figure
+PASS manifest: intact accepted, tampered trace refused
+PASS guard: lock then both keys -> allowed
+PASS guard: no lock row -> refused
+PASS guard: keys before the lock do not count
+PASS guard: only one key -> refused
+PASS guard: live log refuses run today
+INSUFFICIENT SAMPLE (flagged < 100 or unflagged < 100 in the measured sample or the holdout for at least one hypothesis); no verdict, no risk ratio as a claim
+PASS e2e do_run on live trace copy + synthetic labels: results.json keys, results.md header, per-trade file, small sample prints INSUFFICIENT SAMPLE
+PASS e2e: second run refused
+SELFTEST PASS

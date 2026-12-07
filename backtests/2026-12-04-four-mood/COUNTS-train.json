@@ -1,0 +1,377 @@
+{
+ "threshold": 240,
+ "R": 0.41761,
+ "written": "2026-12-04T22:00:15-07:00",
+ "members": {
+  "FM-FULL|BTC": {
+   "raw_signals": 991,
+   "upper": 412,
+   "lower": 169,
+   "upper_by_sub": {
+    "CALM": 200,
+    "NERV": 32,
+    "RANGE": 180
+   },
+   "lower_by_sub": {
+    "CALM": 66,
+    "RANGE": 92,
+    "NERV": 11
+   },
+   "flag": "AT-RISK",
+   "expected_holdout_upper": 172.06,
+   "expected_holdout_lower": 70.58
+  },
+  "FM-CALM|BTC": {
+   "raw_signals": 395,
+   "upper": 200,
+   "lower": 72,
+   "upper_by_sub": {
+    "CALM": 200
+   },
+   "lower_by_sub": {
+    "CALM": 72
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 83.52,
+   "expected_holdout_lower": 30.07
+  },
+  "FM-RANGE|BTC": {
+   "raw_signals": 517,
+   "upper": 180,
+   "lower": 107,
+   "upper_by_sub": {
+    "RANGE": 180
+   },
+   "lower_by_sub": {
+    "RANGE": 107
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 75.17,
+   "expected_holdout_lower": 44.68
+  },
+  "FM-NERV|BTC": {
+   "raw_signals": 79,
+   "upper": 33,
+   "lower": 28,
+   "upper_by_sub": {
+    "NERV": 33
+   },
+   "lower_by_sub": {
+    "NERV": 28
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 13.78,
+   "expected_holdout_lower": 11.69
+  },
+  "S1+RF|BTC": {
+   "raw_signals": 1129,
+   "upper": 1129,
+   "lower": 399,
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 471.48,
+   "expected_holdout_lower": 166.63
+  },
+  "RF-HOLD|BTC": {
+   "segments_exact": 823,
+   "upper": 823,
+   "lower": 823,
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 343.69,
+   "expected_holdout_lower": 343.69
+  },
+  "FM-FULL|ETH": {
+   "raw_signals": 927,
+   "upper": 371,
+   "lower": 168,
+   "upper_by_sub": {
+    "CALM": 162,
+    "NERV": 27,
+    "RANGE": 182
+   },
+   "lower_by_sub": {
+    "CALM": 54,
+    "NERV": 11,
+    "RANGE": 103
+   },
+   "flag": "AT-RISK",
+   "expected_holdout_upper": 154.93,
+   "expected_holdout_lower": 70.16
+  },
+  "FM-CALM|ETH": {
+   "raw_signals": 318,
+   "upper": 162,
+   "lower": 58,
+   "upper_by_sub": {
+    "CALM": 162
+   },
+   "lower_by_sub": {
+    "CALM": 58
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 67.65,
+   "expected_holdout_lower": 24.22
+  },
+  "FM-RANGE|ETH": {
+   "raw_signals": 533,
+   "upper": 182,
+   "lower": 116,
+   "upper_by_sub": {
+    "RANGE": 182
+   },
+   "lower_by_sub": {
+    "RANGE": 116
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 76.01,
+   "expected_holdout_lower": 48.44
+  },
+  "FM-NERV|ETH": {
+   "raw_signals": 76,
+   "upper": 27,
+   "lower": 24,
+   "upper_by_sub": {
+    "NERV": 27
+   },
+   "lower_by_sub": {
+    "NERV": 24
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 11.28,
+   "expected_holdout_lower": 10.02
+  },
+  "S1+RF|ETH": {
+   "raw_signals": 1201,
+   "upper": 1201,
+   "lower": 398,
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 501.55,
+   "expected_holdout_lower": 166.21
+  },
+  "RF-HOLD|ETH": {
+   "segments_exact": 817,
+   "upper": 817,
+   "lower": 817,
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 341.19,
+   "expected_holdout_lower": 341.19
+  },
+  "FM-FULL|SOL": {
+   "raw_signals": 376,
+   "upper": 126,
+   "lower": 52,
+   "upper_by_sub": {
+    "RANGE": 85,
+    "CALM": 34,
+    "NERV": 7
+   },
+   "lower_by_sub": {
+    "RANGE": 32,
+    "CALM": 16,
+    "NERV": 4
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 52.62,
+   "expected_holdout_lower": 21.72
+  },
+  "FM-CALM|SOL": {
+   "raw_signals": 56,
+   "upper": 34,
+   "lower": 18,
+   "upper_by_sub": {
+    "CALM": 34
+   },
+   "lower_by_sub": {
+    "CALM": 18
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 14.2,
+   "expected_holdout_lower": 7.52
+  },
+  "FM-RANGE|SOL": {
+   "raw_signals": 309,
+   "upper": 85,
+   "lower": 38,
+   "upper_by_sub": {
+    "RANGE": 85
+   },
+   "lower_by_sub": {
+    "RANGE": 38
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 35.5,
+   "expected_holdout_lower": 15.87
+  },
+  "FM-NERV|SOL": {
+   "raw_signals": 11,
+   "upper": 7,
+   "lower": 6,
+   "upper_by_sub": {
+    "NERV": 7
+   },
+   "lower_by_sub": {
+    "NERV": 6
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 2.92,
+   "expected_holdout_lower": 2.51
+  },
+  "S1+RF|SOL": {
+   "raw_signals": 361,
+   "upper": 361,
+   "lower": 135,
+   "flag": "AT-RISK",
+   "expected_holdout_upper": 150.76,
+   "expected_holdout_lower": 56.38
+  },
+  "RF-HOLD|SOL": {
+   "segments_exact": 251,
+   "upper": 251,
+   "lower": 251,
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 104.82,
+   "expected_holdout_lower": 104.82
+  },
+  "FM-FULL|BASKET": {
+   "raw_signals": 2294,
+   "upper": 909,
+   "lower": 389,
+   "upper_by_sub": {
+    "CALM": 396,
+    "NERV": 66,
+    "RANGE": 447
+   },
+   "lower_by_sub": {
+    "CALM": 136,
+    "NERV": 26,
+    "RANGE": 227
+   },
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 379.61,
+   "expected_holdout_lower": 162.45
+  },
+  "FM-CALM|BASKET": {
+   "raw_signals": 769,
+   "upper": 396,
+   "lower": 148,
+   "upper_by_sub": {
+    "CALM": 396
+   },
+   "lower_by_sub": {
+    "CALM": 148
+   },
+   "flag": "AT-RISK",
+   "expected_holdout_upper": 165.37,
+   "expected_holdout_lower": 61.81
+  },
+  "FM-RANGE|BASKET": {
+   "raw_signals": 1359,
+   "upper": 447,
+   "lower": 261,
+   "upper_by_sub": {
+    "RANGE": 447
+   },
+   "lower_by_sub": {
+    "RANGE": 261
+   },
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 186.67,
+   "expected_holdout_lower": 109.0
+  },
+  "FM-NERV|BASKET": {
+   "raw_signals": 166,
+   "upper": 67,
+   "lower": 58,
+   "upper_by_sub": {
+    "NERV": 67
+   },
+   "lower_by_sub": {
+    "NERV": 58
+   },
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 27.98,
+   "expected_holdout_lower": 24.22
+  },
+  "S1+RF|BASKET": {
+   "raw_signals": 2691,
+   "upper": 2691,
+   "lower": 932,
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 1123.79,
+   "expected_holdout_lower": 389.21
+  },
+  "RF-HOLD|BASKET": {
+   "segments_exact": 949,
+   "upper": 949,
+   "lower": 949,
+   "flag": "OK-BY-COUNT",
+   "expected_holdout_upper": 396.31,
+   "expected_holdout_lower": 396.31
+  },
+  "S2+RF|U27": {
+   "weeks": 365,
+   "weeks_too_few_eligible": 257,
+   "upper": 118,
+   "lower": 109,
+   "flag": "UNDERPOWERED-BY-COUNT",
+   "expected_holdout_upper": 49.28,
+   "expected_holdout_lower": 45.52
+  }
+ },
+ "refs": {
+  "S1 unfiltered|BTC": {
+   "raw_signals": 3115,
+   "upper": 3115,
+   "lower": 800
+  },
+  "S1 unfiltered|ETH": {
+   "raw_signals": 3179,
+   "upper": 3179,
+   "lower": 803
+  },
+  "S1 unfiltered|SOL": {
+   "raw_signals": 1157,
+   "upper": 1157,
+   "lower": 306
+  },
+  "S1 unfiltered|BASKET": {
+   "raw_signals": 7451,
+   "upper": 7451,
+   "lower": 1909
+  },
+  "S2 unfiltered|U27": {
+   "weeks": 365,
+   "weeks_too_few_eligible": 257,
+   "upper": 392,
+   "lower": 292
+  }
+ },
+ "regime_share_train": {
+  "BTC": {
+   "bars": 59931,
+   "first_eligible_utc": "2017-03-01 14:00",
+   "UNKNOWN": 35640,
+   "CALM": 8671,
+   "RANGING": 6812,
+   "NERVOUS": 4848,
+   "FREE FALL": 3960
+  },
+  "ETH": {
+   "bars": 59931,
+   "first_eligible_utc": "2017-03-01 14:00",
+   "UNKNOWN": 34839,
+   "CALM": 8620,
+   "RANGING": 7804,
+   "NERVOUS": 4224,
+   "FREE FALL": 4444
+  },
+  "SOL": {
+   "bars": 20115,
+   "first_eligible_utc": "2021-09-15 14:00",
+   "UNKNOWN": 11535,
+   "CALM": 3389,
+   "RANGING": 2839,
+   "NERVOUS": 1078,
+   "FREE FALL": 1274
+  }
+ }
+}

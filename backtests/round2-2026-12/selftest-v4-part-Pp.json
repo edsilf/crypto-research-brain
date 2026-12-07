@@ -1,0 +1,7 @@
+[
+ {
+  "name": "T8 P-4h PLANTED (moderate) edge detected on the pass/fail row AND G3 (2x row) correctly FAILS (draws=1000)",
+  "ok": true,
+  "detail": "{'f': {'variant': 'P-4h', 'block': 'train', 'n': 339, 'mean_pf': 0.002557509688252145, 't_pf': np.float64(12.330795798730895), 'clusters': 233, 'mean_gross': 0.005874893932068222, 'mean_2x': -0.0007598745555639328, 'mean_maker': 0.0038844633857785756, 'ctrl_ps': {'primary_placebo': 0.000999000999000999, 'random_entry': 0.000999000999000999, 'shuffle': 0.000999000999000999, 'time_shift': 0.000999000999000999}, 'skips': {'cooldown': 13, 'coin_open': 1}, 'btc_eth_sol': {'n': 165, 'mean': 0.002516162511643368, 't': np.float64(8.310603211765844), 'n_clusters': 147, 'trade_t': 8.324393422286297, 'win': 0.8484848484848485}, 'ex_lb8': {'n': 229, 'mean': 0.002523600910345536, 't': np.float64(9.786106568032256), 'n_clusters': 185, 'trade_t': 9.853690471548441, 'win': 0.8471615720524017}, 'boot': {'ci95': (0.002130166784239267, 0.0029499051132216244), 'p_le0': 9.999000099990002e-05, 'sd': 0.00020854840156191395, 'n_clusters': 233}}, 'holm12': 0.011988011988011988, 'dsr76': 1.0, 'gates': {'G1_n>=100': True, 'G2_t>3': np.True_, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': False}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ }
+]

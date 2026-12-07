@@ -1,0 +1,77 @@
+[
+ {
+  "name": "T13 listing-start: late-listed coin has no bars before its listing (no back-fill)",
+  "ok": true,
+  "detail": "first bar=2021-06-01 00:00:00+00:00"
+ },
+ {
+  "name": "T13 listing-start: first FFF signal at or after listing + 128 4h bars",
+  "ok": true,
+  "detail": "first signal=2021-09-09 00:00:00+00:00"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end W-4h (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 165, 'mean': -0.0033480306479650207, 't': np.float64(-8.286607592640491), 'clusters': 125, 'ctrl_ps': {'primary_placebo': 0.3283582089552239, 'random_entry': 0.527363184079602, 'shuffle': 0.5174129353233831}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end W-1d (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 19, 'mean': -0.0015146608090062434, 't': np.float64(-1.3105540527836566), 'clusters': 19, 'ctrl_ps': {'primary_placebo': 0.8258706467661692, 'random_entry': 0.6517412935323383, 'shuffle': 0.7512437810945274}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end W-1w (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 7, 'mean': -0.0013262448601428015, 't': np.float64(-0.8407977694360536), 'clusters': 7, 'ctrl_ps': {'primary_placebo': 0.8955223880597015, 'random_entry': 0.900497512437811, 'shuffle': 0.8507462686567164}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end F-4h (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 451, 'mean': -0.004834553653179051, 't': np.float64(-12.607689647380226), 'clusters': 276, 'ctrl_ps': {'primary_placebo': 0.19900497512437812, 'random_entry': 0.21890547263681592, 'shuffle': 0.2835820895522388}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end F-1d (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 75, 'mean': -0.0008550936271783215, 't': np.float64(-0.8888527553855947), 'clusters': 67, 'ctrl_ps': {'primary_placebo': 0.24378109452736318, 'random_entry': 0.26865671641791045, 'shuffle': 0.18407960199004975}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end F-1w (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 7, 'mean': 0.0010058515952889517, 't': np.float64(0.4013891945364931), 'clusters': 7, 'ctrl_ps': {'primary_placebo': 0.736318407960199, 'random_entry': 0.3880597014925373, 'shuffle': 0.004975124378109453}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end P-4h (primary, random-entry, shuffle, time-shift controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 192, 'mean': -0.002969400575762832, 't': np.float64(-7.194427796442883), 'clusters': 154, 'ctrl_ps': {'primary_placebo': 0.5870646766169154, 'random_entry': 0.36318407960199006, 'shuffle': 0.3681592039800995, 'time_shift': 0.4129353233830846}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end P-1d (primary, random-entry, shuffle, time-shift controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 0, 'mean': None, 't': None, 'clusters': 0, 'ctrl_ps': {'primary_placebo': 1.0, 'random_entry': 1.0, 'shuffle': 1.0, 'time_shift': 1.0}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 P-veto signal-level runs (D, permutation p, bootstrap t, shifted-veto p)",
+  "ok": true,
+  "detail": "{'n': 9181, 'n_vetoed': 137, 'D': 0.0007851454557205673, 'D_2x': 0.0015607347889442808, 'p_perm': 0.9330334832583708, 't_D': 1.4079109559280678, 'p_shift': 0.7910447761194029, 'clusters': 364, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T14 P-veto RC re-run (per-year fresh books, gated = ungated minus vetoed, never adds a trade) runs",
+  "ok": true,
+  "detail": "{'train': {'n': 4051, 'n_vetoed': 53, 'D': 0.0010667458352979012, 'p_perm': 0.935032483758121, 't_D': 1.3903865614142092, 'boot_valid': 2000, 'n_clusters': 260, 'p_shift': 0.7860696517412935, 'gated_n': 3974, 'gated_mean': -0.006544746893187106, 'gated_added_trades_check': 0}, 'holdout_n': 1678, 'secs': 7, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ },
+ {
+  "name": "T9b PBO over the 9 variant daily series (aligned, 12,870 splits) runs",
+  "ok": true,
+  "detail": "{'pb': {'pbo': 0.3175602175602176, 'n_splits': 12870, 'K': 9, 'S': 16, 'median_logit': 0.8472978603872034}, 'day_counts': {'W-4h': 2557, 'W-1d': 2557, 'W-1w': 2557, 'F-4h': 2557, 'F-1d': 2557, 'F-1w': 2557, 'P-4h': 2557, 'P-1d': 2557, 'P-veto': 2557}}"
+ },
+ {
+  "name": "T9b DSR over the 9 variant series at n_trials=76 runs (None only for a series with no trades)",
+  "ok": true,
+  "detail": "{'W-4h': 0.0, 'W-1d': 0.0, 'W-1w': 0.0, 'F-4h': 0.0, 'F-1d': 0.0, 'F-1w': 0.0, 'P-4h': 0.0, 'P-1d': None, 'P-veto': 0.0}"
+ },
+ {
+  "name": "T15 reporting slices (full, 2022-onward, 2026-only) computed from the same run",
+  "ok": true,
+  "detail": "{'full': {'n': 254, 'mean': -0.0030632305790886495}, '2022_2027': {'n': 148, 'mean': -0.0028491601771336757}, '2026_only': {'n': 25, 'mean': -0.004893256737522067}, '2022_onward': {'n': 148, 'mean': -0.0028491601771336757}}"
+ }
+]

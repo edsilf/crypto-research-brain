@@ -1,0 +1,838 @@
+{
+ "n": 120,
+ "passed": 120,
+ "failed": [],
+ "parts": [
+  "selftest-part-cheat.json",
+  "selftest-part-cx.json",
+  "selftest-part-fpr.json",
+  "selftest-part-guard.json",
+  "selftest-part-lookahead.json",
+  "selftest-part-nonphi.json",
+  "selftest-part-null.json",
+  "selftest-part-planted.json",
+  "selftest-part-structural.json",
+  "selftest-part-surrogate.json",
+  "selftest-part-units.json"
+ ],
+ "checks": [
+  {
+   "check": "trap demo: centred (non-causal) FFT window gives a fake edge on pure noise (t > 4 on every seed)",
+   "passed": true,
+   "res": {
+    "21": {
+     "n_cheat": 521,
+     "t_cheat": 11.754135194410681,
+     "n_causal": 549,
+     "t_causal": 0.13933688509987802
+    },
+    "22": {
+     "n_cheat": 495,
+     "t_cheat": 11.807010883323718,
+     "n_causal": 513,
+     "t_causal": 0.9212448605674055
+    },
+    "23": {
+     "n_cheat": 525,
+     "t_cheat": 14.16619330010146,
+     "n_causal": 534,
+     "t_causal": -0.07916032085098217
+    }
+   }
+  },
+  {
+   "check": "causal window on pure noise: |t| < 3 on every seed (no fake edge)",
+   "passed": true,
+   "res": {
+    "21": {
+     "n_cheat": 521,
+     "t_cheat": 11.754135194410681,
+     "n_causal": 549,
+     "t_causal": 0.13933688509987802
+    },
+    "22": {
+     "n_cheat": 495,
+     "t_cheat": 11.807010883323718,
+     "n_causal": 513,
+     "t_causal": 0.9212448605674055
+    },
+    "23": {
+     "n_cheat": 525,
+     "t_cheat": 14.16619330010146,
+     "n_causal": 534,
+     "t_causal": -0.07916032085098217
+    }
+   }
+  },
+  {
+   "check": "CX CX-PHI-TIME-4h: entries identical to phi-designs PHI-TIME-4h; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 1643
+  },
+  {
+   "check": "CX CX-PHI-TIME-1d: entries identical to phi-designs PHI-TIME-1d; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 741
+  },
+  {
+   "check": "CX CX-PHI-SWING-4h-ST: entries identical to phi-designs PHI-SWING-4h-ST; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 28
+  },
+  {
+   "check": "CX CX-PHI-SWING-4h-S: entries identical to phi-designs PHI-SWING-4h-S; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 146
+  },
+  {
+   "check": "CX CX-PHI-SWING-4h-T: entries identical to phi-designs PHI-SWING-4h-T; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 470
+  },
+  {
+   "check": "CX CX-PHI-CONF-4h: entries identical to phi-designs PHI-CONF-4h; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 1
+  },
+  {
+   "check": "CX CX-PHI-NEST-4h: entries identical to phi-designs PHI-NEST-4h; hold = half the 128-bar dominant cycle; 5% stop",
+   "passed": true,
+   "n": 6
+  },
+  {
+   "check": "hold permutation keeps entries and the multiset of holds",
+   "passed": true
+  },
+  {
+   "check": "CX pipeline runs end to end with its 4 gating controls",
+   "passed": true,
+   "n": 1150,
+   "mean": 0.0025728549711549376,
+   "t": 12.773042272474958,
+   "ps": {
+    "primary_placebo": 0.49019607843137253,
+    "random_entry": 0.0196078431372549,
+    "shuffle": 0.0392156862745098,
+    "hold_permutation": 0.2549019607843137
+   },
+   "gross": 0.004225926250252369,
+   "dsurr": null,
+   "wall": 57.009676694869995
+  },
+  {
+   "check": "phase-surrogate false-positive rate on noise <= 2/10 at p <= 0.05 (gross row)",
+   "passed": true,
+   "hits": 0,
+   "ps": [
+    0.3564356435643564,
+    0.5247524752475248,
+    0.6336633663366337,
+    0.900990099009901,
+    0.09900990099009901,
+    0.8514851485148515,
+    0.8217821782178217,
+    0.0891089108910891,
+    0.6138613861386139,
+    0.36633663366336633
+   ]
+  },
+  {
+   "check": "guard: zero rows -> REFUSES",
+   "passed": true,
+   "reason": "no winter-cycle CODE LOCK row quoting the CODE-HASHES sha"
+  },
+  {
+   "check": "guard: lock only -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: one key (O3) -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=True"
+  },
+  {
+   "check": "guard: one key (Lead Brain) -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: one combined row -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: keys BEFORE the lock (wrong order) -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: NOT CLEARED -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: missing prereg sha -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: different review sha -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=True"
+  },
+  {
+   "check": "guard: wrong set name -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: lock row without the code sha -> REFUSES",
+   "passed": true,
+   "reason": "no winter-cycle CODE LOCK row quoting the CODE-HASHES sha"
+  },
+  {
+   "check": "guard: both distinct keys after lock -> opens",
+   "passed": true,
+   "reason": "both keys present (two distinct rows)"
+  },
+  {
+   "check": "guard: short review prefix (<8 hex) REFUSES",
+   "passed": true,
+   "reason": "--review <sha256 prefix, >= 8 lowercase hex> is required"
+  },
+  {
+   "check": "BUS: no fee file -> rows not measured, run not refused",
+   "passed": true,
+   "info": {
+    "status": "not measured: BINANCEUS-FEES.md absent"
+   }
+  },
+  {
+   "check": "BUS: fee file present but sha not logged -> REFUSED",
+   "passed": true
+  },
+  {
+   "check": "BUS: logged fee file -> taker read from the file (synthetic 0.600%)",
+   "passed": true,
+   "info": {
+    "status": "measured",
+    "file": "/tmp/tmphm5ffu_d/a/BINANCEUS-FEES.md",
+    "sha": "b521e49730500bab5306a0fda6ce81683ce8b99a2a00858d78a0b55a50079bf7",
+    "line": "BUS_BASE_TAKER_PCT: 0.600%",
+    "base_taker": 0.006
+   }
+  },
+  {
+   "check": "BUS: fee file in both locations -> REFUSED",
+   "passed": true
+  },
+  {
+   "check": "manifest: real MANIFEST-10y verifies (hash check only)",
+   "passed": true,
+   "files": 54
+  },
+  {
+   "check": "manifest: one tampered parquet -> REFUSED",
+   "passed": true
+  },
+  {
+   "check": "real driver refuses before lock/clearance (exit != 0, 'REFUSED')",
+   "passed": true,
+   "out": "REFUSED: prereg/CODE-HASHES.sha256 missing\n"
+  },
+  {
+   "check": "real driver refuses without --review",
+   "passed": true,
+   "out": "usage: run_wc.py train|holdout|final --review <hex8+>\n"
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PHI-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 810,
+   "n_trunc": 810
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PHI-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 810,
+   "n_pert": 810
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PHI-FULL cut 1546326000",
+   "passed": true,
+   "n_full": 844,
+   "n_trunc": 844
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PHI-FULL cut 1546326000",
+   "passed": true,
+   "n_full": 844,
+   "n_pert": 844
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-STRONG-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 810,
+   "n_trunc": 810
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-STRONG-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 810,
+   "n_pert": 810
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PV-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 3,
+   "n_trunc": 3
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PV-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 3,
+   "n_pert": 3
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-AMP-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 22,
+   "n_trunc": 22
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-AMP-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 22,
+   "n_pert": 22
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-MULTI-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 63,
+   "n_trunc": 63
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-MULTI-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 63,
+   "n_pert": 63
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-TIME-4h cut 1546326000",
+   "passed": true,
+   "n_full": 158,
+   "n_trunc": 158
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-TIME-4h cut 1546326000",
+   "passed": true,
+   "n_full": 158,
+   "n_pert": 158
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-TIME-1d cut 1546326000",
+   "passed": true,
+   "n_full": 55,
+   "n_trunc": 55
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-TIME-1d cut 1546326000",
+   "passed": true,
+   "n_full": 55,
+   "n_pert": 55
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-ST cut 1546326000",
+   "passed": true,
+   "n_full": 1,
+   "n_trunc": 1
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-ST cut 1546326000",
+   "passed": true,
+   "n_full": 1,
+   "n_pert": 1
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-S cut 1546326000",
+   "passed": true,
+   "n_full": 11,
+   "n_trunc": 11
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-S cut 1546326000",
+   "passed": true,
+   "n_full": 11,
+   "n_pert": 11
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-T cut 1546326000",
+   "passed": true,
+   "n_full": 39,
+   "n_trunc": 39
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-T cut 1546326000",
+   "passed": true,
+   "n_full": 39,
+   "n_pert": 39
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-CONF-4h cut 1546326000",
+   "passed": true,
+   "n_full": 4,
+   "n_trunc": 4
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-CONF-4h cut 1546326000",
+   "passed": true,
+   "n_full": 4,
+   "n_pert": 4
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-NEST-4h cut 1546326000",
+   "passed": true,
+   "n_full": 6,
+   "n_trunc": 6
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-NEST-4h cut 1546326000",
+   "passed": true,
+   "n_full": 6,
+   "n_pert": 6
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PHI-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 2470,
+   "n_trunc": 2470
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PHI-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 2470,
+   "n_pert": 2470
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PHI-FULL cut 1641279600",
+   "passed": true,
+   "n_full": 2572,
+   "n_trunc": 2572
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PHI-FULL cut 1641279600",
+   "passed": true,
+   "n_full": 2572,
+   "n_pert": 2572
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-STRONG-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 2484,
+   "n_trunc": 2484
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-STRONG-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 2484,
+   "n_pert": 2484
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PV-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 21,
+   "n_trunc": 21
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PV-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 21,
+   "n_pert": 21
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-AMP-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 91,
+   "n_trunc": 91
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-AMP-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 91,
+   "n_pert": 91
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-MULTI-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 246,
+   "n_trunc": 246
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-MULTI-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 246,
+   "n_pert": 246
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-TIME-4h cut 1641279600",
+   "passed": true,
+   "n_full": 400,
+   "n_trunc": 400
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-TIME-4h cut 1641279600",
+   "passed": true,
+   "n_full": 400,
+   "n_pert": 400
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-TIME-1d cut 1641279600",
+   "passed": true,
+   "n_full": 155,
+   "n_trunc": 155
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-TIME-1d cut 1641279600",
+   "passed": true,
+   "n_full": 155,
+   "n_pert": 155
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-ST cut 1641279600",
+   "passed": true,
+   "n_full": 6,
+   "n_trunc": 6
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-ST cut 1641279600",
+   "passed": true,
+   "n_full": 6,
+   "n_pert": 6
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-S cut 1641279600",
+   "passed": true,
+   "n_full": 34,
+   "n_trunc": 34
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-S cut 1641279600",
+   "passed": true,
+   "n_full": 34,
+   "n_pert": 34
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-T cut 1641279600",
+   "passed": true,
+   "n_full": 111,
+   "n_trunc": 111
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-T cut 1641279600",
+   "passed": true,
+   "n_full": 111,
+   "n_pert": 111
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-CONF-4h cut 1641279600",
+   "passed": true,
+   "n_full": 7,
+   "n_trunc": 7
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-CONF-4h cut 1641279600",
+   "passed": true,
+   "n_full": 7,
+   "n_pert": 7
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-NEST-4h cut 1641279600",
+   "passed": true,
+   "n_full": 23,
+   "n_trunc": 23
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-NEST-4h cut 1641279600",
+   "passed": true,
+   "n_full": 23,
+   "n_pert": 23
+  },
+  {
+   "check": "FFT-edge: window at t uses only bars <= t (series ending at t gives identical spectrum)",
+   "passed": true,
+   "mismatches": 0
+  },
+  {
+   "check": "non-phi planted cycles: PHI-HALF primary placebo p > 0.05 (phi not credited for any tidy cycle)",
+   "passed": true,
+   "n": 0,
+   "mean": null,
+   "t": null,
+   "ps": {
+    "primary_placebo": 1.0,
+    "random_entry": 1.0,
+    "shuffle": 1.0,
+    "phase_surrogate": 1.0
+   },
+   "gross": null,
+   "dsurr": null,
+   "wall": 10.942023515701294
+  },
+  {
+   "check": "non-phi planted cycles: STRONG-HALF detects the cycle (phase surrogate p <= 0.05, mean > 0)",
+   "passed": true,
+   "n": 457,
+   "mean": 0.01408231324274392,
+   "t": 15.559022566513866,
+   "ps": {
+    "phase_surrogate": 0.004975124378109453,
+    "random_entry": 0.004975124378109453,
+    "shuffle": 0.004975124378109453
+   },
+   "gross": 0.01582983204616546,
+   "dsurr": null,
+   "wall": 201.53184127807617
+  },
+  {
+   "check": "pure noise: WC-1d-200-PHI-HALF does NOT pass the control gate G5",
+   "passed": true,
+   "n": 0,
+   "mean": null,
+   "t": null,
+   "ps": {
+    "primary_placebo": 1.0,
+    "random_entry": 1.0,
+    "shuffle": 1.0,
+    "phase_surrogate": 1.0
+   },
+   "gross": null,
+   "dsurr": null,
+   "wall": 3.797661781311035
+  },
+  {
+   "check": "pure noise: WC-1d-200-STRONG-HALF does NOT pass the control gate G5",
+   "passed": true,
+   "n": 43,
+   "mean": -0.0017081463000137762,
+   "t": -1.9002053194430382,
+   "ps": {
+    "phase_surrogate": 0.263681592039801,
+    "random_entry": 0.8905472636815921,
+    "shuffle": 0.7014925373134329
+   },
+   "gross": -8.57122233549923e-05,
+   "dsurr": null,
+   "wall": 45.491323709487915
+  },
+  {
+   "check": "pure noise: WC-1d-MULTI-HALF does NOT pass the control gate G5",
+   "passed": true,
+   "n": 0,
+   "mean": null,
+   "t": null,
+   "ps": {
+    "primary_placebo": 1.0,
+    "random_entry": 1.0,
+    "shuffle": 1.0,
+    "phase_surrogate": 1.0
+   },
+   "gross": null,
+   "dsurr": null,
+   "wall": 13.926633834838867
+  },
+  {
+   "check": "planted phi cycle: WC-1d-200-PHI-HALF mean net > 0 and every gating control p <= 0.05",
+   "passed": true,
+   "n": 445,
+   "mean": 0.014136367125541291,
+   "t": 16.417399105908036,
+   "ps": {
+    "primary_placebo": 0.004975124378109453,
+    "random_entry": 0.004975124378109453,
+    "shuffle": 0.004975124378109453,
+    "phase_surrogate": 0.004975124378109453
+   },
+   "gross": 0.015884329523472754,
+   "dsurr": null,
+   "wall": 219.75447130203247
+  },
+  {
+   "check": "planted phi cycle: WC-1d-200-STRONG-HALF mean net > 0 and every gating control p <= 0.05",
+   "passed": true,
+   "n": 454,
+   "mean": 0.01404072324622524,
+   "t": 16.462343156489233,
+   "ps": {
+    "phase_surrogate": 0.004975124378109453,
+    "random_entry": 0.004975124378109453,
+    "shuffle": 0.004975124378109453
+   },
+   "gross": 0.01578767694810556,
+   "dsurr": null,
+   "wall": 216.45584297180176
+  },
+  {
+   "check": "structural counts written (synthetic noise only)",
+   "passed": true,
+   "by_seed": {
+    "81": {
+     "WC-1d-200-PHI-HALF": 1,
+     "WC-1d-200-PHI-FULL": 1,
+     "WC-1d-200-STRONG-HALF": 152,
+     "WC-1d-200-PV-HALF": 0,
+     "WC-1d-200-AMP-HALF": 1,
+     "WC-1d-MULTI-HALF": 0,
+     "CX-PHI-TIME-4h": 891,
+     "CX-PHI-TIME-1d": 152,
+     "CX-PHI-SWING-4h-ST": 21,
+     "CX-PHI-SWING-4h-S": 101,
+     "CX-PHI-SWING-4h-T": 238,
+     "CX-PHI-CONF-4h": 39,
+     "CX-PHI-NEST-4h": 34
+    },
+    "82": {
+     "WC-1d-200-PHI-HALF": 0,
+     "WC-1d-200-PHI-FULL": 0,
+     "WC-1d-200-STRONG-HALF": 133,
+     "WC-1d-200-PV-HALF": 0,
+     "WC-1d-200-AMP-HALF": 3,
+     "WC-1d-MULTI-HALF": 3,
+     "CX-PHI-TIME-4h": 855,
+     "CX-PHI-TIME-1d": 151,
+     "CX-PHI-SWING-4h-ST": 19,
+     "CX-PHI-SWING-4h-S": 112,
+     "CX-PHI-SWING-4h-T": 221,
+     "CX-PHI-CONF-4h": 31,
+     "CX-PHI-NEST-4h": 32
+    }
+   }
+  },
+  {
+   "check": "data-level surrogate keeps a linear planted cycle tradeable (surrogate mean > 0, p > 0.05): it is a nonlinearity diagnostic, not a cycle test",
+   "passed": true,
+   "obs": 0.08979762567049056,
+   "n_obs": 3585,
+   "B": 100,
+   "p": 0.9603960396039604,
+   "surr_mean": 0.10293859372816466,
+   "label": "diagnostic, not a gate"
+  },
+  {
+   "check": "data-level random-phase surrogate: pure noise not significant (p > 0.05)",
+   "passed": true,
+   "obs": -0.014535549009295334,
+   "n_obs": 266,
+   "B": 100,
+   "p": 0.3564356435643564,
+   "surr_mean": -0.01694441485747099,
+   "label": "diagnostic, not a gate"
+  },
+  {
+   "check": "surrogate keeps the return amplitude spectrum and mean",
+   "passed": true
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=91)",
+   "passed": true,
+   "rate": 0.009027272727272728
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=128)",
+   "passed": true,
+   "rate": 0.008961290322580645
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=183)",
+   "passed": true,
+   "rate": 0.009495555555555556
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=200)",
+   "passed": true,
+   "rate": 0.009416836734693878
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=274)",
+   "passed": true,
+   "rate": 0.009514444444444445
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=365)",
+   "passed": true,
+   "rate": 0.009809668508287293
+  },
+  {
+   "check": "TAU frozen = ln(100)",
+   "passed": true,
+   "tau": 4.605170185988092
+  },
+  {
+   "check": "planted 40-bar cycle is the dominant strong bin (k=5) on W=200",
+   "passed": true,
+   "share": 1.0
+  },
+  {
+   "check": "rebuilt-wave edge slope sign = true cycle slope sign (>90%)",
+   "passed": true,
+   "agree": 1.0
+  },
+  {
+   "check": "hold_bars half of P=40 -> 20, full -> 40",
+   "passed": true
+  },
+  {
+   "check": "phi_pair: (8,5) yes, (4,2) doubling no, (13,8) yes, (3,5)=1.667 no (3.0% out)",
+   "passed": true
+  },
+  {
+   "check": "doublings never match even for a placebo q near 2",
+   "passed": true
+  },
+  {
+   "check": "pf row unchanged vs locked engine CostModel",
+   "passed": true
+  },
+  {
+   "check": "bus = 2 x taker + measured Kraken spread RT; bus2x = 2 x bus",
+   "passed": true
+  },
+  {
+   "check": "bus row raises (not measured) when no fee file",
+   "passed": true
+  },
+  {
+   "check": "parse: explicit BUS_BASE_TAKER_PCT line",
+   "passed": true
+  },
+  {
+   "check": "parse: fallback base taker line",
+   "passed": true
+  },
+  {
+   "check": "parse: ambiguous line -> None",
+   "passed": true
+  },
+  {
+   "check": "parse: nothing -> None",
+   "passed": true
+  },
+  {
+   "check": "Holm pads to m=13 with p=1 slots",
+   "passed": true
+  },
+  {
+   "check": "zero-trade observed mean -> perm p = 1",
+   "passed": true
+  },
+  {
+   "check": "engine: 5% stop exits at 95.0",
+   "passed": true,
+   "reason": "stop"
+  },
+  {
+   "check": "engine: time exit at fill + hold",
+   "passed": true
+  }
+ ]
+}

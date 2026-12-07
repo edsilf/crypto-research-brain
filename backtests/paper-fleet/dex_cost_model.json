@@ -1,0 +1,67 @@
+{
+ "measured_at": "2026-12-07T01:12:01Z",
+ "measured_at_denver": "2026-12-06 18:12 MST",
+ "rule": "DEX pass/fail = max(all_in_leg, 2% per side) per leg; all_in_leg = quote_cost + network_cost_usd/notional + mev_allowance; 2x hurdle on top",
+ "amendment": "backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+ "sol_usd": 60.6,
+ "sol_usd_source": "Kraken public Ticker SOLUSD mid",
+ "components": {
+  "base_fee_usd": 0.00030300000000000005,
+  "priority_fee_usd_p75": 0.0022453815,
+  "jito_tip_usd_p75": 0.0003000912,
+  "network_usd_per_tx": 0.0028484727,
+  "note": "per transaction; each paper leg is one transaction",
+  "mev_allowance_frac": null,
+  "swap_lp_fee_and_price_impact": "fills are at the Jupiter executable quote (api.jup.ag/swap/v1/quote, Metis); swap/LP fee and impact are in the fill; quote_cost vs fill is 0",
+  "not_included": [
+   "ATA/token-account rent (refundable)",
+   "failed-tx fees",
+   "wallet funding/withdrawal"
+  ]
+ },
+ "unmeasured": [
+  "MEV/sandwich (GeckoTerminal dropped; archived-tape scan not used; component BLOCKED)"
+ ],
+ "notes": [],
+ "tx_sampled_this_run": 0,
+ "tx_sample_note": "using previously sampled dex_tx_costs.csv only (selection was GeckoTerminal-derived; fee figures are public RPC); no new tape sampling",
+ "tx_sample": {
+  "n": 30,
+  "base_fee_lamports_min": 5000.0,
+  "signatures_median": 1.0,
+  "priority_lamports_p50": 5500.0,
+  "priority_lamports_p75": 37052.5,
+  "priority_lamports_p90": 66512.3,
+  "priority_lamports_max": 110185.0,
+  "cu_consumed_p50": 44172.5,
+  "cu_consumed_p90": 212072.5,
+  "share_with_jito_tip": 0.23333333333333334,
+  "tip_lamports_p75_all": 0.0,
+  "tip_lamports_p75_among_tippers": 364035.0,
+  "first": "2026-12-04T06:40:49Z",
+  "last": "2026-12-04T06:40:49Z"
+ },
+ "rpc_recent_prioritization_fees_micro_lamports_per_cu": {
+  "n_slots": 150,
+  "p50": 0.0,
+  "p75": 0.0,
+  "p90": 10000.0,
+  "max": 552852,
+  "accounts": 7
+ },
+ "jito_tip_floor": {
+  "time": "2026-12-07T01:11:32+00:00",
+  "p25_sol": 1.0000000000000002e-06,
+  "p50_sol": 1.376e-06,
+  "p75_sol": 4.952e-06,
+  "p95_sol": 0.0001,
+  "p99_sol": 0.001,
+  "ema_p50_sol": 1.7981852443769058e-06
+ },
+ "mev_scan": {
+  "used": false,
+  "reason": "GeckoTerminal dropped; archived-tape heuristic not applied; MEV unmeasured / BLOCKED"
+ },
+ "usable": true,
+ "usable_complete_allin": false
+}

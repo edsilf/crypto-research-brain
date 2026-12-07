@@ -1,0 +1,114 @@
+{
+ "part": "guard",
+ "wall_s": 2.210967779159546,
+ "checks": [
+  {
+   "part": "guard",
+   "name": "accepts two distinct keys after the lock",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with no CODE LOCK row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses when the lock row quotes another CODE-HASHES sha",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with the Overseer 3 key only",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses with the Lead Brain key only",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a single combined row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses keys logged before the lock",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses keys followed by a winter-2 AMENDMENT row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "a clearance row mentioning 'amendment' does not reset the floor",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a NOT CLEARED row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses an 8-hex PREREG prefix",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses different review prefixes",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses when the review prefix is only in the sha column",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses winter-cycle clearance rows",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses a review prefix shorter than 8 hex",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "refuses an UNCLEARED row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "guard",
+   "name": "driver refuses on the real log now (no clearance) and writes nothing",
+   "ok": true,
+   "info": "REFUSED: prereg/CODE-HASHES.sha256 missing"
+  },
+  {
+   "part": "guard",
+   "name": "driver refuses --cum-trials below 340 (raise-only)",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "method": "Launch bundle/insider-cluster screen negative filter (bundled supply share at migration >= X; co-purchase + funder-proxy signer + Jito bundle links), pre-registered offline backtest on MELT",
+ "category": "experimental",
+ "status": "backtested",
+ "test_window": {
+  "start": "2024-12-09",
+  "end": "2025-02-28"
+ },
+ "holdout_window": {
+  "start": "2025-01-30",
+  "end": "2025-02-28"
+ },
+ "trade_count": null,
+ "win_rate": null,
+ "total_return_pct": null,
+ "max_drawdown_pct": null,
+ "sharpe": null,
+ "t_stat": 4.010871886366476,
+ "baseline_return_pct": null,
+ "holdout_pass": true,
+ "rugs_caught": 4334,
+ "total_rugs": 10675,
+ "good_tokens_wrongly_flagged": 22,
+ "total_good_tokens": 495,
+ "not_high_wrongly_flagged": 109,
+ "total_not_high": 1767,
+ "precision": 0.9754670267837047,
+ "recall": 0.4059953161592506,
+ "false_positive_rate": 0.06168647425014148,
+ "threshold_X": 0.4,
+ "in_sample": {
+  "rugs_caught": 9116,
+  "total_rugs": 24215,
+  "good_tokens_wrongly_flagged": 63,
+  "total_good_tokens": 1383
+ },
+ "filter_return_impact_holdout": {
+  "c2pct": {
+   "all_mean_lnmult": -1.1470579142289115,
+   "kept_mean_lnmult": -1.1125650865854673,
+   "flagged_mean_lnmult": -1.2091574254420356,
+   "all_median_net_ret": -0.7100443242630379,
+   "kept_median_net_ret": -0.7015506443923449,
+   "flagged_median_net_ret": -0.7348163958124788,
+   "all_winsor_mean_net_ret": -0.271378394832626,
+   "kept_winsor_mean_net_ret": -0.2831563826162526,
+   "all_raw_mean_net_ret": -0.13991624757939589,
+   "kept_raw_mean_net_ret": -0.11206746432751205,
+   "kept_minus_all_lnmult": 0.03519367000345678,
+   "kept_minus_all_ci": [
+    0.0188216377433733,
+    0.05368180889504588
+   ],
+   "welch_t_unflagged_minus_flagged": 4.010871886366476
+  },
+  "c0.15pct": {
+   "all_mean_lnmult": -1.187095287288749,
+   "kept_mean_lnmult": -1.1526024596453046,
+   "flagged_mean_lnmult": -1.2491947985018732,
+   "all_median_net_ret": -0.721424060359465,
+   "kept_median_net_ret": -0.7132637274224727,
+   "flagged_median_net_ret": -0.7452239156000582,
+   "all_winsor_mean_net_ret": -0.29997421921125145,
+   "kept_winsor_mean_net_ret": -0.3112899625763683,
+   "all_raw_mean_net_ret": -0.17367149688946673,
+   "kept_raw_mean_net_ret": -0.14691568001324554,
+   "kept_minus_all_lnmult": 0.03519367000345677,
+   "kept_minus_all_ci": [
+    0.018821637743373292,
+    0.05368180889504567
+   ],
+   "welch_t_unflagged_minus_flagged": 4.010871886366485
+  }
+ },
+ "equity_curve": {
+  "strategy": [],
+  "baseline": []
+ },
+ "notes": "trade metrics null: filter not strategy; return impact in filter_return_impact_holdout; see results.md",
+ "venue": "DEX (Solana pump.fun to Raydium); MELT migrated tokens",
+ "cost_model": "binding rule 2026-12-03 22:20: DEX = max(measured all-in, 2%/side) + 2x hurdle; measured components NOT available -> net figures are at the 2%/side FLOOR (provisional, not counted); 4%/side = 2x hurdle",
+ "cost_passfail": {
+  "dex": {
+   "floor_rt": 0.04,
+   "measured_allin_rt": null,
+   "passfail_rt": null,
+   "passfail_rt_if_measured_missing_is_floor": 0.04,
+   "hurdle_2x_rt": 0.08,
+   "status": "measured all-in components (swap fee, priority/gas, tips, MEV, slippage) NOT available: results at the floor are provisional and not counted as pass; a fail at the floor is a fail"
+  },
+  "net_at_floor_criterion": {
+   "c5_floor_2pct": true,
+   "c5_at_2x_hurdle_4pct": true
+  }
+ },
+ "cost_sensitivity": {
+  "binance_us_advanced_allin_rt": 0.0018,
+  "binance_us_advanced_allin_2x_rt": 0.0036,
+  "binance_us_buy_convert": null,
+  "binance_us_buy_convert_note": "not measured (null until Overseer 2 spec lands)",
+  "kraken_t1_mixed_rt": 0.012,
+  "kraken_t1_maker_maker_rt": 0.008,
+  "coinbase_adv_intro_maker_per_side": 0.005,
+  "note": "CEX rows not applicable to unlisted DEX tokens"
+ },
+ "dsr": null,
+ "pbo": null,
+ "dsr_pbo_null_reason": "filter/veto study: no strategy return series, so DSR/PBO do not apply",
+ "n_trials": 5,
+ "verdict": "BLOCKED",
+ "verdict_note": "vs pre-registered bar; pending Overseer review (never self-approved)",
+ "blocked_reasons": [
+  "net/pass of the return-impact criterion not counted: measured DEX swap fee, priority/gas, tips, MEV, slippage missing (floor 2%/side used; 2x = 4%/side)"
+ ],
+ "classification_verdict": "PASS",
+ "not_applicable_trade_metrics": "null = not applicable to a filter/veto study (no strategy trades); equity_curve empty until a paper/shadow run appends to 'runs'",
+ "permutation_gates": {
+  "g1_in_sample_permutation_p": 0.0,
+  "g2_walk_forward_monthly_lift": "see monthly table",
+  "g3_walk_forward_permutation_p_last_in_sample_30d": 0.0,
+  "g3_flagged_in_wf_window": 6398,
+  "g4_holdout_placebo_p": 0.0
+ },
+ "classification_criteria": {
+  "c1_flagged_ge_100": true,
+  "c2_lift_lo_gt_1_and_prec_ge_base_plus_5pp": true,
+  "c3_placebo_p_lt_0_01": true,
+  "c4_mh_ci_excludes_1": true,
+  "c6_incremental_auc_ci_lo_gt_0": true
+ },
+ "extras": {
+  "holdout": {
+   "gross_mean_return_all": -0.10481078829692222,
+   "gross_mean_return_kept": -0.07582532001434926,
+   "gross_mean_return_flagged": -0.1569950693665376,
+   "all_minus_top1": -0.13366455455246534,
+   "kept_minus_top1": -0.12070412978140722,
+   "all_minus_top5": -0.16830184345506888,
+   "kept_minus_top5": -0.1745860562741014,
+   "top1_return_ratio": 358.8648951969153,
+   "top1_is_flagged": false,
+   "kept_beats_all_gross": true,
+   "kept_beats_all_gross_without_top1": true,
+   "label": "GROSS (no costs); raw return_ratio, not winsorised; migrated tokens only"
+  },
+  "in_sample": {
+   "gross_mean_return_all": 2514.328276418615,
+   "gross_mean_return_kept": 1963.0427819913866,
+   "gross_mean_return_flagged": 3664.5542474069725,
+   "all_minus_top1": 1187.36418153395,
+   "kept_minus_top1": 0.02483949257825656,
+   "all_minus_top5": 0.0014103919439076888,
+   "kept_minus_top5": -0.02038495327125625,
+   "top1_return_ratio": 38520301.11049361,
+   "top1_is_flagged": false,
+   "kept_beats_all_gross": false,
+   "kept_beats_all_gross_without_top1": false,
+   "label": "GROSS (no costs); raw return_ratio, not winsorised; migrated tokens only"
+  },
+  "cex_dead_end_share_devs": 0.26364516864175025,
+  "no_signer_record_share_devs": 0.06811189608021878,
+  "signer_known_non_cex_share_devs": 0.668242935278031,
+  "n_unique_devs": 35104,
+  "hop_depth": {
+   "hop1_first_signature_signer": "measured (MELT)",
+   "hop2": "not measured (needs Solana RPC history; see throwaway-chain test for a bounded RPC sample)",
+   "hop3": "not measured"
+  },
+  "verified_label_subset_chen_benchmark": "not measured (not in MELT)",
+  "hits_already_rugged_before_60s_delay": "not measured (decision at migration; MELT min_ratio is a 20-min post-migration statistic)"
+ },
+ "runs": [
+  {
+   "ledger": [
+    {
+     "date": "2026-12-03 21:56 ",
+     "test": "Launch bundle/insider-cluster screen negative filter (MELT)",
+     "folder": "2026-12-03-launch-bundle-screen",
+     "data_range": "2024-12-09 to 2025-02-28 (holdout from 2025-01-30)",
+     "n": "41470 tokens; holdout 12442, flagged 4443",
+     "metrics": "bundled_all>=0.4; holdout precision 97.55% vs base 85.80%; recall 40.60%; FPR 6.17%; rugs caught 4334/10675; good wrongly flagged 22/495; lift 1.231; MH OR 12.466; AUC raw 0.8388 -> +bundle 0.8713; placebo p 0.0000",
+     "t_stat": "4.01",
+     "verdict": "PASS"
+    }
+   ],
+   "date": "2026-12-03 21:56 ",
+   "tokens": 41470,
+   "holdout_tokens": 12442,
+   "flagged_holdout": 4443,
+   "t_stat": 4.010871886366476,
+   "passed": true,
+   "X": 0.4
+  },
+  {
+   "ledger": [
+    {
+     "date": "2026-12-03 22:24 ",
+     "test": "Launch bundle/insider-cluster screen negative filter (MELT)",
+     "folder": "2026-12-03-launch-bundle-screen",
+     "data_range": "2024-12-09 to 2025-02-28 (holdout from 2025-01-30)",
+     "n": "41470 tokens; holdout 12442, flagged 4443",
+     "metrics": "bundled_all>=0.4; holdout precision 97.55% vs base 85.80%; recall 40.60%; FPR 6.17%; rugs caught 4334/10675; good wrongly flagged 22/495; lift 1.231; MH OR 12.466; AUC raw 0.8388 -> +bundle 0.8713; placebo p 0.0000",
+     "t_stat": "4.01",
+     "verdict": "BLOCKED: classification bar met, net cost not measured (provisional at 2%/side floor; at 4%/side c5 met) - pending Overseer"
+    }
+   ],
+   "date": "2026-12-03 22:24 ",
+   "tokens": 41470,
+   "holdout_tokens": 12442,
+   "flagged_holdout": 4443,
+   "t_stat": 4.010871886366476,
+   "passed": true,
+   "X": 0.4
+  }
+ ]
+}

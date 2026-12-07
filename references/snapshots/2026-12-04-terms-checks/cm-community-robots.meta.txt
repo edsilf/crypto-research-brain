@@ -1,0 +1,6 @@
+url=https://community-api.coinmetrics.io/robots.txt
+fetch_utc=2026-12-04T15:06:45Z
+fetch_mst=2026-12-04 08:06:45 MST (America/Denver)
+curl_result=404 https://community-api.coinmetrics.io/robots.txt
+46d0150b4d5de8a6e92ed840aae4d150eee406e66bb14135e7869a9100b57aa0  <brain-root>/references/snapshots/2026-12-04-terms-checks/cm-community-robots.body
+36 <brain-root>/references/snapshots/2026-12-04-terms-checks/cm-community-robots.body

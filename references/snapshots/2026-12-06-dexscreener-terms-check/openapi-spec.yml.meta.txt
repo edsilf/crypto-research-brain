@@ -1,0 +1,7 @@
+url=https://198140802-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F7OmRM9NOmlC1POtFwsnX%2Fuploads%2FyW7tUJPqX1ECjLZX0TfH%2Fopenapi-spec.yml?alt=media&token=155a7049-dc39-4be1-aa19-5eeb66388513
+fetch_utc=2026-12-07T00:43:48Z
+fetch_mst=2026-12-06 17:43:48 MST (America/Denver)
+curl_result=200 https://198140802-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F7OmRM9NOmlC1POtFwsnX%2Fuploads%2FyW7tUJPqX1ECjLZX0TfH%2Fopenapi-spec.yml?alt=media&token=155a7049-dc39-4be1-aa19-5eeb66388513
+size_download=12135
+bytes=12135
+sha256=e40964ed9f7c598680b80abf4d296c23f20d67991735ada30c4a9a5ef5d12992

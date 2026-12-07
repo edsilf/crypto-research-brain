@@ -1,0 +1,1 @@
+url=https://www.kraken.com/legal fetched=2026-12-04 21:39:37 MST sha256=e252dbd0d72da55b8364de8ae7e9311f7dfba45bff9591c9a04f6b435f9fc5be

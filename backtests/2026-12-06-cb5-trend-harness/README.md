@@ -1,0 +1,3 @@
+# 2026-12-06-cb5-trend-harness — CB-5 preregs and review packet (backtest only, nothing run on real prices)
+Code home: backtests/_harness/ (harness) and code/ here (cb5_data.py loader, appendix_a_counts.py). Files: prereg/PREREG-HX-COMMON.md, prereg/PREREG-EMA-DONCHIAN.md, prereg/PREREG-TSMOM.md, prereg/NOTE-HX-COMMON-harness-v2.md, APPENDIX-A-counts.json, REVIEW-PACKET-for-O3.md, ../STATUS-CB5-2026-12-06.md. Row helper: prereg/log_row.py (flock, refuses reserved words). results.md does not exist: no train or holdout has run.
+Before any real run: python3 <brain-root>/ops/pretrain_clean.py 2026-12-06-cb5-trend-harness

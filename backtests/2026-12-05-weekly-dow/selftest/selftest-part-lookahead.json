@@ -1,0 +1,36 @@
+{
+ "part": "lookahead",
+ "wall_s": 0.30208516120910645,
+ "checks": [
+  {
+   "part": "lookahead",
+   "name": "future perturbation after 2023-03-01: every fill, fill price, daily mark and regime label before the cut is unchanged (all 17 schedules x 3 coins)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "the perturbation does change later outcomes (the test has power)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "future perturbation after 2025-09-15: every fill, fill price, daily mark and regime label before the cut is unchanged (all 17 schedules x 3 coins)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "the perturbation does change later outcomes (the test has power)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "lookahead",
+   "name": "truncation invariance: opens at scheduled buy times equal on the full and the truncated series",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

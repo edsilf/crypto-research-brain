@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/privacy/disclaimer
+fetch_utc=2026-12-07T00:42:46Z
+fetch_mst=2026-12-06 17:42:46 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/privacy/disclaimer
+size_download=404727
+bytes=404727
+sha256=19c5f66aa75758bd036abce6d976b9b912fb2a132381b07cc3a23475f8976fdb

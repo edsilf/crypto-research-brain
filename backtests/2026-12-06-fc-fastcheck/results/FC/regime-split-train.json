@@ -1,0 +1,793 @@
+{
+ "STAMP": "CROSS-CHECK, NOT OFFICIAL",
+ "study": "FC",
+ "stage": "train",
+ "label_sources": {
+  "coinbase-snapshot": 707,
+  "binance-spot-1h": 714
+ },
+ "tables": {
+  "FC-SIGN|BTC": {
+   "total_n": 20,
+   "cells": {
+    "Rising": {
+     "n": 3,
+     "judge": "too few to judge",
+     "n_costed": 3,
+     "mean_net": -0.01074926021090544,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.03190399531855559,
+     "n_gross": 3,
+     "mean_gross": 0.0011912754669262963,
+     "mean_bus_like": 0.0001912754669262962,
+     "total_gross_compounded": 0.003577637386935173
+    },
+    "Sideways": {
+     "n": 8,
+     "judge": "too few to judge",
+     "n_costed": 8,
+     "mean_net": -0.010841294150265326,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.08352222156127431,
+     "n_gross": 8,
+     "mean_gross": 0.0007244798287972936,
+     "mean_bus_like": -0.0002755201712027065,
+     "total_gross_compounded": 0.005801513063668384
+    },
+    "Falling": {
+     "n": 9,
+     "judge": "too few to judge",
+     "n_costed": 9,
+     "mean_net": -0.009931996814834055,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.08593983461426158,
+     "n_gross": 9,
+     "mean_gross": 0.0017485262270300448,
+     "mean_bus_like": 0.0007485262270300447,
+     "total_gross_compounded": 0.01581625689923194
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-SIGN|ETH": {
+   "total_n": 19,
+   "cells": {
+    "Rising": {
+     "n": 4,
+     "judge": "too few to judge",
+     "n_costed": 4,
+     "mean_net": -0.010469313409747136,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.0412323472841758,
+     "n_gross": 4,
+     "mean_gross": 0.001061296972670976,
+     "mean_bus_like": 6.129697267097606e-05,
+     "total_gross_compounded": 0.004245441004353978
+    },
+    "Sideways": {
+     "n": 7,
+     "judge": "too few to judge",
+     "n_costed": 7,
+     "mean_net": -0.010350141624703952,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.07025137615266297,
+     "n_gross": 7,
+     "mean_gross": 0.0007388384168809896,
+     "mean_bus_like": -0.00026116158311901037,
+     "total_gross_compounded": 0.005174985437345958
+    },
+    "Falling": {
+     "n": 8,
+     "judge": "too few to judge",
+     "n_costed": 8,
+     "mean_net": -0.009859739437649326,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.0762511629009619,
+     "n_gross": 8,
+     "mean_gross": 0.001412262281668443,
+     "mean_bus_like": 0.00041226228166844285,
+     "total_gross_compounded": 0.011298988442694391
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-SIGN|SOL": {
+   "total_n": 24,
+   "cells": {
+    "Rising": {
+     "n": 6,
+     "judge": "too few to judge",
+     "n_costed": 6,
+     "mean_net": -0.009359700984151764,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.0548918725068529,
+     "n_gross": 6,
+     "mean_gross": 0.0035945066467919598,
+     "mean_bus_like": 0.0025945066467919597,
+     "total_gross_compounded": 0.02168975003397744
+    },
+    "Sideways": {
+     "n": 7,
+     "judge": "too few to judge",
+     "n_costed": 7,
+     "mean_net": -0.010533374627317302,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.0714507861619148,
+     "n_gross": 7,
+     "mean_gross": 0.0005631515994027363,
+     "mean_bus_like": -0.00043684840059726374,
+     "total_gross_compounded": 0.003946132929773416
+    },
+    "Falling": {
+     "n": 11,
+     "judge": "too few to judge",
+     "n_costed": 11,
+     "mean_net": -0.01068023316405438,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.1114274074111451,
+     "n_gross": 11,
+     "mean_gross": 0.0008697132798393726,
+     "mean_bus_like": -0.00013028672016062733,
+     "total_gross_compounded": 0.009593968315668722
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-SIGN|MAJORS3": {
+   "total_n": 63,
+   "cells": {
+    "Rising": {
+     "n": 13,
+     "judge": "too few to judge",
+     "n_costed": 13,
+     "mean_net": -0.010021787705893495,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.12277035667571157,
+     "n_gross": 13,
+     "mean_gross": 0.0022604657055549657,
+     "mean_bus_like": 0.0012604657055549655,
+     "total_gross_compounded": 0.029698027126519477
+    },
+    "Sideways": {
+     "n": 22,
+     "judge": "too few to judge",
+     "n_costed": 22,
+     "mean_net": -0.010587043953012337,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.2087888295563195,
+     "n_gross": 22,
+     "mean_gross": 0.0006777167611074741,
+     "mean_bus_like": -0.000322283238892526,
+     "total_gross_compounded": 0.014996087372340039
+    },
+    "Falling": {
+     "n": 28,
+     "judge": "too few to judge",
+     "n_costed": 28,
+     "mean_net": -0.010205301844260689,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.24972305541350337,
+     "n_gross": 28,
+     "mean_gross": 0.0013072028705303944,
+     "mean_bus_like": 0.0003072028705303945,
+     "total_gross_compounded": 0.03714977868223679
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE30|BTC": {
+   "total_n": 0,
+   "cells": {
+    "Rising": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Sideways": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE30|ETH": {
+   "total_n": 0,
+   "cells": {
+    "Rising": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Sideways": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE30|SOL": {
+   "total_n": 1,
+   "cells": {
+    "Rising": {
+     "n": 1,
+     "judge": "too few to judge",
+     "n_costed": 1,
+     "mean_net": -0.004664287546899345,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.004664287546899293,
+     "n_gross": 1,
+     "mean_gross": 0.011807492256669983,
+     "mean_bus_like": 0.010807492256669982,
+     "total_gross_compounded": 0.011807492256669994
+    },
+    "Sideways": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE30|MAJORS3": {
+   "total_n": 1,
+   "cells": {
+    "Rising": {
+     "n": 1,
+     "judge": "too few to judge",
+     "n_costed": 1,
+     "mean_net": -0.004664287546899345,
+     "win_rate_net": 0.0,
+     "total_net_compounded": -0.004664287546899293,
+     "n_gross": 1,
+     "mean_gross": 0.011807492256669983,
+     "mean_bus_like": 0.010807492256669982,
+     "total_gross_compounded": 0.011807492256669994
+    },
+    "Sideways": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE15|BTC": {
+   "total_n": 0,
+   "cells": {
+    "Rising": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Sideways": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE15|ETH": {
+   "total_n": 0,
+   "cells": {
+    "Rising": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Sideways": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE15|SOL": {
+   "total_n": 0,
+   "cells": {
+    "Rising": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Sideways": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE15|MAJORS3": {
+   "total_n": 0,
+   "cells": {
+    "Rising": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Sideways": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-SIGN|BTC-BN": {
+   "total_n": 24,
+   "cells": {
+    "Rising": {
+     "n": 5,
+     "judge": "too few to judge",
+     "n_costed": 5,
+     "mean_net": 0.0224010900061483,
+     "win_rate_net": 0.8,
+     "total_net_compounded": 0.11495443348331569,
+     "n_gross": 5,
+     "mean_gross": 0.03594420214111382,
+     "mean_bus_like": 0.034944202141113816,
+     "total_gross_compounded": 0.19076297366050077
+    },
+    "Sideways": {
+     "n": 9,
+     "judge": "too few to judge",
+     "n_costed": 9,
+     "mean_net": -0.001415156737554694,
+     "win_rate_net": 0.2222222222222222,
+     "total_net_compounded": -0.014060851088282589,
+     "n_gross": 9,
+     "mean_gross": 0.01015348515865195,
+     "mean_bus_like": 0.00915348515865195,
+     "total_gross_compounded": 0.09361804541693575
+    },
+    "Falling": {
+     "n": 10,
+     "judge": "too few to judge",
+     "n_costed": 10,
+     "mean_net": -0.003641436909811538,
+     "win_rate_net": 0.2,
+     "total_net_compounded": -0.03690225069055342,
+     "n_gross": 10,
+     "mean_gross": 0.008391245791984048,
+     "mean_bus_like": 0.007391245791984047,
+     "total_gross_compounded": 0.08593951573424796
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-SIGN|ETH-BN": {
+   "total_n": 23,
+   "cells": {
+    "Rising": {
+     "n": 10,
+     "judge": "too few to judge",
+     "n_costed": 10,
+     "mean_net": 0.014753647443871778,
+     "win_rate_net": 0.5,
+     "total_net_compounded": 0.15253523667414037,
+     "n_gross": 10,
+     "mean_gross": 0.02690560377479865,
+     "mean_bus_like": 0.025905603774798648,
+     "total_gross_compounded": 0.2973166002006735
+    },
+    "Sideways": {
+     "n": 4,
+     "judge": "too few to judge",
+     "n_costed": 4,
+     "mean_net": 0.004413769008064646,
+     "win_rate_net": 0.5,
+     "total_net_compounded": 0.017063156738037266,
+     "n_gross": 4,
+     "mean_gross": 0.018054662567104307,
+     "mean_bus_like": 0.017054662567104306,
+     "total_gross_compounded": 0.0732703043923233
+    },
+    "Falling": {
+     "n": 9,
+     "judge": "too few to judge",
+     "n_costed": 9,
+     "mean_net": -0.000623659427119714,
+     "win_rate_net": 0.3333333333333333,
+     "total_net_compounded": -0.006354043145388455,
+     "n_gross": 9,
+     "mean_gross": 0.011984628172822621,
+     "mean_bus_like": 0.01098462817282262,
+     "total_gross_compounded": 0.1120941247895002
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-SIGN|TOP25-BN": {
+   "total_n": 797,
+   "cells": {
+    "Rising": {
+     "n": 331,
+     "judge": "ok",
+     "n_costed": 331,
+     "mean_net": 0.008264870082945725,
+     "win_rate_net": 0.3564954682779456,
+     "total_net_compounded": 11.827300961989543,
+     "n_gross": 331,
+     "mean_gross": 0.020299590431847814,
+     "mean_bus_like": 0.019299590431847816,
+     "total_gross_compounded": 648.3208156912464
+    },
+    "Sideways": {
+     "n": 125,
+     "judge": "ok",
+     "n_costed": 125,
+     "mean_net": -0.0015628040658814222,
+     "win_rate_net": 0.184,
+     "total_net_compounded": -0.20559423523175535,
+     "n_gross": 125,
+     "mean_gross": 0.010550690000769731,
+     "mean_bus_like": 0.009550690000769732,
+     "total_gross_compounded": 2.579840273045513
+    },
+    "Falling": {
+     "n": 232,
+     "judge": "ok",
+     "n_costed": 232,
+     "mean_net": -0.005706222591437333,
+     "win_rate_net": 0.13793103448275862,
+     "total_net_compounded": -0.7386060313151019,
+     "n_gross": 232,
+     "mean_gross": 0.006016324973524304,
+     "mean_bus_like": 0.005016324973524303,
+     "total_gross_compounded": 2.962011033365493
+    },
+    "Unlabeled": {
+     "n": 109,
+     "judge": "ok",
+     "n_costed": 109,
+     "mean_net": 0.0067705909677384345,
+     "win_rate_net": 0.3669724770642202,
+     "total_net_compounded": 0.9754769635696576,
+     "n_gross": 109,
+     "mean_gross": 0.019618010203480047,
+     "mean_bus_like": 0.01861801020348005,
+     "total_gross_compounded": 6.867713967361482
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE30|BTC-BN": {
+   "total_n": 5,
+   "cells": {
+    "Rising": {
+     "n": 4,
+     "judge": "too few to judge",
+     "n_costed": 4,
+     "mean_net": 0.04939865226729148,
+     "win_rate_net": 1.0,
+     "total_net_compounded": 0.2037726889081668,
+     "n_gross": 4,
+     "mean_gross": 0.062068113547490665,
+     "mean_bus_like": 0.061068113547490664,
+     "total_gross_compounded": 0.26337124603467243
+    },
+    "Sideways": {
+     "n": 1,
+     "judge": "too few to judge",
+     "n_costed": 1,
+     "mean_net": 0.024057623196653933,
+     "win_rate_net": 1.0,
+     "total_net_compounded": 0.024057623196653832,
+     "n_gross": 1,
+     "mean_gross": 0.03365487757414572,
+     "mean_bus_like": 0.032654877574145716,
+     "total_gross_compounded": 0.03365487757414565
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE30|ETH-BN": {
+   "total_n": 7,
+   "cells": {
+    "Rising": {
+     "n": 5,
+     "judge": "too few to judge",
+     "n_costed": 5,
+     "mean_net": 0.046210311825639845,
+     "win_rate_net": 1.0,
+     "total_net_compounded": 0.24759735678016126,
+     "n_gross": 5,
+     "mean_gross": 0.06071432457011418,
+     "mean_bus_like": 0.05971432457011418,
+     "total_gross_compounded": 0.3361573143659031
+    },
+    "Sideways": {
+     "n": 2,
+     "judge": "too few to judge",
+     "n_costed": 2,
+     "mean_net": 0.026231306340132356,
+     "win_rate_net": 1.0,
+     "total_net_compounded": 0.052950135498271766,
+     "n_gross": 2,
+     "mean_gross": 0.03931023262168171,
+     "mean_bus_like": 0.038310232621681706,
+     "total_gross_compounded": 0.08005209925814594
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE30|TOP25-BN": {
+   "total_n": 237,
+   "cells": {
+    "Rising": {
+     "n": 145,
+     "judge": "ok",
+     "n_costed": 145,
+     "mean_net": 0.025788530272858677,
+     "win_rate_net": 0.6689655172413793,
+     "total_net_compounded": 34.50427821787065,
+     "n_gross": 145,
+     "mean_gross": 0.0387596529402581,
+     "mean_bus_like": 0.037759652940258105,
+     "total_gross_compounded": 218.5506513840254
+    },
+    "Sideways": {
+     "n": 24,
+     "judge": "too few to judge",
+     "n_costed": 24,
+     "mean_net": 0.0235834725470504,
+     "win_rate_net": 0.7916666666666666,
+     "total_net_compounded": 0.7304063432369312,
+     "n_gross": 24,
+     "mean_gross": 0.036453989149981235,
+     "mean_bus_like": 0.035453989149981234,
+     "total_gross_compounded": 1.3345956394715799
+    },
+    "Falling": {
+     "n": 14,
+     "judge": "too few to judge",
+     "n_costed": 14,
+     "mean_net": 0.02940120748136013,
+     "win_rate_net": 0.7857142857142857,
+     "total_net_compounded": 0.48779169868386063,
+     "n_gross": 14,
+     "mean_gross": 0.041443285456641644,
+     "mean_bus_like": 0.040443285456641644,
+     "total_gross_compounded": 0.7493435498661649
+    },
+    "Unlabeled": {
+     "n": 54,
+     "judge": "ok",
+     "n_costed": 54,
+     "mean_net": 0.019369050481141348,
+     "win_rate_net": 0.6296296296296297,
+     "total_net_compounded": 1.7113763993738615,
+     "n_gross": 54,
+     "mean_gross": 0.03333400156489411,
+     "mean_bus_like": 0.03233400156489411,
+     "total_gross_compounded": 4.66060432191312
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE15|BTC-BN": {
+   "total_n": 4,
+   "cells": {
+    "Rising": {
+     "n": 3,
+     "judge": "too few to judge",
+     "n_costed": 3,
+     "mean_net": 0.0485671196791515,
+     "win_rate_net": 1.0,
+     "total_net_compounded": 0.14734258190428973,
+     "n_gross": 3,
+     "mean_gross": 0.06180140033601064,
+     "mean_bus_like": 0.06080140033601064,
+     "total_gross_compounded": 0.19173214346442458
+    },
+    "Sideways": {
+     "n": 1,
+     "judge": "too few to judge",
+     "n_costed": 1,
+     "mean_net": 0.014842482601241706,
+     "win_rate_net": 1.0,
+     "total_net_compounded": 0.014842482601241658,
+     "n_gross": 1,
+     "mean_gross": 0.024174024768759707,
+     "mean_bus_like": 0.023174024768759707,
+     "total_gross_compounded": 0.024174024768759628
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE15|ETH-BN": {
+   "total_n": 6,
+   "cells": {
+    "Rising": {
+     "n": 5,
+     "judge": "too few to judge",
+     "n_costed": 5,
+     "mean_net": 0.04060640053808641,
+     "win_rate_net": 0.8,
+     "total_net_compounded": 0.21036380737036642,
+     "n_gross": 5,
+     "mean_gross": 0.05611863292316464,
+     "mean_bus_like": 0.055118632923164636,
+     "total_gross_compounded": 0.3030348719910605
+    },
+    "Sideways": {
+     "n": 1,
+     "judge": "too few to judge",
+     "n_costed": 1,
+     "mean_net": 0.03598394352229628,
+     "win_rate_net": 1.0,
+     "total_net_compounded": 0.03598394352229617,
+     "n_gross": 1,
+     "mean_gross": 0.04539372035935316,
+     "mean_bus_like": 0.044393720359353156,
+     "total_gross_compounded": 0.045393720359353074
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-BE15|TOP25-BN": {
+   "total_n": 190,
+   "cells": {
+    "Rising": {
+     "n": 132,
+     "judge": "ok",
+     "n_costed": 132,
+     "mean_net": 0.02692434773450122,
+     "win_rate_net": 0.6893939393939394,
+     "total_net_compounded": 28.885626955479772,
+     "n_gross": 132,
+     "mean_gross": 0.03980304677519263,
+     "mean_bus_like": 0.03880304677519263,
+     "total_gross_compounded": 153.86817903391912
+    },
+    "Sideways": {
+     "n": 8,
+     "judge": "too few to judge",
+     "n_costed": 8,
+     "mean_net": 0.042780437927179074,
+     "win_rate_net": 0.75,
+     "total_net_compounded": 0.3823100403556752,
+     "n_gross": 8,
+     "mean_gross": 0.055428232091383936,
+     "mean_bus_like": 0.054428232091383935,
+     "total_gross_compounded": 0.5211860558467787
+    },
+    "Falling": {
+     "n": 7,
+     "judge": "too few to judge",
+     "n_costed": 7,
+     "mean_net": 0.025360897820538433,
+     "win_rate_net": 0.42857142857142855,
+     "total_net_compounded": 0.18458410675027603,
+     "n_gross": 7,
+     "mean_gross": 0.03867588017359934,
+     "mean_bus_like": 0.03767588017359934,
+     "total_gross_compounded": 0.29564751105063825
+    },
+    "Unlabeled": {
+     "n": 43,
+     "judge": "ok",
+     "n_costed": 43,
+     "mean_net": 0.02557006059178735,
+     "win_rate_net": 0.7906976744186046,
+     "total_net_compounded": 1.885733710505475,
+     "n_gross": 43,
+     "mean_gross": 0.039559677598833234,
+     "mean_bus_like": 0.038559677598833234,
+     "total_gross_compounded": 4.1722222050319395
+    }
+   },
+   "buckets_sum_to_total": true
+  }
+ }
+}

@@ -1,0 +1,6 @@
+url=https://farside.co.uk/legal/
+fetch_utc=2026-12-04T15:07:33Z
+fetch_mst=2026-12-04 08:07:33 MST (America/Denver)
+curl_result=200 https://farside.co.uk/legal-noticedr-craig-steven-wright-is-not-satoshi-nakamoto/
+c29779a9b897b7e8561df0b3ae7cf2fbd6931e8b64add1e793ee3ac0b8496c56  <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-legal.body
+82173 <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-legal.body

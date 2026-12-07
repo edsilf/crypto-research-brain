@@ -1,0 +1,8 @@
+Planted-drift calibration (synthetic only), run 2026-12-06 15:xx-16:xx MST on seeds 100001+ (disjoint from the control seeds 1..200).
+Chain = full four-gate chain, EMA grid (50 configs), N = 2556 bars, B2 = 999 (calibration; controls use 1000), B4 = 200, Kraken-primary cost with the BTC measured 4.248 bps (RT 1.64248%).
+Pass-all rate of the planted series by s_mu (stationary sd of the AR(1) drift, per-day log-return units; rho = 0.97 unless stated; GARCH noise sd 3%/day):
+ G1 Sharpe cap 4.0 (first design): n=30: 0.002 0.0 | 0.003 0.0 | 0.004 0.0 ; n=40: 0.006 0.45 | 0.008 0.575 | 0.010 0.50 | 0.012 0.30 | 0.015 0.15  -> cap bound strong plants as 'too perfect'
+ G1 Sharpe cap 6.0 (frozen; the source's own example of a rejected 'too perfect' strategy is Sharpe 6.1): n=40: 0.006 0.475 | 0.008 0.725 | 0.010 0.825 | 0.012 0.80 ; n=120: 0.009 0.692 | 0.010 0.767 | 0.011 0.808
+ rho 0.985, n=60: 0.005 0.417 | 0.007 0.667 | 0.009 0.733 (no gain; rho 0.99 run not read)
+ stage check at s_mu 0.011, n=60: 53 passed G1, 6 stopped at G1 (Sharpe above the cap), 1 at G2; of the 53, 3 had a G4 p above 0.01.
+Frozen: S_MU = 0.011, rho = 0.97. Power at this strength is close to the 80% bar by construction of the chain; the final 200-trial run on seeds 1..200 is reported as measured, pass or fail.

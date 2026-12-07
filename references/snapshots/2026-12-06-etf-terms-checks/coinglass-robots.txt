@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /calculator
+Disallow: /calculator/*
+Disallow: /*/calculator
+Disallow: /*/calculator/*
+Sitemap: https://www.coinglass.com/sitemap.xml

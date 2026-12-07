@@ -1,0 +1,232 @@
+{
+ "method": "Rug-deployer graveyard negative filter (dev wallet / funder-proxy linked to earlier high-risk MELT token), pre-registered offline backtest on MELT pump.fun migrated tokens",
+ "category": "experimental",
+ "status": "backtested",
+ "test_window": {
+  "start": "2024-12-09",
+  "end": "2025-02-28"
+ },
+ "holdout_window": {
+  "start": "2025-01-30",
+  "end": "2025-02-28"
+ },
+ "trade_count": null,
+ "win_rate": null,
+ "total_return_pct": null,
+ "max_drawdown_pct": null,
+ "sharpe": null,
+ "t_stat": 4.662415242309411,
+ "baseline_return_pct": null,
+ "holdout_pass": false,
+ "rugs_caught": 1001,
+ "total_rugs": 10675,
+ "good_tokens_wrongly_flagged": 32,
+ "total_good_tokens": 495,
+ "not_high_wrongly_flagged": 134,
+ "total_not_high": 1767,
+ "precision": 0.8819383259911894,
+ "recall": 0.09377049180327869,
+ "false_positive_rate": 0.07583474816072439,
+ "in_sample": {
+  "rugs_caught": 1376,
+  "total_rugs": 24215,
+  "good_tokens_wrongly_flagged": 73,
+  "total_good_tokens": 1383
+ },
+ "filter_return_impact_holdout": {
+  "c2pct": {
+   "all_mean_lnmult": -1.1470579142289115,
+   "kept_mean_lnmult": -1.1324318786117262,
+   "flagged_mean_lnmult": -1.292764156276063,
+   "all_median_net_ret": -0.7100443242630379,
+   "kept_median_net_ret": -0.7061700934686367,
+   "flagged_median_net_ret": -0.747157916278661,
+   "all_winsor_mean_net_ret": -0.271378394832626,
+   "kept_winsor_mean_net_ret": -0.25207212862051137,
+   "all_raw_mean_net_ret": -0.13991624757939589,
+   "kept_raw_mean_net_ret": -0.10835340781782483,
+   "kept_minus_all_lnmult": 0.014794873835657429,
+   "kept_minus_all_ci": [
+    0.008545426930770733,
+    0.021008309476614327
+   ],
+   "welch_t_unflagged_minus_flagged": 4.662415242309411
+  },
+  "c0.15pct": {
+   "all_mean_lnmult": -1.187095287288749,
+   "kept_mean_lnmult": -1.1724692516715634,
+   "flagged_mean_lnmult": -1.3328015293359001,
+   "all_median_net_ret": -0.721424060359465,
+   "kept_median_net_ret": -0.7177018794392553,
+   "flagged_median_net_ret": -0.7570810749804404,
+   "all_winsor_mean_net_ret": -0.29997421921125145,
+   "kept_winsor_mean_net_ret": -0.2814256557547143,
+   "all_raw_mean_net_ret": -0.17367149688946673,
+   "kept_raw_mean_net_ret": -0.14334738710283956,
+   "kept_minus_all_lnmult": 0.014794873835657429,
+   "kept_minus_all_ci": [
+    0.008545426930770738,
+    0.02100830947661454
+   ],
+   "welch_t_unflagged_minus_flagged": 4.662415242309411
+  }
+ },
+ "equity_curve": {
+  "strategy": [],
+  "baseline": []
+ },
+ "notes": "trade metrics are null because this is a filter, not a strategy; return impact is in filter_return_impact_holdout; see results.md",
+ "venue": "DEX (Solana pump.fun to Raydium); MELT migrated tokens",
+ "cost_model": "binding rule 2026-12-03 22:20: DEX = max(measured all-in, 2%/side) + 2x hurdle; measured components NOT available -> net figures are at the 2%/side FLOOR (provisional, not counted); 4%/side = 2x hurdle",
+ "cost_passfail": {
+  "dex": {
+   "floor_rt": 0.04,
+   "measured_allin_rt": null,
+   "passfail_rt": null,
+   "passfail_rt_if_measured_missing_is_floor": 0.04,
+   "hurdle_2x_rt": 0.08,
+   "status": "measured all-in components (swap fee, priority/gas, tips, MEV, slippage) NOT available: results at the floor are provisional and not counted as pass; a fail at the floor is a fail"
+  },
+  "net_at_floor_criterion": {
+   "c5_floor_2pct": true,
+   "c5_at_2x_hurdle_4pct": true
+  }
+ },
+ "cost_sensitivity": {
+  "binance_us_advanced_allin_rt": 0.0018,
+  "binance_us_advanced_allin_2x_rt": 0.0036,
+  "binance_us_buy_convert": null,
+  "binance_us_buy_convert_note": "not measured (null until Overseer 2 spec lands)",
+  "kraken_t1_mixed_rt": 0.012,
+  "kraken_t1_maker_maker_rt": 0.008,
+  "coinbase_adv_intro_maker_per_side": 0.005,
+  "note": "CEX rows not applicable to unlisted DEX tokens"
+ },
+ "dsr": null,
+ "pbo": null,
+ "dsr_pbo_null_reason": "filter/veto study: no strategy return series, so DSR/PBO do not apply",
+ "n_trials": 6,
+ "verdict": "FAIL",
+ "verdict_note": "vs pre-registered bar; pending Overseer review (never self-approved)",
+ "blocked_reasons": [],
+ "classification_verdict": "FAIL",
+ "not_applicable_trade_metrics": "null = not applicable to a filter/veto study (no strategy trades); equity_curve empty until a paper/shadow run appends to 'runs'",
+ "permutation_gates": {
+  "g1_in_sample_permutation_p": 0.0,
+  "g2_walk_forward_monthly_lift": "see results.md monthly table",
+  "g3_walk_forward_permutation_p_last_in_sample_30d": 0.0,
+  "g3_flagged_in_wf_window": 1275,
+  "g4_holdout_placebo_p": 0.005
+ },
+ "classification_criteria": {
+  "c1_flagged_ge_100": true,
+  "c2_lift_lo_gt_1_and_prec_ge_base_plus_5pp": false,
+  "c3_placebo_p_lt_0_01": true,
+  "c4_mh_ci_excludes_1": false
+ },
+ "extras": {
+  "holdout": {
+   "gross_mean_return_all": -0.10481078829692222,
+   "gross_mean_return_kept": -0.07195966936140949,
+   "gross_mean_return_flagged": -0.4320773978157262,
+   "all_minus_top1": -0.13366455455246534,
+   "kept_minus_top1": -0.1037071357391095,
+   "all_minus_top5": -0.16830184345506888,
+   "kept_minus_top5": -0.14181226159350943,
+   "top1_return_ratio": 358.8648951969153,
+   "top1_is_flagged": false,
+   "kept_beats_all_gross": true,
+   "kept_beats_all_gross_without_top1": true,
+   "label": "GROSS (no costs); raw return_ratio, not winsorised; migrated tokens only"
+  },
+  "in_sample": {
+   "gross_mean_return_all": 2514.328276418615,
+   "gross_mean_return_kept": 2658.494441197483,
+   "gross_mean_return_flagged": -0.2447145845793732,
+   "all_minus_top1": 1187.36418153395,
+   "kept_minus_top1": 1255.454969516705,
+   "all_minus_top5": 0.0014103919439076888,
+   "kept_minus_top5": 0.015523864676890443,
+   "top1_return_ratio": 38520301.11049361,
+   "top1_is_flagged": false,
+   "kept_beats_all_gross": true,
+   "kept_beats_all_gross_without_top1": true,
+   "label": "GROSS (no costs); raw return_ratio, not winsorised; migrated tokens only"
+  },
+  "cex_dead_end_share_devs": 0.26364516864175025,
+  "no_signer_record_share_devs": 0.06811189608021878,
+  "signer_known_non_cex_share_devs": 0.668242935278031,
+  "n_unique_devs": 35104,
+  "hop_depth": {
+   "hop1_first_signature_signer": "measured (MELT)",
+   "hop2": "not measured (needs Solana RPC history; see throwaway-chain test for a bounded RPC sample)",
+   "hop3": "not measured"
+  },
+  "verified_label_subset_chen_benchmark": "not measured (not in MELT)",
+  "hits_already_rugged_before_60s_delay": "not measured (decision at migration; MELT min_ratio is a 20-min post-migration statistic)"
+ },
+ "runs": [
+  {
+   "ledger": [
+    {
+     "date": "2026-12-03 21:56 ",
+     "test": "Rug-deployer graveyard negative filter (MELT)",
+     "folder": "2026-12-03-rug-deployer-graveyard",
+     "data_range": "2024-12-09 to 2025-02-28 (holdout from 2025-01-30)",
+     "n": "41470 tokens; holdout 12442, flagged 1135",
+     "metrics": "DEV k=3; holdout precision 88.19% vs base 85.80%; recall 9.38%; FPR 7.58%; rugs caught 1001/10675; good wrongly flagged 32/495; lift 1.031 (1.008-1.054); MH OR 0.914; placebo p 0.0050",
+     "t_stat": "4.66",
+     "verdict": "FAIL"
+    }
+   ],
+   "date": "2026-12-03 21:56 ",
+   "data_range": [
+    "2024-12-09",
+    "2025-02-28"
+   ],
+   "tokens": 41470,
+   "holdout_tokens": 12442,
+   "flagged_holdout": 1135,
+   "lift_holdout": [
+    1.030812140994664,
+    1.0077841068585487,
+    1.0543663695334944
+   ],
+   "t_stat": 4.662415242309411,
+   "passed": false,
+   "variant": "DEV",
+   "k": 3
+  },
+  {
+   "ledger": [
+    {
+     "date": "2026-12-03 22:23 ",
+     "test": "Rug-deployer graveyard negative filter (MELT)",
+     "folder": "2026-12-03-rug-deployer-graveyard",
+     "data_range": "2024-12-09 to 2025-02-28 (holdout from 2025-01-30)",
+     "n": "41470 tokens; holdout 12442, flagged 1135",
+     "metrics": "DEV k=3; holdout precision 88.19% vs base 85.80%; recall 9.38%; FPR 7.58%; rugs caught 1001/10675; good wrongly flagged 32/495; lift 1.031 (1.008-1.054); MH OR 0.914; placebo p 0.0050",
+     "t_stat": "4.66",
+     "verdict": "FAIL (classification criteria not all met; criteria failed: c2_lift_lo_gt_1_and_prec_ge_base_plus_5pp,c4_mh_ci_excludes_1) - pending Overseer"
+    }
+   ],
+   "date": "2026-12-03 22:23 ",
+   "data_range": [
+    "2024-12-09",
+    "2025-02-28"
+   ],
+   "tokens": 41470,
+   "holdout_tokens": 12442,
+   "flagged_holdout": 1135,
+   "lift_holdout": [
+    1.030812140994664,
+    1.0077841068585487,
+    1.0543663695334944
+   ],
+   "t_stat": 4.662415242309411,
+   "passed": false,
+   "variant": "DEV",
+   "k": 3
+  }
+ ]
+}

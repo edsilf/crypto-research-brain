@@ -1,0 +1,7 @@
+[
+ {
+  "name": "T8 P-4h bursts WITHOUT drift NOT detected",
+  "ok": true,
+  "detail": "{'f': {'variant': 'P-4h', 'block': 'train', 'n': 328, 'mean_pf': -0.0034946703740842714, 't_pf': np.float64(-11.85680848703761), 'clusters': 225, 'mean_gross': -0.00022794953728761877, 'mean_2x': -0.006761391210880924, 'mean_maker': -0.002187982039365611, 'ctrl_ps': {'primary_placebo': 0.9370629370629371, 'random_entry': 0.8321678321678322, 'shuffle': 0.8451548451548452, 'time_shift': 0.8431568431568431}, 'skips': {'coin_open': 6, 'cooldown': 15}, 'btc_eth_sol': {'n': 167, 'mean': -0.0031536742838935445, 't': np.float64(-7.5940829997109605), 'n_clusters': 146, 'trade_t': -7.48874678207954, 'win': 0.3473053892215569}, 'ex_lb8': {'n': 227, 'mean': -0.0033353995893385985, 't': np.float64(-9.796745280572202), 'n_clusters': 181, 'trade_t': -9.3367675051674, 'win': 0.3303964757709251}, 'boot': {'ci95': (-0.004063705970392643, -0.0029148222401727056), 'p_le0': 1.0, 'sd': 0.0002957240374589175, 'n_clusters': 225}}, 'holm12': 1.0, 'dsr76': 1.4246283676091427e-37, 'gates': {'G1_n>=100': True, 'G2_t>3': np.False_, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': False, 'G5_controls<=0.05': False, 'G6_dsr76>=0.95': False, 'passed': False}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ }
+]

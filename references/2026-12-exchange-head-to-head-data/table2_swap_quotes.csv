@@ -1,0 +1,13 @@
+time_mst,venue,pair,usd_in,received,value_at_coingecko_usd,cost_vs_ref_pct_excl_gas,gas_usd_separate,fee_usdc_included,measured_all_in_pct,verdict_cost_pct_per_side,route
+2026-12-05 00:07:24 MST,ParaSwap/Velora,USDC->ETH,100,0.07134118,100.1,-0.097,0.099,,0.001,2.0,titan
+2026-12-05 00:07:30 MST,ParaSwap/Velora,USDC->ETH,1000,0.71337497,1000.92,-0.092,0.16,,-0.076,2.0,metric-v1
+2026-12-05 00:07:37 MST,ParaSwap/Velora,USDC->ETH,10000,7.13292238,10008.06,-0.081,0.407,,-0.077,2.0,metric-v1+titan+titan
+2026-12-05 00:07:43 MST,ParaSwap/Velora,USDC->WBTC,100,0.00223686,100.34,-0.341,0.106,,-0.235,2.0,titan
+2026-12-05 00:07:49 MST,ParaSwap/Velora,USDC->WBTC,1000,0.02238197,1004.01,-0.401,0.155,,-0.386,2.0,listav3+uniswapv3
+2026-12-05 00:07:55 MST,ParaSwap/Velora,USDC->WBTC,10000,0.22376962,10037.86,-0.379,0.379,,-0.375,2.0,titan+titan+uniswapv3
+2026-12-05 00:07:29 MST,CoW Swap,USDC->ETH,100,0.07133627,100.09,-0.091,included in fee,0.185328,-0.091,2.0,CoW batch auction
+2026-12-05 00:07:35 MST,CoW Swap,USDC->ETH,1000,0.71338943,1000.94,-0.094,included in fee,0.32205,-0.094,2.0,CoW batch auction
+2026-12-05 00:07:42 MST,CoW Swap,USDC->ETH,10000,7.13287384,10007.99,-0.08,included in fee,1.220571,-0.08,2.0,CoW batch auction
+2026-12-05 00:07:48 MST,CoW Swap,USDC->WBTC,100,0.0022376,100.37,-0.374,included in fee,0.104763,-0.374,2.0,CoW batch auction
+2026-12-05 00:07:54 MST,CoW Swap,USDC->WBTC,1000,0.02238357,1004.08,-0.408,included in fee,0.286434,-0.408,2.0,CoW batch auction
+2026-12-05 00:08:00 MST,CoW Swap,USDC->WBTC,10000,0.22380645,10039.51,-0.395,included in fee,0.206257,-0.395,2.0,CoW batch auction

@@ -1,0 +1,34 @@
+{
+ "part": "driver",
+ "written": "2026-12-05T11:20:13-07:00",
+ "elapsed_s": 31.5,
+ "n_checks": 1,
+ "n_pass": 1,
+ "checks": [
+  {
+   "name": "j_driver_smoke_synthetic_25_members_9_rows_holm_m25_reports_both_books",
+   "pass_": true,
+   "s1rf_btc_trades": 255,
+   "s2rf_trades": 38,
+   "reports_present": true,
+   "source_as_written_on_16_FM_members_no_gate_no_holm": true,
+   "rf_hold_p1_and_noncompliant_label": true,
+   "md_verdict_lines_all_labels_and_side_by_side": true,
+   "n_md_verdict_lines": 25,
+   "n_side_by_side_lines": 16,
+   "n_trials_cum_gate": 330,
+   "effective_trials": 41,
+   "verdicts": {
+    "FM-FULL|BTC": "INSUFFICIENT SAMPLE",
+    "FM-CALM|BTC": "INSUFFICIENT SAMPLE",
+    "FM-RANGE|BTC": "INSUFFICIENT SAMPLE",
+    "FM-NERV|BTC": "INSUFFICIENT SAMPLE",
+    "S1+RF|BTC": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "RF-HOLD|BTC": "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing) / info-only: FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)"
+   },
+   "screen_passes": 0
+  }
+ ],
+ "extra": {},
+ "synthetic_only": true
+}

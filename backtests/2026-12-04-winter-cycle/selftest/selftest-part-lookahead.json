@@ -1,0 +1,323 @@
+{
+ "part": "lookahead",
+ "wall_s": 29.050034523010254,
+ "checks": [
+  {
+   "check": "no-lookahead truncation WC-1d-200-PHI-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 810,
+   "n_trunc": 810
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PHI-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 810,
+   "n_pert": 810
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PHI-FULL cut 1546326000",
+   "passed": true,
+   "n_full": 844,
+   "n_trunc": 844
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PHI-FULL cut 1546326000",
+   "passed": true,
+   "n_full": 844,
+   "n_pert": 844
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-STRONG-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 810,
+   "n_trunc": 810
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-STRONG-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 810,
+   "n_pert": 810
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PV-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 3,
+   "n_trunc": 3
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PV-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 3,
+   "n_pert": 3
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-AMP-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 22,
+   "n_trunc": 22
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-AMP-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 22,
+   "n_pert": 22
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-MULTI-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 63,
+   "n_trunc": 63
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-MULTI-HALF cut 1546326000",
+   "passed": true,
+   "n_full": 63,
+   "n_pert": 63
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-TIME-4h cut 1546326000",
+   "passed": true,
+   "n_full": 158,
+   "n_trunc": 158
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-TIME-4h cut 1546326000",
+   "passed": true,
+   "n_full": 158,
+   "n_pert": 158
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-TIME-1d cut 1546326000",
+   "passed": true,
+   "n_full": 55,
+   "n_trunc": 55
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-TIME-1d cut 1546326000",
+   "passed": true,
+   "n_full": 55,
+   "n_pert": 55
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-ST cut 1546326000",
+   "passed": true,
+   "n_full": 1,
+   "n_trunc": 1
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-ST cut 1546326000",
+   "passed": true,
+   "n_full": 1,
+   "n_pert": 1
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-S cut 1546326000",
+   "passed": true,
+   "n_full": 11,
+   "n_trunc": 11
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-S cut 1546326000",
+   "passed": true,
+   "n_full": 11,
+   "n_pert": 11
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-T cut 1546326000",
+   "passed": true,
+   "n_full": 39,
+   "n_trunc": 39
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-T cut 1546326000",
+   "passed": true,
+   "n_full": 39,
+   "n_pert": 39
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-CONF-4h cut 1546326000",
+   "passed": true,
+   "n_full": 4,
+   "n_trunc": 4
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-CONF-4h cut 1546326000",
+   "passed": true,
+   "n_full": 4,
+   "n_pert": 4
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-NEST-4h cut 1546326000",
+   "passed": true,
+   "n_full": 6,
+   "n_trunc": 6
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-NEST-4h cut 1546326000",
+   "passed": true,
+   "n_full": 6,
+   "n_pert": 6
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PHI-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 2470,
+   "n_trunc": 2470
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PHI-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 2470,
+   "n_pert": 2470
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PHI-FULL cut 1641279600",
+   "passed": true,
+   "n_full": 2572,
+   "n_trunc": 2572
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PHI-FULL cut 1641279600",
+   "passed": true,
+   "n_full": 2572,
+   "n_pert": 2572
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-STRONG-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 2484,
+   "n_trunc": 2484
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-STRONG-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 2484,
+   "n_pert": 2484
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-PV-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 21,
+   "n_trunc": 21
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-PV-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 21,
+   "n_pert": 21
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-200-AMP-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 91,
+   "n_trunc": 91
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-200-AMP-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 91,
+   "n_pert": 91
+  },
+  {
+   "check": "no-lookahead truncation WC-1d-MULTI-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 246,
+   "n_trunc": 246
+  },
+  {
+   "check": "no-lookahead future-perturbation WC-1d-MULTI-HALF cut 1641279600",
+   "passed": true,
+   "n_full": 246,
+   "n_pert": 246
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-TIME-4h cut 1641279600",
+   "passed": true,
+   "n_full": 400,
+   "n_trunc": 400
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-TIME-4h cut 1641279600",
+   "passed": true,
+   "n_full": 400,
+   "n_pert": 400
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-TIME-1d cut 1641279600",
+   "passed": true,
+   "n_full": 155,
+   "n_trunc": 155
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-TIME-1d cut 1641279600",
+   "passed": true,
+   "n_full": 155,
+   "n_pert": 155
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-ST cut 1641279600",
+   "passed": true,
+   "n_full": 6,
+   "n_trunc": 6
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-ST cut 1641279600",
+   "passed": true,
+   "n_full": 6,
+   "n_pert": 6
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-S cut 1641279600",
+   "passed": true,
+   "n_full": 34,
+   "n_trunc": 34
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-S cut 1641279600",
+   "passed": true,
+   "n_full": 34,
+   "n_pert": 34
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-SWING-4h-T cut 1641279600",
+   "passed": true,
+   "n_full": 111,
+   "n_trunc": 111
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-SWING-4h-T cut 1641279600",
+   "passed": true,
+   "n_full": 111,
+   "n_pert": 111
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-CONF-4h cut 1641279600",
+   "passed": true,
+   "n_full": 7,
+   "n_trunc": 7
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-CONF-4h cut 1641279600",
+   "passed": true,
+   "n_full": 7,
+   "n_pert": 7
+  },
+  {
+   "check": "no-lookahead truncation CX-PHI-NEST-4h cut 1641279600",
+   "passed": true,
+   "n_full": 23,
+   "n_trunc": 23
+  },
+  {
+   "check": "no-lookahead future-perturbation CX-PHI-NEST-4h cut 1641279600",
+   "passed": true,
+   "n_full": 23,
+   "n_pert": 23
+  },
+  {
+   "check": "FFT-edge: window at t uses only bars <= t (series ending at t gives identical spectrum)",
+   "passed": true,
+   "mismatches": 0
+  }
+ ]
+}

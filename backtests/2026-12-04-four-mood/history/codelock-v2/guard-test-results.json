@@ -1,0 +1,119 @@
+{
+ "n": 14,
+ "n_pass": 14,
+ "cases": {
+  "zero_cleared_rows": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=False, Lead Brain row found=False"
+   ]
+  },
+  "one_combined_row_naming_both_keys": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=False, Lead Brain row found=False"
+   ]
+  },
+  "combined_row_plus_overseer_row": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=True, Lead Brain row found=False"
+   ]
+  },
+  "overseer3_only": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=True, Lead Brain row found=False"
+   ]
+  },
+  "lead_brain_only": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=False, Lead Brain row found=True"
+   ]
+  },
+  "clearance_rows_before_code_lock": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=False, Lead Brain row found=False"
+   ]
+  },
+  "wrong_review_prefix": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=False, Lead Brain row found=False"
+   ]
+  },
+  "no_sources_entry": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "references/SOURCES.md has no four-mood entry (the Owner's SOURCES rule)"
+   ]
+  },
+  "no_sources_amendment_row": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "no 'four-mood SOURCES AMENDMENT' row citing the SOURCES.md entry"
+   ]
+  },
+  "not_cleared_rows": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=False, Lead Brain row found=True"
+   ]
+  },
+  "holdout_before_train": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "results-train.json missing (train first)"
+   ]
+  },
+  "two_distinct_rows_after_lock_all_integrity_ok": {
+   "expected_open": true,
+   "opened": true,
+   "pass_": true,
+   "reasons": []
+  },
+  "tampered_code_and_data_hash_refused": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "code hash mismatch: code/fm_engine.py",
+    "data hash mismatch: 1h/BTC.parquet"
+   ]
+  },
+  "real_log_refuses_now": {
+   "expected_open": false,
+   "opened": false,
+   "pass_": true,
+   "reasons": [
+    "REFUSED:",
+    "  - CODE-HASHES.sha256 sha does not match the last CODE LOCK row",
+    "  - two distinct keys required after the CODE LOCK row for review a1b2c3d4: Overseer 3 row found=False, Lead Brain row found=False"
+   ]
+  }
+ }
+}

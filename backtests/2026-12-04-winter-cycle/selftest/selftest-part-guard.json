@@ -1,0 +1,116 @@
+{
+ "part": "guard",
+ "wall_s": 0.2073056697845459,
+ "checks": [
+  {
+   "check": "guard: zero rows -> REFUSES",
+   "passed": true,
+   "reason": "no winter-cycle CODE LOCK row quoting the CODE-HASHES sha"
+  },
+  {
+   "check": "guard: lock only -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: one key (O3) -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=True"
+  },
+  {
+   "check": "guard: one key (Lead Brain) -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: one combined row -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: keys BEFORE the lock (wrong order) -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: NOT CLEARED -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: missing prereg sha -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: different review sha -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=True"
+  },
+  {
+   "check": "guard: wrong set name -> REFUSES",
+   "passed": true,
+   "reason": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "check": "guard: lock row without the code sha -> REFUSES",
+   "passed": true,
+   "reason": "no winter-cycle CODE LOCK row quoting the CODE-HASHES sha"
+  },
+  {
+   "check": "guard: both distinct keys after lock -> opens",
+   "passed": true,
+   "reason": "both keys present (two distinct rows)"
+  },
+  {
+   "check": "guard: short review prefix (<8 hex) REFUSES",
+   "passed": true,
+   "reason": "--review <sha256 prefix, >= 8 lowercase hex> is required"
+  },
+  {
+   "check": "BUS: no fee file -> rows not measured, run not refused",
+   "passed": true,
+   "info": {
+    "status": "not measured: BINANCEUS-FEES.md absent"
+   }
+  },
+  {
+   "check": "BUS: fee file present but sha not logged -> REFUSED",
+   "passed": true
+  },
+  {
+   "check": "BUS: logged fee file -> taker read from the file (synthetic 0.600%)",
+   "passed": true,
+   "info": {
+    "status": "measured",
+    "file": "/tmp/tmphm5ffu_d/a/BINANCEUS-FEES.md",
+    "sha": "b521e49730500bab5306a0fda6ce81683ce8b99a2a00858d78a0b55a50079bf7",
+    "line": "BUS_BASE_TAKER_PCT: 0.600%",
+    "base_taker": 0.006
+   }
+  },
+  {
+   "check": "BUS: fee file in both locations -> REFUSED",
+   "passed": true
+  },
+  {
+   "check": "manifest: real MANIFEST-10y verifies (hash check only)",
+   "passed": true,
+   "files": 54
+  },
+  {
+   "check": "manifest: one tampered parquet -> REFUSED",
+   "passed": true
+  },
+  {
+   "check": "real driver refuses before lock/clearance (exit != 0, 'REFUSED')",
+   "passed": true,
+   "out": "REFUSED: prereg/CODE-HASHES.sha256 missing\n"
+  },
+  {
+   "check": "real driver refuses without --review",
+   "passed": true,
+   "out": "usage: run_wc.py train|holdout|final --review <hex8+>\n"
+  }
+ ]
+}

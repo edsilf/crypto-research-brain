@@ -1,0 +1,63 @@
+{
+ "coinbase BONK-USD": {
+  "share_prints_in_multiprint_timestamp": 0.3309,
+  "duplicate_trade_ids": 0,
+  "all_prints_per_event": 1.272,
+  "buy_prints_per_buy_event": 1.268,
+  "share_events_single_print": 0.8517,
+  "adjacent_minute_pairs": 1307,
+  "nonadjacent_lag_pairs_in_v1": 1183,
+  "corr_TFI_next_adjacent_minute": -0.184
+ },
+ "coinbase BTC-USD": {
+  "share_prints_in_multiprint_timestamp": 0.7832,
+  "duplicate_trade_ids": 0,
+  "all_prints_per_event": 2.326,
+  "buy_prints_per_buy_event": 2.548,
+  "share_events_single_print": 0.5042,
+  "adjacent_minute_pairs": 26,
+  "nonadjacent_lag_pairs_in_v1": 0,
+  "corr_TFI_next_adjacent_minute": -0.165,
+  "buy_events_size_0.00038784": 533,
+  "of_which_multiprint_0.00038784": {
+   "2": 531,
+   "3": 1,
+   "1": 1
+  },
+  "buy_events_size_0.00058176": 101,
+  "of_which_multiprint_0.00058176": {
+   "3": 98,
+   "2": 3
+  }
+ },
+ "coinbase ETH-USD": {
+  "share_prints_in_multiprint_timestamp": 0.4078,
+  "duplicate_trade_ids": 0,
+  "all_prints_per_event": 1.374,
+  "buy_prints_per_buy_event": 1.37,
+  "share_events_single_print": 0.8138,
+  "adjacent_minute_pairs": 110,
+  "nonadjacent_lag_pairs_in_v1": 0,
+  "corr_TFI_next_adjacent_minute": 0.046
+ },
+ "coinbase WIF-USD": {
+  "share_prints_in_multiprint_timestamp": 0.2203,
+  "duplicate_trade_ids": 0,
+  "all_prints_per_event": 1.151,
+  "buy_prints_per_buy_event": 1.134,
+  "share_events_single_print": 0.8972,
+  "adjacent_minute_pairs": 1600,
+  "nonadjacent_lag_pairs_in_v1": 341,
+  "corr_TFI_next_adjacent_minute": -0.027
+ },
+ "kraken XBTUSD": {
+  "share_prints_in_multiprint_timestamp": 0.7125,
+  "duplicate_trade_ids": 9,
+  "all_prints_per_event": 2.131,
+  "buy_prints_per_buy_event": 1.841,
+  "share_events_single_print": 0.6125,
+  "adjacent_minute_pairs": 59,
+  "nonadjacent_lag_pairs_in_v1": 0,
+  "corr_TFI_next_adjacent_minute": -0.21
+ }
+}

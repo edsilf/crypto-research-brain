@@ -1,0 +1,10 @@
+{
+ "selected_at": "2026-12-03T23:24:19.364806-07:00",
+ "rule": "fixed by plan: event_24h",
+ "fit_gross_t": {
+  "event_1h": 0.21361201563339924,
+  "event_24h": 0.47010457286456114,
+  "event_72h": 1.5665061070952697
+ },
+ "primary": "event_24h"
+}

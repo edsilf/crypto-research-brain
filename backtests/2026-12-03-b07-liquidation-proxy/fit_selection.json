@@ -1,0 +1,10 @@
+{
+ "selected_at": "2026-12-03T23:24:26.739609-07:00",
+ "rule": "highest fit GROSS t (COMMON plan)",
+ "fit_gross_t": {
+  "BTC_liq_proxy_24h": -0.1675904508039089,
+  "ETH_liq_proxy_24h": -0.46487991380229143,
+  "SOL_liq_proxy_24h": 0.35627682146833944
+ },
+ "primary": "SOL_liq_proxy_24h"
+}

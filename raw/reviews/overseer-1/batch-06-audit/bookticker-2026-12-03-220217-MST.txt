@@ -1,0 +1,9 @@
+Timestamp: 2026-12-03 22:02:17 MST
+BINANCE.US bookTicker:
+BTCUSD bid 51597.02 qty 0.00038 ask 51597.34 qty 0.00076
+BTCUSDT bid 51684.54 qty 0.00074 ask 51684.72 qty 0.00074
+ETHUSD bid 1571.26 qty 1.3363 ask 1571.33 qty 0.0134
+ETHUSDT bid 1573.89 qty 0.0113 ask 1573.97 qty 0.0225
+SOLUSD bid 67.24 qty 0.173 ask 67.25 qty 0.346
+SOLUSDT bid 67.35 qty 0.347 ask 67.36 qty 6.124
+Note: subsequent depth for BTCUSD did not match bookTicker (depth top bid 51569.19 ask 51577.56). Treat bookTicker-only spreads as unreliable when top size is dust.

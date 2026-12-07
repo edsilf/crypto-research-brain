@@ -1,0 +1,155 @@
+{
+ "gas": {
+  "time": "2026-12-05 00:07:24 MST",
+  "eth_gasPrice_wei": 387196642,
+  "gwei": 0.387196642,
+  "src": "ethereum-rpc.publicnode.com eth_gasPrice"
+ },
+ "paraswap": [
+  {
+   "time": "2026-12-05 00:07:24 MST",
+   "pair": "USDC->ETH",
+   "usd_in": 100,
+   "dest_amount": 0.07134118347763375,
+   "destUSD": 100.1,
+   "srcUSD": 99.94,
+   "gasCostUSD": 0.098853,
+   "gasCost": "181950",
+   "route": [
+    "titan"
+   ]
+  },
+  {
+   "time": "2026-12-05 00:07:30 MST",
+   "pair": "USDC->ETH",
+   "usd_in": 1000,
+   "dest_amount": 0.713374972893598,
+   "destUSD": 1001.79,
+   "srcUSD": 999.41,
+   "gasCostUSD": 0.16014,
+   "gasCost": "287950",
+   "route": [
+    "metric-v1"
+   ]
+  },
+  {
+   "time": "2026-12-05 00:07:37 MST",
+   "pair": "USDC->ETH",
+   "usd_in": 10000,
+   "dest_amount": 7.132922381946099,
+   "destUSD": 10016.76,
+   "srcUSD": 9994.09,
+   "gasCostUSD": 0.407287,
+   "gasCost": "732350",
+   "route": [
+    "metric-v1",
+    "titan",
+    "titan"
+   ]
+  },
+  {
+   "time": "2026-12-05 00:07:43 MST",
+   "pair": "USDC->WBTC",
+   "usd_in": 100,
+   "dest_amount": 0.00223686,
+   "destUSD": 100.08,
+   "srcUSD": 99.94,
+   "gasCostUSD": 0.105786,
+   "gasCost": "187300",
+   "route": [
+    "titan"
+   ]
+  },
+  {
+   "time": "2026-12-05 00:07:49 MST",
+   "pair": "USDC->WBTC",
+   "usd_in": 1000,
+   "dest_amount": 0.02238197,
+   "destUSD": 1001.06,
+   "srcUSD": 999.41,
+   "gasCostUSD": 0.155304,
+   "gasCost": "275200",
+   "route": [
+    "listav3",
+    "uniswapv3"
+   ]
+  },
+  {
+   "time": "2026-12-05 00:07:55 MST",
+   "pair": "USDC->WBTC",
+   "usd_in": 10000,
+   "dest_amount": 0.22376962,
+   "destUSD": 10008.32,
+   "srcUSD": 9994.08,
+   "gasCostUSD": 0.379008,
+   "gasCost": "626500",
+   "route": [
+    "titan",
+    "titan",
+    "uniswapv3"
+   ]
+  }
+ ],
+ "cow": [
+  {
+   "time": "2026-12-05 00:07:29 MST",
+   "pair": "USDC->ETH",
+   "usd_in": 100,
+   "buy_amount": 0.07133627460013828,
+   "fee_amount_usdc": 0.185328,
+   "sell_after_fee": 99.814672
+  },
+  {
+   "time": "2026-12-05 00:07:35 MST",
+   "pair": "USDC->ETH",
+   "usd_in": 1000,
+   "buy_amount": 0.7133894319686274,
+   "fee_amount_usdc": 0.32205,
+   "sell_after_fee": 999.67795
+  },
+  {
+   "time": "2026-12-05 00:07:42 MST",
+   "pair": "USDC->ETH",
+   "usd_in": 10000,
+   "buy_amount": 7.132873843514969,
+   "fee_amount_usdc": 1.220571,
+   "sell_after_fee": 9998.779429
+  },
+  {
+   "time": "2026-12-05 00:07:48 MST",
+   "pair": "USDC->WBTC",
+   "usd_in": 100,
+   "buy_amount": 0.0022376,
+   "fee_amount_usdc": 0.104763,
+   "sell_after_fee": 99.895237
+  },
+  {
+   "time": "2026-12-05 00:07:54 MST",
+   "pair": "USDC->WBTC",
+   "usd_in": 1000,
+   "buy_amount": 0.02238357,
+   "fee_amount_usdc": 0.286434,
+   "sell_after_fee": 999.713566
+  },
+  {
+   "time": "2026-12-05 00:08:00 MST",
+   "pair": "USDC->WBTC",
+   "usd_in": 10000,
+   "buy_amount": 0.22380645,
+   "fee_amount_usdc": 0.206257,
+   "sell_after_fee": 9999.793743
+  }
+ ],
+ "ref": {
+  "time": "2026-12-05 00:07:24 MST",
+  "coingecko": {
+   "ethereum": {
+    "usd": 1403.08
+   },
+   "bitcoin": {
+    "usd": 44858
+   }
+  },
+  "note": "Data by CoinGecko"
+ }
+}

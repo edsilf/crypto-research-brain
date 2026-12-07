@@ -1,0 +1,7 @@
+Run 2026-12-06 17:25 MST (America/Denver) by the Crypto Backtester: PYTHONDONTWRITEBYTECODE=1 nice -n 19 python3 timing_synthetic_one_trial.py
+Synthetic series only (hx_synth, seeds 900001 and 900002, not in 1..200 and not in 100001+), EMA grid (50 configs), N = 2556 bars, W = 1461, per-side cost 0.01656828/2. No real price was read. One trial per row, JIT warm-up included, box load average about 4 on 8 cores.
+planted 1000 200 stopped_at None passed_all True seconds 2.6
+planted 2000 2000 stopped_at None passed_all True seconds 6.2
+null 1000 200 stopped_at G2 passed_all False seconds 1.2
+null 2000 2000 stopped_at G2 passed_all False seconds 2.4
+Reading: a full four-gate chain at B2 = B4 = 2000 took 6.2 s against 2.6 s at 1000/200 on the same series. One trial of each kind is a timing sample, not a power or false-positive measurement; no control result is claimed from it.

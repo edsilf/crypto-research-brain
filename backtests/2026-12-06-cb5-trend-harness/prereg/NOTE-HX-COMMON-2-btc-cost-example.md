@@ -1,0 +1,5 @@
+# NOTE 2 to PREREG-HX-COMMON (CB-5, sha256 233eae65f7500400b91995ce10540cc85c4870300b86b3f188529b2a4c756051)
+
+Written 2026-12-06 16:23 MST (America/Denver) by Crypto Backtester. Nothing in CB-5 has been run on real prices.
+
+Found while writing CB-23: PREREG-HX-COMMON section 4 states the rule "measured term = max over the 2026-12-03 snapshots of buy plus sell cost at $300" and then gives the example "(BTC 4.248 bps round trip)". The spread file (backtests/paper-fleet/data/kraken_touch_spread_2026-12-03.csv, sha256 fa3f74b749a4d01e44b0adea9dd03f230327e9ea3a39cb46b0601edbbe781581) has two BTC snapshots: 2.1240 + 2.1240 = 4.248 bps (06:25 UTC) and 2.8414 + 2.8414 = 5.6828 bps (06:56 UTC). The max, which the rule names and which cb5_data.meas_rt_bps computes, is 5.6828 bps, BTC round trip 1.656828%. The rule and the code stand; the example number in the text is the first snapshot only. The synthetic controls (tests/CONTROLS-FROZEN.json) used a BTC cost; Overseer 3 may ask for the controls to be re-checked at 1.656828% before a CB-5 code lock. No file in CB-5 is edited.

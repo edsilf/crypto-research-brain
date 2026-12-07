@@ -1,0 +1,10 @@
+{
+ "files": 54,
+ "copied_sha_mismatch": [],
+ "manifest10y_sha": "4fdab7a784e4bfe1c3642546b41b73e2e34bc814704cea34d7a71e1afe1ee4fb",
+ "aux_manifest_sha": "a7d4850292f8d66c5a354337782515ab14d4b795bc45ebd7fc7cd65a644e7eba",
+ "raw_source_unchanged": 54,
+ "raw_source_changed_since_snapshot": [],
+ "spread_csv_sha": "fa3f74b749a4d01e44b0adea9dd03f230327e9ea3a39cb46b0601edbbe781581",
+ "coin_start_dates_sha": "650d56e586d5694b4ca42bdb313d58846b41ddcb1ae63a4b798ae423c6d005c8"
+}

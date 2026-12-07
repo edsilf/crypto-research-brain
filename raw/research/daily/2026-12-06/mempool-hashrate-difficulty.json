@@ -1,0 +1,41 @@
+{
+  "source": "mempool.space hashrate and difficulty",
+  "urls": {
+    "hashrate_3d": "https://mempool.space/api/v1/mining/hashrate/3d",
+    "difficulty_adjustment": "https://mempool.space/api/v1/difficulty-adjustment"
+  },
+  "fetched_at_utc": "2026-12-06T13:01:05.951606+00:00",
+  "hashrate_3d": {
+    "hashrates": [
+      {
+        "timestamp": 1796342400,
+        "avgHashrate": 970377035345803500000
+      },
+      {
+        "timestamp": 1796428800,
+        "avgHashrate": 938268358005923500000
+      },
+      {
+        "timestamp": 1796515200,
+        "avgHashrate": 998621616212120800000
+      }
+    ],
+    "difficulty": [],
+    "currentHashrate": 969410603906581400000,
+    "currentDifficulty": 145088938867954.3
+  },
+  "difficulty_adjustment": {
+    "progressPercent": 62.10317460317461,
+    "difficultyChange": -6.65774381908637,
+    "estimatedRetargetDate": 1797053551076,
+    "remainingBlocks": 764,
+    "remainingTime": 491488076,
+    "previousRetarget": 7.61371412391162,
+    "previousTime": 1795756640,
+    "nextRetargetHeight": 979776,
+    "timeAvg": 643309,
+    "adjustedTimeAvg": 643309,
+    "timeOffset": 0,
+    "expectedBlocks": 1342.3716666666667
+  }
+}

@@ -1,0 +1,2 @@
+book,strategy,row,block,coin,side,entry_t,exit_t,entry_utc,exit_utc,entry_px,exit_px,notional,eq_entry,gross_usd,cost_usd,net_usd,gross_ret,net_ret,gross_ret_on_eq,net_ret_on_eq,reason,scored,asset,entry_mst
+C3,C3,BUS_TT,A,ETH,long,1483254000,1704128400,2017-01-01 07:00 UTC,2024-01-01 17:00 UTC,8.46,2309.99,999.6711281922474,1000.0,271958.9942870334,90.12681355605363,271868.8674734773,272.0484633569739,271.95830689349873,271.95899428703336,271.86886747347734,end_sale,True,ETH,2017-01-01 00:00 MST

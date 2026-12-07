@@ -1,0 +1,6 @@
+url=https://mempool.space/docs/api/rest
+fetch_utc=2026-12-04T15:07:40Z
+fetch_mst=2026-12-04 08:07:40 MST (America/Denver)
+curl_result=200 https://mempool.space/docs/api/rest
+c5dc4627bb07997a3e17c6ef367ccafafaaa07d7f0ae8b53d92141071befe1bd  <brain-root>/references/snapshots/2026-12-04-terms-checks/mempool-api-docs.body
+3115 <brain-root>/references/snapshots/2026-12-04-terms-checks/mempool-api-docs.body

@@ -1,0 +1,52 @@
+# Map of the Researcher's 30 ready cells to parents and T-slots (DRAFT)
+STATUS: FILED in backtests/PREREG-LOG.md on 2026-12-06 (America/Denver). NOT a CODE LOCK, no keys, NOT RUN. Rebuilt from the Researcher's trimmed list, then consistency-pass edits (DSR log max quoted as 6465; NOT EXECUTABLE BY the Owner labels on short-side cells). BACKTEST ONLY: no real trades, no fund movement, no posting, no paper trading. Overseer 3 review and Lead Brain's key come only after a later CODE LOCK row.
+
+Venue list (Dec 6, 2026 6:35 PM, Lead Brain: one jurisdiction venue list): confirmed Kraken Pro, Coinbase Advanced, Gemini, Fidelity, Binance.US ("status per owner"); not confirmed OKX US, Bitstamp, Crypto.com Exchange. Kraken is pass/fail; Binance.US is never a gate. Details in `PREREG-TV-COMMON.md` section 8.
+
+Source: `references/2026-12-06-variants-o3-fixes-da2a346d.md` (sha256 fe0725f9b4079c77f4ad97374111c2e986d61c12cbd23f2e2210d85004845c59), section 6.4, and its `.covers` sidecar (sha256 5a3f5160faafff06…). The list is "one default per idea": 26 timing cells plus 4 TA paper cells.
+
+**T1/T2 mapping.** Every parent has exactly one cell, so the T2 slot is empty for all 26. The Researcher's labels are kept exactly as the registry IDs, with no renumbering (Lead Brain). 12 of the 26 labels are not "-T1" (M-0012-T4, M-0040-T2, M-0041-T3, M-0045-T3, M-0078-T3, M-0120-T2, M-0084-T3, M-0085-T2, M-0089-T2, M-0092-T7, M-0096-T2, M-0098-T2), because the surviving default cell was that row of the old timing file or of block 4; I did not renumber them to T1, because a renumbered ID would collide with a different, dropped row that already has that label. Lead Brain to confirm: keep the Researcher labels (current draft) or renumber.
+
+## A. 26 timing cells
+| # | Cell (registry ID) | Parent | Parent name | Catalog status | T1/T2 slot | Source file | Cell text (Researcher's words) |
+|---|---|---|---|---|---|---|---|
+| 1 | M-0011-T1 | M-0011 | Trend-and-momentum, long and short | tested | T1 slot, single cell; T2: none | timing file | 1h bars → daily bars; 48 h time stop → no time stop (Turtle System 1, 20/10). O3's lead cell for this idea. |
+| 2 | M-0012-T4 | M-0012 | Cross-section momentum, weekly | tested | single cell (Researcher label kept: M-0012-T4); T2: none | timing file | 1-week formation window → 3-week formation window, weekly rebalance (top-30 study; train/test Sharpe stated). |
+| 3 | M-0013-T1 | M-0013 | S1 short-only | tested | T1 slot, single cell; T2: none | timing file | 1h bars → daily bars, short 20-day breakdown, cover above the 10-day high (no funding gate). |
+| 4 | M-0015-T1 | M-0015 | S1, wider target, longer hold | tested | T1 slot, single cell; T2: none | timing file | 1h bars → daily bars; 48 h time stop → no time stop (exit on the opposite channel). |
+| 5 | M-0017-T1 | M-0017 | S2, ranked every other Sunday | tested | T1 slot, single cell; T2: none | timing file | rebalance every other Sunday → rebalance every week. |
+| 6 | M-0020-T1 | M-0020 | Winter phi on daily bars | tested | T1 slot, single cell; T2: none | timing file | window of 128 daily closes, 10-bar forecast → window of 90 daily closes, 14-day forecast (only MEASURED survivor for this method). |
+| 7 | M-0024-T1 | M-0024 | Phi flag plus 0.618 / 1.618 price levels | tested | T1 slot, single cell; T2: none | timing file | 4h bars, 3×D / 30-bar time stop → 15-minute entry chart, 24 h hold (only MEASURED survivor). Needs 15-minute bars; ten-year 15-minute coverage in `raw/history10y/` is not measured here. |
+| 8 | M-0025-T1 | M-0025 | Nested phi cycles on several timeframes | tested | T1 slot, single cell; T2: none | timing file | 4h entry → hourly entry with a daily trend filter; exit at the first negative hourly candle (only MEASURED survivor). |
+| 9 | M-0035-T1 | M-0035 | 61.8% retracement bounce, 4-hour | tested | T1 slot, single cell; T2: none | timing file | expiry 3×D bars, time stop 30 bars → time exit after 15 days (90 4h bars). |
+| 10 | M-0036-T1 | M-0036 | 61.8% retracement bounce, daily | tested | T1 slot, single cell; T2: none | timing file | time stop 20 bars, expiry 3×D → time exit after 15 days (daily bars). |
+| 11 | M-0039-T1 | M-0039 | Round-number levels | tested | T1 slot, single cell; T2: none | timing file | 1h bars, bounce window 24 hours → daily bars, bounce = close returns to the same side. |
+| 12 | M-0040-T2 | M-0040 | Volume-and-range burst, 4-hour | tested | single cell (Researcher label kept: M-0040-T2); T2: none | timing file | max hold 30 bars → hold cap of 8 candles (same 4h timeframe). |
+| 13 | M-0041-T3 | M-0041 | Volume-and-range burst, daily | tested | single cell (Researcher label kept: M-0041-T3); T2: none | timing file | exit at 2 ATR / 3 ATR or 20-bar max hold → exit on a close below the 10-bar low (daily). |
+| 14 | M-0044-T1 | M-0044 | Quiet then loud | tested | T1 slot, single cell; T2: none | timing file | quiet window of 6 4h or 5 daily bars, ATR stop/target → NR7 on daily bars, hold 10 days. |
+| 15 | M-0045-T3 | M-0045 | Volume divergence | tested | single cell (Researcher label kept: M-0045-T3); T2: none | timing file | ATR stop/target, max hold 30 or 20 → daily bars, exit when the close crosses below SMA(50) (fees included in the source). |
+| 16 | M-0078-T3 | M-0078 | Shorts allowed (existing rules with shorts) | tested | single cell (Researcher label kept: M-0078-T3); T2: none | timing file | underlying rule timeframe → daily bars (20-day breakdown, cover above the 10-day high). |
+| 17 | M-0082-T1 | M-0082 | Four-mood regime switching | tested | T1 slot, single cell; T2: none | timing file | label changes after 3 bars agree → minimum holding 168 bars of 15 minutes, 3-bar persistence, one-bar position lag (only MEASURED survivor). Needs 15-minute bars. |
+| 18 | M-0120-T2 | M-0120 | Backup phi-Winter harmonic pilot (v1 daily, v2 p | tested | single cell (Researcher label kept: M-0120-T2); T2: none | timing file | 200-day window, exit at t + half cycle (5 to 50 days) → 90-day window with a 14-day projection (only MEASURED survivor). |
+| 19 | M-0084-T3 | M-0084 | Hour-of-day directional entry | tested | single cell (Researcher label kept: M-0084-T3); T2: none | block 4 | hold 21:00–23:00 UTC → hold 21:00–24:00 UTC. |
+| 20 | M-0085-T2 | M-0085 | CME weekend gap | tested | single cell (Researcher label kept: M-0085-T2); T2: none | block 4 | enter at the Sunday 17:00 Chicago reopen, exit when the gap or the mirror is hit first → enter at the Sunday 18:00 New York reopen, time exit at next Friday 17:00 New York (source trade with costs). |
+| 21 | M-0089-T2 | M-0089 | FOMC / CPI / NFP fade | tested | single cell (Researcher label kept: M-0089-T2); T2: none | block 4 | fade the first 5-minute move over the team's event windows → compare the +5-minute direction with the +1-hour direction (exit at +1 hour). |
+| 22 | M-0092-T7 | M-0092 | Quiet-vol 4h breakout | tested | single cell (Researcher label kept: M-0092-T7); T2: none | block 4 | next-open entry → close entry (fill timing only, 4h parent unchanged). |
+| 23 | M-0095-T1 | M-0095 | Cross-sectional momentum (Batch 07, long only) | tested | T1 slot, single cell; T2: none | block 4 | rank on the prior 1 or 2 weeks (J1K1 / J2K2) → rank on the last 3 weeks. |
+| 24 | M-0096-T2 | M-0096 | Fear & Greed extreme fear | tested | single cell (Researcher label kept: M-0096-T2); T2: none | block 4 | buy at the next 00:00 UTC, sell 30 days later → buy at the close of the print day, hold 30 days (the source also states 7, 90 and 180 days; this cell uses 30 days only, one default). |
+| 25 | M-0098-T2 | M-0098 | MSTR Monday purchase filing | tested | single cell (Researcher label kept: M-0098-T2); T2: none | block 4 | Monday 09:00 ET to Tuesday 09:00 ET → announcement-day return. |
+| 26 | M-0099-T1 | M-0099 | ETH/BTC rotation | tested | T1 slot, single cell; T2: none | block 4 | weekly Sunday check → daily check (against the 50-day average). |
+
+## B. 4 TA paper cells (Researcher: "queued only if the Owner wants them (O3)"; Part B defaults)
+| # | Cell | TA-file entry | Parent mapping | Kind | Cell text (Researcher's words) |
+|---|---|---|---|---|---|
+| 27 | DMA-D | B1 dual moving-average crossover (daily EMA 9/21) | no finished parent; nearest catalog row M-0143 EMA fast/slow cross (queued, CB-5, not run) | stop/exit paper cell, not a timing variant of a finished parent | B1, daily EMA 9/21. Stop 2 ATR14 (S34). Exit on the first of: the stop; a close with EMA9 below EMA21, filled at the next open (S34 opposite-cross); or a +3 ATR14 take-profit (team default, not from a source; R:R 1.5). Re-entry only after a fresh cross (S34). |
+| 28 | RSI-D | B2 plain RSI (RSI14, buy back above 30, sell above 70) | no finished parent; no catalog row found for plain RSI | stop/exit paper cell, not a timing variant of a finished parent | B2, daily RSI14. Stop 2 ATR14 (S36). Exit on the first of: the stop; a close with RSI above 70, filled at the next open (S40); or a +3 ATR14 take-profit (team default, not from a source; R:R 1.5). |
+| 29 | MACD-D | B3 MACD 12/26/9 signal-line cross | no finished parent; no catalog row found for MACD | stop/exit paper cell, not a timing variant of a finished parent | B3, daily MACD 12/26/9. No source in the TA file states a stop or a profit target. Stop 2 ATR14 and take-profit 3 ATR14 are team defaults, not from a source (R:R 1.5). Exit on the first of: the stop, the 3 ATR target, or a close with MACD below the signal line, filled at the next open (S2, S41). |
+| 30 | DON-W | B4 weekly Donchian 20-in / 10-out | no finished parent; nearest catalog row M-0144 Donchian breakout, daily (queued, CB-5, not run) | stop/exit paper cell, not a timing variant of a finished parent | B4, weekly 20/10. Stop 2 ATR14 on weekly bars, taken from the Turtle 2N stop (B1#36, TR-TURTLE1) and S20's 2 ATR Donchian stop, applied to weekly bars (no weekly-specific stop is stated in the TA file; the file's 'second report' 3 ATR weekly stop is not used here). Take-profit 3 ATR14 weekly is a team default, not from a source (R:R 1.5). Exit on the first of: the stop, the 3 ATR target, or the 10-week low exit. |
+
+## DATA-UNAVAILABLE (listed, not in Holm m)
+M-0024-T1, M-0082-T1 and M-0085-T2 are DATA-UNAVAILABLE. Holm m = 23 over the other 23 timing cells. They are not run and no substitute cell is invented.
+
+## C. Not covered by any cell (parents the list leaves uncovered)
+See `ELIGIBLE-PARENTS.md` section C. No variant was invented for them.

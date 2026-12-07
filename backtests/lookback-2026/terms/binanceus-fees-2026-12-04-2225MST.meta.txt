@@ -1,0 +1,28 @@
+fetched_at: 2026-12-04 22:25:55 MST (America/Denver, box clock)
+http_date: Sat, 05 Dec 2026 05:25:55 GMT (equals 2026-12-04 22:25:55 MST)
+requested_url: https://www.binance.us/fees
+canonical: https://www.binance.us/fees
+http: 200
+bytes: 211197
+sha256: eec3c487173de43f18902517d25cde86b65bd491e0cba537edbe91ca5f42d01e
+tool: curl -sS -L, keyless GET, no sign-in
+user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+page_commit: 7cb01566f93c43eb9471cc965fa41ae299463dfe
+note: Official Binance.US Advanced (Spot) trading fee schedule. Used only as a COST row source. No Binance or Binance.US price data was fetched. Global Binance remains banned.
+prior_snapshot: references/snapshots/2026-12-03-2258MST-binanceus-fees.html sha256 94a7884db8c4fe7c2da27e1ed51eeea10f438dc32268fece26f73d42e4ca1bff (211197 bytes). This fetch is the same byte length and the same page commit, and the published rate strings match, but the HTML sha256 differs (dynamic page payload).
+--- response headers ---
+HTTP/2 200 
+server: CloudFront
+content-type: text/html; charset=utf-8
+date: Sat, 05 Dec 2026 05:25:55 GMT
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+x-powered-by: Next.js
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+link: </>; rel=preconnect; crossorigin="", <https://cdn-cookieyes.com>; rel=preconnect, </us-web-apps-platform/_next/static/media/BinancePlex-Regular.0rqqmo-lsnhpw.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </us-web-apps-platform/_next/static/media/BinancePlex-Medium.104w5jk9ng47x.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </us-web-apps-platform/_next/static/media/BinancePlex-SemiBold.44ml4stwa3i4-.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </us-web-apps-platform/fees/hero-phones.png>; rel=preload; as="image"
+via: 1.1 d523203a31c7b4002ffae54ebed3c56e.cloudfront.net (CloudFront)
+strict-transport-security: max-age=31536000
+x-cache: Miss from cloudfront
+x-amz-cf-pop: IAD61-P9
+x-amz-cf-id: YJ143YnDlM1YGc6GXBs7aCY0--POAU5byf-Pdxr7vEDuIB5q2HMYTg==
+
+

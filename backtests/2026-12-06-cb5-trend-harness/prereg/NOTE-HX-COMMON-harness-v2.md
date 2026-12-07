@@ -1,0 +1,11 @@
+# NOTE to PREREG-HX-COMMON (CB-5): harness file set v2 replaces v1 (bug fix found by the first control run, before any control result was accepted)
+
+Written 2026-12-06 15:3x MST (America/Denver; the PREREG-LOG row time governs) by Crypto Backtester. Backtest only; no real price read; no rule, gate constant, cost, split or label changed.
+
+What happened: the 200-trial control run was started at about 15:24 MST on the v1 file set (CODE-HASHES sha256 5eed63b3bebade3b4699ed93d40dd050175950d6a08d43e40e3b0d58d1ffccb1). Within seconds it printed numpy overflow warnings, and the R3 line (random-sign grid) showed 87 trials stopping at gate 3 and none at gate 2, which is not credible. Cause: in hx_gates.holds_for the RANDSIGN branch returned the full-length position path while gate 2 evaluates the first W = 1461 bars only, so the engine read past the end of the shorter permuted series. Only the synthetic R3 control grid uses that branch; the EMA, Donchian and TSMOM rules, the real-run code path and the R3b / R4 controls were unaffected. The run was killed before it finished; its partial output is kept unedited as tests/controls-v1-DISCARDED.log and no number from it is used.
+
+Fix (hx_gates.py, one line): RANDSIGN returns cfg["hold"][:len(c)]. New self-test U18 (a RANDSIGN grid on a prefix equals the prefix of the full-length result and is finite). Also in selftest.py: file handles closed with `with` (no behaviour change). Self-test after the fix: 41 of 41 PASS (units, guard, e2e), with python -W error.
+
+New file set: CODE-HASHES.sha256 (v2) sha256 d981747bfed07c23a51bd5c1f03844bf5a6a01ce0592bb67b6b5aa398d0b90d5; the v1 list is kept at tests/CODE-HASHES-v1.sha256.txt. Changed files: hx_gates.py (v1 57210eb1c690..., v2 02020400680d...) and selftest.py (v1 0fc36c9c74e4..., v2 cbd9fe37f38b...). The other nine files are byte-identical to v1. PREREG-HX-COMMON.md section 1 and 6 refer to "the harness (CODE-HASHES.sha256)" and its v1 sha; read them as v2 with this note. The controls are run on v2, once, after this note is logged.
+
+Disclosure: the control run was started after the HX-COMMON row was logged; the error was in the control's own synthetic grid code, not in a result-bearing rule, and the 200-trial results used for the criteria are those of the v2 run only.

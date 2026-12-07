@@ -1,0 +1,51 @@
+{
+ "PHI-TIME-4h": {
+  "raw_signals": 1614,
+  "upper": 1607,
+  "lower": 990,
+  "flag": "OK-BY-COUNT",
+  "expected_blockB_upper": 671.1
+ },
+ "PHI-TIME-1d": {
+  "raw_signals": 238,
+  "upper": 238,
+  "lower": 194,
+  "flag": "UNDERPOWERED-BY-COUNT",
+  "expected_blockB_upper": 99.4
+ },
+ "PHI-SWING-4h-ST": {
+  "raw_signals": 36,
+  "upper": 36,
+  "lower": 36,
+  "flag": "UNDERPOWERED-BY-COUNT",
+  "expected_blockB_upper": 15.0
+ },
+ "PHI-SWING-4h-S": {
+  "raw_signals": 253,
+  "upper": 252,
+  "lower": 246,
+  "flag": "OK-BY-COUNT",
+  "expected_blockB_upper": 105.2
+ },
+ "PHI-SWING-4h-T": {
+  "raw_signals": 533,
+  "upper": 533,
+  "lower": 470,
+  "flag": "OK-BY-COUNT",
+  "expected_blockB_upper": 222.6
+ },
+ "PHI-CONF-4h": {
+  "raw_signals": 75,
+  "upper": 75,
+  "lower": 70,
+  "flag": "UNDERPOWERED-BY-COUNT",
+  "expected_blockB_upper": 31.3
+ },
+ "PHI-NEST-4h": {
+  "raw_signals": 92,
+  "upper": 92,
+  "lower": 51,
+  "flag": "UNDERPOWERED-BY-COUNT",
+  "expected_blockB_upper": 38.4
+ }
+}

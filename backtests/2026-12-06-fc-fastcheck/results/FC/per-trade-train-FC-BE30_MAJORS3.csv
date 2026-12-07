@@ -1,0 +1,2 @@
+variant,block,coin,side,entry_t,exit_t,entry_utc,exit_utc,gross_ret,net_ret,bus_like_ret,net_bus_row,scored,regime,label_source
+FC-BE30|MAJORS3,train,SOL,-1,1700096400,1703516400,2023-11-16 01:00:00+00:00,2023-12-25 15:00:00+00:00,0.011807492256669983,-0.004664287546899345,0.010807492256669982,0.01039535569849072,True,Rising,coinbase-snapshot

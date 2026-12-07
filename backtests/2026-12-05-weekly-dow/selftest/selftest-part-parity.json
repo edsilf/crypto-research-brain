@@ -1,0 +1,54 @@
+{
+ "part": "parity",
+ "wall_s": 0.7069530487060547,
+ "checks": [
+  {
+   "part": "parity",
+   "name": "M-0008 engine.py sha recorded",
+   "ok": true,
+   "info": "eb29f94657e1c7181a8d4ba06d7342c26b3f78550bf65bb430c2b7d1c8be7e9a"
+  },
+  {
+   "part": "parity",
+   "name": "M1, M2, B1 buy lists identical to engine.py (block_A)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "M1, M2, B1 buy lists identical to engine.py (block_B)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "M1, M2, B1 buy lists identical to engine.py (ten_year)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "weekly and biweekly lists identical to engine.every_n_days_denver compositions",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "cost rows identical to lookback.rt_frac (gross, pf, pf2x, maker) for BTC, ETH, SOL",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "parity",
+   "name": "simulate() reproduces engine._simulate_with_marks and simulate_net (net, fills, max drawdown, Sharpe, every daily mark) on synthetic bars: 2 coins x 2 blocks x 5 schedules x 4 rows",
+   "ok": true,
+   "info": []
+  },
+  {
+   "part": "parity",
+   "name": "simulate_c3() reproduces bh10.book (net, max drawdown, daily marks) on synthetic bars",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

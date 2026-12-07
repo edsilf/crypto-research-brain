@@ -1,0 +1,6 @@
+url=https://farside.co.uk/privacy-policy/
+fetch_utc=2026-12-04T15:07:22Z
+fetch_mst=2026-12-04 08:07:22 MST (America/Denver)
+curl_result=200 https://farside.co.uk/privacy-policy/
+816764dd58ec1cd6b941fee1cea3135238a9517cd9417f323cee56f6be344562  <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-privacy.body
+79124 <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-privacy.body

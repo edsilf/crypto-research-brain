@@ -1,0 +1,24 @@
+{
+ "train": {
+  "phi_hit": 0.5548780487804879,
+  "phi_n_days": 328,
+  "placebo_mean_hit": 0.5043411756204308,
+  "placebo_median_n": 320.0,
+  "n_targets": 43,
+  "share_placebo_ge_phi": 0.2558139534883721,
+  "base_hit_all_days": 0.5240399625351233,
+  "frac_days_near_phi": 0.05120199812675617,
+  "frac_days_near_placebo_mean": 0.04854097539370794
+ },
+ "hold": {
+  "phi_hit": 0.4036144578313253,
+  "phi_n_days": 166,
+  "placebo_mean_hit": 0.39380738837474605,
+  "placebo_median_n": 117.0,
+  "n_targets": 43,
+  "share_placebo_ge_phi": 0.46511627906976744,
+  "base_hit_all_days": 0.5118881118881119,
+  "frac_days_near_phi": 0.05804195804195804,
+  "frac_days_near_placebo_mean": 0.039290941616523016
+ }
+}

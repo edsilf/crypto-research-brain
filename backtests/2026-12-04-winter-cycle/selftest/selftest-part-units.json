@@ -1,0 +1,108 @@
+{
+ "part": "units",
+ "wall_s": 0.0779275894165039,
+ "checks": [
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=91)",
+   "passed": true,
+   "rate": 0.009027272727272728
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=128)",
+   "passed": true,
+   "rate": 0.008961290322580645
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=183)",
+   "passed": true,
+   "rate": 0.009495555555555556
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=200)",
+   "passed": true,
+   "rate": 0.009416836734693878
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=274)",
+   "passed": true,
+   "rate": 0.009514444444444445
+  },
+  {
+   "check": "null per-bin exceedance of TAU near 1% (W=365)",
+   "passed": true,
+   "rate": 0.009809668508287293
+  },
+  {
+   "check": "TAU frozen = ln(100)",
+   "passed": true,
+   "tau": 4.605170185988092
+  },
+  {
+   "check": "planted 40-bar cycle is the dominant strong bin (k=5) on W=200",
+   "passed": true,
+   "share": 1.0
+  },
+  {
+   "check": "rebuilt-wave edge slope sign = true cycle slope sign (>90%)",
+   "passed": true,
+   "agree": 1.0
+  },
+  {
+   "check": "hold_bars half of P=40 -> 20, full -> 40",
+   "passed": true
+  },
+  {
+   "check": "phi_pair: (8,5) yes, (4,2) doubling no, (13,8) yes, (3,5)=1.667 no (3.0% out)",
+   "passed": true
+  },
+  {
+   "check": "doublings never match even for a placebo q near 2",
+   "passed": true
+  },
+  {
+   "check": "pf row unchanged vs locked engine CostModel",
+   "passed": true
+  },
+  {
+   "check": "bus = 2 x taker + measured Kraken spread RT; bus2x = 2 x bus",
+   "passed": true
+  },
+  {
+   "check": "bus row raises (not measured) when no fee file",
+   "passed": true
+  },
+  {
+   "check": "parse: explicit BUS_BASE_TAKER_PCT line",
+   "passed": true
+  },
+  {
+   "check": "parse: fallback base taker line",
+   "passed": true
+  },
+  {
+   "check": "parse: ambiguous line -> None",
+   "passed": true
+  },
+  {
+   "check": "parse: nothing -> None",
+   "passed": true
+  },
+  {
+   "check": "Holm pads to m=13 with p=1 slots",
+   "passed": true
+  },
+  {
+   "check": "zero-trade observed mean -> perm p = 1",
+   "passed": true
+  },
+  {
+   "check": "engine: 5% stop exits at 95.0",
+   "passed": true,
+   "reason": "stop"
+  },
+  {
+   "check": "engine: time exit at fill + hold",
+   "passed": true
+  }
+ ]
+}

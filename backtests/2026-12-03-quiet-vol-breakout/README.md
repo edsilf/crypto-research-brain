@@ -1,0 +1,5 @@
+# Quiet-volatility 4h breakouts (RohOnChain c), BTC-USD and ETH-USD
+Rerun: `python3 run_backtest.py` (about 15 s; reads `data/` hourly CSVs; run the funding test first to include the Holm-over-4 block). Refetch data: `python3 fetch_data.py` (Coinbase hourly; no Binance).
+- Pre-registration (read-only, hashed): `test_plan.md`, `test_plan-amendment-20261203-2225.md` (byte-identical copy of the time-of-day cost amendment; left unedited), `test_plan-amendment-20261203-2252.md` (quiet-vol-specific restatement, v0 disclosure retracted, status rejected-for-money).
+- Rule, tuning (L on the first 70%), control, placebo, gates (G1-G5), DSR/PBO, Holm: see `results.md`.
+- Amendment 4: `test_plan-amendment-20261203-2259.md` (hashes in `../PREREG-LOG.md`). Label: insufficient sample (unproven). The holdout was viewed twice (real-cost intermediate 22:27:19 MST, now under `../_archive/2026-12-03-not-results/quiet-vol-breakout/real-cost-intermediate-2026-12-03-2227MST/`, and the final run at 22:28:23 MST). Cell-level CSVs in `exports/`; trade-level series deferred to the next rerun. No paper promotion.

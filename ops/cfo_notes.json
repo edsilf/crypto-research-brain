@@ -1,0 +1,605 @@
+{
+  "M-0001": {
+    "note": "This plan buys a set dollar amount of Bitcoin, Ethereum, or both on the 1st of every month and simply holds what it bought. The idea is that spreading purchases across many months softens the impact of buying at a high. In our ten-year test, after exchange fees, $1,000 grew to about $5,463 in Bitcoin and $6,659 in Ethereum because those markets rose over that long stretch. A later check period lost a few hundred dollars, and over a five-year stretch that started near the late-2021 peak this monthly plan made a little (about $48 on a three-coin basket) while a one-time buy of the same basket lost money. It has made money in long rising markets and has not shown a special timing edge over other calendars.",
+    "written": "2026-12-06"
+  },
+  "M-0002": {
+    "note": "This plan buys a set dollar amount on the 1st and the 15th of every month and holds what it bought. The idea is the same as the monthly plan, just with twice as many, smaller purchases. In our ten-year test it almost matched the once-a-month plan: after fees, $1,000 in Bitcoin finished about $4,459 ahead, and Ethereum about $5,306 ahead, because the market rose over that window. The later check period lost a few hundred dollars, similar to the monthly plan. Buying twice a month has not stood out from buying once a month.",
+    "written": "2026-12-06"
+  },
+  "M-0003": {
+    "note": "This plan puts the full $1,000 in on the first day of the window and holds. The idea is that if prices generally rise over time, being fully invested sooner captures more of the rise. That is what happened over ten years starting January 1, 2017: after fees, $1,000 became about $52,092 in Bitcoin and $180,570 in Ethereum. The picture flips when the start date is worse: over five years starting near the late-2021 peak, Bitcoin was only slightly ahead and Ethereum lost about $588, and a three-coin basket lost money while monthly buys of that basket made a little. This has produced the largest long-run dollars when the start date was early in a long rise, and it has not shown a timing edge of its own.",
+    "written": "2026-12-06"
+  },
+  "M-0004": {
+    "note": "This plan makes a recurring buy every other Friday at 1 AM Mountain Time, a schedule people sometimes pick around payday. The idea is that a popular day or hour might offer a slightly better price than a plain monthly buy. In our ten-year test it landed in the same tight band as buying on the 1st: after fees, Bitcoin was about $4,293 ahead and Ethereum about $4,725 ahead. The later check period lost a few hundred dollars, just like the other calendars. It has not shown a meaningful edge over the monthly plan or over random days.",
+    "written": "2026-12-06"
+  },
+  "M-0005": {
+    "note": "This is the same every-other-Friday recurring buy as the 1 AM Mountain Time plan, just timed at 8:00 UTC (2 AM Mountain Time). The idea is to check whether a one-hour timezone shift changes the result. In our ten-year test it almost matched its twin: after fees, Bitcoin was about $4,287 ahead and Ethereum about $4,732 ahead. The later check period also lost a few hundred dollars. The hour shift has not made a noticeable difference.",
+    "written": "2026-12-06"
+  },
+  "M-0006": {
+    "note": "This plan makes two recurring buys every two weeks: Sunday at 5 PM and Friday at 1 AM Mountain Time. The idea is that splitting the purchase across two popular times might improve on a plain monthly buy. In our ten-year test it also landed near the monthly plan (Bitcoin about $4,351 ahead and Ethereum about $4,995 ahead after fees). In 2017–2021 the Ethereum version looked better than random days, but it still trailed monthly buys and that edge did not repeat in the later check period, which lost a few hundred dollars like the other calendars.",
+    "written": "2026-12-06"
+  },
+  "M-0007": {
+    "note": "This is a recurring buy every other Wednesday at 13:00 UTC, used as a plain “random day” comparison for the other calendars. The idea is not that Wednesday is special; it is a noise reference so popular days have something to beat. In our ten-year test it landed in the same band as the monthly and Friday plans: after fees, Bitcoin was about $4,278 ahead and Ethereum about $4,897 ahead, again because the market rose. The later check period lost a few hundred dollars, just like the rest. The popular calendars have not clearly beaten this random-day plan.",
+    "written": "2026-12-06"
+  },
+  "M-0008": {
+    "note": "This is a large grid of other biweekly and monthly days and hours. The idea is to search the earlier years for a “best” calendar slot and see whether that slot still looks good later. Picks that looked good on the earlier stretch did not beat the plain monthly and twice-monthly plans after the official check, and none held up on the later period. The row-by-row grid lives in the recurring-buy results file. Changing the day or hour has not produced a reliable edge so far.",
+    "written": "2026-12-06"
+  },
+  "M-0009": {
+    "note": "This keeps the same monthly budget as buying on the 1st, but inside a one-week window it tries to buy on the first day a rebuilt Winter price cycle is turning up, or on the last day of the window if that never happens. The idea is that a cycle “turn up” might be a slightly better moment than a fixed calendar day. In our test it did not beat the plain monthly buy in either the earlier or the later stretch. This hasn't worked so far as a timing filter on top of monthly buying.",
+    "written": "2026-12-06"
+  },
+  "M-0010": {
+    "note": "This spends the same total dollars as monthly buys, but spaces the purchases by Fibonacci-style day gaps (13, 21, 34, or 55 days, or gaps that grow by 1.618) from a fixed start date. The idea is that those special spacings might catch better prices than a regular monthly calendar. All four spacings we tested failed to beat the plain monthly plan in either the earlier or the later stretch. This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0011": {
+    "note": "This is an active trading rule that tries to ride short-term trends and can bet on prices going up or down. The idea is that once a move is underway, it may continue long enough to profit. In our ten-year test it lost almost the entire $1,000 after fees (about −$990 on 1,414 trades), and the later check period was about the same. In 2026 it also lost nearly the whole stake after fees, but was ahead by about $248 when fees were turned off. Buy-and-hold made much more over the same long window, so this hasn't worked so far once costs are counted.",
+    "written": "2026-12-06"
+  },
+  "M-0012": {
+    "note": "Each week this rule ranks coins by recent strength and trades the leaders, rather than buying on a calendar. The idea is that recent winners may keep leading for a while. In our ten-year test, after fees, $1,000 shrank to about $683 (a loss of about $318) on 768 trades, and the later check period also lost money (about −$232). It lost less than the busier trend-and-momentum rule because it trades less often, but it still hasn't worked so far after fees. There were almost no trades before late 2021, so most of the record is from later years.",
+    "written": "2026-12-06"
+  },
+  "M-0013": {
+    "note": "This is the trend-and-momentum rule with only the “prices are falling” side turned on. The idea is that betting only on declines might avoid losses from false upside signals, or might profit in down years. In our ten-year test it still lost almost the entire $1,000 after fees (about −$988), and the later check period was similar (about −$985). In some windows it looked better before fees — for example a five-year stretch was about $1,472 ahead with fees off — and those gains disappeared after costs. This hasn't worked so far once fees are counted.",
+    "written": "2026-12-06"
+  },
+  "M-0014": {
+    "note": "This is the trend-and-momentum rule, but it skips trades whose profit target is smaller than three times the fee. The idea is to avoid trades that fees would eat even if the price move works. In our ten-year test it still lost heavily after fees (about −$937), and the later check period was about the same. Skipping the smallest targets has not turned this rule around so far.",
+    "written": "2026-12-06"
+  },
+  "M-0015": {
+    "note": "This is the trend-and-momentum rule with a wider profit target and a longer hold, so each trade has more room to work. The idea is that fewer, larger aims might outrun trading costs. In our ten-year test it still lost almost the entire $1,000 after fees (about −$990), and the later check period was similar. One view showed a huge profit before fees and almost a total loss after fees. Wider targets have not been enough to cover costs so far.",
+    "written": "2026-12-06"
+  },
+  "M-0016": {
+    "note": "This is the trend-and-momentum rule with trade size capped so the fee is at most 0.1% of the account. The idea is that smaller, fee-capped trades might lose less to costs. In our ten-year test it still lost a great deal after fees (about −$840), and the later check period was essentially the same. The fee cap reduced the damage a little compared with the uncapped rule, but this hasn't worked so far either.",
+    "written": "2026-12-06"
+  },
+  "M-0017": {
+    "note": "This is a lower-turnover weekly ranking rule that only adjusts every other Sunday. The idea is that trading less often should leave more of any edge after fees. In our finished ten-year book this was the least-bad active rule, and it still lost money after fees: $1,000 became about $848 (a loss of about $148) on 418 trades, and the later check period lost about $157. A what-if using cheaper maker fees was close to break-even (about −$17 over ten years), which is not the main result. This seemed to lose less than the busier rules, but it still hasn't worked so far after standard fees.",
+    "written": "2026-12-06"
+  },
+  "M-0018": {
+    "note": "This combines two tweaks to the trend-and-momentum rule: only the short side, and skipping trades whose target is small compared with the fee. The idea is that both tweaks together might cut costs and bad trades. In our ten-year test it still lost heavily after fees (about −$936), and the later check period was similar (about −$932). The combined tweaks have not turned this rule around so far.",
+    "written": "2026-12-06"
+  },
+  "M-0019": {
+    "note": "This rule looks for a “golden ratio” (phi) timing flag on 4-hour Bitcoin-style bars, following claims from D. Winter’s writings. The idea is that price turns might cluster at those special ratios. In our test it lost money after fees on both the earlier stretch (about −$447 on 313 trades) and the later check period (about −$420 on 303 trades). The combined window was about −$868. This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0020": {
+    "note": "This is the same Winter-style phi flag, but on daily bars instead of 4-hour bars. The idea is that a slower chart might give cleaner turns. In our test it lost money after fees on the earlier stretch (about −$35 on 55 trades) and the later check period (about −$51 on 60 trades). There were too few trades to put much weight on the size of those losses, and the official checks still failed. This hasn't worked so far, and the sample is small.",
+    "written": "2026-12-06"
+  },
+  "M-0021": {
+    "note": "This is the same Winter-style phi flag on weekly bars, the slowest version we ran. The idea is that weekly turns might be rarer but more meaningful. Small gains showed up (about +$20 on 17 trades in the earlier stretch and +$31 on 15 trades later), but there were far too few trades to tell, and the official checks failed. This is not a passing result; it is a tiny sample that happened to finish slightly ahead.",
+    "written": "2026-12-06"
+  },
+  "M-0022": {
+    "note": "This rule enters at times spaced by the golden ratio, on 4-hour and daily bars — the team’s own timing design, not a literal copy of Winter’s method. The idea is that those special time gaps might mark turning points. Both versions lost money after fees in the earlier stretch and in the later check period. The busy 4-hour version was the worst (about −88% and −86% total return on more than a thousand trades each). This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0023": {
+    "note": "This rule looks for highs and lows whose time or size spacing follows the golden ratio, then trades that pattern on 4-hour bars. The idea is that “phi-shaped” swings might hint at the next turn. All three versions we ran lost money after fees. The two busier versions lost tens of percent in both stretches (for example about −41% then −49%, and about −61% then −55%), and a pickier version had too few trades to judge and also lost money. This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0024": {
+    "note": "This combines the Winter-style phi timing flag with Fibonacci price levels on 4-hour bars, so a trade needs both a time cue and a price cue. The idea is that two “golden ratio” signs together might be stronger than either alone. In our test it lost money after fees (about −13% on 71 trades earlier and about −6% on 66 trades later), and the trade count is too small to judge either way. This hasn't worked so far in the data we have.",
+    "written": "2026-12-06"
+  },
+  "M-0025": {
+    "note": "This waits for 4-hour, daily, and weekly phi-style cycles to agree before taking a trade. The idea is that a move seen on several timeframes at once might be more reliable. In our test it lost money after fees (about −7% on 67 trades earlier and about −16% on 58 trades later), and the trade count is too small to judge either way. A review note said one related version was nearer break-even before costs. This hasn't worked so far once fees are counted, and the sample is small.",
+    "written": "2026-12-06"
+  },
+  "M-0026": {
+    "note": "This family looks for the strongest repeating price cycles in recent windows, keeps ones spaced by the golden ratio (and a few related filters), and buys when the combined cycle turns up. The idea is that those repeating waves can be projected forward. Of the 13 versions we scored, none passed, five clearly lost with enough trades to judge, and eight had too few trades for a verdict. None of them is eligible for paper trading under this test plan. This hasn't worked so far in the versions we could judge.",
+    "written": "2026-12-06"
+  },
+  "M-0027": {
+    "note": "This is the same cycle idea tuned to shorter 9–19 day waves, closer to lengths used by Winter’s FractalWave service, with a 5% stop. The idea is that those particular cycle lengths might fit crypto better than longer windows. One version had enough trades and did not pass (small losses after fees in both stretches). The pickier “phi” version barely traded at all (zero trades in the first stretch and one in the later), so it could not be judged. This hasn't worked in the version we could measure.",
+    "written": "2026-12-06"
+  },
+  "M-0028": {
+    "note": "Each day this rule ranks coins by how strong their dominant cycle looks and only takes the top three or five whose rebuilt wave is rising. The idea is to concentrate on the “most harmonic” coins, in the spirit of picking a short list from a large universe. Both the top-3 and top-5 versions failed. The later check period was clearly negative (about −51% and −65% total return after fees, with deep drawdowns), and random or shuffled controls did not show a positive edge either. This hasn't worked so far, and the sign of the result was negative.",
+    "written": "2026-12-06"
+  },
+  "M-0029": {
+    "note": "This waits for three or more swings that each shrink to about 0.618 of the last one — a tightening, spiral-like pattern — then enters in the breakout direction. The idea is that a compressing move may precede a larger break. The pattern fired too rarely to test: only 12 trades in the earlier stretch and 22 later, both well under what we need to judge. There is no verdict yet; there were too few trades to tell.",
+    "written": "2026-12-06"
+  },
+  "M-0030": {
+    "note": "This is an earlier pre-registered test of entering at phi or Fibonacci price levels. The idea is that prices often stall or bounce at those special ratios. The set-aside check did not pass: 143 trades, a 28% win rate, and a return of about −5.7%, while buy-and-hold was about +240% over the same comparison. This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0031": {
+    "note": "This is an early review of D. Winter’s phi-market claims, plus a small pre-registered cell test. The idea, as in the later cycle tests, is that golden-ratio timing and harmonics might forecast turns. The small test found no passing cell and was underpowered (about 15 to 75 trades), and overseers rejected that version for trading at that stage. The fuller later tests are M-0019 through M-0026 and M-0120. This early look did not find a working edge, and the sample was small.",
+    "written": "2026-12-06"
+  },
+  "M-0032": {
+    "note": "This idea says market turns might arrive after time spans counted in Fibonacci numbers (for example 8, 13, or 21 days or weeks). The idea is that those special counts mark the clock, not just the price scale. It hasn't been given a finished test of its own yet; later work on phi timing and Fibonacci-spaced buys covers related questions. There is not enough data here to say how it would have done.",
+    "written": "2026-12-06"
+  },
+  "M-0033": {
+    "note": "Elliott Wave is a classic chart language that describes prices as a pattern of five-wave advances and three-wave pullbacks. The idea is that those wave counts can hint at whether a move is still unfolding or ending. It hasn't been given a finished test of its own in this catalog, so there is not enough data to say how it would have done. Related Fibonacci and phi tests are catalogued separately.",
+    "written": "2026-12-06"
+  },
+  "M-0034": {
+    "note": "This was a planned test of a Winter-style FFT “phi-coherence” score — a measure of how neatly cycle peaks line up with the golden ratio. The idea is that more coherent cycles might forecast better. No results were computed under the original December 3 plan; the folder marks the test as deprioritized. Later cycle and harmonic pilots (M-0026 and M-0120) are the fuller related tests. This version itself hasn't been tested yet.",
+    "written": "2026-12-06"
+  },
+  "M-0035": {
+    "note": "After a rise from a swing low to a swing high, this rule buys a bounce at the 61.8% retracement on 4-hour bars, aiming for a return to the high. The idea is that pullbacks often stall near that “golden” fraction of the prior move. In our test it lost a great deal after fees: about −$796 on 950 trades in the earlier stretch and about −$893 on 786 trades in the later check period (about −$1,689 across both). This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0036": {
+    "note": "This is the same 61.8% pullback-bounce rule, but on daily bars. The idea is the same: that a pullback to the golden-ratio level may be a place price turns back up. In our test it lost money after fees on both stretches (about −$123 on 146 trades earlier and about −$114 on 159 trades later). The official checks failed. This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0037": {
+    "note": "This is the same 61.8% pullback-bounce rule on weekly bars. The idea is that weekly swings might give fewer, higher-quality bounces. It was the least-bad Fibonacci version we ran and still failed the checks, with only 12 trades in the earlier stretch (about −$10) and 20 later (about −$2). There were too few trades to put much weight on the small losses, and it still has not passed. This hasn't worked so far in the data we have.",
+    "written": "2026-12-06"
+  },
+  "M-0038": {
+    "note": "This is a Fibonacci swing-entry test on other coins listed on Kraken, rather than only Bitcoin or Ethereum. The idea is the same as other retracement rules: pullbacks to special ratios might be bounce points. A results file for this run lives in its study folder. This page does not reuse numbers from a nearby but different Fibonacci/phi test in the ledger. Related bounce tests on Bitcoin timeframes (M-0035 through M-0037) have not worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0039": {
+    "note": "This rule trades bounces or breaks at round psychological prices, such as $20,000 or $50,000. The idea is that many people watch those numbers, so they might act as real turning points. The set-aside check did not pass: 934 trades, a 3% win rate, and a total return of −100%, while buy-and-hold was about +201% in the same comparison. A small paper-trading book was also slightly behind after a handful of trades, far too few for a new verdict. This hasn't worked so far, and later research on published studies often found round numbers bouncing about as often as arbitrary levels.",
+    "written": "2026-12-06"
+  },
+  "M-0040": {
+    "note": "This rule looks for a burst of volume and candle range on 4-hour bars, using the candle itself as a stand-in for “who is buying.” The idea is that a sudden surge in activity might kick off a follow-through move. In our test it lost a great deal after fees: about −$902 on 1,788 trades earlier and about −$889 on 1,337 trades later (about −$1,792 across both). This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0041": {
+    "note": "This is the same volume-and-range burst rule on daily bars, so it trades less often. The idea is that a daily burst might be more meaningful than a 4-hour one. It made money on the earlier stretch (about +$194 on 334 trades) but that profit did not repeat later (about −$137 on 221 trades), and it failed the check that asks the result to survive double fees. Across both stretches it was only slightly ahead (about +$57), which is not a passing result. Training profit that fades on the later period is what we saw here.",
+    "written": "2026-12-06"
+  },
+  "M-0042": {
+    "note": "This does not place its own trades. It uses a pulse/volume flag only to skip trades from the trend-and-momentum rule (M-0011), hoping to dodge the worse ones. The idea is that a burst of activity might be a warning rather than an entry. The skip filter did not remove the worse trades in either the earlier stretch or the later check period (thousands of trades were vetoed later). This hasn't helped so far as a filter.",
+    "written": "2026-12-06"
+  },
+  "M-0043": {
+    "note": "This rule looks for a volume spike while the price itself is holding steady, on 4-hour and daily bars. The idea is that heavy trading without a big price change might precede a later move. The 4-hour version lost about half the stake after fees in both stretches (about −50% earlier and −49% later); before fees, the later 4-hour stretch was slightly positive. The daily version was slightly ahead but had too few trades to tell (67 earlier, 74 later). Overall, this hasn't passed so far, and costs mattered on the 4-hour book.",
+    "written": "2026-12-06"
+  },
+  "M-0044": {
+    "note": "This rule waits for volume to shrink, then looks for volume and price to jump together — a “quiet then loud” pattern. The idea is that a lull followed by a burst might mark the start of a move. The 4-hour version lost money after fees (about −9% earlier on 102 trades and about −23% later on 90 trades, with the later count a bit short of what we need). The daily version barely traded (11 and 9 trades) and cannot be judged. This hasn't worked in the version we could almost measure, and the daily sample is too small.",
+    "written": "2026-12-06"
+  },
+  "M-0045": {
+    "note": "This rule looks for a new price low that is not matched by similarly heavy selling volume, using candle volume as a stand-in. The idea is that a decline on light selling may be running out of steam. Both the 4-hour and daily versions lost money after fees in the earlier stretch and in the later check period. The 4-hour book was especially weak later (about −81% total return). This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0046": {
+    "note": "This idea would use Coinbase’s public trade feed to see whether recent trades are more “buy” or “sell” tagged, on Bitcoin, Ethereum, and Solana only. The idea is that a real buy/sell imbalance is a clearer pulse than candle volume. It hasn't been tested yet: the needed trade-feed file was not locked in before the pulse-set run, so this slot was left unmeasured. A later test would need a new plan and review. Most other coins have no taker data by design.",
+    "written": "2026-12-06"
+  },
+  "M-0047": {
+    "note": "This flag looks at the gaps between trades and marks very regular, clockwork timing as a possible bot-like pattern. The idea is that mechanical timing might say something different about the flow than irregular, “human” timing. A related measurement found those timing features barely separated ordinary wallets from bots. A small paper-trading book was slightly ahead after a handful of closed trades (about +2.3% after seven closes on the regular-exchange book), which is far too few for a verdict. There is not enough data yet to say this works.",
+    "written": "2026-12-06"
+  },
+  "M-0048": {
+    "note": "This is the counterpart to clockwork gaps: it treats irregular, ragged gaps between trades as a “human” flow flag. The idea is that messy timing might mark organic buying rather than bots. In the measured study, those timing features barely separated ordinary wallets from bots, and in one look the suspect flow was noisier, not clockwork. The ledger records this as not having worked. It has not shown a clean split so far.",
+    "written": "2026-12-06"
+  },
+  "M-0049": {
+    "note": "This flag treats lengthening gaps between trades as a sign that interest is fading. The idea is that if trades arrive further and further apart, a move may be running out of buyers or sellers. The December 3 study folder has a plan but no finished results file. A small paper-trading book was slightly ahead after a handful of closed trades (about +2.9% after eight closes on the regular-exchange book), which is far too few for a verdict. There is not enough data yet to say how this does.",
+    "written": "2026-12-06"
+  },
+  "M-0050": {
+    "note": "This idea uses a burst-timing model (a Hawkes-style intensity score) to flag sudden clusters of trades. The idea is that a mathematically defined burst might be a cleaner “pulse” than a simple volume spike. It hasn't been given a finished results file; the study folder has a plan and runner but no results write-up. There is not enough data yet to say how it would have done.",
+    "written": "2026-12-06"
+  },
+  "M-0051": {
+    "note": "This idea follows tokens that show a growing number of unique buyers or unique wallets. The idea is that a widening buyer base might be healthier than a move driven by a few wallets. The best controlled “follow the unique buyer” test lost money in every one of 32 out-of-sample setups. This hasn't worked so far in the tests we ran.",
+    "written": "2026-12-06"
+  },
+  "M-0052": {
+    "note": "This idea uses how concentrated a token’s wallets are — whether a few holders own most of the supply — as a quality flag. The idea is that heavy concentration might mean higher risk, or that a broader holder base might be healthier. It hasn't been given a finished test with results in this catalog. There is not enough data yet to say how it would have done.",
+    "written": "2026-12-06"
+  },
+  "M-0053": {
+    "note": "This is a review of a public “Pulse Desk” demo that claimed large profits in a short window, not a rule we coded ourselves. The idea, as advertised, was that a pulse-style dashboard could be followed for quick gains. The demo had no trade hashes, wallets, or code; the dashboard date did not match the post; and the headline compared mid-day profit to a full-day total. The claims audit tagged it as hype. We did not find a verified recipe here.",
+    "written": "2026-12-06"
+  },
+  "M-0054": {
+    "note": "This would skip new entries when a rush of orders arrives in a burst. The idea is that a sudden rush may be a poor moment to join, so the flag is used as a veto rather than a trigger. It hasn't been given a finished test with results in this catalog. There is not enough data yet to say whether the veto would have helped.",
+    "written": "2026-12-06"
+  },
+  "M-0055": {
+    "note": "This is a simulation, not a market backtest: it asks whether a gap-or-bot timing flag still works when bots slightly randomize their timing. The idea is to see if the flag is fragile once bots stop being perfectly regular. In the locked simulation the rule evaded the flag at a modest jitter setting. There are no market returns here, so this does not say how a real trading book would have done; it only suggests the flag was not robust in that synthetic test.",
+    "written": "2026-12-06"
+  },
+  "M-0056": {
+    "note": "This was an early December 3 baseline for using a pulse flag to veto Kraken trades. The idea is the same as later skip-filters: stand aside when a volume burst appears. The folder has a plan and some logs but no results file. The finished related test is M-0042, which did not help as a filter. This earlier folder itself was not measured.",
+    "written": "2026-12-06"
+  },
+  "M-0057": {
+    "note": "This is a forward-only paper log of whether recent Kraken trades on Bitcoin, Ethereum, and Solana lean more buy-side or sell-side. The idea is that a live imbalance might hint at short-term pressure. It is not a backtest: rebuilding years of trade history honestly was judged too large a job. No historical verdict is in, and results depend on the forward log as it accumulates. It hasn't been judged as a historical strategy.",
+    "written": "2026-12-06"
+  },
+  "M-0058": {
+    "note": "This is a forward-only filter that watches wallets labelled “smart” and uses that label going forward, not by rewriting the past. The idea is that some wallets may have a better record, so their activity could be a filter. It is not a backtest, and it was flagged as underpowered; a related Coin Metrics data source was dropped after a terms check. Measured copy-follow tests in this catalog (M-0065) lost money out of sample. This filter itself has no finished historical verdict.",
+    "written": "2026-12-06"
+  },
+  "M-0059": {
+    "note": "This is a paper log of public-chain exchange inflows and outflows, starting December 4, 2026 and going forward. The idea is that coins moving onto or off exchanges might precede price changes. A historical backtest was not used, because hindsight labels on “which wallet is an exchange” would cheat. The Owner asked that whale tracking be forward-only. There is no backtest verdict; this is a live log, not a finished test.",
+    "written": "2026-12-06"
+  },
+  "M-0060": {
+    "note": "This watches wallets that appear to have a long record of buying near lows, but only from today forward. The idea is that a genuine long-term “bought the dip” record might be useful if it is not picked with hindsight. A backtest would cheat by using labels we would not have had at the time, so none was run. There is no historical verdict yet; results depend on the forward watch.",
+    "written": "2026-12-06"
+  },
+  "M-0061": {
+    "note": "This is a paper log of public Hyperliquid top-trader positions, starting December 4, 2026. The idea is that seeing what highly ranked traders are holding might be informative. It is research only, because Hyperliquid restricts US users, and later review kept a related automated-read idea paused over an unresolved safety question. There is no backtest and no finished results file. It hasn't been judged as a trading rule.",
+    "written": "2026-12-06"
+  },
+  "M-0062": {
+    "note": "This times public Whale Alert posts on X against what the price did next, scored later, starting December 4, 2026. The idea is that large reported transfers might precede short-term price moves. It is a forward log, not a backtest, and no finished scored results file was found. There is not enough data yet to say whether those alerts lined up with later prices.",
+    "written": "2026-12-06"
+  },
+  "M-0063": {
+    "note": "This idea traces where a new token’s first money came from, including throwaway funding chains, and would use that as a veto or a signal. The idea is that a wallet funded only moments before a launch may be a higher-risk pattern. The original study folder has a plan and runner but no results file. A later, tighter classification test is queued as M-0147 and has not produced results yet. There is not enough data yet to judge this version.",
+    "written": "2026-12-06"
+  },
+  "M-0064": {
+    "note": "This idea would flag wallets that hop through mixers or bridges as a quality clue. The idea is that those hops might mark funds being hidden or moved in a way that changes risk. It hasn't been given a finished test with results in this catalog. There is not enough data yet to say how it would have done.",
+    "written": "2026-12-06"
+  },
+  "M-0065": {
+    "note": "This rule copies trades from wallets labelled “smart money.” The idea is that following wallets with a strong past record might capture some of that record. Every measured follow-the-wallet test in our research lost money out of sample. A paper-trading book on decentralized exchanges was blocked with no closed trades at the last snapshot. This hasn't worked so far in the tests we could measure.",
+    "written": "2026-12-06"
+  },
+  "M-0066": {
+    "note": "This is a negative filter: it flags new tokens whose deployer has a prior high-risk or “rug” history. The idea is that a deployer who has burned people before may be riskier next time. The set-aside check did not pass as a trading filter: it caught only a small share of the high-risk tokens (about 1,001 of 10,675) and also flagged some tokens that were not in that high-risk group (32 of 495). A paper book had only one closed trade, too few for a new verdict. This has not passed as a trading filter so far.",
+    "written": "2026-12-06"
+  },
+  "M-0067": {
+    "note": "This would skip new-token launches whose supply is bunched in coordinated wallets at migration. The idea is that a tightly bundled launch may be more of an insider event than an open market. There is not enough data yet for a verdict; a forward test is still pending, and the historical bundled-data cutoff may not transfer to the live screen. A paper book had no closed trades at the last snapshot.",
+    "written": "2026-12-06"
+  },
+  "M-0068": {
+    "note": "This is research into whether labelled “smart” wallets are used as bait, or whether other traders try to jump in front of them. The idea is that once wallets are public and copied, the signal may be gamed. It hasn't been given a finished test with results in this catalog. There is not enough data yet to say how often that pattern appears or what it would have meant for a book.",
+    "written": "2026-12-06"
+  },
+  "M-0069": {
+    "note": "This was a proposed entry rule that needed agreement from three wallets before buying. The idea is that a move confirmed by several watched wallets might be more reliable than copying one wallet. It hasn't been tested as a finished book, and all three overseers who split this leg rejected it as an entry rule. There is not enough data for a results verdict; it did not move forward as an entry system.",
+    "written": "2026-12-06"
+  },
+  "M-0070": {
+    "note": "This idea would alert on brand-new wallets as a flow feature — for example a wave of fresh addresses showing up around a token. The idea is that a burst of new wallets might mark a campaign or a rush of new buyers. It hasn't been given a finished test with results in this catalog. There is not enough data yet to say how it would have done.",
+    "written": "2026-12-06"
+  },
+  "M-0071": {
+    "note": "This covers copying or front-running pump groups and VIP calls, or keeping an avoid list of those patterns. The idea, from the copy side, is that coordinated calls move prices; from the avoid side, that those patterns are a risk flag. Overseers rejected copying or front-running pump groups. A related Coinbase pattern-veto folder has a plan but no results file. There is not enough data for a trading verdict, and the copy-the-group path did not move forward.",
+    "written": "2026-12-06"
+  },
+  "M-0072": {
+    "note": "This is a review of public X posts describing a “Grok plus smart wallets” session, not a rule we ran. The posts describe a simulated session and do not include trade logs. Measured copy-follow tests in this catalog went the other way and lost money out of sample. We did not find a verified, followable edge in those posts.",
+    "written": "2026-12-06"
+  },
+  "M-0073": {
+    "note": "This is a comparison of public wallet-labelling tools, not an entry rule. The idea is to understand what those tools claim and how they differ before any of them is used as a signal. It hasn't been turned into a finished trading test. There is not enough data here to say that any tool’s labels would have made money.",
+    "written": "2026-12-06"
+  },
+  "M-0074": {
+    "note": "This flag treats a “clean” prior-token history — a creator whose earlier tokens were not high-risk — as a lower-risk launch sign on certain Solana launches. The idea is that a clean record might mean a safer new token. As a classification test it did not hold up: a clean history was not associated with a lower high-risk rate on the bars that were scored. A money verdict was not measured, because decentralized-exchange costs were not included. This hasn't shown the hoped-for quality split so far.",
+    "written": "2026-12-06"
+  },
+  "M-0075": {
+    "note": "This is a family of very fast 1-minute scalping rules — momentum, fade-the-move, pulse, and a Kalman-style reversal — run in many versions on Bitcoin, Ethereum, and Solana. The idea is that tiny, frequent moves might add up if fees are low enough. All 126 versions failed the research-only checks. On Bitcoin, the best training scores were deeply negative, and a busy example row lost about 40 units while buy-and-hold was ahead by about 41 over the same training comparison. This hasn't worked so far, even in a low-fee research setting.",
+    "written": "2026-12-06"
+  },
+  "M-0076": {
+    "note": "This is a fee model, not a trading-edge test. It compares Kraken+ (about $4.99 a month, waiving app trading fees up to $10,000 a month) with the plain Kraken app, Kraken Pro, and other fee venues at recurring-buy sizes, counting fees plus the bid-ask spread. Kraken+ saved money only against the plain app, and only above about $500 a month; it did not beat Kraken Pro at any size modelled. The app spread was the swing factor: the only measurement found put it near 1.5% per Bitcoin buy, which made the plus plan much more expensive all-in than Pro. This is about costs, not about whether a strategy picks prices well.",
+    "written": "2026-12-06"
+  },
+  "M-0077": {
+    "note": "This is a side-by-side comparison of exchanges, apps, and swap sites — fees, spreads, deposits, withdrawals, and recurring buys — at sizes from $25 to $10,000. It is a shopping-style cost study, not a trading method. Jupiter was marked unusable for this work because US users are barred. River was confirmed for the Owner's jurisdiction; some other venues were still unconfirmed in the early notes. The dollar tables live in the write-up and in the fees section of FINDINGS, and there is no “did this strategy make money” result here.",
+    "written": "2026-12-06"
+  },
+  "M-0078": {
+    "note": "This re-runs existing rules with permission to bet on prices falling, while paying real futures funding and borrowing-style costs. The idea is that being able to profit from declines might help in falling markets. None of the 20 versions passed in the earlier stretch or the later check period, and shorts lost hard after fees and funding in the busy versions (many around −80% to −99%). When results were split by rising, sideways, and falling stretches, costs — not the market mood — were what turned the trades negative: many cells were ahead before fees and behind after fees in all three moods. This hasn't worked so far after costs.",
+    "written": "2026-12-06"
+  },
+  "M-0079": {
+    "note": "This idea collects the regular funding payments on perpetual futures while trying to hedge out the price risk, so the book aims to earn the funding rather than a directional bet. The idea is that if funding stays in your favor, that stream might add up. No results file is in yet, so it hasn't been judged. A preliminary count found that every version would likely have too few independent clusters for a verdict under the review conditions, but that is a sample-size note, not a profit-or-loss result. A test has been in the works; until results are filed, there is nothing to score.",
+    "written": "2026-12-06"
+  },
+  "M-0080": {
+    "note": "This would temporarily protect a Bitcoin, Ethereum, or Solana holding with a short during bad market moods, then measure how much of a drop it saved against what the hedge cost. The idea is insurance: give up some upside to reduce damage in a fall. No results file is in yet, so it hasn't been tested in this catalog. There is no profit-or-loss figure to report.",
+    "written": "2026-12-06"
+  },
+  "M-0081": {
+    "note": "This is forward tracking of crypto price bets on prediction markets such as Polymarket, not a hindsight backtest. The idea is that those event contracts might be a different way to express a view on Bitcoin or other prices. There is no backtest results file for this book. Review has limited this to paper logging on the US Polymarket gateway, with a dry run required before any paper clock starts; a related wallet audit of a public account is a claims review, not this method’s score. It hasn't been judged as a finished strategy.",
+    "written": "2026-12-06"
+  },
+  "M-0082": {
+    "note": "This labels the market as calm, ranging, nervous, or free-fall using only earlier data, then uses a different tactic in each mood. The idea is that one tactic does not fit every weather, so the rule should change with conditions. None of the 25 scored versions passed in the earlier stretch or the later check period, and every one lost money after fees. Examples in training include large losses on Bitcoin, Ethereum, and a basket (about −82%, −74%, and −88% on the team-limit book), while buy-and-hold was far ahead on Bitcoin over the same window. This hasn't worked so far after fees.",
+    "written": "2026-12-06"
+  },
+  "M-0083": {
+    "note": "This is a descriptive look at how volume and jumpiness vary by hour and trading session, not a rule that buys at a chosen hour. The idea is simply to map when the market is typically busy. The note found volume and volatility peaking around 10:00 and 15:00–16:00 Eastern Time, and it did not confirm an hourly direction edge. The separate test that actually enters at selected hours is M-0084, which did not pass. This study itself is a clock map, not a scored trading book.",
+    "written": "2026-12-06"
+  },
+  "M-0084": {
+    "note": "This rule takes a directional trade at selected hours of the day. The idea is that some hours might systematically favor buying or selling. The set-aside check did not pass: 337 trades, a 3.6% win rate, and a return of about −90%, which was worse than buy-and-hold at about −40% in that comparison, with a similarly deep drawdown. A small paper book was slightly behind after three closed trades, too few for a new verdict. This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0085": {
+    "note": "This rule tries to trade the weekend gap in Bitcoin after the CME futures close — the idea being that the gap often “fills” when the next week begins. In our test the gap-fill rule lost to a simple mirror-level comparison (the gap level won 161 of 392 decided races, or 41%). The weekend gap itself also ended when CME went to 24/7 trading on May 29, 2026. This hasn't worked so far, and the setup no longer exists in the same form.",
+    "written": "2026-12-06"
+  },
+  "M-0086": {
+    "note": "This rule enters during selected funding-rate windows, an earlier timing idea that is different from the later “collect funding while hedged” set. The idea is that the moments around funding payments might be a better or worse time to be in a trade. The set-aside check did not pass: 119 trades, a 37.8% win rate, and a return of about −57%, which was worse than buy-and-hold at about −40% in that comparison. This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0087": {
+    "note": "This idea would time entries from ETF flow prints — reports of money moving into or out of Bitcoin or other crypto ETFs. The idea is that those flows might precede price moves. It hasn't been given a finished test; no dedicated results file was found. There is not enough data yet to say how it would have done.",
+    "written": "2026-12-06"
+  },
+  "M-0088": {
+    "note": "This is a risk veto, not an entry rule: it skips new entries around major US data and policy days such as NFP, FOMC, and CPI. The idea is that those events can be unusually jumpy, so standing aside might reduce damage. Overseers kept it as a veto only. A small paper book that mixed this with weekend timing was slightly ahead after a handful of closed trades (about +2.3%), far too few for a verdict, so there is not enough data to score it as a standalone method. A separate test that tries to fade the event itself is M-0089.",
+    "written": "2026-12-06"
+  },
+  "M-0089": {
+    "note": "This rule tries to fade the move around FOMC, CPI, or NFP — betting that a sharp reaction will snap back. The idea is that event spikes are often overdone. The set-aside check did not pass, and there were only 7 trades (about a 14% win rate and a −4.4% return). That is far too few trades to tell much, and it still did not pass the official check. Buy-and-hold was also down in that comparison, but this fade rule has not shown a working edge.",
+    "written": "2026-12-06"
+  },
+  "M-0090": {
+    "note": "This idea trades the first-day pop after a coin is listed on the Korean exchanges Upbit or Bithumb. The idea is that a new listing there can bring a burst of demand. The first-day pop decayed after mid-June 2026, and overseers rejected it as not something a person could reasonably execute by hand (Korean-won rails and very fast timing). This hasn't held up as a usable edge so far.",
+    "written": "2026-12-06"
+  },
+  "M-0091": {
+    "note": "This idea would filter or time entries around token unlocks, when previously locked coins become free to sell. The idea is that a large unlock might pressure the price, or that the market might move ahead of it. It hasn't been given a finished test, and the related plan amendment is marked blocked as unknown. There is not enough data yet to say how it would have done.",
+    "written": "2026-12-06"
+  },
+  "M-0092": {
+    "note": "This rule looks for a 4-hour breakout after a stretch of unusually quiet volatility. The idea is that a tight, quiet range often precedes a larger move, and the break of that range might be tradable. The set-aside check did not pass: only 18 trades, a 27.8% win rate, and a return of about −21%, a bit worse than buy-and-hold at about −18% in that comparison. There were too few trades to tell much, and it still did not pass.",
+    "written": "2026-12-06"
+  },
+  "M-0093": {
+    "note": "This rule trades Bitcoin when stablecoin supply is growing, on the idea that more “dry powder” on-chain may support risk-taking. The set-aside check failed after fees and had only 28 trades, too few to judge well. After typical exchange costs the later stretch was clearly negative, and this version was shelved as a money-making arm. A later filter-only idea on the same theme is M-0104, which also has not been measured. This hasn't worked in the small sample we have.",
+    "written": "2026-12-06"
+  },
+  "M-0094": {
+    "note": "This rule trades the Coinbase versus global Bitcoin premium — when Coinbase’s price sits above or below prices elsewhere — as a possible sign of US demand. The set-aside draft run had only 17 trades, too few to tell, and did not pass after fees or at a minimum return floor. A gross (before-fee) figure was positive in that tiny sample, but that is not a passing result. Overseers rejected it for trading, and the comparison used a global venue that is not an allowed trading venue here. This hasn't been established as an edge.",
+    "written": "2026-12-06"
+  },
+  "M-0095": {
+    "note": "This is an earlier long-only version of weekly cross-section momentum: hold the recent winners among a set of coins. The idea is the same as other “winners keep winning” rules. Both official versions failed after fees over 104 weeks (hundreds of entries, with weekly excess returns negative after costs), and overseers rejected it for trading. A later related book is M-0012, which also lost money after fees. This hasn't worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0096": {
+    "note": "This rule buys when a Fear & Greed-style index is in extreme fear, tested as a Solana entry in this book. The idea is that times of panic might be better buying moments than times of euphoria. The set-aside check failed and had only 5 trades, far too few to tell, with a large loss after fees in that tiny sample. This hasn't been established as an edge. A later idea that only tweaks order spreads with the same index is M-0117 and has not been run as a trade book.",
+    "written": "2026-12-06"
+  },
+  "M-0097": {
+    "note": "This rule buys the next 15-minute bar after a down or heavy-sell candle, on the idea that a burst of selling might be overdone and snap back. The main Solana version had a very large number of trades (about 13,724 in the later stretch) and lost money after fees, ending at a total loss on the official cost row. This hasn't worked so far, and the large sample makes that loss hard to dismiss as bad luck from a handful of trades.",
+    "written": "2026-12-06"
+  },
+  "M-0098": {
+    "note": "This rule trades Bitcoin around Strategy (MSTR) purchase filings, on the idea that those announcements might move Bitcoin with a lag. The set-aside check failed after fees and had only 68 events, under the sample we usually want. After costs the later stretch was negative. This hasn't worked in the sample we have, and there were too few events for a strong verdict.",
+    "written": "2026-12-06"
+  },
+  "M-0099": {
+    "note": "This rule rotates between Ethereum and Bitcoin using a moving-average style comparison of the two. The idea is to hold whichever of the two has been stronger. The set-aside check failed after fees, with only 28 switches over 161 weeks, too few to judge well, and the weekly excess return after costs was slightly negative. This hasn't been established as an edge.",
+    "written": "2026-12-06"
+  },
+  "M-0100": {
+    "note": "This rule trades a Solana “liquidation proxy” over the next 24 hours — a stand-in for forced selling or buying when leveraged traders are squeezed. The idea is that a liquidation cascade might have a follow-through or a rebound. The set-aside check failed after fees, with only 72 trades, too few to judge well, and it was also disallowed as a primary buy rule because it had no stop. This hasn't worked in the sample we have.",
+    "written": "2026-12-06"
+  },
+  "M-0101": {
+    "note": "This rule uses Bitcoin “hash ribbons,” a miner-stress signal based on how quickly miners are adding computing power. The idea is that miner capitulation and recovery have historically marked better times to buy. The set-aside check failed and had only 8 trades, far too few to tell, with a large loss after fees in that tiny sample. This hasn't been established as an edge.",
+    "written": "2026-12-06"
+  },
+  "M-0102": {
+    "note": "This rule trades Solana from a 7-day reading of decentralized-exchange volume. The idea is that a burst or trend in on-chain trading activity might mark stronger or weaker demand. The set-aside check failed after fees and had only 29 trades, too few to judge well. This hasn't worked in the small sample we have.",
+    "written": "2026-12-06"
+  },
+  "M-0103": {
+    "note": "This is a tighten-only liquidity veto: it may skip or shrink a trade when the order book looks thin, and it is being logged forward rather than used as an entry. The idea is that a thin book can mean worse fills, so standing aside might reduce slippage. There is not enough data yet for a verdict. A warm-up and a frozen 60-day window were planned, and the official bar is applied only after that window closes.",
+    "written": "2026-12-06"
+  },
+  "M-0104": {
+    "note": "This is a later, filter-only version of the stablecoin-supply idea: instead of trading Bitcoin from supply growth, it would only stand aside or allow trades as a filter. The idea is the same “dry powder” story, used more cautiously. The earlier money-making version was shelved, and this later filter plan was withdrawn as a single filter. It hasn't been measured. There is not enough data to say whether the filter would have helped.",
+    "written": "2026-12-06"
+  },
+  "M-0105": {
+    "note": "This is not a trading strategy. It is shared legal, cost, and allowlist language used by other veto and filter test plans, so those plans stay consistent. It has no trades of its own and no profit-or-loss result. Think of it as house rules for other methods, not a method that buys or sells.",
+    "written": "2026-12-06"
+  },
+  "M-0106": {
+    "note": "This is a live paper-trading layer: twelve books scored hourly under the same fee rules, meant to confirm methods that already have a test plan. The idea is to see how those rules behave in real time with fake money. At the December 4 snapshot no book had reached 100 closed trades and 30 days, so all were still too small to judge. A few regular-exchange books were slightly ahead or behind after a handful of trades (for example trend-momentum about +2.9% after eight closes, hour-of-day about −2.4% after three), and several decentralized-exchange books were blocked. These are the same families as earlier catalog IDs, not a new edge.",
+    "written": "2026-12-06"
+  },
+  "M-0107": {
+    "note": "This is an audit of 13 articles and posts the Owner linked about trading bots, not a backtest family of its own. The question was whether “my bot made thousands” claims held up as a verified, reusable recipe, and none did: real money the team could trace belonged to traders’ wallets, not to a followable rule set. One public wallet was real, with a large gross figure that shrank after fees, and the strategy named in that post was unverified. Other items were hype, unverified, or made no result claim. This is a claims review, not a scored trading method.",
+    "written": "2026-12-06"
+  },
+  "M-0108": {
+    "note": "This would count the number of days since chosen anchor dates in Fibonacci numbers, as a descriptive calendar, and it was never meant to place trades. The idea is that those special day counts might cluster around turning points. It was filed as descriptive only inside the Winter-2 test plan and has not been run, so no numbers exist yet. It hasn't been tested as a trading rule, and it is not supposed to be one under that plan.",
+    "written": "2026-12-06"
+  },
+  "M-0109": {
+    "note": "This is a lower-priority Winter idea: score how coherent the price cycles are with a cepstrum-style transform instead of the usual peak rule. The idea is that a different way of measuring cycle “cleanness” might sort good setups from bad ones. It was mentioned in a review as a lower-priority idea only and has not been run. It hasn't been tested yet.",
+    "written": "2026-12-06"
+  },
+  "M-0110": {
+    "note": "This is a lower-priority Winter idea: space cycle timing by the square root of the golden ratio (about 1.272) instead of 1.618. The idea is that a milder spacing might fit market turns better. It was mentioned in a review as a lower-priority idea only and has not been run. It hasn't been tested yet.",
+    "written": "2026-12-06"
+  },
+  "M-0111": {
+    "note": "This idea would trade the weeks when Google search interest in a coin spikes. The idea is that a sudden attention shock might precede a price move. It hasn't been run. Reviewers did not clear it as a trade, and the usual free data route was blocked (the common Python library was archived, and the official API was only in an early stage), with only a modest number of signal weeks in any case. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0112": {
+    "note": "This idea would trade on announcements that a US exchange will list a coin, on the thought that a new listing can bring a burst of demand. It hasn't been run. Reviewers rejected it as a trade (an observation log was considered acceptable). The papers that were cited were about global listing events, not specifically US listings. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0113": {
+    "note": "This would read the gap between call and put implied volatility on Bitcoin options as context — a risk-reversal — rather than as a trade trigger. The idea is that options prices might show whether traders are paying up for upside or downside protection. It hasn't been run as a book; reviewers kept it as a context or forward log only. A cited paper figure was a weak statistical relationship with no costs modelled, and that is not our test. There is no trading result here.",
+    "written": "2026-12-06"
+  },
+  "M-0114": {
+    "note": "This would use the average cost basis of short-term Bitcoin holders as a support or resistance line — a price where recent buyers might defend or give up. The idea is that this on-chain average can act like a magnet or a floor. It hasn't been run. The usual data source needed a login and was not available, so reviewers treated it as not testable until the data can be obtained. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0115": {
+    "note": "This is a filter-only idea: stand aside from new entries when social chatter looks euphoric. The idea is that crowded excitement might be a poor moment to join. It hasn't been run. There was no free history for the measure, and Reddit could not be scraped, so reviewers treated it as not testable until a data route exists. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0116": {
+    "note": "This would check whether Polymarket odds move before crypto prices do, on the idea that those markets might “lead” the coin. It hasn't been run. Reviewers found no evidence for a lead and rejected it as a trade; the relationship, if any, looked likely to be coincident (they move together). A separate forward paper study of prediction-market bets is M-0081. There are no results for this lead-lag idea.",
+    "written": "2026-12-06"
+  },
+  "M-0117": {
+    "note": "This idea would widen or tighten a limit-order spread depending on a Fear & Greed reading, rather than using the index as a buy-or-sell trigger. The idea is that jittery or euphoric days might deserve a wider posted price. It hasn't been run as a trade book. Reviewers kept it as a shrink-only, context-style idea, and an earlier statistical estimate was not a passing trading result. There is no finished profit-or-loss figure here.",
+    "written": "2026-12-06"
+  },
+  "M-0118": {
+    "note": "This is a read-only sample of about 90,000 public Coinbase and Kraken trade prints, showing what “pulse” features look like in raw trades: clustered timestamps, 10-second rhythm, same-size streams, and one-minute buy/sell imbalance. It is a method demonstration, not a trading test; reviewers accepted the demo and rejected using those sample numbers for trading. One illustration: most Bitcoin prints shared a timestamp or sat in a multi-print stamp, and 10-second labels were almost all “ragged,” not clockwork. Burst scores in that sample used the full-sample average, so they are not evidence of an edge. This has not been shown to make money.",
+    "written": "2026-12-06"
+  },
+  "M-0119": {
+    "note": "This is a planned, not-yet-run test that would use pulse features (rush-order spikes, forced-flow scores, lagged imbalance, same-size drips) only as vetoes or pauses, not as entry signals, on public trades from approved venues. The idea is that those flags might help a book stand aside at poor moments. It hasn't been tested yet. A feasibility note said trades are free to pull, but there are no free historical top-of-book quotes, so at least 20 days of live quote logging would be needed before the later check can run once. There are no results yet.",
+    "written": "2026-12-06"
+  },
+  "M-0120": {
+    "note": "This is a pilot of a described Winter harmonic rule: take a long price window, keep the strongest repeating waves, and project them forward; later versions add a golden-ratio filter or move to 4-hour bars. The idea is that those harmonics can forecast the next move. No version showed evidence of an edge, and all were underpowered (for example 17 trades in one holdout, and 15 to 75 in another). One daily version was also degenerate (almost every trade used the same 50-day hold), and a simple always-long comparison did better. This hasn't worked so far in the small samples we have.",
+    "written": "2026-12-06"
+  },
+  "M-0121": {
+    "note": "This is not a trading strategy. It is a descriptive re-cut of already finished tests, labelling each trade by whether that coin had been rising, sideways, or falling over the prior 90 days, and by calendar era, then showing results before and after fees. The Owner asked whether strategies lost because crypto crashed, or whether they would have looked different in a steady rise or a sideways market. In this cut, fees explained more of the losses than crashes: many books were slightly ahead before fees in every mood and behind after typical exchange costs, though crash years still hurt even before fees. It is a hindsight label for reading old tests, not a trading rule of its own.",
+    "written": "2026-12-06"
+  },
+  "M-0122": {
+    "note": "This ranks venues by all-in cost — fee plus spread plus any subscription — for Bitcoin, Ethereum, and Solana at monthly budgets from $50 to $10,000 and for one-time buys, and it also checks break-even sizes for several plus plans. It is a cost comparison, not a trading method. The lowest measured or published Bitcoin costs in that write-up included Cash App Auto Buy, Binance.US Advanced taker, Strike recurring, Bitstamp USA taker, and Schwab. No subscription cost less than the cheapest no-subscription option at the budgets that were modelled; against the same venue, some plus plans broke even only at several hundred to a few thousand dollars a month. Unmeasured spreads are shown as lower bounds, not as invented numbers.",
+    "written": "2026-12-06"
+  },
+  "M-0123": {
+    "note": "This plan makes one recurring buy per week at 1 AM Mountain Time, testing each weekday Monday through Sunday against buying on the 1st, buying on the 1st and 15th, and a every-other-week schedule. The idea is that a particular weekday might be a slightly better habit than the monthly 1st. No weekly weekday beat the monthly plan on the official after-fee comparison in either the earlier stretch or the later check period. Sunday was the least-bad weekday in the earlier stretch and still did not beat the monthly plan; in the later period the Sunday weekly plan lost a bit more than a thousand dollars and was almost the same as the monthly plan (a few dollars worse). Changing the weekday has not shown a reliable edge so far.",
+    "written": "2026-12-06"
+  },
+  "M-0124": {
+    "note": "This is a descriptive comparison, not a pass-or-fail test: it lines up six strategies that were ahead before fees in the market-conditions report, plus quieter twins of those rules, against lump-sum buy-and-hold and the recurring-buy calendars. The idea was to see whether “looked good before fees” still looks good after costs next to simple holding and monthly buying. On the official fee row, none of the 12 books met even an information-only strength bar, and over the full window every book finished negative after fees, while a lump-sum Bitcoin buy from the earlier start date was far ahead. A few books were ahead of lump-sum in the later basket comparison, which is a note, not a pass. Being ahead before fees has not, in this cut, translated into beating simple holding after fees.",
+    "written": "2026-12-06"
+  },
+  "M-0125": {
+    "note": "This is a crypto analog of Dow Theory confirmation: two related series — classically two market averages; here, often Bitcoin and Ethereum — are expected to make new highs or lows together before a trend change is treated as confirmed. The idea is that a move seen in both markets is more convincing than a move in only one. It hasn't been tested yet in this catalog. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0126": {
+    "note": "A failure swing, in the older price-chart sense, is a failed attempt to exceed the last peak (or to hold the last low), followed by a close through the swing in between, treated as a reversal. (This is not the same as the later RSI “failure swing.”) The idea is that a missed new high or low shows the prior trend is losing its grip. It hasn't been tested yet in this catalog. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0127": {
+    "note": "This watches prior swing highs and lows as a ceiling or a floor. Once the price closes through that level, the same line is then watched as the opposite — broken resistance as support, and the reverse. The idea is that old turning points stay in traders’ memory and often get tested again from the other side. It hasn't been tested yet as a swing-level role-reversal rule. A related test of round psychological prices (M-0039) has not worked so far, and there are no results for this swing-level version yet.",
+    "written": "2026-12-06"
+  },
+  "M-0128": {
+    "note": "This method draws a line under a series of rising lows, or over a series of falling highs, and watches what happens when the price comes back to that line or closes through it. Two touches are treated as a draft line; a third touch is the usual confirmation. The idea is that those lines mark where buyers or sellers have repeatedly stepped in. It hasn't been tested yet as a drawn-line rule in our catalog; a different trend-following system we did test (M-0011) lost money after fees. A public bitcoin test by someone else reported a strong recent window and a weaker full-period window and looked sensitive to settings; that is not our test.",
+    "written": "2026-12-06"
+  },
+  "M-0129": {
+    "note": "After a first trendline breaks, this method draws flatter lines from the same starting area, like a fan; a close through the third line is treated as the reversal. This is not the same as Fibonacci fans. The idea is that each broken line shows a weakening trend, and the third break confirms the turn. It hasn't been tested yet in this catalog. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0130": {
+    "note": "This idea judges a trend by the slope of its line: a mid-range slope is often treated as more sustainable than a very steep or very flat line, and on point-and-figure charts 45-degree lines are drawn by construction. The idea is that a “too steep” rise may not last, and a nearly flat line may be a weak trend. It hasn't been tested yet. Literal screen degrees depend on how the chart is scaled, so any later test would need a locked percent-per-day slope instead of a line measured with a protractor. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0131": {
+    "note": "A trend channel adds a parallel “return” line opposite the basic trendline, so price is watched as it travels in a band. Falling short of the far line is widely treated as a warning, a break of the basic line as a reversal, and a break of the far line as acceleration. The idea is that markets often swing between two parallel boundaries while a trend is intact. It hasn't been tested yet in this catalog. A related quiet-then-breakout rule we did test (M-0092) did not pass and had too few trades to tell much.",
+    "written": "2026-12-06"
+  },
+  "M-0132": {
+    "note": "After a swing, this idea watches pullbacks near one-third, one-half, or two-thirds of that move. The halfway retracement is the older Dow observation, not a Fibonacci number. The idea is that markets often give back a familiar fraction of a prior move before continuing. It hasn't been tested yet as a 1/3–1/2–2/3 set. It is a close cousin of our 61.8% Fibonacci bounce tests (M-0035 through M-0037), which have not worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0133": {
+    "note": "This plots horizontal lines at 38.2%, 50%, and 61.8% (some charts also show 23.6% and 100%) between two swing extremes, and treats them as alert zones for a possible bounce or stall. The idea is that those fractions, some from the Fibonacci sequence and the 50% line from the older halfway observation, are widely watched turning areas. A close form has already been tested: the 61.8% bounce on 4-hour, daily, and weekly bars (M-0035 through M-0037) has not worked so far. The broader 38/50/62 zone and the 38% or 50% lines have not been run as their own book yet. Other Fibonacci/phi price-level tests in this catalog also have not worked so far.",
+    "written": "2026-12-06"
+  },
+  "M-0134": {
+    "note": "Speed resistance lines are drawn from the start of a trend through the one-third and two-thirds marks of the vertical move, then used like rising or falling support and resistance; once broken, they are often watched as the opposite. The idea is that a trend has a “speed,” and those diagonal fractions mark where it may pause or fail. It hasn't been tested yet in this catalog. No solid public crypto backtest turned up in the public-source study either. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0135": {
+    "note": "An internal trendline is cut through the price action so that it touches as many highs and lows as possible, then watched as support or resistance. That is more subjective than a line drawn only along the extremes. The idea is that a line running through the “middle” of the action may be a better reference than the outer envelope. It hasn't been tested yet, and a later test would need a locked, mechanical fitting rule or the result would not be repeatable. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0136": {
+    "note": "A reversal day is a wide-range session that makes a new high or low and then closes the other way, especially on heavy volume. A heavy-volume washout of that kind is often called a selling climax: the idea is that weak holders have given up, and a bounce may follow. It hasn't been tested yet as a bar-chart rule in this catalog. Pulse and volume-buying methods we have tested are a different idea and, in the finished books, have not shown a reliable after-fee edge. There are no results for this climax-bar version yet.",
+    "written": "2026-12-06"
+  },
+  "M-0137": {
+    "note": "A double top is two similar peaks after an uptrend; a double bottom is two similar lows after a downtrend. These patterns are widely treated as confirmed only when the price closes through the “neckline” in between. The idea is that a second failure at the same area shows the prior trend has stalled. It hasn't been tested yet in this catalog. A public bitcoin test of the related head-and-shoulders pattern, by someone else, trailed holding in the windows they showed; that is not this method and is not our test.",
+    "written": "2026-12-06"
+  },
+  "M-0138": {
+    "note": "Point-and-figure charts plot prices as columns of X (up) and O (down), ignoring time and small moves. A common signal is a column that exceeds the prior column of the same type. The idea is that filtering out small noise and the clock might make breakouts cleaner. It hasn't been tested yet in this catalog. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0139": {
+    "note": "This idea says a major, a secondary, and a near-term trend can run at once. The weekly or monthly chart is used to read the larger direction, and a daily rule is then taken only when it agrees, on the thought that trading with the larger tide may avoid fighting the main trend. It hasn't been tested yet as a filter in this catalog. A separate descriptive cut (M-0121) shows how already-run methods behaved in rising, sideways, and falling windows; it does not itself trade a higher-timeframe rule. There are no results for this confirmation filter yet.",
+    "written": "2026-12-06"
+  },
+  "M-0140": {
+    "note": "This is a confirmation filter: it expects volume (and, on futures or perpetuals, open interest) to expand with the main trend and on breaks, and it treats a light-volume break as less convincing. The idea is that a move on heavy participation is more likely to last than a move on a quiet book. It hasn't been tested yet as a confirmation filter. Pulse and whale-volume methods in this catalog ask different questions. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0141": {
+    "note": "This is a chart-scale setting, not a stand-alone signal: the same locked swing points are drawn on a log (percentage) price scale and on an ordinary arithmetic scale, to see whether the scale changes the after-fee result of a trendline or channel rule. The idea is that on assets with huge multi-year swings, a log scale can make long-term lines sit very differently. It hasn't been tested yet. It is meant to be paired with the drawn-line methods (such as M-0128 and M-0131), not used on its own.",
+    "written": "2026-12-06"
+  },
+  "M-0142": {
+    "note": "This is a shared testing harness, not a trading rule. It runs four quality gates on a candidate rule — including in-sample checks, a walk-forward check, and shuffled-data comparisons — plus the team’s usual statistical guards. The idea is to catch rules that only look good by chance before they are treated as promising. It has been checked on synthetic data only, not yet on real prices: in those controls, a random-sign rule almost never passed all four gates, a moving-average grid on meaningless series passed none, and a planted real drift often did pass. It hasn't been used to score a live market strategy yet.",
+    "written": "2026-12-06"
+  },
+  "M-0143": {
+    "note": "This rule would go long (or long and short) when a fast exponential moving average of daily closes sits above a slower one — a classic “crossover,” including a 20-day versus 50-day version. The idea is that the faster average crossing the slower one marks a shift in trend. It hasn't been tested yet. A test plan and trade-count notes are on file, but no results have been run. A different trend rule we already tested (M-0011) lost money after fees; that is a cousin, not this daily crossover book.",
+    "written": "2026-12-06"
+  },
+  "M-0144": {
+    "note": "This is a Donchian breakout on daily bars: go long when the price closes above the highest close of the past N days, and go flat or short when it closes below the lowest, with N ranging from 12 to 120 days. The idea is that a new high or low after a quiet stretch may continue. It hasn't been tested yet in this catalog. A test plan and trade-count notes are on file; some slower versions may have too few trades to judge. A public walk-through of a similar rule, by someone else, did not pass its own shuffle test; that is not our result.",
+    "written": "2026-12-06"
+  },
+  "M-0145": {
+    "note": "This “time-series momentum” rule holds a coin when its own trailing return over a window of 30 to 365 days is positive, and sizes the position so a jumpy coin gets a smaller stake (a 40% annual volatility target with a 1x cap). The idea is to stay with a coin’s own medium-term trend and to take less size when swings are large. It hasn't been tested yet in this catalog. A test plan and trade-count notes are on file, but no profit-or-loss results have been run.",
+    "written": "2026-12-06"
+  },
+  "M-0146": {
+    "note": "This planned screen would use Kraken Bitcoin and Ethereum taker-flow flags — bursts, clockwork gaps, burst-intensity scores, concentration, and lengthening gaps — only as vetoes or skips, not as buy signals. The idea is that those flags might precede worse short-term outcomes, so a book could stand aside. It hasn't been run yet. Review cleared a backtest-only, descriptive screen that cannot lead to paper trading, and the window is short (14 days, two coins), so a later check is expected to have too few events for a firm verdict. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0147": {
+    "note": "This is a planned negative filter on new pump.fun coins: it would flag a launch when the developer wallet was funded only seconds before the token was created, or when that wallet and its two funders are all brand-new and first seen together. The idea is that a throwaway funding chain may mark a higher-risk launch. It is a classification screen only (does a flagged coin end up high-risk more often?), not a money book, and it hasn't been run yet. Review cleared a backtest-only screen that cannot produce a money verdict, and the later check is expected to have too few flagged cases to judge well. There are no results to report.",
+    "written": "2026-12-06"
+  },
+  "M-0148": {
+    "note": "This is a quick practice copy of the funding-rate study, run only on the training years so we could see early whether it was working. Funding-rate trading means holding a position that collects the small fee one side of a futures market pays the other. In this quick check every version had too few independent trades to judge, and plain buy-and-hold was far ahead over the same years. It only counts as a cross-check against the official run, and the short-selling parts aren't something the Owner can trade."
+  },
+  "M-0149": {
+    "note": "This one waits for a strong uptrend, then buys when price pulls back about 38% of the latest climb, but only while price is above its 50-day average. It sells at the old high, or cuts the loss if price falls further, or gets out after 15 days. It's queued for testing on Bitcoin and Ethereum daily charts, and over ten years there are only a few dozen of these setups, so the sample may be too small to judge."
+  },
+  "M-0150": {
+    "note": "This one waits for a jump of at least 6%, then buys the first time price drops back into the 'golden pocket', the zone 61.8% to 65% of the way back down that jump. It aims for the previous high and cuts the loss if price keeps falling past the 78.6% level. Published crypto studies so far found price doesn't stop at these Fibonacci levels more often than at nearby ones. It's queued for testing."
+  },
+  "M-0151": {
+    "note": "This isn't a new strategy. It takes strategies we've already tested and tries the same rules with different timing, such as checking weekly instead of daily, or buying at the next open instead of the close. Each version will be reported as one line saying whether the timing change made the original better or worse per $1,000 after fees."
+  },
+  "M-0152": {
+    "note": "This runs the same seven chart strategies from the Owner's study batch on 20 coins and on 4-hour charts as well as daily ones, because Bitcoin and Ethereum alone don't give enough trades to judge them. It's kept separate from the original test, so it adds evidence without replacing or reshaping the original results."
+  }
+}

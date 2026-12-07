@@ -1,0 +1,2 @@
+book,strategy,row,block,coin,side,entry_t,exit_t,entry_utc,exit_utc,entry_px,exit_px,notional,eq_entry,gross_usd,cost_usd,net_usd,gross_ret,net_ret,gross_ret_on_eq,net_ret_on_eq,reason,scored,asset,entry_mst
+C3,C3,BUS_TT,full,SOL,long,1623945600,1796367600,2021-06-17 16:00 UTC,2026-12-04 07:00 UTC,40.5,67.62,999.6509218980732,1000.0,669.3958765895247,0.9319092439586765,668.4639673455661,0.6696296296296298,0.6686973949629631,0.6693958765895247,0.668463967345566,end_sale,True,SOL,2021-06-17 10:00 MDT

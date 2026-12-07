@@ -1,0 +1,395 @@
+                                      Terms of Service Deribit
+
+These Terms of Service were prepared in the English language. In case of any conﬂict, discrepancy or
+ambiguity between the English version and any translated version, the English version will prevail.
+
+These Terms of Service apply to the Website and all of your use of the Website and your use of any of
+our services (including -without limita on- any trade in the Products) oﬀered by Deribit. Please read
+these Terms of Service carefully before you use the Website or any of our services. If you have any
+ques ons, please contact us by sending an email to [email redacted]. By accessing and using the
+Website and/or using any of our services in any manner, you acknowledge that you have read,
+understood and agree to these Terms of Service.
+
+Ar cle 1. Deﬁni ons
+1.1. Capitalized terms in these Terms of Service shall have the following meaning:
+
+Account: the account(s), including main account(s) and any subaccount(s), which are opened by
+Deribit for users to record on the Pla orm their usage and balance of Products, Cryptocurrency,
+transac ons, asset (changes) and basic informa on;
+API: an Applica on Programming Interface with the Pla orm that enables you to externally manage
+your Account and trade Products;
+Cryptocurrency: Bitcoin, Ethereum, and/or any other digital currency that can be used to trade
+Products on our Pla orm;
+Deribit: DRB Panama Inc, a corpora on incorporated under the laws of the Republic of Panama,
+registered at the (Mercan le) Record No 155684990, Panama City, Republic of Panama. Hereina er
+also referred to as “we”, or “us”;
+Derived Data: any data, indices, reference prices or other commercial data services, in each case,
+which are created par ally or wholly by processing, changing, or combining Market Data (including
+with other data) in a way that (i) does not allow the Market Data to be revealed, determined, or
+reverse engineered from the resul ng data; and (ii) does not allow the resul ng data to be used
+substan ally as a subs tute for the Market Data;
+Intellectual Property Rights: all intellectual property rights and related rights such as copyright,
+trademarks, patents, (un)registered design rights, trade names, logos, database rights and
+neighboring rights, as well as rights to know-how and sui generis intellectual property rights;
+Mark Price: the Mark Price of an op ons contract is the current value of the op on as calculated by
+the Deribit risk management system, at its absolute discre on;
+Market Data: any data concerning the trading of our Products, including but not limited to prices,
+indices, volume and posi ons that are made available by us via our Pla orm (including, without
+limita on, through the API);
+Order: an oﬀer to trade a speciﬁc number of Products against a speciﬁc value, which oﬀer is added
+to the Order book un l it is accepted (matched to another Order) or cancelled;
+Pla orm: the applica on and underlying infrastructure made available by us which you can access
+remotely and where you can access your Account and trade Products;
+Posi on: an outstanding commitment you have in connec on with the Product(s) you have traded
+on the Pla orm;
+Products: all Cryptocurrency deriva ve contracts, such as futures, op ons and perpetual swaps, that
+can be traded on our Pla orm;
+Terms of Service: these general terms and condi ons, which apply to (the use of) our Website and
+all agreements concluded between you and us;
+Trade: when an Order is (partly) matched to another Order (accepted);
+Wallet: the digital storage vault managed and made available by us where you can store
+Cryptocurrency to be used to trade Products and/or to post collateral for Trades;
+Website: www.deribit.com and all underlying pages.
+Ar cle 2.     General
+2.1. Risks: With our Pla orm, we oﬀer you a tool to sell or buy Products for your own account and
+at your own risk. You acknowledge, agree and accept that trading Products entails a high ﬁnancial risk
+and that there is addi onal counterparty risk because our Products are deriva ve contracts. You have
+the necessary experience and knowledge to understand the risks involved in our Products. You should
+carefully assess whether your ﬁnancial situa on and tolerance for risk is suitable for buying, selling or
+trading Cryptocurrency and our Products. You may lose all of the funds in your Account.
+
+2.2. No advice: At no me should any informa on provided in these Terms of Service or on our
+Website be construed as ﬁnancial advice or investment advice. We do not provide any opinion on the
+merits of any par cular investment. Any informa on provided is for educa onal purposes and to
+keep investors informed of prices, ranges, and vola lity of Cryptocurrency. In addi on, we do not act
+as your broker, intermediary, agent or advisor in any ﬁduciary capacity.
+
+2.3. None of the services of Deribit amount to any marke ng, promo on or oﬀer for any product
+or investment to you or any third party. You are solely responsible for any losses, damages or costs
+resul ng from your reliance on any data or informa on that Deribit may provide. You will make your
+own independent decision to access or use our Website and/or Pla orm.
+
+2.4. Restricted jurisdic ons: The access or use of our Pla orm and the services we oﬀer is not
+allowed if you are located, incorporated or otherwise established in, or a resident of: (i) the United
+States of America; (ii) the Republic of Panama; (iii) any other jurisdic on designated as a restricted
+area on our Website (as amended from me to me); (iv) a jurisdic on where it would be illegal for
+you to access or use our Pla orm or use our services; or (v) a jurisdic on where it would be illegal for
+us to provide you access to our Pla orm or use our services. If you are a resident of or are opera ng
+from a restricted jurisdic on, as deﬁned in this ar cle, we have the right to terminate your Account
+with immediate eﬀect, without us being liable for any damages this might entail.
+
+2.5. Updates: Our Terms of Service may be changed from me to me. We will no fy you about
+important amendments to our Terms of Service in advance on our Pla orm and/or per email. The
+amended Terms of Service will apply to our legal rela onship at the earliest of: when you accept the
+amended Terms of Service; when you keep using our Pla orm a er you have been informed about
+our updated Terms of Service; or one month a er our no ﬁca on of the amended Terms of Service. If
+you do not agree with the amended Terms of Service, your sole remedy is to terminate the use of the
+Pla orm and our services.
+
+Ar cle 3.    Our Pla orm
+
+3.1. Availability: We will do our utmost to ensure that the Pla orm is available at all mes, but we
+may not always be able to prevent down me or limited func onality of the Pla orm. You agree and
+accept that i) we do not guarantee the con nuous availability of the Pla orm; and ii) the Pla orm has
+the func onality as available during your use ( ‘as is’). We will remedy any bugs and other defects and
+make available updates of the Pla orm at our sole discre on and on a best eﬀorts basis.
+
+3.2. Unavailability errors: As the use of our Pla orm is at your own risk, you acknowledge that we
+are not responsible for any errors, delays, communica on failures and other malfunc ons of the
+Pla orm, and that the consequences of such malfunc ons shall be for your own account.
+
+3.3. Changes and restric ons: We are at any me en tled to i) make func onal, procedural or
+technical changes or improvements to the Pla orm; and ii) to (temporarily or permanently) limit or
+remove func onali es of the Pla orm, terminate the Pla orm en rely or to restrict the use of the
+Pla orm, without becoming liable to you.
+
+3.4. Accuracy of informa on: We do our utmost to oﬀer correct and up to date informa on on our
+Pla orm, including – without limita on - market informa on. However, you acknowledge and accept
+that such market data may not be accurate and that the use of the market data when trading
+Products shall be at your own risk.
+
+Ar cle 4.    Your Use of our Pla orm
+4.1. Account: To be eligible to use our Pla orm, you need to create an Account by submi ng the
+details requested in our Account crea on form. You warrant that the informa on you provide is
+correct and up to date and you will no fy us of any material changes to the informa on you have
+provided us when applying for an Account.
+
+4.2. Veriﬁca on: You acknowledge and accept that we may be required to perform addi onal
+checks from me to me to verify your iden ty and the business rela onship, including, but not
+limited to, by means of a copy of a valid iden ﬁca on document and/or proof of residen al address.
+You warrant that the informa on you disclose in this respect is at all mes correct, authen c and up
+to date. We reserve the right to suspend, terminate or limit your right to use the Pla orm (which may
+include imposing trading limits) un l we have veriﬁed your iden ty or if the results of our iden ty
+veriﬁca on process give rise to such measures.
+
+4.3. Creden als: The login creden als to access your Account are strictly personal. You are solely
+responsible to keep your login creden als, 2FA-tokens, and other Account login details conﬁden al. It
+is your responsibility to contact us immediately when you suspect unauthorized use of your login
+creden als or your Account.
+
+4.4. Use of your Account: You are at all mes responsible and liable for any use of your Account,
+including (unauthorized) trading ac vity by a third party. You acknowledge and accept that we may
+not be able to undo transac ons executed by a third party through your Account.
+
+4.5. Using the Wallet on our Pla orm is at all mes at your own risk. We are not liable for loss of
+Cryptocurrency stored in your Wallet or transferred to or from your Wallet, including, but not limited
+to, unauthorized access by a third party, loss or viola on of your private key or transferring Bitcoin to
+an Ethereum address.
+
+4.6. Use of Market Data: The use of Market Data and/or Derived Data is for personal use only. You are
+not allowed to aggregate, resell, publish, forward or in any other way process Market Data and/or
+Derived Data (except for personal use) without explicit approval from us. In case you wish to make
+use of this Market Data and/or Derived Data for any non-personal use, please contact
+[email redacted].
+
+Ar cle 5.   Products
+5.1. Products: You can only trade the Products that are available for trading on our Pla orm at the
+ me you use the Pla orm. We reserve the right to add and remove Products to and from our
+Pla orm at our sole discre on. Although we will do our best to inform you mely before removing a
+Product from our Pla orm, we reserve the right to do so without prior no ce.
+
+5.2. Cryptocurrency: The Cryptocurrency we support for the Products we oﬀer may change from
+ me to me. We reserve the right to terminate support of a Cryptocurrency on our Pla orm at our
+sole discre on. Although we will do our best to inform you mely before removing a supported
+Cryptocurrency from our Pla orm, we reserve the right to do so without prior no ce.
+5.3. Consequence of removal: If we remove a Product or Cryptocurrency from our Pla orm, any
+outstanding Order will be cancelled. You will be given the opportunity to withdraw the
+Cryptocurrency from your account.
+
+5.4. Product terms & policies: Addi onal terms and contract speciﬁca ons per Product apply,
+which terms and policies are available in the Knowledge Base on our Website. By placing an Order,
+you accept the terms and contract speciﬁca ons that apply to the relevant Product.
+
+5.5. Funds: You can only place an Order if you have suﬃcient funds in your Wallet or have a
+suﬃcient margin balance available for trading. From me to me, at our sole discre on, we are
+en tled to adjust margin requirements that may result in a diﬀerent available margin balance.
+
+Ar cle 6.  Trading
+6.1. No refunds: Placing Orders and making Trades is at your own risk. Any Trade you make,
+whether on purpose or by mistake, is ﬁnal and cannot be reversed. No refund of any Trade shall take
+place.
+
+6.2. Reversing/adjus ng Trades: We reserve the right to reverse a Trade or adjust the price of a
+Trade that we regard as being abnormal in respect of the price level to be expected from an orderly
+market, without being liable for any damages resul ng from such reversal or adjustment.
+
+6.3. Trading pause: We reserve the right to halt or limit the possibility to place Orders or make
+Trades on the Pla orm, without being liable for any damages resul ng from hal ng or limi ng
+trading.
+
+6.4. Trading restric on: We reserve the right to (i) limit your right to place Orders; (ii) cancel
+Orders; and/or (iii) par ally or en rely close any or all of your Posi ons. The la er includes, but is not
+limited to, a Posi on that is proﬁtable and/or a Posi on that does not breach any margin
+requirements. We can do this -without limita on- in order to reduce or close counterparty Posi on(s)
+that have breached the margin requirements. We are not liable for any damages that you might incur
+due to such measures. In the event we close any Posi on of you on basis of this clause, we can
+determine the price you will receive for the Product of which the Posi on is closed at our sole
+discre on, but in principle, this will be the Mark Price.
+
+6.5. Forced deleveraging: Under extreme market circumstances, in order to protect the integrity of
+Deribit and the Pla orm, we reserve the right to par ally or en rely close your Posi on(s) to be able
+to close posi ons of counterpar es to help prevent counterparty bankruptcies, where the liquidity in
+the market is not enough to take over posi ons of counterpar es that are on the verge of bankruptcy
+or already bankrupted. (Bankruptcy is deﬁned in 6.7 below). In the event we close any Posi on on
+basis of this clause, we can determine the price you will receive for the Product of which the Posi on
+is closed at our sole discre on, but in principle this will be the Mark Price. In case of liquida on on
+basis of this clause 6.5, whether or not any compensa on from the Insurance Fund will be provided
+will be determined by us at our sole discre on.
+
+6.6. Liquida on: If your available funds are insuﬃcient for your Posi on(s), then your Posi on(s)
+will be incrementally closed against the then-available prices in the market un l your funds are
+suﬃcient for the remainder of your Posi ons, in accordance with the applicable terms and policies for
+the relevant Product.
+
+6.7. Bankruptcy: If your Posi ons have been liquidated and the amount of Cryptocurrency in your
+Wallet is insuﬃcient to cover your (addi onal) losses, your Account is bankrupt. We will reset the
+balance of the relevant Cryptocurrency in your Account to zero by transferring funds from the
+Insurance Fund to your account.
+
+6.8. Insurance Fund: The fund that will be used to cover for losses of bankruptcies. The balance of
+the Insurance Fund and terms that apply are available on our Website. If bankruptcies in a session
+deplete the Insurance Fund, any further losses will be covered by proﬁts made by traders on the
+Pla orm on a pro-rata basis. In such a case, all winning traders of a session would get taxed a
+percentage on their proﬁts to cover for the bankruptcies of other Accounts.
+
+Ar cle 7.   API
+7.1. Use & Availability: you acknowledge and accept that the API may not be available at all mes.
+We are not responsible for any wrong Orders or other incorrect ac ons on our Pla orm when using
+our API.
+
+7.2. Costs: Upon no fying you in advance, we are en tled to amend the fees that apply to the use
+of our API.
+
+7.3. Discon nua on: We reserve the right to, without prior no ce, terminate the support of the
+API and to limit or suspend the func onality thereof.
+
+Ar cle 8.    Fees & Withdrawals
+8.1. Fees: You acknowledge and agree that fees will apply when you use our Pla orm. Depending
+on the type of Trade you conclude on our Pla orm, we will charge a transac on fee or grant a
+transac on rebate, which will be deducted from or added to the value of the Trade. The applicable
+fees and rebates per Product and per type of Trade may be amended from me to me and are
+available on our Website.
+
+8.2. Withdrawal: You may withdraw your available Cryptocurrency from your Wallet, provided that
+i) your withdrawal request exceeds the minimum withdrawal requirement as communicated on the
+Pla orm; and ii) your available margin balance remains suﬃcient to uphold your Posi ons. The fee for
+a withdrawal depends on the current state of the network of the Cryptocurrency. We are not
+responsible, nor liable, for any fees that may apply to your withdrawal request or otherwise alienate
+Cryptocurrency from your Wallet. Except as required by facially valid court order, we will not sell,
+transfer, loan, hypothecate or otherwise alienate or encumber Cryptocurrency in your Wallet unless
+speciﬁcally agreed with you.
+
+8.3. Delay: You acknowledge and accept that we may not be able to immediately execute any
+withdrawal request (for instance due to oﬄine storage of Cryptocurrency). We use our best eﬀorts to
+execute a withdrawal request within 48 hours. We are not liable for any damages incurred due to a
+delay in execu ng your withdrawal request.
+
+8.4. Withdrawal freeze: We may suspend a withdrawal request and/or limit your right to withdraw
+Cryptocurrency for a period of me, for instance, if we are required to inves gate a request or
+suspect a viola on of these Terms of Service, applicable law or other applicable terms, or to comply
+with the terms of any facially valid subpoena or other judicial order.
+
+Ar cle 9.    Liability
+9.1. Limita on of liability: If we are liable as a result of an a ributable breach of our obliga ons, an
+unlawful act or otherwise, our liability will be limited to compensa on of only your direct damages to
+a maximum of the fees paid by you to us during the six (6) month period prior to the cause of such
+liability.
+9.2. Indirect damages: Any liability of us for damages other than direct damages (“indirect
+damages”), including – but not limited to – consequen al damages, loss and/or damage of data, loss
+of proﬁts, business opportunity, revenue or goodwill as well as lost Trades or sales, is excluded.
+
+9.3. Unavailability: We are not liable for any damages you may incur due to (parts of) the Pla orm
+or the API being (temporarily) unavailable.
+
+9.4. No limita on: The limita ons and exclusions of liability men oned in the preceding
+paragraphs of this ar cle will lapse if and in so far as the damages are the result of our inten onal or
+wilful recklessness.
+
+9.5. No ce of liability: In no event, we shall be liable to pay any compensa on for your damages
+before you have reported the damages to us in detail. Any claim for compensa on will lapse if you
+have failed to report such claim to us within three months a er such damages arising.
+
+Ar cle 10. Force Majeure
+10.1. Force Majeure: any event beyond our reasonable control, such as – but not limited to – ﬂood,
+extraordinary weather condi ons, earthquake, or any other Act of God, ﬁre, war, insurrec on, riot,
+labour dispute, accident, the ac on of government, failure of our suppliers to comply with their
+obliga ons, a communica ons failure (including internet), power failure, or equipment or so ware
+malfunc on shall qualify as a “Force Majeure Event”.
+
+10.2. Excused Performance: Any non-performance from our side that is the result of a Force Majeure
+Event shall not be a ributable to us.
+
+10.3. No liability: We shall not be liable for any damages which we could not prevent due to a Force
+Majeure Event.
+
+Ar cle 11. Warran es & Indemniﬁca on
+11.1. Your warran es: when using your Account and/or the Pla orm you represent and warrant
+that:
+
+a. you have accepted our Terms of Service;
+b. you are at least 18 years old (or at least the age to enter into legally binding contracts in your
+jurisdic on, when higher) and have the capacity to create an Account and use the Pla orm;
+c. you are not a resident or representa ve of an en ty in the sense of ar cle 2.4 of these Terms of
+Service;
+d. if you are using our Pla orm on behalf of your organiza on, you are authorized to do so. The
+relevant organiza on will be liable for your ac ons, including any breach of these Terms of Service;
+e. you, or any party aﬃliated to you, are not in any way sanc oned by or under inves ga on in
+rela on to an -money laundering laws, counterterrorism ﬁnancing laws, an -corrup on laws,
+economic sanc ons laws or related regula ons;
+f. you will not use the Website or API in any way that causes, or may cause, damage to the Website,
+the Pla orm or impairment of the availability or accessibility of the Website and/or the Pla orm, or
+in any way which is unlawful, illegal, fraudulent or harmful, or in connec on with any unlawful, illegal,
+fraudulent or harmful purpose of ac vity;
+g. you will not use the Website or API to copy, store, host, transmit, send, use, publish or distribute
+any material which consists of, or is connected to, any spyware, computer virus, Trojan horse, worm,
+keystroke logger, rootkit or other malicious computer so ware;
+h. you will not perform any (distributed) denial of service or other malicious a acks, or conduct any
+systema c or automated data collec on ac vi es (including without limita on scraping, data mining,
+data extrac on and data harves ng) on our systems;
+i. you will only deposit in your Account, trade and withdraw Cryptocurrency from your Account
+that are your own and that have been legally obtained by you;
+j. the Cryptocurrency deposit addresses and withdrawal addresses you have provided to us are
+your own and that you have full control over these addresses;
+k. you are aware of the risks using our Pla orm, including, but not limited to, high vola lity risk of
+Cryptocurrency and the fact that you may lose all your Cryptocurrency in your Account if the market
+moves against you;
+l.   you will at all mes comply with applicable laws and regula ons;
+m. you have knowledge and experience in trading the Products we oﬀer and are aware of the risks
+related to our Pla orm and services, including losing all the Cryptocurrency you deposit in your
+Wallet;
+n. you will not be involved or ini ate any form of market manipula on, including spooﬁng orders or
+otherwise;
+
+and the informa on and documents you provide are correct, genuine and up to date.
+
+11.2. You shall indemnify, hold harmless and defend us from any claim, demand or penalty
+(including -without limita on- a orneys’ fees and any ﬁnes, fees, or penal es imposed by any
+regulatory authority) arising out of or in connec on to your use of the Pla orm, breach of these
+Terms of Service, your viola on of any law, rule, regula on or the rights of any third party.
+
+Ar cle 12. Privacy
+12.1. Use of personal data: You warrant that the personal details you provide to us are at all mes
+correct and up to date. We will at all mes process your personal data in accordance with our Privacy
+Policy. You authorize us to process your personal informa on in accordance with our Privacy Policy.
+
+Ar cle 13. Intellectual Property Rights
+13.1. Ownership: The Intellectual Property Rights in rela on to our Pla orm, are held by us or our
+licensor(s). Nothing in these Terms of Service may be construed to cons tute a transfer of Intellectual
+Property Rights from one party to the other.
+
+13.2. License: Under the condi on that you comply with these Terms of Service, you are granted a
+non-exclusive, non-sublicensable and non-transferable right to access and use the Pla orm, including
+our Website, your Account and all materials made available on our Pla orm for your own personal
+use and to the extent required for your use of our services only.
+
+Ar cle 14. Suspension & Termina on
+14.1. Termina on by you: You are en tled to terminate your agreement with us by sending an email
+to the address provided on our Website.
+
+14.2. Suspension: if we suspect that you have breached these Terms of Service, applicable law
+and/or the trading terms provided on our Website, we may temporarily suspend your Account and
+limit your trading. We are en tled to limit your right to place Orders, cancel Orders and/or close your
+Posi ons during this inves ga on. Deposits or withdrawals of Cryptocurrency may be limited by us.
+We are not liable for any damages you may incur due to such measures.
+
+14.3. Termina on by us: We reserve our rights to terminate your Account at any me and without
+sta ng reasons. Unless we are required otherwise by applicable law or a judicial order, we will
+provide a no ce period of seven days before your Account is terminated. During this no ce period
+you will be able to close your Posi ons and withdraw Cryptocurrency from your Wallet. A er the
+no ce period has lapsed, we are en tled to immediately close any Posi ons that may s ll be open
+and return any remaining Cryptocurrency to you. We will not be liable for any damages you may incur
+due to us invoking our right to terminate your Account.
+
+14.4. Survival: The terms of these Terms of Service that are cons tuted to survive termina on of our
+agreement shall remain applicable in case of termina on of such agreement, including, but not
+limited to, the following ar cles: Ar cle 2, Ar cle 9, Ar cle 11, Ar cle 12, Ar cle 14, Ar cle 15, Ar cle
+16 and Ar cle 17.
+
+Ar cle 15. Enforceability
+15.1. Enforceability: If at any me any provision of these Terms of Service is or becomes illegal, void
+or invalid, such invalidity shall not aﬀect the validity of the remainder of the Terms of Service. We will
+replace such invalid provision by such other provision which, being valid in all respects, shall have an
+eﬀect as close as possible to that of the replaced provision.
+
+Ar cle 16. No Waiver
+16.1. Any failure or delay by us to enforce any provision of these Terms of Service or to exercise any
+right under these Terms of Service will not be construed as a waiver to any extent of our rights.
+
+Ar cle 17. Governing Law
+17.1. Governing law: These Terms of Service and all of the agreements to which these Terms of
+Service apply are governed by the laws of the Republic of Panama.
+
+17.2 Disputes, conﬂict, controversies or claims of any kind in connec on with these Terms of Service
+and/or your use of the Pla orm, whether arising out your use of the Pla orm, the Products, or
+otherwise, shall be subject to the sole and exclusive jurisdic on of the Courts of Panama, without
+regard to Panamanian choice of law principles. No other Court or Dispute Resolu on Forum shall
+have jurisdic on over disputes between us or claims by you against us.
+
+17.3 We reserve the right to follow up on court orders and to provide informa on to law
+enforcement agencies globally if we receive a request from such a law enforcement agency. We
+require that the request of a law enforcement agency is accompanied by an appropriate legal
+process. For example, produc on orders, search warrants, freezing orders, seizure orders and
+subpoenas, but also requests for voluntary disclosure of data may all amount to legal process.
+
+The latest changes to these Terms of Service were made on 29 January 2021.
+

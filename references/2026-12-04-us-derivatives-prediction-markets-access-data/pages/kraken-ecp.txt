@@ -1,0 +1,171 @@
+
+Margin trading and Eligible Contract Participant (ECP) self-certification for U.S. clients | Kraken
+EN
+EN
+Buy crypto in minutes
+Get the Kraken app
+EN
+Ask AI
+All
+Filter by:
+Select Product
+How do I deposit cash into my account?
+I need help with account verification
+Why can't I access my account?
+Are there any crypto withdrawal fees?
+I need help signing into my account
+Support
+Trading
+Margin trading
+Margin trading limitations & restrictions
+Margin trading and Eligible Contract Participant (ECP) self-certification for U.S. clients
+Last updated:
+July 9, 2026
+This article covers margin trading eligibility for US clients who wish to self-certify as an Eligible Contract Participant (ECP).
+Not an ECP? US spot margin is now available to all eligible US retail clients on Kraken Pro. See 
+Getting started with US margin trading
+ to get started.
+Background
+In April 2026, Kraken introduced a separate margin trading product available to all eligible US retail clients. See 
+Getting started with US margin trading
+ for details.
+What are the requirements for U.S. clients to continue margin trading?
+For U.S. clients to be eligible for margin trading on Kraken, they will need to self-certify as an Eligible Contract Participant (ECP) as defined under U.S. law (
+Section 1a(18) of the Commodity Exchange Act
+).
+U.S. clients who do not have verified accounts will first need to get verified to have the opportunity to self-certify as an ECP. All new U.S. verified clients and all existing U.S. verified clients who have not previously traded margin will be asked to self-certify as to their ECP status the first time they do a margin trade.
+If you have previously self-certified and your ECP status has changed or if you made an error in the self-certification process, please contact Support.Two key ways to qualify as an ECP under this definition are:
+For individual clients --
+ You are required to have more than $10 million in assets invested on a discretionary basis. In general, this means assets (for example, cryptocurrencies, stocks, bonds, mutual funds, real estate investments, cash held for investment purposes) for which you make the decision to trade or invest, as opposed to assets that another person trades or invests on your behalf. The $10 million in assets do not include your personal residence or other assets you own that are not part of your trading or investment portfolio.
+For institutional clients --
+ The institution you represent must have more than $10 million in total assets. This test focuses on gross assets, as opposed to net assets (assets minus liabilities). If you represent an institution and the institution doesn’t qualify as an ECP under the $10 million in total assets test, your institution may qualify as an ECP under one of the 
+other categories of the ECP definition
+. Please review the categories and contact Kraken support if the institution you represent qualifies for at least one of them.
+Additional information on ECP Status 
+As a U.S. client, it is your responsibility to understand the requirements to qualify as an ECP under U.S. law. If you have any questions about whether you qualify as an ECP, you should consult your legal advisor. 
+Under the 
+Terms of Service
+, you or the institution you represent is required to provide accurate and truthful information and promptly update your or its Kraken Account information. If you self-certify as an ECP and your status changes or you certify on behalf of your institution and its status changes, you or your institution must notify Kraken promptly. 
+Please note: Your self-certification will be subject to review. If in our due diligence we require more information from you to verify your status as an ECP, we will email you with further questions.
+Submit form here
+Create account
+Create account
+Sign in
+Create account
+Create account
+Sign in
+Features
+→
+Buy Crypto
+Sell Crypto
+Margin Trading
+Futures Trading
+OTC Trading
+Institutions
+API Trading
+Staking Rewards
+Recurring buys
+Kraken Borrow
+Kraken Funded
+About Kraken
+→
+Kraken Security
+Kraken Careers
+Kraken Blog
+Kraken Developer
+Press Room
+Affiliate Program
+Asset Listings
+Kraken Status
+Support Center
+Complaints
+Crypto Prices
+→
+Bitcoin Price
+Ethereum Price
+Dogecoin Price
+XRP Price
+Cardano Price
+Solana Price
+Litecoin Price
+Crypto categories
+Price predictions
+Convert Crypto
+→
+BTC to USD
+ETH to USD
+XRP to USD
+BNB to USD
+SOL to USD
+DOGE to USD
+ADA to USD
+TRX to USD
+LTC to USD
+Buy Crypto
+→
+Buy Bitcoin
+Buy Ethereum
+Buy Dogecoin
+Buy XRP
+Buy Cardano
+Buy Solana
+Buy Litecoin
+Buy Stocks
+→
+Buy Nvidia
+Buy Tesla
+Buy Apple
+Buy Amazon
+Buy Palantir
+Buy Microsoft
+Buy Tokenized Equities
+→
+Buy NVDAx
+Buy TSLAx
+Buy AAPLx
+Buy SPYx
+Buy AMZNx
+Financial Education
+→
+What is cryptocurrency?
+What are Smart Contracts?
+What is Bitcoin?
+What is tokenization
+Best Crypto apps
+Best crypto exchanges
+Kraken vs Coinbase
+Privacy Hub
+Privacy Notice
+Cookies Policy
+Do Not Sell/Share
+Compliance Hub
+Terms of Service
+Exchange Trading Rules
+Disclosures
+by 
+PAYWARD
+© 2011–2026 Payward, Inc.
+Trading
+Kraken
+Kraken Pro
+NinjaTrader
+Breakout
+VIP
+API Trading
+|
+Services
+Payward Services
+xStocks
+CF Benchmarks
+Reap
+|
+Banking
+Krak
+Prime
+OTC
+Custody
+|
+Asset Management
+These materials are for general information purposes only and are not investment or financial product advice or a recommendation or solicitation to buy, sell, stake or hold any cryptoasset or to engage in any specific trading strategy. Kraken does not and will not work to increase or decrease the price of any particular cryptoasset it makes available. The unpredictable nature of the crypto-asset markets can lead to loss of funds. Tax may be payable on any return and/or on any increase in the value of your cryptoassets and you should seek independent advice on your taxation position. Geographic restrictions may apply. Some crypto products and markets are unregulated. Kraken’s regulatory status for its various products and services differs per jurisdiction and you may not be protected by government compensation and/or regulatory protection schemes. See 
+Legal Disclosures
+ for each jurisdiction.

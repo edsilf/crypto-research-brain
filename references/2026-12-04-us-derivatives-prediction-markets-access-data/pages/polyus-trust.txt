@@ -1,0 +1,498 @@
+Trust & Safety Hub | Polymarket
+Skip to content
+Trust & Safety Hub
+Trust / Fairness / Transparency
+Polymarket US
+Trust & Safety Hub
+Polymarket US is regulated by the Commodity Futures Trading Commission under the Commodity Exchange Act, the same agency that oversees the US futures markets. The Rulebook is published in full.
+01
+Prediction markets
+02
+Trading rules
+03
+Market integrity
+04
+User protections
+Trust & Safety Hub
+Prediction Markets
+Protecting the Rules
+Protecting Market Integrity
+Protecting Users
+Report a Concern
+What is a prediction market?
+On a prediction market you buy and sell contracts on the outcome of a future event. The price of the contract is the market's view of how likely that outcome is. A contract settles at 
+$1.00
+ if the outcome happens and at 
+$0.00
+ if it does not.
+01
+Market question
+Polymarket US lists a market
+ on a question with a clear, checkable answer and publishes the resolution terms. Users cannot list their own.
+02
+Peer-to-peer trading
+You buy Yes or No
+ at the price on offer. Another user takes the opposite side.
+03
+Market probability
+The price is the forecast.
+ A contract trading at 70 cents means the market puts the probability at about 70%.
+04
+Market resolution
+When the event resolves,
+ the profitable side is paid $1.00 per contract and the other side is paid nothing.
+There is no house. You are not trading against Polymarket US.
+Another user takes the opposite side of every trade. Polymarket US does not set the odds and does not take a position against its users. Contracts can be sold at any time before a market resolves, provided there is a willing buyer.
+Interactive example
+Will the Federal Reserve cut rates at the next meeting?
+Price to buy Yes
+60
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+¢
+The market is putting the probability at roughly 
+60
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+%
+.
+Market price in cents
+1¢ · Almost certainly no
+99¢ · Almost certainly yes
+Yes + No
+$1.00
+Example total
+Buy Yes
+60
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+¢
+Risk 
+60
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+¢
+ to win 
+40
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+¢
+Buy No
+40
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+¢
+Risk 
+40
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+¢
+ to win 
+60
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+¢
+Yes and No always add up to 
+$1.00
+, because exactly one of them pays out. Move the slider to see how the price, the risk, and the payout move together.
+Platform overview
+Polymarket US at a glance
+On Polymarket US, participants buy and sell contracts on the outcomes of future events, from elections, geopolitics, and financial markets to sports and entertainment, and trades are matched with other users, not the house.
+At a glance
+Polymarket US
+US exchange
+Overview
+Polymarket US is a legal, federally regulated exchange in the United States. It is registered with and regulated by the Commodity Futures Trading Commission under the Commodity Exchange Act.
+As a registered exchange, Polymarket US operates as a self-regulatory organization responsible for establishing, monitoring, and enforcing rules designed to promote fair, orderly, and transparent markets.
+Who can trade
+US users
+Legal nationwide*
+*Trading currently not available in Nevada.
+Your funds
+Fully collateralized, held under a regulated clearing framework
+Trades clear through QC Clearing LLC d/b/a Polymarket Clearing, a CFTC-registered derivatives clearing organization. Funds held under the clearing framework are not bank deposits and are not insured as bank deposits.
+Identity
+Identity verification on every account
+Customer due diligence on every account.
+The trading record
+Exchange books and records
+Held by a CFTC-designated contract market and clearing organization.
+Conduct rules
+Monitored and strictly enforced
+Insider trading and market manipulation, among other activities, are prohibited and monitored by our team of experts.
+Governed by
+Polymarket US Rulebook
+Enforced by the exchange, with trade practice surveillance, investigations, and sanctions supported by a regulatory services agreement with the National Futures Association.
+Trading Rules
+It is a violation of Polymarket US's rules to do any of the below. Insider trading, and trading by those who can influence the outcome, are strictly prohibited.
+This system works because participants are financially motivated to trade on their expertise and intuition, and because they have confidence that no one is gaming the outcomes.
+Polymarket US maintains and enforces rules designed to protect the integrity of those outcomes and keep our markets free from deceptive, manipulative, and unfair trading practices.
+Do not trade on stolen confidential information.
+You may not trade on any contract if you possess confidential information about the outcome or likely outcome of the underlying event, if using that information would violate a preexisting duty or obligation of trust or confidence you owe to another person or entity.
+Do not trade on illegal tips.
+You may not trade on confidential information that was passed to you by someone who owed a preexisting duty of trust or confidence to someone else, if you know or have reason to know that the person who shared the information would be prohibited from trading on it themselves.
+Do not trade on an outcome you can influence.
+You may not trade on any contract if you hold a position of authority or influence sufficient to affect the outcome of the underlying event. You also may not trade at the direction of someone who holds such a position.
+Sample Scenarios
+Prohibited scenarios
+Scenario 01
+You are an assistant coach on a professional sports team, and you learn that the team's star player has an injury that has not yet been disclosed to the public. The team has confidentiality rules that apply to you. Can you trade on this information?
+No. The star player's undisclosed injury is confidential information that belongs to your employer (the team), not you. If you trade on this information before it becomes public, you are breaching a duty to your employer.
+Scenario 02
+Your friend is the assistant coach on a professional sports team and tells you that the team's star player has an injury that has not been disclosed to the public. Your friend tells you that they cannot trade on the information, but encourages you to. Can you trade on this information?
+No. Your friend has a duty to the team to keep the undisclosed injury confidential, and you know that your friend cannot trade on the information themselves. You cannot trade on the tip they passed to you.
+Scenario 03
+You are a candidate in a state political election. There is a market on whether you will drop out of the race. Can you trade?
+No. Because you control the outcome of this market, you are prohibited from trading.
+Permitted scenarios
+Scenario 01
+You sit in a park near the stadium where a sporting event will be held. From the park, you can hear rehearsals and you learn how long the pregame performance of the national anthem will run. Can you trade on this information?
+Yes. As long as you do not owe a duty of confidentiality and obtained the information lawfully, you may trade on this information even if others do not have access to the same information.
+Scenario 02
+You are an amateur meteorologist. You have developed your own forecast model to predict major weather events using publicly-available data. Can you trade on this information?
+Yes. Your forecast model is non-public information, but it belongs to you and is based on publicly-available data. You would not breach any pre-existing duty owed to another person or entity by trading on your own forecast model.
+Scenario 03
+You're following an upcoming election closely and want more information than what's publicly available. You hire a polling firm to run a custom poll using your own methodology and questions. Based on the results, you build a large position on the election market. Can you trade?
+Yes. The poll was commissioned by you, with your own money and your own methodology. No one else owns that data, you created it. Acting on research you commissioned yourself is permitted.
+Account Conduct
+In addition to insider trading, Polymarket US's rules prohibit all types of fraud and market manipulation (including spoofing, wash trading, and fictitious transactions), self-dealing, front-running, information misuse, attempted manipulation, and disruptive practices that undermine the orderly operation of our markets. Participants must also supervise their authorized users, follow proper order-handling procedures, and comply with all applicable laws, including the Commodity Exchange Act, and Exchange Rules.
+01
+Prohibited conduct
+Spoofing
+02
+Prohibited conduct
+Wash trading
+03
+Prohibited conduct
+Fictitious transactions
+04
+Prohibited conduct
+Self-dealing
+05
+Prohibited conduct
+Front-running
+06
+Prohibited conduct
+Information misuse
+07
+Prohibited conduct
+Attempted manipulation
+08
+Prohibited conduct
+Disruptive practices
+09
+Prohibited conduct
+Fraud
+Prohibited practices are set out in Chapter 7 of the 
+Polymarket US Rulebook
+. Disciplinary procedure and sanctions are in Chapter 8.
+Polymarket US Rulebook
+Full exchange rules, participant obligations, and disciplinary procedures.
+View PDF 
+How we monitor and enforce our rules.
+All participants are subject to Polymarket US's rules and disciplinary procedures. Polymarket US maintains a multi-layered market monitoring program designed to detect potential rule violations.
+Trade surveillance partners
+Polymarket US works with third-party trade surveillance and technology specialists to monitor for suspicious trades.
+Announced: 
+Sports integrity platform with Palantir and TWG AI
+Real-time control desk
+Polymarket US manages a control desk to conduct real-time surveillance of trading activity and identify unusual or disruptive trading.
+NFA regulatory services
+A Regulatory Services Agreement with the National Futures Association (NFA) supports trade practice surveillance, investigations, and sanctions under Chapter 8 of the Polymarket US Rulebook.
+When surveillance identifies unusual or potentially questionable trading activity, Polymarket US may initiate a review, open a formal investigation and, if warranted, pursue disciplinary proceedings. If a participant is found after investigation to have violated Polymarket US's rules or applicable law, sanctions may include suspension, monetary penalties, termination of trading privileges, or referral to regulatory or law enforcement authorities.
+What user protections
+are available?
+Polymarket US offers a handful of user protections, including self-exclusion, deposit limits, and mental health resources.
+01
+Self-exclusion
+Take a break
+Take a break from trading for a term you choose, from one month to one year, or permanently. It takes effect as soon as you confirm.
+Learn more
+How to set it.
+Go to Account, then Responsible Trading, then Self-exclusion. Choose your term: 1 month, 3 months, 6 months, 1 year, or permanently. A disclosure screen sets out what changes on your account, then you confirm twice, so it cannot be set by an accidental tap.
+While it is in effect.
+You cannot open new positions or deposit. You can close open positions or leave them to settle, and you can withdraw your available balance at any time. Push notifications and marketing about market events stop. A confirmation email goes to the address on your account.
+When it ends.
+Your account is reinstated automatically at the end of your term. You do not need to do anything.
+02
+Deposit limits
+Set your deposit limit
+Lowering a limit takes effect immediately. Raising or removing one takes effect after a 72-hour cooldown.
+Learn more
+How to set it.
+Go to Account, then Responsible Trading, then Deposit limits. Choose a daily, weekly, or monthly limit, enter your amount, and confirm.
+How it works.
+Deposits that would take you over your limit are declined on every payment method, including ACH, debit card, and wire. Daily limits reset at 12:00 AM ET, weekly limits at 12:00 AM ET on Monday, monthly limits at 12:00 AM ET on the 1st.
+Changing it.
+Lowering a limit takes effect immediately. Raising or removing one takes effect after a 72-hour cooldown.
+03
+Prohibited-trader screening
+Screened from the start
+Every new account is screened against prohibited-trader lists. This one runs on our side and needs nothing from you.
+Learn more
+What it does.
+A match is restricted to liquidate-only, so the account can close out existing positions but cannot open new ones.
+Visit integrity.polymarket.us 
+04
+Mental health support
+A private path to support
+Access to treatment for compulsive financial trading, through our partnership with Birches Health. Confidential, fully online, and can be covered by insurance.
+Learn more
+Who they are.
+Birches Health treats compulsive behaviors, including compulsive financial trading on prediction markets. Care is available nationwide, with specialists trained to work with traders.
+How it works.
+Start with a clinical assessment, then a counselor builds a recovery plan with you. Treatment is confidential, delivered online, and can be covered by insurance.
+How to reach them.
+Sign up below, or email 
+[email redacted]
+ to schedule an appointment or speak with a care specialist.
+Sign up for care 
+These tools apply to new positions and new deposits.
+You can close open positions or leave them to settle, and you can withdraw your available balance at any time.
+Trading responsibly: educational resources
+Eight habits that keep trading in control, written with Birches Health. Educational, not financial advice.
+Polymarket and Birches Health resource page 
+Open the tips PDF 
+Protect your capital
+Risk only what you can afford to lose.
+ Only trade with money you could lose completely. It should never touch bills, rent, savings, retirement, or debt payments. Never borrow or use credit to fund trading.
+Never chase losses by trading more.
+ Losses are a normal part of probability-based markets, not something to win back. Raising your position size or frequency right after a loss leads to rushed decisions and more losses.
+Keep trade sizes manageable.
+ Risk only a small share of your total trading funds at a time. Avoid concentrating in one market or event, even one that looks statistically likely.
+Build good habits
+Use the tools available to you.
+ Set limits before you need them. Deposit limits cap what you can put in, and self-exclusion lets you step away for a set period.
+Only trade with a clear mind.
+ Trade when you are calm, rested, and sober. If strong emotions are driving a decision, step away before placing the trade.
+Have a plan before each trade.
+ Decide your position size, your reason for entering, and your exit point before you trade.
+Take regular breaks and limit screen time.
+ Set a time limit for each session and step away when it ends. Constant monitoring raises stress and leads to impulsive trades.
+Check in with yourself
+Watch for signs of unhealthy habits developing.
+ Ask yourself honestly:
+Am I chasing losses?
+Is trading constantly on my mind?
+Am I hiding my trading from people close to me?
+Do I need bigger risks to feel the same excitement?
+One yes is worth a conversation.
+If you or someone you know is in immediate danger, having thoughts of suicide or self-harm, or experiencing a medical emergency or mental health crisis, call 911, or call or text 988 for the Suicide & Crisis Lifeline.
+Source: Responsible Financial Trading Tips, written with Birches Health. Trading involves risk. This material is educational and is not financial advice.
+Polymarket US Community Guidelines
+These rules cover market comments, market chat, Squads, profiles, and the Polymarket US Discord.
+You can disagree with anyone here. Argue about markets, criticize politicians, say a price is wrong, tell someone their thesis is bad. These rules are about how you treat people, not which opinions you hold.
+Don't
+Attack people for who they are.
+ No slurs, no hate symbols, no attacks based on race, ethnicity, color, national origin, caste, religion, sex, gender, gender identity, sexual orientation, disability, serious medical condition, immigration status, veteran status, or age. No denying mass atrocities. No accounts or Squads built around hate.
+Harass anyone.
+ No targeting a person, no pile-ons, no following someone around, no coming back after they block you. Criticizing a public figure is fine. Going after a private trader is not. Abusing athletes, referees, election officials, or candidates over a market is harassment.
+Threaten violence or promote extremism.
+ No threats, no celebrating harm, no inciting it. Don't promote or recruit for violent groups. Don't share extremist propaganda, including to condemn it.
+Sexualize minors.
+ Real, drawn or AI-generated. No depictions of or communications relating to sexual contact with or solicitation of a minor. We report this to the National Center for Missing & Exploited Children and to law enforcement every time, on every surface, including private ones. There is no appeal.
+Post private information.
+ No addresses, phone numbers, IDs, SSNs, financial details, or tying an account to a person. No intimate images of anyone without their consent. Don't try to get into someone else's account.
+Manipulate markets.
+ No coordinating to move a price. No signal or pump groups. No trading on or posting of confidential inside information against our rules. No selling picks. No promising returns or calling a trade risk-free. No faked screenshots of resolutions, sources, or P&L.
+The exchange handles trading conduct under its own rules. A post can be removed here and separately cost you your trading access.
+Scam or impersonate.
+ Don't pretend to be a person, entity, or account that you are not, including but not limited to Polymarket, our staff, another user, or a market's resolution source. Labeled parody is fine. No phishing links, fake support pages, impersonation of staff, etc.
+Spam.
+ No repeat posts, no tagging markets your post has nothing to do with, no advertising, no false reports.
+By surface
+Market comments and live chat
+Across the app and website. Public and fast, so this is where we're strictest.
+Certain words and slurs cannot be posted at all.
+Links are limited, and new accounts can't post them.
+During busy markets we may slow chat down or tighten the filters.
+Polymarket US Discord
+Discord's rules apply first and Discord enforces them. Ours apply on top. The server has extra rules of its own.
+We moderate public channels. We can't see or act on DMs between members, so use Discord's report and block tools, and turn off DMs from server members if you'd rather not be contacted. Tell us if someone impersonating Polymarket messages you.
+Reporting, blocking, appeals
+Report from the ⋯ menu on any message, comment, profile, or Squad. On Discord, right-click and report, or ping a mod. Scams go to #security-alerts.
+Block from the same menu. You'll stop seeing that person.
+Appeal with the link in your notice, or email 
+[email redacted]
+. You can add context, and we'll tell you why we decided what we did. If we got it wrong, we put the content back and clear your standing.
+Don't try to handle a bad actor yourself. Report it.
+Nothing here is trading advice. Polymarket US does not give trading advice. Posts are other members' opinions, not ours. Your trades are your own.
+See something off in a market?
+Polymarket US
+Include the market link, the account, and what you observed. Partial information is still useful, and questions about the rules need no evidence at all.
+The rules that set out 
+what conduct is prohibited
+ are set out above.
+Report suspicious activity
+[email redacted]
+Keeping this current
+Polymarket US will update this page periodically.
+If you have any questions or feedback, send them to 
+[email redacted]
+.
+Source documents
+Polymarket US
+Polymarket US Rulebook, current version
+Polymarket US Terms of Use
+Polymarket US Market Integrity
+Polymarket US Community Guidelines
+Voluntary Deposit Limit Restriction and Self-Exclusion Policy
+Responsible Financial Trading Tips, written with Birches Health
+CFTC register of designated contract markets
+CFTC register of derivatives clearing organizations
+Trading involves high risk and may result in loss of your entire investment. See 
+polymarket.us/tos
+ for more information. Polymarket App serves as an independent software provider and affiliate of Polymarket US and Polymarket Clearing, the CFTC-regulated derivatives exchange and clearing organization.
+© 2026 Polymarket US

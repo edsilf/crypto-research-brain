@@ -1,0 +1,206 @@
+{
+ "part": "planted",
+ "wall_s": 3.339738368988037,
+ "checks": [
+  {
+   "part": "planted",
+   "name": "[block_A] W-Wed (10% cheaper opens on Wed 01:00 Denver) has the largest t vs M1 and t > 3",
+   "ok": true,
+   "info": {
+    "W-Mon": -3.68,
+    "W-Tue": -3.3,
+    "W-Wed": 3.69,
+    "W-Thu": -3.36,
+    "W-Fri": -3.49,
+    "W-Sat": -3.3,
+    "W-Sun": -3.74
+   }
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] W-Wed: delta > 0 on Kraken and 2x rows; sign-flip p <= 0.01; random-weekday p <= 0.05",
+   "ok": true,
+   "info": [
+    0.0016661112962345886,
+    0.006622516556291391
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] the best-weekly-day rule picks W-Wed",
+   "ok": true,
+   "info": [
+    [
+     "W-Wed",
+     2011.551993
+    ],
+    [
+     "W-Thu",
+     1527.592111
+    ],
+    [
+     "W-Fri",
+     1524.477716
+    ]
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] B-Wed (biweekly on the planted day) beats the other biweekly days on net",
+   "ok": true,
+   "info": [
+    [
+     "B-Wed",
+     2027.951659
+    ],
+    [
+     "B-Tue",
+     1533.548839
+    ],
+    [
+     "B-Thu",
+     1527.206313
+    ]
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_A] the six other weekdays are not detected (t <= 3)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] W-Wed (10% cheaper opens on Wed 01:00 Denver) has the largest t vs M1 and t > 3",
+   "ok": true,
+   "info": {
+    "W-Mon": -2.24,
+    "W-Tue": -2.43,
+    "W-Wed": 3.96,
+    "W-Thu": -2.31,
+    "W-Fri": -2.31,
+    "W-Sat": -2.16,
+    "W-Sun": -2.28
+   }
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] W-Wed: delta > 0 on Kraken and 2x rows; sign-flip p <= 0.01; random-weekday p <= 0.05",
+   "ok": true,
+   "info": [
+    0.0006664445184938354,
+    0.006622516556291391
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] the best-weekly-day rule picks W-Wed",
+   "ok": true,
+   "info": [
+    [
+     "W-Wed",
+     -118.069062
+    ],
+    [
+     "W-Sat",
+     -397.918161
+    ],
+    [
+     "W-Sun",
+     -401.734008
+    ]
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] B-Wed (biweekly on the planted day) beats the other biweekly days on net",
+   "ok": true,
+   "info": [
+    [
+     "B-Wed",
+     -122.249756
+    ],
+    [
+     "B-Sun",
+     -404.204517
+    ],
+    [
+     "B-Sat",
+     -404.750304
+    ]
+   ]
+  },
+  {
+   "part": "planted",
+   "name": "[block_B] the six other weekdays are not detected (t <= 3)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "planted W-Wed passes G1-G5 and G7 in both blocks (n>=100, t>3, delta>0 on pf and 2x, Holm7<0.05, random-weekday p, PBO)",
+   "ok": true,
+   "info": {
+    "A": {
+     "G1_n>=100": true,
+     "G2_t>3": true,
+     "G3_delta>0_pf_and_2x": true,
+     "G4_holm7<0.05": true,
+     "G5_random_weekday_p<=0.05": true,
+     "G6_dsr359>=0.95": false,
+     "G7_pbo<=0.5(set)": true,
+     "passed": false
+    },
+    "B": {
+     "G1_n>=100": true,
+     "G2_t>3": true,
+     "G3_delta>0_pf_and_2x": true,
+     "G4_holm7<0.05": true,
+     "G5_random_weekday_p<=0.05": true,
+     "G6_dsr359>=0.95": false,
+     "G7_pbo<=0.5(set)": true,
+     "passed": false
+    }
+   }
+  },
+  {
+   "part": "planted",
+   "name": "DSR note: with var_sr over all 7 series the planted standout does not reach 0.95 (its own SR inflates var_sr); with var_sr of the six others (the descriptive dsr_loo) it does (mechanism shown, rule unchanged)",
+   "ok": true,
+   "info": {
+    "block_A": [
+     1.697067804280726e-07,
+     0.9998847633775818
+    ],
+    "block_B": [
+     0.0044964491994046295,
+     0.9993137040054157
+    ]
+   }
+  },
+  {
+   "part": "planted",
+   "name": "verdict wording: gates all True in both blocks reads CANDIDATE (SCREEN), viewed window",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "verdict wording: the planted effect with the DSR gate failing reads FAIL (not CANDIDATE)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "verdict wording: n < 100 reads INSUFFICIENT SAMPLE (never a bare FAIL or pass)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "planted",
+   "name": "planted: the cost-row table has gross, pf, pf2x, maker, bus, bus2x",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+asset,row,holdout n,net bps,net t,placebo p,quiet-minus-control CI > 0,Holm reject,G1,G2,G3,G4,G5 (2x),DSR,PBO,verdict
+BTC,BUS,18,-128.0,-2.09,0.782,False,False,False,False,False,False,False,0.0000,0.134,"**FAIL** (insufficient sample, unproven)"
+BTC,KT1,18,-223.0,-3.63,0.782,False,False,False,False,False,False,False,0.0000,0.000,"**FAIL** (insufficient sample, unproven)"
+ETH,BUS,22,-16.4,-0.25,0.292,False,False,False,False,False,False,False,0.0037,0.286,"**FAIL** (insufficient sample, unproven)"
+ETH,KT1,22,-109.0,-1.67,0.292,False,False,False,False,False,False,False,0.0000,0.000,"**FAIL** (insufficient sample, unproven)"

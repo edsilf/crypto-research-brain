@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/faq.md
+fetch_utc=2026-12-07T00:43:06Z
+fetch_mst=2026-12-06 17:43:06 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/faq.md
+size_download=3039
+bytes=3039
+sha256=c6b5f4bb6f266e3859fb767d8b753f00abf8b4ca8444430fb9eb9cc64fa53933

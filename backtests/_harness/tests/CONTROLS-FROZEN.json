@@ -1,0 +1,6 @@
+{"S_MU": 0.011, "RHO": 0.97, "SIGMA": 0.03, "N": 2556, "W": 1461, "B2": 1000, "B4": 200, "trials": 200, "seeds": "1..200",
+ "R3": "25 random +-1 telegraph processes, flip prob 1/30 per bar, flat for the first 50 bars, on GARCH(1,1) null series (alpha 0.08, beta 0.90, sd 3%/day)",
+ "R3b": "EMA grid (50 configs) on GARCH null series", "R4": "EMA grid on planted AR(1) drift series (s_mu, rho above)",
+ "criteria": {"R3": "full four-gate pass rate <= 5%", "R3b": "<= 5%", "R4": ">= 80%"},
+ "cost": "Kraken-primary: RT = max(0.016 + 4.248e-4, 0.007) = 0.0164248; cost per side = RT/2",
+ "calibration": "tests/calibration-log.txt (seeds 100001+)"}

@@ -1,0 +1,84 @@
+{
+ "part": "lookahead",
+ "wall_s": 13.168660402297974,
+ "checks": [
+  {
+   "part": "lookahead",
+   "name": "W2-C-FW-STRONG truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=8996"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-C-FW-PHI truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=6"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-D-RANK-TOP3 truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=1086"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-D-RANK-TOP5 truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=1828"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-E-COMP-4h truncation + future-perturbation invariance at 2021-06-01",
+   "ok": true,
+   "info": "n=9"
+  },
+  {
+   "part": "lookahead",
+   "name": "DCA-PHASE day choices invariant at 2021-06-01",
+   "ok": true,
+   "info": "n=460"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-C-FW-STRONG truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=12737"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-C-FW-PHI truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=6"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-D-RANK-TOP3 truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=1613"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-D-RANK-TOP5 truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=2681"
+  },
+  {
+   "part": "lookahead",
+   "name": "W2-E-COMP-4h truncation + future-perturbation invariance at 2023-03-01",
+   "ok": true,
+   "info": "n=11"
+  },
+  {
+   "part": "lookahead",
+   "name": "DCA-PHASE day choices invariant at 2023-03-01",
+   "ok": true,
+   "info": "n=670"
+  },
+  {
+   "part": "lookahead",
+   "name": "every spectral feature uses windows ending at t (window_spectra rows end at bar t)",
+   "ok": true,
+   "info": "by construction: sliding_window_view rows end at a..b-1; verified by the invariance checks above"
+  }
+ ]
+}

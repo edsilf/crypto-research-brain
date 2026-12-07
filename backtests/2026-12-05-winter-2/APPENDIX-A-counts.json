@@ -1,0 +1,84 @@
+{
+ "W2-A-DCA-PHASE": {
+  "scheduled": 814,
+  "pairs": 784,
+  "pairs_on_day1": 140,
+  "BTC_ETH_SOL_pairs": 191,
+  "months_rule_qualified": 399,
+  "months_fallback_day7": 415,
+  "blockB_calendar_pairs": 870,
+  "flag": "OK-BY-COUNT"
+ },
+ "W2-B-FIBGAP-13": {
+  "scheduled": 1906,
+  "pairs": 1836,
+  "pairs_on_day1": 53,
+  "BTC_ETH_SOL_pairs": 448,
+  "blockB_calendar_pairs": 2038,
+  "flag": "OK-BY-COUNT"
+ },
+ "W2-B-FIBGAP-21": {
+  "scheduled": 1176,
+  "pairs": 1133,
+  "pairs_on_day1": 16,
+  "BTC_ETH_SOL_pairs": 277,
+  "blockB_calendar_pairs": 1267,
+  "flag": "OK-BY-COUNT"
+ },
+ "W2-B-FIBGAP-34": {
+  "scheduled": 737,
+  "pairs": 710,
+  "pairs_on_day1": 18,
+  "BTC_ETH_SOL_pairs": 173,
+  "blockB_calendar_pairs": 771,
+  "flag": "OK-BY-COUNT"
+ },
+ "W2-B-FIBGAP-55": {
+  "scheduled": 452,
+  "pairs": 435,
+  "pairs_on_day1": 19,
+  "BTC_ETH_SOL_pairs": 107,
+  "blockB_calendar_pairs": 473,
+  "flag": "OK-BY-COUNT"
+ },
+ "W2-C-FW-STRONG": {
+  "raw_signals": 252,
+  "upper": 155,
+  "lower": 69,
+  "flag": "UNDERPOWERED-BY-COUNT",
+  "expected_blockB_upper": 64.7,
+  "BTC_ETH_SOL_raw": 45
+ },
+ "W2-C-FW-PHI": {
+  "raw_signals": 0,
+  "upper": 0,
+  "lower": 0,
+  "flag": "UNDERPOWERED-BY-COUNT",
+  "expected_blockB_upper": 0.0,
+  "BTC_ETH_SOL_raw": 0
+ },
+ "W2-D-RANK-TOP3": {
+  "raw_signals": 1288,
+  "upper": 696,
+  "lower": 135,
+  "flag": "AT-RISK",
+  "expected_blockB_upper": 290.7,
+  "BTC_ETH_SOL_raw": 254
+ },
+ "W2-D-RANK-TOP5": {
+  "raw_signals": 1162,
+  "upper": 627,
+  "lower": 104,
+  "flag": "AT-RISK",
+  "expected_blockB_upper": 261.8,
+  "BTC_ETH_SOL_raw": 210
+ },
+ "W2-E-COMP-4h": {
+  "raw_signals": 13,
+  "upper": 13,
+  "lower": 13,
+  "flag": "UNDERPOWERED-BY-COUNT",
+  "expected_blockB_upper": 5.4,
+  "BTC_ETH_SOL_raw": 1
+ }
+}

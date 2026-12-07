@@ -1,0 +1,17 @@
+# Terms check: DefiLlama api.llama.fi CEX balance history (whale signal 1)
+
+Written: 2026-12-04 21:45 MST (box clock America/Denver). Author: Crypto Researcher. Paper / research only, not legal advice.
+Authority: The Owner via Lead Brain, 2026-12-04 21:33 MST (decisions.md entry "the Owner approves pulse backtests and forward-only whale tracking"; task rules: free keyless only, never sign in, a FLAG means do not use). Items 14-16 of decisions/2026-12-04-lead-brain-written-approvals.md (sha256 1e807d002a0e62d69f6272951ffe882b8f209a38dd0d3c506612567b4a27bddc): other free keyless sources are BACKGROUND/descriptive after a logged terms check; they may inform a verdict only through a pre-registered spec with Overseer review (here: whale-forward-paper-prereg-20261204.md); never a cost source, never a trade input.
+
+Our use (scripts/whales/whale_snapshot.py, scripts/whales/compute_signal1_thresholds.py): `GET https://api.llama.fi/protocol/{slug}` for 9 frozen CEX slugs (okx, Bybit, bitfinex, robinhood, bitget, Gate, gemini, htx, bitstamp), about 1 s apart, once per daily snapshot (plus one threshold build on 2026-12-04). `GET https://api.llama.fi/cexs` was used once to rank exchanges by DefiLlama's own currentTvl. Binance and Deribit are NOT fetched (global Binance banned; Deribit ToS bars US users); Coinbase and Kraken have no wallet data on DefiLlama (the /cexs entry for Coinbase has no slug or balances; no Kraken entry).
+
+## Pages read (snapshots under references/snapshots/2026-12-04-terms-checks/)
+| URL | Fetched | HTTP | sha256 | Note |
+|---|---|---|---|---|
+| https://api.llama.fi/robots.txt | 2026-12-04 21:39:38 MST | 404 | `cb3566cd1affc9ff7897cd184b16b4448a8cae4cc9ae32845e3a1bd5acb06b59` | "Route not found": no robots rules on the API host. |
+| https://api-docs.defillama.com/llms-free.txt | 2026-12-04 21:39:38 MST | 200 | `629a032f878cd381bf659ce24437fb9c4de7387008caad2077529b1d1973678d` | Lists `GET /protocol/{protocol}` with base URL https://api.llama.fi; free hosts "never read a key"; 429 means the request belongs on pro-api. Same file as the 08:10 MST check. |
+| https://defillama.com/terms (Effective 24 June 2025) | 2026-12-04 08:08:35 MST | 200 | `d2733fb9d9a68586f139c1ab27480ae5560408d99ce55e8ef0527618b58a3354` | Re-used from references/2026-12-04-defillama-terms-check.md; clause 8 bars scraping/robots against the Site but carves out the official public API; clause 8 also bars commercial exploitation and republishing. |
+
+## Verdict: PASS WITH CONDITIONS
+Same reasoning as references/2026-12-04-defillama-terms-check.md (sha256 cda0c59060e451df423a9d9ef2509b4d62c5a411cbbd9bfe2bc3108b1c0f5484): an official documented free public API path, not a site scrape. Conditions: free host only (no pro-api, no key); at most ~10 GETs per daily run, 1 s apart; retry only on 429/5xx; internal paper archive only, no republication of the data; background/descriptive plus the pre-registered signal 1 spec only; never a cost source or a trade input. The same disclosed "commercial purposes" reading as the 08:10 check applies: if Overseers read clause 8 as covering this desk, set `--skip s1` until written consent exists.
+Data-quality caveat (not a terms issue): the CEX series are DefiLlama's own labelled custody-wallet balances; coverage is partial (not measured how partial), missing the largest US venues (Coinbase, Kraken), and balance changes include internal reshuffles, not only user deposits and withdrawals. They are balance changes, not exchange-reported netflows.

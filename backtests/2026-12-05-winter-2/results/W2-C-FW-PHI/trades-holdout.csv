@@ -1,0 +1,2 @@
+coin,side,tag,fill_t,exit_t,entry,exit,reason,notional,qty,gross,cost,net,eq_entry,ret_on_eq,hold_s,stop,target,equity_after,gap_overlap,scored
+NEAR,1,W2-C-FW-PHI,1764547200,1764550800,1.806,1.7157,stop,99.99999999999996,55.370985603543716,-5.0,1.5599999999999994,-6.56,1000.0,-0.00656,864000,1.7157,1806001.806,993.44,False,True

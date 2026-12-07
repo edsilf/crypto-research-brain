@@ -1,0 +1,9 @@
+variant	train_raw_signals	holdout_raw_signals	power_flag
+VS-4h	641	641	ok
+VS-1d	77	88	UNDERPOWERED-BY-COUNT
+QL-4h	103	98	UNDERPOWERED-BY-COUNT
+QL-1d	11	9	UNDERPOWERED-BY-COUNT
+DV-4h	629	1084	ok
+DV-1d	250	335	AT-RISK
+TK-4h	None	None	NOT MEASURED (taker data absent)
+TK-1d	None	None	NOT MEASURED (taker data absent)

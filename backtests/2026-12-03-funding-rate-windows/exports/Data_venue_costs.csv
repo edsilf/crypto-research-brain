@@ -1,0 +1,5 @@
+asset,row,"pass/fail RT bps = max(fee + measured spread + 2 x slippage, 70)"
+BTC,BUS,70.000
+BTC,KT1,164.956
+ETH,BUS,70.000
+ETH,KT1,162.596

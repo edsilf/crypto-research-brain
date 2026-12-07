@@ -1,0 +1,5 @@
+# NOTE 1 to PREREG-CB23-COMMON (sha256 d9710fe8afda4bffa450c1b40437d28eb8dce4901bc9271fa9b9d55d9d304df6) and PREREG-DOW (sha256 81e41bdef7a9c39fef9deb82d107d82d7101b56a566d00d837557ab6336d75a1)
+
+Written 2026-12-06 16:23 MST (America/Denver) by Crypto Backtester, before any run and before the review packet.
+
+Correction of a stated date, no rule change: the snapshot's ETH daily series has a 3-day gap after the 2016-05-20 bar, and the first bar after it opens 2016-05-23 00:00 UTC (not 2016-05-21 as written in PREREG-CB23-COMMON section 3 and in the PREREG-DOW primary). The loader (code/cb23_data.py) starts every daily series after its last gap, so ETH, and the BTC/ETH aligned series of PREREG-DOW, start 2016-05-23. This was found while writing Appendix A (APPENDIX-A-counts.json, field data.ETH.first_bar_utc). All rules, grids, gates, the window start (2017-01-01) and the split are unchanged. Every 2016 date in the "what if I had started" table (December 2016) is after 2016-05-23, so that table is not affected.

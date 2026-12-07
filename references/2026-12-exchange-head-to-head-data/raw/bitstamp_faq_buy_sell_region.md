@@ -1,0 +1,2 @@
+Source: https://www.bitstamp.net/faq/buy-and-sell-options-are-not-available-in-my-region-why-is-that/ (Firecrawl scrape 2026-12-05 ~00:06 MST, live)
+"Due to regulatory requirements, we have had to disable the Buy and Sell options in the Bitstamp by Robinhood app for users in certain regions." Regions not named. "you can still access all other Bitstamp by Robinhood services normally through our website platform".

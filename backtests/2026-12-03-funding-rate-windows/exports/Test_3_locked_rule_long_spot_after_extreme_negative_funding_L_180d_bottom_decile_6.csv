@@ -1,0 +1,9 @@
+split,row,fit n,fit net bps,fit t,holdout n,holdout net bps,holdout t
+s1up,BUS,0,not measured,not measured,61,-77.6,-2.54
+s1up,KT1,0,not measured,not measured,61,-172.5,-5.66
+s1down,BUS,0,not measured,not measured,62,-60.3,-2.09
+s1down,KT1,0,not measured,not measured,62,-155.2,-5.38
+s2up,BUS,0,not measured,not measured,66,-63.1,-2.01
+s2up,KT1,0,not measured,not measured,66,-158.0,-5.04
+s2down,BUS,0,not measured,not measured,68,-55.0,-1.95
+s2down,KT1,0,not measured,not measured,68,-149.9,-5.32

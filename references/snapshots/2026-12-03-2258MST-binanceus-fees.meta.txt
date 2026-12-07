@@ -1,0 +1,21 @@
+=== binanceus-fees ===
+fetched_at: 2026-12-03 22:58:56 MST
+requested_url: https://www.binance.us/fees
+curl: 200 https://www.binance.us/fees
+bytes: 211197
+HTTP/2 200 
+server: CloudFront
+content-type: text/html; charset=utf-8
+date: Fri, 04 Dec 2026 05:58:56 GMT
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+x-powered-by: Next.js
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+link: </>; rel=preconnect; crossorigin="", <https://cdn-cookieyes.com>; rel=preconnect, </us-web-apps-platform/_next/static/media/BinancePlex-Regular.0rqqmo-lsnhpw.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </us-web-apps-platform/_next/static/media/BinancePlex-Medium.104w5jk9ng47x.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </us-web-apps-platform/_next/static/media/BinancePlex-SemiBold.44ml4stwa3i4-.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </us-web-apps-platform/fees/hero-phones.png>; rel=preload; as="image"
+via: 1.1 e8d77b1e6889ac008ecdc7ca4cc9346c.cloudfront.net (CloudFront)
+strict-transport-security: max-age=31536000
+x-cache: Miss from cloudfront
+x-amz-cf-pop: IAD61-P9
+x-amz-cf-id: hv6K9HoYQo94pNaB-8cMpUZhbihvsR3Rf7kbK1IC8aAtGSnBhElDNA==
+
+--- sha256 ---
+94a7884db8c4fe7c2da27e1ed51eeea10f438dc32268fece26f73d42e4ca1bff  <brain-root>/references/snapshots/2026-12-03-2258MST-binanceus-fees.html

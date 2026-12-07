@@ -1,0 +1,6 @@
+url=https://www.jito.wtf/terms-of-use/
+fetch_utc=2026-12-04T15:07:13Z
+fetch_mst=2026-12-04 08:07:13 MST (America/Denver)
+curl_result=200 https://www.jito.wtf/terms-of-use/
+b50b2d4fc74b5cd43025be2f7a2b2f95c6c32d4753d057ed0c231495e7b0769a  <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-site-terms.body
+68839 <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-site-terms.body

@@ -1,0 +1,125 @@
+family,strategy,regime,trades,gross_mean,net_mean,bus_mean,zero_fee_mean,win_rate,gross_win,total_gross,total_net,total_bus,fee_share,fees_total,note
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,Falling,21.0,-2.375,-3.983,-2.475,-2.375,9.524,14.286,-4.988,-8.365,-5.198,,3.377,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,Rising,13.0,2.673,1.007,2.573,2.673,53.846,53.846,3.475,1.309,3.345,62.332,2.166,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,Sideways,10.0,-0.44,-2.11,-0.54,-0.44,30.0,30.0,-0.44,-2.11,-0.54,,1.67,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PHI-FULL,Falling,59.0,-0.752,-2.381,-0.852,-0.752,23.729,27.119,-4.437,-14.049,-5.027,,9.612,
+D. Winter cycle rules (interim),WC-1d-200-PHI-FULL,Rising,23.0,-1.332,-2.948,-1.432,-1.332,21.739,21.739,-3.063,-6.781,-3.293,,3.718,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PHI-FULL,Sideways,31.0,4.423,2.724,4.323,4.423,35.484,41.935,13.71,8.444,13.4,38.41,5.266,
+D. Winter cycle rules (interim),WC-1d-200-PHI-HALF,Falling,52.0,-1.368,-2.992,-1.468,-1.368,19.231,23.077,-7.115,-15.558,-7.635,,8.443,
+D. Winter cycle rules (interim),WC-1d-200-PHI-HALF,Rising,23.0,-0.168,-1.795,-0.268,-0.168,26.087,26.087,-0.386,-4.129,-0.616,,3.743,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PHI-HALF,Sideways,28.0,3.046,1.359,2.946,3.046,39.286,53.571,8.528,3.806,8.248,55.369,4.722,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PV-HALF,Falling,3.0,-1.009,-2.64,-1.109,-1.009,33.333,33.333,-0.303,-0.792,-0.333,,0.489,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PV-HALF,Rising,2.0,-3.627,-5.258,-3.727,-3.627,0.0,0.0,-0.725,-1.052,-0.745,,0.326,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PV-HALF,Sideways,4.0,4.227,2.515,4.127,4.227,25.0,50.0,1.691,1.006,1.651,40.498,0.685,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,Falling,500.0,-0.051,-1.699,-0.151,-0.051,27.0,33.6,-2.538,-84.936,-7.538,,82.397,
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,Rising,341.0,0.978,-0.677,0.878,0.978,24.34,29.619,33.345,-23.093,29.935,169.254,56.437,
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,Sideways,239.0,-0.278,-1.926,-0.378,-0.278,23.013,30.544,-6.651,-46.041,-9.041,,39.39,
+D. Winter cycle rules (interim),WC-1d-MULTI-HALF,Falling,1.0,-0.643,-2.32,-0.743,-0.643,0.0,0.0,-0.064,-0.232,-0.074,,0.168,too few to judge
+Dec 3 screens,15-min reversal,Falling,35280.0,0.005,-1.616,-0.095,0.005,0.371,51.644,186.493,-57017.368,-3341.507,30673.501,57203.86,
+Dec 3 screens,15-min reversal,Rising,58084.0,-0.003,-1.628,-0.103,-0.003,0.224,50.844,-156.942,-94545.58,-5965.342,,94388.638,
+Dec 3 screens,15-min reversal,Sideways,44751.0,0.005,-1.624,-0.095,0.005,0.163,51.458,203.259,-72682.256,-4271.841,35858.425,72885.515,
+Dec 3 screens,Coinbase premium,Falling,25.0,-8.485,-10.135,-8.585,-8.485,16.0,32.0,-212.134,-253.373,-214.634,,41.239,too few to judge
+Dec 3 screens,Coinbase premium,Rising,61.0,13.048,11.399,12.948,13.048,36.066,37.705,795.933,695.31,789.833,12.642,100.623,
+Dec 3 screens,Coinbase premium,Sideways,71.0,0.911,-0.738,0.811,0.911,23.944,23.944,64.686,-52.433,57.586,181.057,117.119,
+Dec 3 screens,Cross-section momentum (weekly),Falling,160.0,-0.899,-1.859,-0.999,-0.899,40.625,45.625,-143.904,-297.513,-159.904,,153.609,
+Dec 3 screens,Cross-section momentum (weekly),Rising,288.0,4.01,3.105,3.91,4.01,52.083,56.25,1154.822,894.319,1126.022,22.558,260.503,
+Dec 3 screens,Cross-section momentum (weekly),Sideways,244.0,-1.518,-2.467,-1.618,-1.518,38.525,42.213,-370.501,-601.94,-394.901,,231.439,
+Dec 3 screens,Fear & Greed extreme fear,Falling,100.0,-2.731,-4.36,-2.831,-2.731,46.0,50.0,-273.121,-436.0,-283.121,,162.879,
+Dec 3 screens,Fear & Greed extreme fear,Rising,33.0,-5.028,-6.651,-5.128,-5.028,24.242,33.333,-165.91,-219.498,-169.21,,53.588,
+Dec 3 screens,Fear & Greed extreme fear,Sideways,57.0,-9.602,-11.237,-9.702,-9.602,24.561,35.088,-547.306,-640.503,-553.006,,93.197,
+Dec 3 screens,Hash ribbons,Falling,3.0,4.486,2.836,4.386,4.486,33.333,33.333,13.458,8.509,13.158,36.772,4.949,too few to judge
+Dec 3 screens,Hash ribbons,Rising,5.0,26.445,24.795,26.345,26.445,40.0,40.0,132.225,123.977,131.725,6.238,8.248,too few to judge
+Dec 3 screens,Hash ribbons,Sideways,9.0,12.38,10.731,12.28,12.38,55.556,55.556,111.424,96.578,110.524,13.324,14.846,too few to judge
+Dec 3 screens,Liquidation proxy,Falling,283.0,-0.325,-1.954,-0.425,-0.325,31.095,49.117,-92.091,-552.857,-120.391,,460.765,
+Dec 3 screens,Liquidation proxy,Rising,418.0,0.041,-1.59,-0.059,0.041,29.187,50.718,17.219,-664.771,-24.581,3960.586,681.991,
+Dec 3 screens,Liquidation proxy,Sideways,249.0,-0.282,-1.914,-0.382,-0.282,29.317,51.807,-70.209,-476.47,-95.109,,406.262,
+Dec 3 screens,MSTR purchase filing,Falling,75.0,0.219,-1.431,0.119,0.219,25.333,54.667,16.426,-107.291,8.926,753.173,123.717,
+Dec 3 screens,MSTR purchase filing,Rising,108.0,0.825,-0.825,0.725,0.825,24.074,60.185,89.095,-89.058,78.295,199.959,178.153,
+Dec 3 screens,MSTR purchase filing,Sideways,90.0,-0.516,-2.165,-0.616,-0.516,10.0,41.111,-46.396,-194.857,-55.396,,148.461,
+Dec 3 screens,SOL DEX volume,Falling,28.0,3.359,1.759,3.259,3.359,35.714,42.857,94.045,49.245,91.245,47.637,44.8,too few to judge
+Dec 3 screens,SOL DEX volume,Rising,37.0,4.805,3.205,4.705,4.805,54.054,56.757,177.787,118.587,174.087,33.298,59.2,
+Dec 3 screens,SOL DEX volume,Sideways,31.0,-0.496,-2.096,-0.596,-0.496,45.161,54.839,-15.381,-64.981,-18.481,,49.6,
+Dec 3 screens,Stablecoin supply growth,Falling,150.0,1.945,0.318,1.845,1.945,46.0,54.667,291.676,47.742,276.676,83.632,243.934,
+Dec 3 screens,Stablecoin supply growth,Rising,490.0,3.573,1.945,3.473,3.573,43.469,54.082,1751.015,952.922,1702.015,45.579,798.092,
+Dec 3 screens,Stablecoin supply growth,Sideways,240.0,1.585,-0.045,1.485,1.585,41.25,52.917,380.422,-10.776,356.422,102.833,391.198,
+Four-mood (regime switching),Four-mood calm leg,Falling,67.0,0.106,-1.531,0.006,0.106,17.91,37.313,1.971,-26.997,0.202,1469.773,28.967,
+Four-mood (regime switching),Four-mood calm leg,Rising,183.0,0.523,-1.122,0.423,0.523,26.23,42.077,28.89,-54.116,23.849,287.317,83.006,
+Four-mood (regime switching),Four-mood calm leg,Sideways,93.0,0.359,-1.287,0.259,0.359,19.355,35.484,10.361,-35.282,7.59,440.522,45.643,
+Four-mood (regime switching),Four-mood full switcher,Falling,224.0,-0.153,-1.789,-0.253,-0.153,17.411,28.125,-4.559,-114.682,-11.285,,110.123,
+Four-mood (regime switching),Four-mood full switcher,Rising,335.0,0.034,-1.606,-0.066,0.034,22.985,34.03,17.114,-133.981,7.911,882.861,151.095,
+Four-mood (regime switching),Four-mood full switcher,Sideways,183.0,0.001,-1.64,-0.099,0.001,14.754,27.322,-2.832,-92.504,-8.296,,89.671,
+Four-mood (regime switching),Four-mood nervous leg,Falling,10.0,-2.221,-3.834,-2.321,-2.221,20.0,30.0,-1.959,-3.917,-2.08,,1.958,too few to judge
+Four-mood (regime switching),Four-mood nervous leg,Rising,56.0,-0.622,-2.259,-0.722,-0.622,26.786,32.143,-2.763,-13.655,-3.426,,10.893,
+Four-mood (regime switching),Four-mood nervous leg,Sideways,25.0,1.707,0.051,1.607,1.707,44.0,48.0,6.275,0.011,5.897,99.831,6.264,too few to judge
+Four-mood (regime switching),Four-mood range leg,Falling,142.0,-0.218,-1.855,-0.318,-0.218,15.493,22.535,-9.256,-84.409,-13.846,,75.153,
+Four-mood (regime switching),Four-mood range leg,Rising,156.0,-0.323,-1.959,-0.423,-0.323,15.385,23.718,-13.785,-95.474,-18.777,,81.689,
+Four-mood (regime switching),Four-mood range leg,Sideways,121.0,-0.153,-1.791,-0.253,-0.153,13.223,23.14,-6.885,-71.665,-10.839,,64.781,
+Four-mood (regime switching),S1 + range filter,Falling,511.0,0.293,-1.345,0.193,0.293,39.139,45.597,26.581,-220.917,11.487,931.113,247.498,
+Four-mood (regime switching),S1 + range filter,Rising,880.0,0.233,-1.408,0.133,0.233,40.0,45.909,62.683,-330.19,38.776,626.761,392.873,
+Four-mood (regime switching),S1 + range filter,Sideways,485.0,0.177,-1.468,0.077,0.177,30.309,45.773,30.802,-253.156,13.555,921.888,283.958,
+Four-mood (regime switching),S2 + range filter,Falling,89.0,2.009,0.352,1.909,2.009,39.326,41.573,6.224,-0.046,5.845,100.733,6.269,
+Four-mood (regime switching),S2 + range filter,Rising,84.0,-0.238,-1.884,-0.338,-0.238,36.905,42.857,0.027,-5.457,-0.306,20028.277,5.484,
+Four-mood (regime switching),S2 + range filter,Sideways,82.0,0.041,-1.606,-0.059,0.041,34.146,43.902,-0.197,-6.819,-0.6,,6.622,
+Golden-ratio (phi) designs,PHI-CONF-4h,Falling,54.0,0.758,-0.891,0.658,0.758,46.296,53.704,4.838,-5.098,4.236,205.381,9.936,
+Golden-ratio (phi) designs,PHI-CONF-4h,Rising,49.0,-0.22,-1.867,-0.32,-0.22,40.816,44.898,0.773,-6.298,0.344,914.841,7.071,
+Golden-ratio (phi) designs,PHI-CONF-4h,Sideways,29.0,-0.372,-2.02,-0.472,-0.372,37.931,41.379,0.371,-4.911,0.049,1424.378,5.282,too few to judge
+Golden-ratio (phi) designs,PHI-NEST-4h,Falling,36.0,-0.979,-2.623,-1.079,-0.979,27.778,36.111,-2.601,-10.293,-3.068,,7.692,
+Golden-ratio (phi) designs,PHI-NEST-4h,Rising,56.0,1.338,-0.323,1.238,1.338,41.071,48.214,2.1,-6.547,1.576,411.791,8.647,
+Golden-ratio (phi) designs,PHI-NEST-4h,Sideways,33.0,0.673,-0.981,0.573,0.673,36.364,42.424,-0.087,-7.882,-0.56,,7.796,
+Golden-ratio (phi) designs,PHI-SWING-4h-S,Falling,190.0,-0.3,-1.941,-0.4,-0.3,36.316,37.895,-4.878,-40.37,-7.039,,35.492,
+Golden-ratio (phi) designs,PHI-SWING-4h-S,Rising,160.0,-0.563,-2.199,-0.663,-0.563,37.5,41.25,-3.702,-31.129,-5.373,,27.426,
+Golden-ratio (phi) designs,PHI-SWING-4h-S,Sideways,136.0,-0.857,-2.495,-0.957,-0.857,27.206,32.353,-15.966,-46.92,-17.856,,30.954,
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,Falling,27.0,-0.304,-1.953,-0.404,-0.304,33.333,33.333,-1.203,-6.499,-1.525,,5.296,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,Rising,22.0,0.466,-1.176,0.366,0.466,40.909,45.455,0.887,-3.0,0.652,438.052,3.887,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,Sideways,19.0,-1.64,-3.274,-1.74,-1.64,21.053,21.053,-4.534,-9.138,-4.815,,4.604,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-T,Falling,433.0,0.215,-1.437,0.115,0.215,40.878,43.88,16.02,-63.558,11.198,496.735,79.578,
+Golden-ratio (phi) designs,PHI-SWING-4h-T,Rising,297.0,-0.224,-1.868,-0.324,-0.224,38.384,42.088,2.994,-43.987,0.141,1569.283,46.981,
+Golden-ratio (phi) designs,PHI-SWING-4h-T,Sideways,255.0,-0.34,-1.981,-0.44,-0.34,35.686,37.647,-6.971,-60.919,-10.257,,53.948,
+Golden-ratio (phi) designs,PHI-TIME-1d,Falling,180.0,-1.503,-3.141,-1.603,-1.503,35.556,37.222,-7.359,-17.471,-7.976,,10.112,
+Golden-ratio (phi) designs,PHI-TIME-1d,Rising,145.0,-2.546,-4.172,-2.646,-2.546,34.483,35.862,-6.862,-14.067,-7.303,,7.204,
+Golden-ratio (phi) designs,PHI-TIME-1d,Sideways,95.0,-3.543,-5.156,-3.643,-3.543,28.421,29.474,-12.096,-18.614,-12.499,,6.518,
+Golden-ratio (phi) designs,PHI-TIME-4h,Falling,998.0,0.068,-1.581,-0.032,0.068,34.77,40.18,-8.477,-184.404,-19.166,,175.928,
+Golden-ratio (phi) designs,PHI-TIME-4h,Rising,706.0,-0.025,-1.669,-0.125,-0.025,36.544,41.785,-2.92,-102.418,-8.968,,99.498,
+Golden-ratio (phi) designs,PHI-TIME-4h,Sideways,603.0,0.398,-1.25,0.298,0.398,38.143,43.781,15.223,-104.318,7.963,785.262,119.541,
+Pulse / volume ideas,PULSE-DV-1d,Falling,163.0,0.041,-1.612,-0.059,0.041,36.81,41.104,-1.596,-11.06,-2.17,,9.465,
+Pulse / volume ideas,PULSE-DV-1d,Rising,53.0,-0.549,-2.186,-0.649,-0.549,41.509,43.396,-1.218,-3.895,-1.382,,2.677,
+Pulse / volume ideas,PULSE-DV-1d,Sideways,68.0,-3.9,-5.521,-4.0,-3.9,26.471,29.412,-12.307,-16.7,-12.58,,4.393,
+Pulse / volume ideas,PULSE-DV-4h,Falling,507.0,-0.199,-1.845,-0.299,-0.199,35.503,38.462,-13.013,-103.598,-18.525,,90.586,
+Pulse / volume ideas,PULSE-DV-4h,Rising,276.0,-0.44,-2.085,-0.54,-0.44,31.522,36.594,-15.413,-55.549,-17.858,,40.136,
+Pulse / volume ideas,PULSE-DV-4h,Sideways,304.0,-0.129,-1.772,-0.229,-0.129,33.882,36.842,-11.027,-71.94,-14.742,,60.913,
+Pulse / volume ideas,PULSE-QL-1d,Falling,7.0,9.846,8.108,9.746,9.846,71.429,71.429,2.75,2.258,2.722,17.889,0.492,too few to judge
+Pulse / volume ideas,PULSE-QL-1d,Rising,7.0,-8.21,-9.791,-8.31,-8.21,28.571,28.571,-1.0,-1.445,-1.027,,0.445,too few to judge
+Pulse / volume ideas,PULSE-QL-1d,Sideways,6.0,3.45,1.791,3.35,3.45,50.0,50.0,0.75,0.309,0.723,58.837,0.441,too few to judge
+Pulse / volume ideas,PULSE-QL-4h,Falling,71.0,-1.026,-2.663,-1.126,-1.026,35.211,35.211,-3.512,-18.282,-4.413,,14.77,
+Pulse / volume ideas,PULSE-QL-4h,Rising,57.0,0.978,-0.671,0.878,0.978,47.368,50.877,4.755,-4.665,4.184,198.099,9.42,
+Pulse / volume ideas,PULSE-QL-4h,Sideways,55.0,-0.042,-1.688,-0.142,-0.042,38.182,38.182,-1.234,-12.343,-1.909,,11.109,
+Pulse / volume ideas,PULSE-VS-1d,Falling,45.0,0.975,-0.69,0.875,0.975,51.111,51.111,2.397,0.068,2.257,97.159,2.329,
+Pulse / volume ideas,PULSE-VS-1d,Rising,47.0,5.818,4.135,5.718,5.818,51.064,51.064,7.304,4.862,7.158,33.431,2.442,
+Pulse / volume ideas,PULSE-VS-1d,Sideways,38.0,3.646,1.972,3.546,3.646,52.632,52.632,7.442,4.724,7.28,36.528,2.719,
+Pulse / volume ideas,PULSE-VS-4h,Falling,448.0,0.018,-1.626,-0.082,0.018,41.295,44.196,11.118,-62.516,6.631,662.306,73.634,
+Pulse / volume ideas,PULSE-VS-4h,Rising,277.0,0.448,-1.192,0.348,0.448,41.516,44.765,5.934,-29.805,3.754,602.261,35.74,
+Pulse / volume ideas,PULSE-VS-4h,Sideways,284.0,0.177,-1.464,0.077,0.177,39.789,44.366,12.595,-36.845,9.583,392.545,49.44,
+S1/S2 lookback (ten-year),S1 trend+momentum,Falling,296.0,0.318,-1.324,0.218,0.318,41.554,47.973,30.5,-119.134,21.394,490.606,149.634,
+S1/S2 lookback (ten-year),S1 trend+momentum,Rising,841.0,0.399,-1.243,0.299,0.399,45.065,50.416,107.001,-201.483,88.25,288.301,308.484,
+S1/S2 lookback (ten-year),S1 trend+momentum,Sideways,235.0,0.243,-1.398,0.143,0.243,35.745,49.787,26.579,-120.318,17.657,552.681,146.896,
+S1/S2 lookback (ten-year),S2 weekly momentum,Falling,278.0,0.161,-1.49,0.061,0.161,36.331,39.928,2.113,-15.546,1.043,835.717,17.659,
+S1/S2 lookback (ten-year),S2 weekly momentum,Rising,269.0,0.743,-0.907,0.643,0.743,35.316,40.892,7.527,-9.915,6.47,231.724,17.443,
+S1/S2 lookback (ten-year),S2 weekly momentum,Sideways,221.0,0.598,-1.053,0.498,0.598,30.317,38.462,9.587,-8.684,8.482,190.585,18.271,
+S1/S2 lookback (ten-year),V1 S1 short-only,Falling,527.0,0.363,-1.275,0.263,0.363,42.505,48.008,49.791,-166.068,36.621,433.528,215.859,
+S1/S2 lookback (ten-year),V1 S1 short-only,Rising,433.0,-0.192,-1.831,-0.292,-0.192,42.956,45.035,27.602,-109.899,19.194,498.163,137.501,
+S1/S2 lookback (ten-year),V1 S1 short-only,Sideways,244.0,0.168,-1.472,0.068,0.168,32.377,44.262,10.862,-132.668,2.118,1321.379,143.531,
+S1/S2 lookback (ten-year),V2 S1 skip small targets,Falling,371.0,-0.104,-1.746,-0.204,-0.104,40.162,40.97,1.011,-73.539,-3.535,7375.129,74.55,
+S1/S2 lookback (ten-year),V2 S1 skip small targets,Rising,681.0,-0.148,-1.786,-0.248,-0.148,40.235,40.969,6.518,-118.414,-1.123,1916.711,124.932,
+S1/S2 lookback (ten-year),V2 S1 skip small targets,Sideways,179.0,-0.97,-2.605,-1.07,-0.97,31.844,34.078,-16.628,-52.927,-18.85,,36.299,
+S1/S2 lookback (ten-year),V3 S1 wide/slow,Falling,647.0,0.506,-1.132,0.406,0.506,32.921,34.158,97.706,-170.441,81.354,274.442,268.147,
+S1/S2 lookback (ten-year),V3 S1 wide/slow,Rising,827.0,0.807,-0.837,0.707,0.807,37.001,37.485,219.562,-85.737,200.994,139.049,305.298,
+S1/S2 lookback (ten-year),V3 S1 wide/slow,Sideways,331.0,0.446,-1.193,0.346,0.446,31.722,33.535,43.393,-146.805,31.816,438.311,190.198,
+S1/S2 lookback (ten-year),V4 S1 fee cap,Falling,842.0,0.241,-1.399,0.141,0.241,42.162,45.368,12.334,-71.801,7.203,682.154,84.135,
+S1/S2 lookback (ten-year),V4 S1 fee cap,Rising,968.0,0.339,-1.303,0.239,0.339,45.868,49.793,25.775,-69.933,19.943,371.324,95.708,
+S1/S2 lookback (ten-year),V4 S1 fee cap,Sideways,320.0,0.167,-1.474,0.067,0.167,40.625,48.438,3.48,-28.346,1.54,914.536,31.826,
+S1/S2 lookback (ten-year),V5 S2 biweekly,Falling,146.0,-0.746,-2.389,-0.846,-0.746,32.877,38.356,-1.385,-10.818,-1.958,,9.434,
+S1/S2 lookback (ten-year),V5 S2 biweekly,Rising,150.0,0.24,-1.408,0.14,0.24,35.333,38.0,4.602,-5.368,3.999,216.645,9.97,
+S1/S2 lookback (ten-year),V5 S2 biweekly,Sideways,122.0,1.81,0.153,1.71,1.81,34.426,36.885,14.103,4.019,13.496,71.503,10.084,
+S1/S2 lookback (ten-year),V6 short-only + skip small,Falling,315.0,-0.411,-2.053,-0.511,-0.411,36.508,38.73,-10.786,-73.614,-14.614,,62.828,
+S1/S2 lookback (ten-year),V6 short-only + skip small,Rising,659.0,-0.349,-1.989,-0.449,-0.349,38.998,40.516,0.097,-119.532,-7.213,123302.538,119.629,
+S1/S2 lookback (ten-year),V6 short-only + skip small,Sideways,162.0,-0.592,-2.24,-0.692,-0.592,35.802,38.272,-4.197,-36.698,-6.174,,32.501,

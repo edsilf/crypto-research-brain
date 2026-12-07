@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /search
+Disallow: /search?*
+Disallow: /pricing?
+Allow: /
+
+Sitemap: https://pattern.plus/sitemap.xml
+Sitemap: https://pattern.plus/sitemap-news.xml

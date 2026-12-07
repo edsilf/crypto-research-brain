@@ -1,0 +1,20 @@
+HTTP/2 200 
+content-type: application/json
+content-length: 1025
+vary: origin, access-control-request-method, access-control-request-headers, Accept-Encoding
+access-control-allow-origin: *
+access-control-expose-headers: *
+environment: production
+x-pod-name: metis-67db548f7-8gsht
+x-region: us-east-1
+date: Fri, 04 Dec 2026 06:51:51 GMT
+timing-allow-origin: https://jup.ag
+x-api-gateway-request-id: h4SH1IRt6oygsK0ycHe0XOL9gUzWsoADCLLPiTX92Zy3eJ6K9BtmDw==
+x-ratelimit-remaining: 96
+x-ratelimit-current: 4
+x-ratelimit-reset: 1796367114
+x-cache: Miss from cloudfront
+via: 1.1 fdb1b7ae53fdb4a5fa6ac4d3dc0a62d6.cloudfront.net (CloudFront)
+x-amz-cf-pop: IAD61-P15
+x-amz-cf-id: h4SH1IRt6oygsK0ycHe0XOL9gUzWsoADCLLPiTX92Zy3eJ6K9BtmDw==
+

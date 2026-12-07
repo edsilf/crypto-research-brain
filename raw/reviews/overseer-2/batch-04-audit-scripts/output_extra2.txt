@@ -1,0 +1,12 @@
+1h train 0.618+1.618 only obs 0.109 dens-null mean 0.086 p 0.229 n 6215 exact-1.0 share 0.070
+1h train 1.0 only obs 0.085 dens-null mean 0.044 p 0.088 n 6215 exact-1.0 share 0.070
+1h train all3 obs 0.194 dens-null mean 0.124 p 0.028 n 6215 exact-1.0 share 0.070
+1h hold 0.618+1.618 only obs 0.088 dens-null mean 0.070 p 0.241 n 2000 exact-1.0 share 0.029
+1h hold 1.0 only obs 0.052 dens-null mean 0.036 p 0.077 n 2000 exact-1.0 share 0.029
+1h hold all3 obs 0.140 dens-null mean 0.104 p 0.059 n 2000 exact-1.0 share 0.029
+1d train 0.618+1.618 only obs 0.079 dens-null mean 0.075 p 0.459 n 290 exact-1.0 share 0.045
+1d train 1.0 only obs 0.069 dens-null mean 0.038 p 0.061 n 290 exact-1.0 share 0.045
+1d train all3 obs 0.148 dens-null mean 0.110 p 0.112 n 290 exact-1.0 share 0.045
+1d hold 0.618+1.618 only obs 0.081 dens-null mean 0.092 p 0.701 n 74 exact-1.0 share 0.027
+1d hold 1.0 only obs 0.054 dens-null mean 0.048 p 0.506 n 74 exact-1.0 share 0.027
+1d hold all3 obs 0.135 dens-null mean 0.134 p 0.554 n 74 exact-1.0 share 0.027

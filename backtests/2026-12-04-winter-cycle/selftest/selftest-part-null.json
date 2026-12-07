@@ -1,0 +1,53 @@
+{
+ "part": "null",
+ "wall_s": 63.33469080924988,
+ "checks": [
+  {
+   "check": "pure noise: WC-1d-200-PHI-HALF does NOT pass the control gate G5",
+   "passed": true,
+   "n": 0,
+   "mean": null,
+   "t": null,
+   "ps": {
+    "primary_placebo": 1.0,
+    "random_entry": 1.0,
+    "shuffle": 1.0,
+    "phase_surrogate": 1.0
+   },
+   "gross": null,
+   "dsurr": null,
+   "wall": 3.797661781311035
+  },
+  {
+   "check": "pure noise: WC-1d-200-STRONG-HALF does NOT pass the control gate G5",
+   "passed": true,
+   "n": 43,
+   "mean": -0.0017081463000137762,
+   "t": -1.9002053194430382,
+   "ps": {
+    "phase_surrogate": 0.263681592039801,
+    "random_entry": 0.8905472636815921,
+    "shuffle": 0.7014925373134329
+   },
+   "gross": -8.57122233549923e-05,
+   "dsurr": null,
+   "wall": 45.491323709487915
+  },
+  {
+   "check": "pure noise: WC-1d-MULTI-HALF does NOT pass the control gate G5",
+   "passed": true,
+   "n": 0,
+   "mean": null,
+   "t": null,
+   "ps": {
+    "primary_placebo": 1.0,
+    "random_entry": 1.0,
+    "shuffle": 1.0,
+    "phase_surrogate": 1.0
+   },
+   "gross": null,
+   "dsurr": null,
+   "wall": 13.926633834838867
+  }
+ ]
+}

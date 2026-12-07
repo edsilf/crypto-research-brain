@@ -1,0 +1,25 @@
+# Studies finished BEFORE the per-trade-output rule (RULES.md line 170, the Owner's standing rule 2026-12-05 12:54 MST).
+# Add-only. Snapshot taken 2026-12-06 by Lead Technician: each had results but no per-trade/trades/per-buy file.
+# Evidence: findings/market-regimes/REPORT.md section 'No per-trade data (summary stats only), listed and skipped'.
+# Never add a study dated 2026-12-05 or later here; those must comply.
+2026-12-03-b07-ethbtc-rotation
+2026-12-03-b07-xs-momentum
+2026-12-03-clean-creator-history
+2026-12-03-fib-kraken-alt-swings
+2026-12-03-funding-rate-windows
+2026-12-03-launch-bundle-screen
+2026-12-03-macro-fomc-cpi-nfp
+2026-12-03-pulse-fresh-token-auc-unique-buyers
+2026-12-03-pulse-jittered-bot-sim
+2026-12-03-quiet-vol-breakout
+2026-12-03-round-number-levels
+2026-12-03-rug-deployer-graveyard
+2026-12-03-time-of-day
+2026-12-04-four-mood
+2026-12-04-lowfee-scalping
+2026-12-04-pulse-set
+lookback-2026/dca
+lookback-2026/fee-aware
+lookback-2026/five-year
+lookback-2026/ten-year
+round2-2026-12

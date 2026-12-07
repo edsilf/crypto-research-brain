@@ -1,0 +1,222 @@
+
+US Perpetual Futures | Kraken Support
+EN
+EN
+Buy crypto in minutes
+Get the Kraken app
+EN
+Ask AI
+All
+Filter by:
+Select Product
+How do I deposit cash into my account?
+I need help with account verification
+Why can't I access my account?
+Are there any crypto withdrawal fees?
+I need help signing into my account
+US Perpetual Futures
+This article covers how US Perpetual Futures work on Kraken Pro, including how they differ from standard futures contracts, how funding rates work, available contracts, fees, trading hours, and liquidations.
+What are perpetual futures?
+Perpetual futures are futures contracts with no expiration date, designed to be held long-term without the need to manage rollovers or time exits around monthly contract periods. They use a funding rate to keep the contract price in line with the spot market. See What is the funding rate? below.
+Perpetual futures on Kraken Derivatives US are listed on Bitnomial Exchange. You access them through the same account and wallet you use for your CME futures, with no additional setup required.
+What is the funding rate?
+The funding rate is a periodic payment exchanged between traders holding long and short positions. It keeps the perpetual futures price anchored to the spot price of the underlying asset, the same role that expiration plays in standard futures contracts.
+How direction works:
+When the perpetual contract trades above spot, longs pay shorts
+When the perpetual contract trades below spot, shorts pay longs
+This creates a natural corrective force. If most traders are long and pushing the price above spot, longs pay a fee that incentivizes more shorts to enter, pulling the price back toward spot.
+When it settles:
+The funding rate is calculated based on the difference between the perpetual contract price and the spot price. Payments are aggregated and settled as a single cash adjustment at 3:00 pm CT daily.
+What it means for your balance:
+Funding payments are aggregated throughout the day and applied as a single cash adjustment to your available balance at 3:00 pm CT daily. If your available balance is insufficient to cover a payment, the amount is drawn from your position margin. In strongly trending markets, funding rates can be significant, so factor this into your cost of holding a position, especially across multiple settlement windows, as elevated rates can accelerate your approach to the liquidation threshold.
+You can see the current funding rate and the predicted next rate on the order form and in the contract details before placing a trade.
+What contracts are available?
+At launch, 16 perpetual futures contracts are available through Kraken Derivatives US:
+Perpetual Bitcoin US Dollar (PBTCUC)
+Perpetual AAVE US Dollar (PAVEUS)
+Perpetual Avalanche US Dollar (PAVXUD)
+Perpetual Bitcoin Cash US Dollar (PBCHUS)
+Perpetual Cardano US Dollar (PADAUK)
+Perpetual Chainlink US Dollar (PLNKUD)
+Perpetual Dogecoin US Dollar (PDOGUK)
+Perpetual Ether US Dollar (PETHUI)
+Perpetual Hedera US Dollar (PHBRUK)
+Perpetual Litecoin US Dollar (PLTCUS)
+Perpetual Polkadot US Dollar (PDOTUH)
+Perpetual Shiba Inu US Dollar (PSHBUN)
+Perpetual Solana US Dollar (PSOLUS)
+Perpetual Stellar Lumens US Dollar (PXLMUK)
+Perpetual Tezos US Dollar (PXTZUK)
+Perpetual XRP US Dollar (PXRPUH)
+All contracts are quoted in USD. Kraken Derivatives US may add or remove contracts at any time based on liquidity, regulatory, or risk considerations. If a contract is removed, open positions will be closed prior to delisting. Kraken Derivatives US will make best efforts to provide notice where possible.
+What collateral is accepted?
+USD only at launch. Kraken Derivatives US may expand accepted collateral over time.
+What are the fees?
+Each perpetual futures trade incurs the following fees:
+Exchange fee:
+ Collected by Bitnomial Exchange
+NFA fee:
+ Set by the National Futures Association
+Clearing fee:
+ Covers transaction clearing
+Commission fee:
+ Flat per-contract fee. See 
+US Futures Fees
+ for the full breakdown.
+In addition, a funding rate is applied. This is the periodic payment between longs and shorts while a position is open. It is not a fee collected by the exchange, and it can be positive or negative depending on market conditions. See What is the funding rate? above.
+All fees except the funding rate are shown in the order preview window before you confirm a trade. The current funding rate is always visible on the order form.
+What are the trading hours?
+Perpetual futures trade 24/7, subject to scheduled maintenance windows. For a full breakdown of maintenance schedules and what to expect during each window, see 
+Maintenance windows for US Perpetual Futures
+.
+What happens if I get liquidated?
+If your account equity drops below the maintenance margin threshold, your position may be liquidated automatically. A $10 liquidation fee applies if you are trading perpetual futures only. If you hold any other futures positions alongside your perpetual futures, the standard rate structure applies to all liquidation events in your account: $25 for the first, $50 for each subsequent event. See 
+Liquidations
+ for full details.
+Note:
+ if a funding payment cannot be covered by your available balance and draws down your position margin, this can accelerate your approach to the liquidation threshold. Monitor your available balance when rates are elevated.
+For full details on how liquidations work, margin thresholds, and how to monitor your risk, see 
+Liquidations
+.
+How do I get started?
+If you have already unlocked US futures trading on Kraken Pro, you have access to perpetual futures, with no additional unlock required. Perpetual contracts appear in the market selector under the Perps tab, alongside your CME futures contracts.
+If you have not unlocked futures yet, see 
+How to unlock futures trading in the US
+ for a step-by-step walkthrough.
+About Kraken Derivatives US
+Brokerage services are provided by NinjaTrader Clearing, LLC doing business as Kraken Derivatives US, a Futures Commission Merchant registered with the Commodity Futures Trading Commission (CFTC) and a member of the National Futures Association (NFA ID #0309379).
+Where can I learn more?
+For more information, see the following articles:
+US Futures 101
+Contract Specifications
+US Futures Fees
+Maintenance windows for US Perpetual Futures
+Liquidations
+PnL Calculations
+Futures and spot margin trading involves substantial risk and is not suitable for everyone. You may lose all or more than the initial investment, exceeding the value of collateral deposited with the firm to open and maintain the position. You may be required to provide additional collateral on short notice or no notice, and you may remain responsible for any deficiency after liquidation and collateral application. Trading should be undertaken only with risk capital, funds that can be lost without jeopardizing one's financial security or lifestyle, and only by those who can afford such losses. While leverage can increase potential returns, it also significantly increases risk. Leverage available may vary by asset. Past performance is not necessarily indicative of future results. Availability of spot margin trading through Kraken Derivatives US is subject to certain limitations and eligibility criteria. View 
+Risk Disclosure
+ Statement.
+U.S. Futures and spot margin trading is provided by NinjaTrader Clearing, LLC d/b/a Kraken Derivatives US, a CFTC-registered Futures Commission Merchant and NFA Member (NFA ID: 0309379), with financing provided by Payward Accredited LLC. View 
+Disclosures
+.
+Create account
+Create account
+Sign in
+Create account
+Create account
+Sign in
+Features
+→
+Buy Crypto
+Sell Crypto
+Margin Trading
+Futures Trading
+OTC Trading
+Institutions
+API Trading
+Staking Rewards
+Recurring buys
+Kraken Borrow
+Kraken Funded
+About Kraken
+→
+Kraken Security
+Kraken Careers
+Kraken Blog
+Kraken Developer
+Press Room
+Affiliate Program
+Asset Listings
+Kraken Status
+Support Center
+Complaints
+Crypto Prices
+→
+Bitcoin Price
+Ethereum Price
+Dogecoin Price
+XRP Price
+Cardano Price
+Solana Price
+Litecoin Price
+Crypto categories
+Price predictions
+Convert Crypto
+→
+BTC to USD
+ETH to USD
+XRP to USD
+BNB to USD
+SOL to USD
+DOGE to USD
+ADA to USD
+TRX to USD
+LTC to USD
+Buy Crypto
+→
+Buy Bitcoin
+Buy Ethereum
+Buy Dogecoin
+Buy XRP
+Buy Cardano
+Buy Solana
+Buy Litecoin
+Buy Stocks
+→
+Buy Nvidia
+Buy Tesla
+Buy Apple
+Buy Amazon
+Buy Palantir
+Buy Microsoft
+Buy Tokenized Equities
+→
+Buy NVDAx
+Buy TSLAx
+Buy AAPLx
+Buy SPYx
+Buy AMZNx
+Financial Education
+→
+What is cryptocurrency?
+What are Smart Contracts?
+What is Bitcoin?
+What is tokenization
+Best Crypto apps
+Best crypto exchanges
+Kraken vs Coinbase
+Privacy Hub
+Privacy Notice
+Cookies Policy
+Do Not Sell/Share
+Compliance Hub
+Terms of Service
+Exchange Trading Rules
+Disclosures
+by 
+PAYWARD
+© 2011–2026 Payward, Inc.
+Trading
+Kraken
+Kraken Pro
+NinjaTrader
+Breakout
+VIP
+API Trading
+|
+Services
+Payward Services
+xStocks
+CF Benchmarks
+Reap
+|
+Banking
+Krak
+Prime
+OTC
+Custody
+|
+Asset Management
+These materials are for general information purposes only and are not investment or financial product advice or a recommendation or solicitation to buy, sell, stake or hold any cryptoasset or to engage in any specific trading strategy. Kraken does not and will not work to increase or decrease the price of any particular cryptoasset it makes available. The unpredictable nature of the crypto-asset markets can lead to loss of funds. Tax may be payable on any return and/or on any increase in the value of your cryptoassets and you should seek independent advice on your taxation position. Geographic restrictions may apply. Some crypto products and markets are unregulated. Kraken’s regulatory status for its various products and services differs per jurisdiction and you may not be protected by government compensation and/or regulatory protection schemes. See 
+Legal Disclosures
+ for each jurisdiction.

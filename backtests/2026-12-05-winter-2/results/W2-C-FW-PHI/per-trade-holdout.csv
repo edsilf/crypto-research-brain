@@ -1,0 +1,2 @@
+variant,block,coin,entry_t,exit_t,gross_ret,net_ret,net_ret_on_eq,gross_ret_on_eq,scored,bus_like_ret,entry_utc,exit_utc,regime
+W2-C-FW-PHI,holdout,NEAR,1764547200,1764550800,-0.050000000000000024,-0.06560000000000002,-0.00656,-0.005,True,-0.051000000000000024,2025-12-01 00:00:00+00:00,2025-12-01 01:00:00+00:00,Falling

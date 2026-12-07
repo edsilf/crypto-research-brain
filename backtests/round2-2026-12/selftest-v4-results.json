@@ -1,0 +1,518 @@
+[
+ {
+  "name": "V1 window start 2017-01-01 00:00 MST = 07:00 UTC",
+  "ok": true,
+  "detail": "2017-01-01T07:00:00+00:00",
+  "part": "v4"
+ },
+ {
+  "name": "V1 70% of capped span = 2024-01-01 16:36 UTC; nearest hour = SPLIT 2024-01-01 17:00 UTC (10:00 MST)",
+  "ok": true,
+  "detail": "70%=2024-01-01 16:36:00+00:00 split=2024-01-01 17:00:00+00:00",
+  "part": "v4"
+ },
+ {
+  "name": "V1 END_EXCL 2026-12-04 07:00 UTC (end of Denver day 2026-12-03); block_bounds",
+  "ok": true,
+  "detail": "(1704128400, 1796367600)",
+  "part": "v4"
+ },
+ {
+  "name": "V1 mask at 17:00 UTC split, 1h bars: close<split -> A, close>=split -> B, none lost",
+  "ok": true,
+  "detail": "last A close=2024-01-01 16:00:00+00:00 first B close=2024-01-01 17:00:00+00:00",
+  "part": "v4"
+ },
+ {
+  "name": "V1 mask at 17:00 UTC split, 4h bars: close<split -> A, close>=split -> B, none lost",
+  "ok": true,
+  "detail": "last A close=2024-01-01 16:00:00+00:00 first B close=2024-01-01 20:00:00+00:00",
+  "part": "v4"
+ },
+ {
+  "name": "V1 mask at 17:00 UTC split, 1d bars: close<split -> A, close>=split -> B, none lost",
+  "ok": true,
+  "detail": "last A close=2024-01-01 00:00:00+00:00 first B close=2024-01-02 00:00:00+00:00",
+  "part": "v4"
+ },
+ {
+  "name": "V1 full-range 1h mask disjoint and complete",
+  "ok": true,
+  "detail": "|A|=61353 h (2556.38 d) |B|=25623 h (1067.62 d)",
+  "part": "v4"
+ },
+ {
+  "name": "V2 W placebo: 100,000 draws, none in [phi*0.97/1.03, phi*1.03/0.97]; none flags ratio 1.60",
+  "ok": true,
+  "detail": "band=[1.52378,1.71812] in band=0 min=1.3000 max=2.0000",
+  "part": "v4"
+ },
+ {
+  "name": "V3 F per-segment zigzag == locked f_setups on gap-free data (4h, 1d, 2 coins)",
+  "ok": true,
+  "detail": "identical leg lists",
+  "part": "v4"
+ },
+ {
+  "name": "V3 F legs never span a 400-day gap (4h); locked version spans it 1 time(s)",
+  "ok": true,
+  "detail": "legs=372 spanning=0; locked spanning=1",
+  "part": "v4"
+ },
+ {
+  "name": "V3 F legs never span a 400-day gap (1d); locked version spans it 1 time(s)",
+  "ok": true,
+  "detail": "legs=432 spanning=0; locked spanning=1",
+  "part": "v4"
+ },
+ {
+  "name": "V3b crafted gap: locked zigzag joins pre-gap low to post-gap high; Amendment-4 per-segment zigzag does not",
+  "ok": true,
+  "detail": "locked legs=1 spanning=1 (A=[np.float64(49.86)]); v4 legs=0 spanning=0",
+  "part": "v4"
+ },
+ {
+  "name": "V4 slices: 2022-01-01 00:00 MST and 2026-01-01 00:00 MST boundaries (>=)",
+  "ok": true,
+  "detail": "{'full': {'n': 5, 'mean': 0.3}, '2022_2027': {'n': 4, 'mean': 0.35}, '2026_only': {'n': 2, 'mean': 0.45}}",
+  "part": "v4"
+ },
+ {
+  "name": "T1 costs row=gross",
+  "ok": true,
+  "detail": "net=7.500000 expected=7.500000 notional=250.0000 cost=0.000000",
+  "part": "engine"
+ },
+ {
+  "name": "T1 costs row=pf",
+  "ok": true,
+  "detail": "net=2.425000 expected=2.425000 notional=250.0000 cost=5.075000",
+  "part": "engine"
+ },
+ {
+  "name": "T1 costs row=pf2x",
+  "ok": true,
+  "detail": "net=-2.650000 expected=-2.650000 notional=250.0000 cost=10.150000",
+  "part": "engine"
+ },
+ {
+  "name": "T1 costs row=maker",
+  "ok": true,
+  "detail": "net=4.455000 expected=4.455000 notional=250.0000 cost=3.045000",
+  "part": "engine"
+ },
+ {
+  "name": "T1 costs row=ref070",
+  "ok": true,
+  "detail": "net=5.723750 expected=5.723750 notional=250.0000 cost=1.776250",
+  "part": "engine"
+ },
+ {
+  "name": "T1 costs row=ref140",
+  "ok": true,
+  "detail": "net=3.947500 expected=3.947500 notional=250.0000 cost=3.552500",
+  "part": "engine"
+ },
+ {
+  "name": "T2 exit A_stop",
+  "ok": true,
+  "detail": "exit=98.0 reason=stop expected 98/stop",
+  "part": "engine"
+ },
+ {
+  "name": "T2 exit B_target",
+  "ok": true,
+  "detail": "exit=103.0 reason=target expected 103/target",
+  "part": "engine"
+ },
+ {
+  "name": "T2 exit C_gap",
+  "ok": true,
+  "detail": "exit=95.0 reason=stop_gap expected 95/stop_gap",
+  "part": "engine"
+ },
+ {
+  "name": "T2 exit D_both",
+  "ok": true,
+  "detail": "exit=98.0 reason=stop expected 98/stop",
+  "part": "engine"
+ },
+ {
+  "name": "T2 exit E_time",
+  "ok": true,
+  "detail": "exit=100.0 reason=time expected 100/time",
+  "part": "engine"
+ },
+ {
+  "name": "T2 short stop",
+  "ok": true,
+  "detail": "102.0 stop",
+  "part": "engine"
+ },
+ {
+  "name": "T2 short target",
+  "ok": true,
+  "detail": "97.0 target",
+  "part": "engine"
+ },
+ {
+  "name": "T3 cap 5: first fills A-E (tie-break alphabetical)",
+  "ok": true,
+  "detail": "['A', 'B', 'C', 'D', 'E']",
+  "part": "engine"
+ },
+ {
+  "name": "T3 cap 5: cap_skipped counted",
+  "ok": true,
+  "detail": "skips={'cap_skipped': 3}",
+  "part": "engine"
+ },
+ {
+  "name": "T3 cap 5: max concurrent <= 5",
+  "ok": true,
+  "detail": "max concurrent=5",
+  "part": "engine"
+ },
+ {
+  "name": "T3 cap 5: slot frees after exit (F signal at k=25 taken)",
+  "ok": true,
+  "detail": "fills=[('A', 1), ('B', 1), ('C', 1), ('D', 1), ('E', 1), ('F', 25)]",
+  "part": "engine"
+ },
+ {
+  "name": "T4 daily stop: E flattened at next open with reason daily_stop",
+  "ok": true,
+  "detail": "E=daily_stop exit_h=3.0",
+  "part": "engine"
+ },
+ {
+  "name": "T4 daily stop: same-day entry (F) blocked",
+  "ok": true,
+  "detail": "skips={'daily_stop_block': 1}",
+  "part": "engine"
+ },
+ {
+  "name": "T4 daily stop: next Denver day entry (G, 2023-03-02 08:00 UTC) allowed",
+  "ok": true,
+  "detail": "G fill=20.0h",
+  "part": "engine"
+ },
+ {
+  "name": "T4 daily stop: first trip at the 4th stop (equity <= 98% of 1000)",
+  "ok": true,
+  "detail": "equity after bar 3 close=979.5000",
+  "part": "engine"
+ },
+ {
+  "name": "T5 risk sizing: 0.5% of equity / stop fraction",
+  "ok": true,
+  "detail": "notional=125.0",
+  "part": "engine"
+ },
+ {
+  "name": "T5 1x cap: notional cut to free equity (1000)",
+  "ok": true,
+  "detail": "notional=1000.0 (uncapped would be 5000)",
+  "part": "engine"
+ },
+ {
+  "name": "T5 minimum notional $10: skip",
+  "ok": true,
+  "detail": "skips={'min_notional': 1}",
+  "part": "engine"
+ },
+ {
+  "name": "T5 minimum notional: $12.50 enters",
+  "ok": true,
+  "detail": "trades=0 open=1",
+  "part": "engine"
+ },
+ {
+  "name": "T6 R:R 2.9/2.0=1.45 < 1.5 skipped",
+  "ok": true,
+  "detail": "skips={'rr_below_1_5': 1}",
+  "part": "engine"
+ },
+ {
+  "name": "T6 R:R 3.0/2.0 = 1.5 (float-tolerant) not skipped",
+  "ok": true,
+  "detail": "3.0/2.0 float=1.5; skips={}",
+  "part": "engine"
+ },
+ {
+  "name": "T6 epsilon note: float ratio of some 3a/2a < 1.5 without epsilon",
+  "ok": true,
+  "detail": "3*0.1/(2*0.1)=1.5000000000000002, with eps accepted: True",
+  "part": "engine"
+ },
+ {
+  "name": "T10 zero trades: p=1 and mean None",
+  "ok": true,
+  "detail": "perm_p(None,..)=1.0",
+  "part": "engine"
+ },
+ {
+  "name": "T9 Holm m=12 known answer [0.012,0.11,0.20]",
+  "ok": true,
+  "detail": "[0.012, 0.11, 0.2]",
+  "part": "engine"
+ },
+ {
+  "name": "T9 Holm m=12 (9 p-values + 3 reserved at 1), independent hand loop",
+  "ok": true,
+  "detail": "[0.32, 0.011, 1.0, 1.0, 0.006, 0.27, 1.0, 0.42, 0.1]",
+  "part": "engine"
+ },
+ {
+  "name": "T9 cluster t hand-computed (x=1..6, 3 clusters) t=21/sqrt(32)",
+  "ok": true,
+  "detail": "t=3.712311 expected=3.712311 clusters=3 se=0.942809",
+  "part": "engine"
+ },
+ {
+  "name": "T9 DSR n_trials=1 vs independent formula",
+  "ok": true,
+  "detail": "dsr=0.97404895 expected=0.97404895 sr0=0.000000",
+  "part": "engine"
+ },
+ {
+  "name": "T9 DSR n_trials=9 vs independent formula",
+  "ok": true,
+  "detail": "dsr=0.91252643 expected=0.91252643 sr0=0.015208",
+  "part": "engine"
+ },
+ {
+  "name": "T9 DSR n_trials=76 vs independent formula",
+  "ok": true,
+  "detail": "dsr=0.84238033 expected=0.84238033 sr0=0.024325",
+  "part": "engine"
+ },
+ {
+  "name": "T9 DSR decreases with n_trials",
+  "ok": true,
+  "detail": "0.974049 > 0.912526 > 0.842380",
+  "part": "engine"
+ },
+ {
+  "name": "T9 SR0 hand value N=76, var=0.01 ~ 0.2431",
+  "ok": true,
+  "detail": "SR0=0.24325",
+  "part": "engine"
+ },
+ {
+  "name": "T9 PBO iid 9 series: 12,870 splits; mean over 10 seeds within 0.4-0.6",
+  "ok": true,
+  "detail": "seed1=0.6119; 10 seeds=[0.845, 0.585, 0.213, 0.1, 0.811, 0.294, 0.939, 0.071, 0.589, 0.287] mean=0.4733",
+  "part": "engine"
+ },
+ {
+  "name": "T9 PBO with one dominant series: near 0",
+  "ok": true,
+  "detail": "{'pbo': 0.0, 'n_splits': 12870, 'K': 9, 'S': 16, 'median_logit': 2.1972245773362196}",
+  "part": "engine"
+ },
+ {
+  "name": "T9 block bootstrap CI covers true mean 0.01 (10,000 resamples)",
+  "ok": true,
+  "detail": "{'ci95': (0.006697808401166778, 0.014695514626869046), 'p_le0': 9.999000099990002e-05, 'sd': 0.0020378357111790605, 'n_clusters': 257}",
+  "part": "engine"
+ },
+ {
+  "name": "T9 perm_p known answer",
+  "ok": true,
+  "detail": "0.5",
+  "part": "engine"
+ },
+ {
+  "name": "T9 gates all pass on a crafted pass",
+  "ok": true,
+  "detail": "{'G1_n>=100': True, 'G2_t>3': True, 'G3_net>0_pf_and_2x': True, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': True}",
+  "part": "engine"
+ },
+ {
+  "name": "T9 gates fail when the 2x row is negative",
+  "ok": true,
+  "detail": "{'G1_n>=100': True, 'G2_t>3': True, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': False}",
+  "part": "engine"
+ },
+ {
+  "name": "T12 zigzag hand-checked: one confirmed leg (conf=5, A idx0=99, B idx4=110)",
+  "ok": true,
+  "detail": "[(5, 0, np.float64(99.0), 4, np.float64(110.0))]",
+  "part": "engine"
+ },
+ {
+  "name": "T12 Fib levels by hand: L=103.202, stop=101.134, target=110",
+  "ok": true,
+  "detail": "L=103.202 S=101.134 T=110.0",
+  "part": "engine"
+ },
+ {
+  "name": "T12 limit fill hand-checked: fills at L on 2nd bar (o>L), exits at target next bar, net = hand value",
+  "ok": true,
+  "detail": "entry=103.202 fill_h=2.0 exit=110.0 reason=target net=16.436170 hand=16.436170",
+  "part": "engine"
+ },
+ {
+  "name": "T12 limit then stop hand-checked: exit at stop 101.134",
+  "ok": true,
+  "detail": "exit=101.134 stop",
+  "part": "engine"
+ },
+ {
+  "name": "T12 limit: bar that fills AND touches target on the entry bar does not exit on the target (entry-bar rule, Amendment 2 sec 6)",
+  "ok": true,
+  "detail": "closed=0 still open at end=1",
+  "part": "engine"
+ },
+ {
+  "name": "T11 phi_features+phi_flags_from == signals.phi_flags (long flags) tf=4h",
+  "ok": true,
+  "detail": "old=900 new=900 all flags old=1802",
+  "part": "engine"
+ },
+ {
+  "name": "T11 phi_features+phi_flags_from == signals.phi_flags (long flags) tf=1d",
+  "ok": true,
+  "detail": "old=174 new=174 all flags old=350",
+  "part": "engine"
+ },
+ {
+  "name": "T11 phi_features+phi_flags_from == signals.phi_flags (long flags) tf=1w",
+  "ok": true,
+  "detail": "old=5 new=5 all flags old=9",
+  "part": "engine"
+ },
+ {
+  "name": "T16 veto flag == independent slow recomputation (400 random S1 decision times; BURST in the last 3 closed 4h bars)",
+  "ok": true,
+  "detail": "mismatches=0; vetoed in sample=15/400",
+  "part": "engine"
+ },
+ {
+  "name": "T13 listing-start: late-listed coin has no bars before its listing (no back-fill)",
+  "ok": true,
+  "detail": "first bar=2021-06-01 00:00:00+00:00",
+  "part": "rest"
+ },
+ {
+  "name": "T13 listing-start: first FFF signal at or after listing + 128 4h bars",
+  "ok": true,
+  "detail": "first signal=2021-09-09 00:00:00+00:00",
+  "part": "rest"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end W-4h (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 165, 'mean': -0.0033480306479650207, 't': np.float64(-8.286607592640491), 'clusters': 125, 'ctrl_ps': {'primary_placebo': 0.3283582089552239, 'random_entry': 0.527363184079602, 'shuffle': 0.5174129353233831}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end W-1d (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 19, 'mean': -0.0015146608090062434, 't': np.float64(-1.3105540527836566), 'clusters': 19, 'ctrl_ps': {'primary_placebo': 0.8258706467661692, 'random_entry': 0.6517412935323383, 'shuffle': 0.7512437810945274}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end W-1w (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 7, 'mean': -0.0013262448601428015, 't': np.float64(-0.8407977694360536), 'clusters': 7, 'ctrl_ps': {'primary_placebo': 0.8955223880597015, 'random_entry': 0.900497512437811, 'shuffle': 0.8507462686567164}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end F-4h (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 451, 'mean': -0.004834553653179051, 't': np.float64(-12.607689647380226), 'clusters': 276, 'ctrl_ps': {'primary_placebo': 0.19900497512437812, 'random_entry': 0.21890547263681592, 'shuffle': 0.2835820895522388}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end F-1d (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 75, 'mean': -0.0008550936271783215, 't': np.float64(-0.8888527553855947), 'clusters': 67, 'ctrl_ps': {'primary_placebo': 0.24378109452736318, 'random_entry': 0.26865671641791045, 'shuffle': 0.18407960199004975}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end F-1w (primary, random-entry, shuffle controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 7, 'mean': 0.0010058515952889517, 't': np.float64(0.4013891945364931), 'clusters': 7, 'ctrl_ps': {'primary_placebo': 0.736318407960199, 'random_entry': 0.3880597014925373, 'shuffle': 0.004975124378109453}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end P-4h (primary, random-entry, shuffle, time-shift controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 192, 'mean': -0.002969400575762832, 't': np.float64(-7.194427796442883), 'clusters': 154, 'ctrl_ps': {'primary_placebo': 0.5870646766169154, 'random_entry': 0.36318407960199006, 'shuffle': 0.3681592039800995, 'time_shift': 0.4129353233830846}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 pipeline runs end-to-end P-1d (primary, random-entry, shuffle, time-shift controls; bootstrap; BTC/ETH/SOL; ex-8)",
+  "ok": true,
+  "detail": "{'n': 0, 'mean': None, 't': None, 'clusters': 0, 'ctrl_ps': {'primary_placebo': 1.0, 'random_entry': 1.0, 'shuffle': 1.0, 'time_shift': 1.0}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 P-veto signal-level runs (D, permutation p, bootstrap t, shifted-veto p)",
+  "ok": true,
+  "detail": "{'n': 9181, 'n_vetoed': 137, 'D': 0.0007851454557205673, 'D_2x': 0.0015607347889442808, 'p_perm': 0.9330334832583708, 't_D': 1.4079109559280678, 'p_shift': 0.7910447761194029, 'clusters': 364, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T14 P-veto RC re-run (per-year fresh books, gated = ungated minus vetoed, never adds a trade) runs",
+  "ok": true,
+  "detail": "{'train': {'n': 4051, 'n_vetoed': 53, 'D': 0.0010667458352979012, 'p_perm': 0.935032483758121, 't_D': 1.3903865614142092, 'boot_valid': 2000, 'n_clusters': 260, 'p_shift': 0.7860696517412935, 'gated_n': 3974, 'gated_mean': -0.006544746893187106, 'gated_added_trades_check': 0}, 'holdout_n': 1678, 'secs': 7, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "rest"
+ },
+ {
+  "name": "T9b PBO over the 9 variant daily series (aligned, 12,870 splits) runs",
+  "ok": true,
+  "detail": "{'pb': {'pbo': 0.3175602175602176, 'n_splits': 12870, 'K': 9, 'S': 16, 'median_logit': 0.8472978603872034}, 'day_counts': {'W-4h': 2557, 'W-1d': 2557, 'W-1w': 2557, 'F-4h': 2557, 'F-1d': 2557, 'F-1w': 2557, 'P-4h': 2557, 'P-1d': 2557, 'P-veto': 2557}}",
+  "part": "rest"
+ },
+ {
+  "name": "T9b DSR over the 9 variant series at n_trials=76 runs (None only for a series with no trades)",
+  "ok": true,
+  "detail": "{'W-4h': 0.0, 'W-1d': 0.0, 'W-1w': 0.0, 'F-4h': 0.0, 'F-1d': 0.0, 'F-1w': 0.0, 'P-4h': 0.0, 'P-1d': None, 'P-veto': 0.0}",
+  "part": "rest"
+ },
+ {
+  "name": "T15 reporting slices (full, 2022-onward, 2026-only) computed from the same run",
+  "ok": true,
+  "detail": "{'full': {'n': 254, 'mean': -0.0030632305790886495}, '2022_2027': {'n': 148, 'mean': -0.0028491601771336757}, '2026_only': {'n': 25, 'mean': -0.004893256737522067}, '2022_onward': {'n': 148, 'mean': -0.0028491601771336757}}",
+  "part": "rest"
+ },
+ {
+  "name": "T8 W-4h PLANTED (moderate) edge detected on the pass/fail row (net>0, t>3, all controls p<=0.05, Holm12<0.05, DSR76>=0.95) AND G3 (2x row) correctly FAILS because 2x costs exceed this edge (draws=1000)",
+  "ok": true,
+  "detail": "{'f': {'variant': 'W-4h', 'block': 'train', 'n': 3163, 'mean_pf': 0.0019071345013438636, 't_pf': np.float64(10.42795076282784), 'clusters': 362, 'mean_gross': 0.004299360127211861, 'mean_2x': -0.0004837267639834229, 'mean_maker': 0.002803809327805357, 'ctrl_ps': {'primary_placebo': 0.000999000999000999, 'random_entry': 0.000999000999000999, 'shuffle': 0.000999000999000999}, 'skips': {'cap_skipped': 583, 'cooldown': 28, 'coin_open': 42}, 'btc_eth_sol': {'n': 1845, 'mean': 0.0020176658992727093, 't': np.float64(10.442425753143901), 'n_clusters': 363, 'trade_t': 15.909834348875913, 'win': 0.7398373983739838}, 'ex_lb8': {'n': 2480, 'mean': 0.0018479202115902014, 't': np.float64(9.593168827425368), 'n_clusters': 363, 'trade_t': 17.36919587752816, 'win': 0.7060483870967742}, 'boot': {'ci95': (0.0015502844266678595, 0.002261479397538392), 'p_le0': 9.999000099990002e-05, 'sd': 0.00018230825719595616, 'n_clusters': 362}}, 'holm12': 0.011988011988011988, 'dsr76': 1.0, 'gates': {'G1_n>=100': True, 'G2_t>3': np.True_, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': False}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "Wp"
+ },
+ {
+  "name": "T8 W-4h NO-edge series NOT detected (not all gates pass; t<=3 or net<=0 or a control p>0.05)",
+  "ok": true,
+  "detail": "{'f': {'variant': 'W-4h', 'block': 'train', 'n': 173, 'mean_pf': -0.0037294602067789507, 't_pf': np.float64(-8.423975072814889), 'clusters': 144, 'mean_gross': -0.00012163144153593508, 'mean_2x': -0.0073372889720219655, 'mean_maker': -0.002286328700681744, 'ctrl_ps': {'primary_placebo': 0.6373626373626373, 'random_entry': 0.7762237762237763, 'shuffle': 0.7402597402597403}, 'skips': {'coin_open': 21, 'cooldown': 13}, 'btc_eth_sol': {'n': 97, 'mean': -0.003699539737620213, 't': np.float64(-5.9596905410866325), 'n_clusters': 83, 'trade_t': -6.261260153974125, 'win': 0.38144329896907214}, 'ex_lb8': {'n': 125, 'mean': -0.0038973758866455237, 't': np.float64(-7.397814178819028), 'n_clusters': 105, 'trade_t': -7.737300690174061, 'win': 0.344}, 'boot': {'ci95': (-0.004589351273139777, -0.0028341219689988957), 'p_le0': 1.0, 'sd': 0.00044568486550095374, 'n_clusters': 144}}, 'holm12': 1.0, 'dsr76': 1.3921487234010713e-20, 'gates': {'G1_n>=100': True, 'G2_t>3': np.False_, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': False, 'G5_controls<=0.05': False, 'G6_dsr76>=0.95': False, 'passed': False}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "Wn"
+ },
+ {
+  "name": "T8 W-4h PLANTED (strong) edge passes ALL gates G1-G6 incl. 2x row (draws=1000)",
+  "ok": true,
+  "detail": "{'f': {'variant': 'W-4h', 'block': 'train', 'n': 3168, 'mean_pf': 0.0035501008629985754, 't_pf': np.float64(20.853879064398164), 'clusters': 362, 'mean_gross': 0.00447916535124288, 'mean_2x': 0.002649700707241486, 'mean_maker': 0.003922920293171096, 'ctrl_ps': {'primary_placebo': 0.000999000999000999, 'random_entry': 0.000999000999000999, 'shuffle': 0.000999000999000999}, 'skips': {'cap_skipped': 515, 'cooldown': 67, 'coin_open': 60}, 'btc_eth_sol': {'n': 1825, 'mean': 0.003832344735911309, 't': np.float64(21.96623571250296), 'n_clusters': 363, 'trade_t': 31.231371262744002, 'win': 0.7704109589041096}, 'ex_lb8': {'n': 2438, 'mean': 0.0038777982097276714, 't': np.float64(22.830754225461988), 'n_clusters': 363, 'trade_t': 37.18527236341919, 'win': 0.7690730106644791}, 'boot': {'ci95': (0.0032073470853168687, 0.003880846494518239), 'p_le0': 9.999000099990002e-05, 'sd': 0.00017028737163745017, 'n_clusters': 362}}, 'holm12': 0.011988011988011988, 'dsr76': 1.0, 'gates': {'G1_n>=100': True, 'G2_t>3': np.True_, 'G3_net>0_pf_and_2x': True, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': True}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "Ws"
+ },
+ {
+  "name": "T8 P-4h PLANTED (moderate) edge detected on the pass/fail row AND G3 (2x row) correctly FAILS (draws=1000)",
+  "ok": true,
+  "detail": "{'f': {'variant': 'P-4h', 'block': 'train', 'n': 339, 'mean_pf': 0.002557509688252145, 't_pf': np.float64(12.330795798730895), 'clusters': 233, 'mean_gross': 0.005874893932068222, 'mean_2x': -0.0007598745555639328, 'mean_maker': 0.0038844633857785756, 'ctrl_ps': {'primary_placebo': 0.000999000999000999, 'random_entry': 0.000999000999000999, 'shuffle': 0.000999000999000999, 'time_shift': 0.000999000999000999}, 'skips': {'cooldown': 13, 'coin_open': 1}, 'btc_eth_sol': {'n': 165, 'mean': 0.002516162511643368, 't': np.float64(8.310603211765844), 'n_clusters': 147, 'trade_t': 8.324393422286297, 'win': 0.8484848484848485}, 'ex_lb8': {'n': 229, 'mean': 0.002523600910345536, 't': np.float64(9.786106568032256), 'n_clusters': 185, 'trade_t': 9.853690471548441, 'win': 0.8471615720524017}, 'boot': {'ci95': (0.002130166784239267, 0.0029499051132216244), 'p_le0': 9.999000099990002e-05, 'sd': 0.00020854840156191395, 'n_clusters': 233}}, 'holm12': 0.011988011988011988, 'dsr76': 1.0, 'gates': {'G1_n>=100': True, 'G2_t>3': np.True_, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': False}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "Pp"
+ },
+ {
+  "name": "T8 P-4h bursts WITHOUT drift NOT detected",
+  "ok": true,
+  "detail": "{'f': {'variant': 'P-4h', 'block': 'train', 'n': 328, 'mean_pf': -0.0026167385480223232, 't_pf': np.float64(-8.802352111725705), 'clusters': 222, 'mean_gross': 0.0006543443119024056, 'mean_2x': -0.005887821407947052, 'mean_maker': -0.0013083054040524315, 'ctrl_ps': {'primary_placebo': 0.11588411588411589, 'random_entry': 0.03496503496503497, 'shuffle': 0.028971028971028972, 'time_shift': 0.11688311688311688}, 'skips': {'cooldown': 13, 'coin_open': 9}, 'btc_eth_sol': {'n': 167, 'mean': -0.002527247826245658, 't': np.float64(-5.713556054947004), 'n_clusters': 147, 'trade_t': -5.980913449926775, 'win': 0.3772455089820359}, 'ex_lb8': {'n': 227, 'mean': -0.0024922261907989107, 't': np.float64(-6.611634347078584), 'n_clusters': 182, 'trade_t': -6.845256733133617, 'win': 0.3876651982378855}, 'boot': {'ci95': (-0.003204430088982538, -0.0020242736936962095), 'p_le0': 1.0, 'sd': 0.00029861621470073693, 'n_clusters': 222}}, 'holm12': 1.0, 'dsr76': 1.0570912146817703e-20, 'gates': {'G1_n>=100': True, 'G2_t>3': np.False_, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': False, 'G5_controls<=0.05': False, 'G6_dsr76>=0.95': False, 'passed': False}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "Pn"
+ },
+ {
+  "name": "T8 P-4h PLANTED (strong) edge passes ALL gates G1-G6 incl. 2x row (draws=1000)",
+  "ok": true,
+  "detail": "{'f': {'variant': 'P-4h', 'block': 'train', 'n': 358, 'mean_pf': 0.005329714583047715, 't_pf': np.float64(32.08655374188889), 'clusters': 236, 'mean_gross': 0.006568393989157795, 'mean_2x': 0.0040910351769376345, 'mean_maker': 0.0058251863454917485, 'ctrl_ps': {'primary_placebo': 0.000999000999000999, 'random_entry': 0.000999000999000999, 'shuffle': 0.000999000999000999, 'time_shift': 0.000999000999000999}, 'skips': {'cooldown': 12, 'coin_open': 2}, 'btc_eth_sol': {'n': 182, 'mean': 0.005432068886705007, 't': np.float64(25.121303718721077), 'n_clusters': 143, 'trade_t': 24.861736952639248, 'win': 0.9340659340659341}, 'ex_lb8': {'n': 241, 'mean': 0.005416595616106187, 't': np.float64(29.044388922173777), 'n_clusters': 173, 'trade_t': 28.451994973769708, 'win': 0.9336099585062241}, 'boot': {'ci95': (0.004993305328591393, 0.005641628100542228), 'p_le0': 9.999000099990002e-05, 'sd': 0.00016513366677532552, 'n_clusters': 236}}, 'holm12': 0.011988011988011988, 'dsr76': 1.0, 'gates': {'G1_n>=100': True, 'G2_t>3': np.True_, 'G3_net>0_pf_and_2x': True, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': True}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}",
+  "part": "Ps"
+ }
+]

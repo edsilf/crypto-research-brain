@@ -1,0 +1,74 @@
+{
+ "measured_at": "2026-12-04T06:40:49Z",
+ "measured_at_denver": "2026-12-03 23:40 MST",
+ "rule": "DEX pass/fail = max(all_in_leg, 2% per side) per leg; all_in_leg = quote_cost + network_cost_usd/notional + mev_allowance; 2x hurdle on top",
+ "amendment": "backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+ "sol_usd": 68.065,
+ "sol_usd_source": "Kraken public Ticker SOLUSD mid",
+ "components": {
+  "base_fee_usd": 0.000340325,
+  "priority_fee_usd_p75": 0.0025219784124999997,
+  "jito_tip_usd_p75": 0.00068065,
+  "network_usd_per_tx": 0.0035429534124999996,
+  "note": "per transaction; each paper leg is one transaction",
+  "mev_allowance_frac": 0.0,
+  "swap_lp_fee_and_price_impact": "per fill from the Jupiter public quote vs the DexScreener mid (see trades.csv dex_quote_cost_bps, price_impact_bps); Jupiter's quote has no per-hop feeAmount in this API version, so the LP/protocol fee is inside the quote cost",
+  "not_included": [
+   "ATA/token-account rent (refundable)",
+   "failed-tx fees",
+   "wallet funding/withdrawal"
+  ]
+ },
+ "unmeasured": [],
+ "notes": [
+  "MEV/sandwich allowance is a heuristic LOWER BOUND from same-block patterns on the public trade tape (recall unknown); reported as a caveat"
+ ],
+ "tx_sampled_this_run": 30,
+ "tx_sample": {
+  "n": 30,
+  "base_fee_lamports_min": 5000.0,
+  "signatures_median": 1.0,
+  "priority_lamports_p50": 5500.0,
+  "priority_lamports_p75": 37052.5,
+  "priority_lamports_p90": 66512.3,
+  "priority_lamports_max": 110185.0,
+  "cu_consumed_p50": 44172.5,
+  "cu_consumed_p90": 212072.5,
+  "share_with_jito_tip": 0.23333333333333334,
+  "tip_lamports_p75_all": 0.0,
+  "tip_lamports_p75_among_tippers": 364035.0,
+  "first": "2026-12-04T06:40:49Z",
+  "last": "2026-12-04T06:40:49Z"
+ },
+ "rpc_recent_prioritization_fees_micro_lamports_per_cu": {
+  "n_slots": 150,
+  "p50": 0.0,
+  "p75": 0.0,
+  "p90": 26352.0,
+  "max": 226445,
+  "accounts": 7
+ },
+ "jito_tip_floor": {
+  "time": "2026-12-04T06:41:34+00:00",
+  "p25_sol": 1.024e-06,
+  "p50_sol": 1.064e-06,
+  "p75_sol": 1e-05,
+  "p95_sol": 8.5e-05,
+  "p99_sol": 0.0009770000000000009,
+  "ema_p50_sol": 1.6722609829691683e-06
+ },
+ "mev_scan": {
+  "trades_scanned": 1800,
+  "pools_scanned": 6,
+  "total_volume_usd": 272218.65790000017,
+  "candidates": 0,
+  "gain_usd": 0,
+  "victim_volume_usd": 0.0,
+  "mev_allowance_bps_of_all_volume": 0.0,
+  "loss_bps_given_victim": null,
+  "victim_volume_share": 0.0,
+  "examples": [],
+  "measurable": true
+ },
+ "usable": true
+}

@@ -1,0 +1,69 @@
+{
+ "note": "Pinned copy for CB-5 of the eight venue fee rows in backtests/2026-12-06-what-if-1-5-10/outputs/venue_values.json (that file's sha256 was 02f2fd77c3a0 at copy time, 2026-12-06 17:33 MST; the version Overseer 3 saw, prefix 2c76f13e7b97, carried the same eight fee rows). Fee pages: references/2026-12-06-what-if-fee-pages/ (SHA256SUMS prefix 4cb671c194b4). Taker fee at the lowest tier, market-order reading, no spread added.",
+ "venues": [
+  {
+   "name": "Binance.US Advanced",
+   "taker": 0.0002,
+   "maker": 0.0,
+   "tier": "all VIP levels below $500M; other pairs",
+   "source": "binance.us/fees, fetched 2026-12-06 16:27 MST",
+   "jurisdiction": "yes (official list)"
+  },
+  {
+   "name": "Kraken Pro",
+   "taker": 0.008,
+   "maker": 0.004,
+   "tier": "Tier 1 ($0+ spot)",
+   "source": "kraken.com/pro/fees, fetched 2026-12-06 16:27 MST",
+   "jurisdiction": "yes (official list)"
+  },
+  {
+   "name": "Coinbase Advanced",
+   "taker": 0.009,
+   "maker": 0.005,
+   "tier": "Intro ($0+)",
+   "source": "coinbase.com/advanced-fees saved page of 2026-12-04 23:28 MST (not readable today)",
+   "jurisdiction": "yes (from the team fees study; no jurisdiction list found)"
+  },
+  {
+   "name": "Fidelity Crypto",
+   "taker": 0.01,
+   "maker": 0.01,
+   "tier": "single rate, 1% buy and sell",
+   "source": "team catalog entry 2026-12-04 (page returned HTTP 400 today)",
+   "jurisdiction": "yes (official list)"
+  },
+  {
+   "name": "Gemini ActiveTrader",
+   "taker": 0.012,
+   "maker": 0.006,
+   "tier": "lowest tier (>= $0)",
+   "source": "gemini.com ActiveTrader schedule, fetched 2026-12-06 16:27 MST",
+   "jurisdiction": "yes (official list)"
+  },
+  {
+   "name": "OKX US",
+   "taker": 0.0035,
+   "maker": 0.002,
+   "tier": "Regular tier",
+   "source": "team catalog entry 2026-12-04 (page has no figures in HTML)",
+   "jurisdiction": "NOT CONFIRMED"
+  },
+  {
+   "name": "Bitstamp USA",
+   "taker": 0.004,
+   "maker": 0.003,
+   "tier": "base tier (schedule valid from 2026-12-01)",
+   "source": "team catalog entry 2026-12-04 (browser check today)",
+   "jurisdiction": "NOT CONFIRMED"
+  },
+  {
+   "name": "Crypto.com Exchange",
+   "taker": 0.005,
+   "maker": 0.0025,
+   "tier": "base tier",
+   "source": "team ranking file 2026-12-05 (page has no figures in HTML)",
+   "jurisdiction": "app confirmed; Exchange product NOT CONFIRMED"
+  }
+ ]
+}

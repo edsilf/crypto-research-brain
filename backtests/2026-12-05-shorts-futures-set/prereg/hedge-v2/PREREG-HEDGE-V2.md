@@ -1,0 +1,71 @@
+# PREREG HEDGE v2: stopped, risk-sized short perp hedge inside a 1x book, only in four-mood NERVOUS / FREE FALL (8 variants)
+STATUS: DRAFT, NOT LOCKED, NOT RUN. First draft 2026-12-06 15:07-15:09 MST; margin and liquidation sources filled 15:13 MST (America/Denver, box clock) by the Crypto Backtester executor in answer to Overseer 3's CHANGES verdict on HEDGE v1 (raw/reviews/overseer-3/2026-12-05-shorts-futures-v2-review.md, review eed0a9f8482a1d42, items H1-H5). Supersedes PREREG-HEDGE.md (aea3a93c) for any future HEDGE run; v1 stays locked and is never run. Becomes immutable only when hashed (chmod 444, sha256 in a backtests/PREREG-LOG.md row "shorts-futures PREREG HEDGE-V2"), followed by a new CODE LOCK row for the HEDGE v2 code, a synthetic self-test, a new Overseer 3 review and a separate Lead Brain key. Until then nothing here may run on real prices.
+BACKTEST ONLY. No real trades, no fund movement, no account, no posting, no paper trading. NOT EXECUTABLE BY the Owner (Binance.US spot only; perps and shorts unavailable to him). Research only. nice -n 19, at most 2 worker processes.
+
+## 0. What changed from v1, item by item (O3 H1-H5)
+| O3 item | v1 | v2 (this file) |
+|---|---|---|
+| H1 exposure | spot bought with the full $1,000 plus a short perp of equal notional laid on top, collateral outside the book: gross 2x | One $1,000 book. Spot sleeve 0.5 x equity at the block start; the rest is cash that is the ONLY perp collateral. At every hedge open: hedge notional <= collateral available (1x isolated, no leverage) and spot value + hedge notional <= book equity. Gross notional (spot + |perp|) <= 1.0x equity at every hourly mark; the engine asserts it. |
+| H2 stop | hedge closed only on regime exit, no stop | Hard stop on every short segment at F0 x (1 + 2 x ATR14d / F0) (ATR from Coinbase daily bars closed before the signal, the same 2 x ATR stop the locked SA-S2 uses); 0.5% risk sizing; take-profit at 1.5 x the stop distance (R:R 1.5); regime exit still closes; 2% daily book stop; re-entry rule (sec 4). |
+| H3 margin / liquidation | NOT MODELLED | Isolated 1x margin from the book's cash. Liquidation at 40% margin level (sec 5), checked each hour on the OKX swap 1h high; 2% liquidation fee on notional, no taker fee; conversion fees if a deficiency remains. Opening and rollover fees per the Kraken support table (scored at the conservative top of the Pro range). Cash sleeve earns 0. Max adverse excursion still reported. |
+| H4 labels / stats | - | Kept: NOT EXECUTABLE BY the Owner; FUNDING PROXY (OKX); Holm m = 8; DSR at max(log max on PREREG-LOG at launch, 371 + 8); INSUFFICIENT SAMPLE (no verdict) under 100 segments. |
+| H5 process | - | This draft -> SOURCES citation (sec 0b) -> lock row -> code + CODE LOCK row -> synthetic self-test -> new O3 review -> Lead Brain key -> train -> holdout once -> report. |
+
+## 0b. Idea source and inputs (source items filled)
+- Idea source: unchanged from v1 (references/SOURCES.md line 283 "HEDGE ... Planned test: backtest", Brain Architect's 2026-12-04 23:58 MST entry).
+- Margin and liquidation sources, added 2026-12-06 15:13 MST under references/SOURCES.md lines 623-631 (append-only; first 304 lines still sha 9fb28085bac4d5001aafdeecb7e9ee4cd5d6b784be9264722827cc601fda1825; full file after the addition, 631 lines, sha fb9a6ca1b7507755f315ef06afad48b18516321cd42440cfdc1a60eb5a2eafb5). Copies: backtests/2026-12-05-shorts-futures-set/raw/sources/ (NOTES sha b2a6b52fbb21e6d1; MANIFEST.tsv sha 5819ddd910ee85e2). Fetched 15:12 MST, curl HTTP 200, after WebFetch.
+  - https://support.kraken.com/articles/203325763-margin-call-level-and-margin-liquidation-level (last updated October 1, 2026), copy sha c4443758257884d4c76739f5b728619bfe3ea976a58879318878c340a13812ac.
+  - https://support.kraken.com/articles/liquidations-us-margin (last updated July 27, 2026), copy sha 8ec918c8fb4e8b5268a0cbdd688d62da19e51acaf7b62ce2422a7be74b5ea4e5.
+  - https://support.kraken.com/articles/206161568-what-are-the-fees-opening-and-rollover-for-trading-using-margin- (last updated July 28, 2026), copy sha 260e3c0ceb3cdef1c350c0b71ebdc66bad5ce31ff9ae1cd52107b0612cecc8eb.
+- Data prices and funding: no new market-data fetch. Spot and regime: the locked round-2 ten-year Coinbase snapshot (MANIFEST-10y 4fdab7a7...). Perp prices and funding: this set's data/ (MANIFEST.sha256 b6c3b733becfcbae8e87a230756c9c7a6d16b79c502ea8b30c0ad27e064a68d5). Binance data not used.
+- The "Settling or closing a spot position on margin" page (conversion order of preference, linked from the US liquidations page) was not fetched. The conservative stand-in is in sec 5.
+
+## 1. Labels
+SCREEN for all 8. Best possible status "CANDIDATE (SCREEN), viewed window, forward confirmation required". Every line carries NOT EXECUTABLE BY the Owner; FUNDING PROXY: OKX USDT-perp funding, not a US venue's funding; SURVIVORSHIP: universe = 2026 coin list, eligibility point-in-time, membership not; mixed Block A; the 14:16 split-move disclosure; Block B information-only; "liquidation at 40% margin level, 2% fee, Kraken support pages fetched 2026-12-06; opening/rollover at the conservative Pro-range top, rates of 2026-12-06 applied to 2022-2026 (assumption)". The word "confirmed" is used for no result.
+
+## 2. Window and blocks (unchanged from v1)
+FW_START 2022-01-17 00:00 UTC; SPLIT 2024-01-01 17:00 UTC; END_EXCL 2026-12-04 07:00 UTC. Block A train (714.71 days) is a screen, nothing is tuned; Block B holdout run once after the train file exists. No lookahead: signals at the close of hour g-1, fills at the open of hour g; ATR uses daily bars closed before the signal; funding for settlements T with entry < T <= exit.
+
+## 3. Family (m = 8, same as v1)
+Units BTC, ETH, SOL, BASKET (1/3 each) x hedge sets NF = {NERVOUS, FREE FALL}, FF = {FREE FALL}. Regime: the locked four-mood fm_regime.py copy (BASE params, CONFIRMED label, 3-bar hysteresis), unchanged.
+
+## 4. Rules (fixed here)
+- Book: equity E0 = $1,000. Spot sleeve: 0.5 x E0 bought at the block's first Coinbase 1h open (PF spot cost), split equally across the unit's coins, held to the block end (PF spot cost on exit). Cash sleeve: 0.5 x E0, earns 0, is the perp collateral pool.
+- Hedge signal: the coin's confirmed regime at the close of hour g-1 is in the set and the coin has no open hedge and is not in a re-entry wait.
+- Stop distance s = 2 x ATR14d (Coinbase daily, Wilder, bars closed before the signal) / F0. Stop price F0 x (1 + s); target F0 x (1 - 1.5 s).
+- Size: notional N = min( spot value of the coin at the fill, cash collateral free, E x 0.5% / (s + perp PF RT) ), and N is cut further if spot value + all open hedge notionals + N would exceed E. N <= collateral posted (1x). If N < $10 the segment is skipped and counted (skip "size_below_min").
+- Exits (first to happen; checked each hour on OKX swap 1h high / low; fills at the level, or at the bar open if the open is already through it): (a) stop; (b) liquidation (sec 5); (c) target; (d) regime leaves the set -> next 1h open; (e) 2% daily book stop -> all hedges closed at the next 1h open, no new hedge until the next UTC day; (f) block end.
+- Re-entry: after a stop, target, liquidation or daily-stop close, no new hedge on that coin until the confirmed regime has left the set and re-entered it, and at least 24 hours have passed.
+- Max open hedges: 3 (one per coin) <= 5.
+- Trading costs: Kraken primary as v1 (spot max(2 x 0.80% + measured RT, 0.70%); perp max(2 x 0.05% + measured RT, 0.70%), half at open and half at close); PF_2X doubles both; KRF / BUS / GROSS sensitivity only.
+- Margin opening and rollover (on the borrowed base, not reduced by cash collateral; begins after 4 hours for rollover, then every 4 hours). Scored row (conservative): the top of the Dec 5 Pro range, equal to twice the support-article rate — BTC 0.02% open and 0.02% per 4 h; ETH and SOL 0.04% open and 0.04% per 4 h (terms/KRAKEN-MARGIN-FEES.md GATE, Pro snapshot sha daafb002..., article rows confirmed in today's copy). Sensitivity row: the support-article rates themselves (BTC 0.0100% / 0.0100%; ETH 0.020% / 0.020%; SOL 0.020% / 0.020%). Charged on notional at the 1 h open at or before each 4 h mark. These are the published rates as of the 2026-12-06 fetch; applying them to 2022-2026 is an assumption (the same one already disclosed for SHORT-ALLOWED).
+- Funding: OKX realized rate x q x swap mark per settlement in (entry, exit] (PRIMARY); Hyperliquid sensitivity; no-funding descriptive.
+
+## 5. Margin and liquidation model
+- Isolated margin per segment: collateral C = N (1x) moved from the cash sleeve at the open, returned with P&L at the close. Cash itself earns 0.
+- Margin level (Oct 1 page): Equity / Used Margin. A margin call is labelled at 80% (the US page states 80%; the Oct 1 page says "approximately 80%" and that the exact threshold varies — the call is a label only and does not change a fill). Liquidation is at 40% on both pages (Oct 1: "for spot margin, this is 40% Margin Health"; US: "If your margin level drops to 40%, an automated liquidation will be triggered.").
+- Shorts: Used Margin is in the base currency, so its USD value moves with the price (Oct 1 page). Position margin equity at hour h: C + q x (F0 - F_h) + funding received to h - opening and rollover fees so far - open trading cost. Used Margin in USD at the mark: q x F_h. Liquidation when, at the hour's swap HIGH, margin_equity / (q x F_high) <= 0.40. That is the same as the Oct 1 short formula, Liquidation Price = Leverage x (Trade Balance + (Entry Price x Open Volume)) / (Open Volume x (0.4 + Leverage)), with Leverage = 1 and Trade Balance = C. If C = N = q x F0 and fees to date are zero, that price is F0 x 2 / 1.4 ≈ 1.42857 x F0. Fees move it slightly closer; the engine uses the equity / used-margin test, not the zero-fee shortcut. CF Benchmarks index prices are not in the data; the 1 h swap high is the conservative mark inside the bar.
+- Forced close (conservative, not stacked): fill at that bar's swap high; charge a 2% liquidation fee on notional; no taker or trading fee. The Oct 1 and Jul 28 pages describe an index-price fill plus a 2% liquidation fee and no trading fee, or a cheaper market-order path that pays the taker fee. The US page describes a CF Benchmarks index fill "with a 2% spread" and no extra trading fee. Those two 2% descriptions may be the same charge. The model uses the 2% path, never the taker path, and does not add a second 2% onto the fill price.
+- Conversion, only if a deficiency remains after the cash sleeve and the closed-segment P&L are applied (US page). Fees: 1.5% cash-to-cash (does not apply when the cash sleeve is already USD); 2.5% BTC or ETH to or from cash; 5% all other, including SOL. The linked "order of preference" page was not fetched. Conservative stand-in: convert the spot sleeve starting with the highest published fee (SOL at 5%, then BTC or ETH at 2.5%) until the deficiency is covered or the sleeve is exhausted. Any leftover deficiency is recorded; it is not assumed to be zero.
+- With 1x collateral the stop at +2 ATR sits far below the ~42.9% adverse move that hits 40% margin level in the zero-fee 1x case, so liquidations should be rare; the count is reported, not assumed.
+- Book equity each hour = spot sleeve value + free cash + sum of open-segment margin equity. Gross-exposure assert: spot value + sum |q x F_h| <= 1.0 x book equity at each hedge open; hourly marks report the maximum observed ratio (it can drift above 1.0 only through price moves between opens, and that drift is reported, not hidden).
+
+## 6. Comparison books and headline measures
+- Same-sleeve unhedged book: the identical 0.5 spot + 0.5 cash book with no hedge (the G8 comparator; same costs).
+- Reference only: the v1 full-equity unhedged buy-and-hold.
+- d_MDD = max drawdown (hedged) - max drawdown (same-sleeve unhedged), daily marks; return cost; hedged hours; segment count, win rate, mean, cluster t; Sharpe of both; exit-reason counts (stop / target / regime / daily stop / liquidation / block end); max gross-exposure ratio; max adverse excursion.
+
+## 7. Gates (per variant, per block; a pass needs Block A AND Block B)
+G1 >= 100 hedge segments (else INSUFFICIENT SAMPLE, no verdict); G2 cluster t > 3 of segment net (PF); G3 mean segment net > 0 on PF_2X; G4 Holm(m = 8) adjusted p of the random-timed control <= 0.05; G5 every control p <= 0.05 (random and shift, mean AND d_MDD); G6 DSR >= 0.95 at n_trials = max(log max on PREREG-LOG at launch, 379), raise-only; G7 set PBO <= 0.5; G8 d_MDD > 0 vs the same-sleeve unhedged book.
+
+## 8. Controls (1,000 draws each)
+random (primary): same number and durations of hedge-signal windows per coin placed at random non-overlapping hours, with the same stop, target, sizing, margin and re-entry rules applied inside each window; shift: the signal mask circularly shifted (offsets within 30 days of zero excluded), same rules.
+
+## 9. Synthetic self-test (must all pass before the CODE LOCK row)
+1 gross exposure <= 1.0x at every hedge open on random synthetic paths; 2 stop fires at F0 (1 + s) and fills at the open on a gap; 3 0.5% risk: loss at the stop incl. costs <= 0.5% of equity; 4 target at 1.5 s; 5 liquidation fires exactly when margin_equity / (q x F_high) first drops to 0.40 or below, charges the 2% fee and no taker fee, and applies conversion fees if a deficiency remains; 6 re-entry wait (no re-entry before the regime leaves and returns and 24 h pass); 7 2% daily stop closes all and blocks new hedges until the next UTC day; 8 signal lag (no lookahead) and ATR uses closed bars only; 9 funding boundary and sign; 10 random control keeps window count and durations; 11 driver guard refuses without two keys; 12 per-trade output + REGIME-RULE split (FC-3 style, descriptive) written.
+
+## 10. Compute
+The FC train showed that a per-day Python loop over funding since entry inside 1,000-draw controls is very slow. HEDGE v2 code keeps a running funding sum per segment (O(settlements)) from the start. ETA is measured on synthetic data at the self-test and stated in the review packet.
+
+## 11. What this file does not do
+It does not change SHORT-ALLOWED or FUNDING-CARRY, does not reuse any HEDGE v1 key, and does not run anything.

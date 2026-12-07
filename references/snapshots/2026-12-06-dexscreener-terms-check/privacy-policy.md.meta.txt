@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/privacy/privacy-policy.md
+fetch_utc=2026-12-07T00:43:04Z
+fetch_mst=2026-12-06 17:43:04 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/privacy/privacy-policy.md
+size_download=21932
+bytes=21932
+sha256=09cc32659f4293f2fc1673817910f93106ecf434dc2f9a05e2fb5ea9d289bf97

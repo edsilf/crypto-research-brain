@@ -1,0 +1,13 @@
+# Batch 07 forward-window pre-registrations (written before any forward data is read)
+Priority order (Lead Brain / Overseer 3, relayed 23:22 MST): depth veto + spread logging, then item 1 frozen spec on a forward window, then item 9 event study. Item 8: context logging only (Deribit out: ToS forbids US use). Binding cost = batch Amendment 1 (Kraken PF + 2x).
+## F1. Order-book depth veto (spec item 17), forward
+- Data: Kraken public L2 (GET /0/public/Depth count=500) and Coinbase Exchange L2 (level=2) snapshots for BTC, ETH, SOL every 5 minutes from the first snapshot after this file is logged. NOT the Binance.US depth10 logger output (team rule: no Binance price data; flagged to parent). Spread logging continues via the already-running _shared/spread_logger.py (not started or modified by this test).
+- Metric: depth within 10 bps of mid (USD, both sides) per snapshot; D_t = depth / its trailing 7-day median (first 7 days = warm-up, no scoring).
+- Veto: block new longs from any batch-07/paper-fleet method while D_t < 0.5. Test: mean forward 1h and 24h Kraken mid return and realized |return| on vetoed vs non-vetoed snapshots; and confusion-matrix value (does the veto remove more losing than winning paper trades).
+- Window: frozen 60 calendar days after warm-up; first 70% fit (only the 0.5 threshold is fixed now, no tuning at all), last 30% holdout scored once. Bar: >= 100 vetoed independent hours, Welch t > 3 on the |return| difference, Holm over 2 horizons. Record-only until then.
+## F2. Item 1 stablecoin regime, frozen spec, forward
+- Frozen rule = item 1 primary as selected on fit (USDC_BTC: USDC supply 7d change, top tercile of trailing 365, used at D+2, exit below trailing median or 14 days). No re-tuning. Forward window = signals with entry date from 2026-12-05 onward, scored at PF (Kraken) and PF2x, Coinbase BTC-USD opens; DefiLlama pulled daily (store each pull with its fetch time to prove no revision lookahead). Evaluate after >= 100 trades or 2027-12-04, whichever first (expected n is far below 100 per year: will be reported as insufficient sample).
+## F3. Item 9 Strategy Monday 8-K, forward
+- Same classifier (plan + Amendment 1). Each Monday from 2026-12-07: record EDGAR acceptance time and BTC returns +1h/+24h/+72h from max(09:00 ET, acceptance), vs that Monday's own 09:00 ET slot when no purchase 8-K. Evaluate once >= 50 forward events (event study, Welch, Holm over 3) and the trading rule at PF/PF2x. Record-only.
+## F4. Item 8 options risk-reversal: context logging only; no Deribit; no test registered.
+No paper trading, no trades, no messages from any of these.

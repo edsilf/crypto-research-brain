@@ -1,0 +1,537 @@
+{
+ "n": 106,
+ "passed": 106,
+ "checks": [
+  {
+   "name": "C1 Binance.US base taker parsed from the fee file text only: machine key, table line, ambiguous -> None, absent -> None, fee-leg line, conflicting fee-leg lines -> None",
+   "ok": true,
+   "detail": "[0.006, 0.006, None, None, 0.0002, None]"
+  },
+  {
+   "name": "C2 bus = 2 x base taker + Kraken spread proxy; bus2x = 2 x bus; pass/fail row unchanged",
+   "ok": true,
+   "detail": "bus=0.0132 bus2x=0.0264 pf=0.0172"
+  },
+  {
+   "name": "C3 bus rows only when a fee value was read; never a default",
+   "ok": true,
+   "detail": "('gross', 'pf', 'pf2x', 'maker', 'ref070', 'ref140', 'bus', 'bus2x')"
+  },
+  {
+   "name": "C4 guard bus_check refuses when BINANCEUS-FEES.md is absent, copies differ, or its sha is not logged (forced cases); real state reported",
+   "ok": true,
+   "detail": "real log: ok (ok); sha removed from log: REFUSE (BINANCEUS-FEES.md sha f4f003b1 is not logged in PREREG-LOG); file absent: REFUSE (BINANCEUS-FEES.md not found at any registered path); copies differ: REFUSE (BINANCEUS-FEES.md copies at the registered paths differ)"
+  },
+  {
+   "name": "C5 a positive Binance.US row never changes a gate (sensitivity only)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P1 spectral ratio/up == locked variants.phi_features (BTC 4h)",
+   "ok": true,
+   "detail": "bars=21745 valid=21618"
+  },
+  {
+   "name": "P1 spectral ratio/up == locked variants.phi_features (ETH 4h)",
+   "ok": true,
+   "detail": "bars=21745 valid=21618"
+  },
+  {
+   "name": "P1 spectral ratio/up == locked variants.phi_features (BTC 1d)",
+   "ok": true,
+   "detail": "bars=3624 valid=3497"
+  },
+  {
+   "name": "P1 spectral ratio/up == locked variants.phi_features (ETH 1d)",
+   "ok": true,
+   "detail": "bars=3624 valid=3497"
+  },
+  {
+   "name": "P1 spectral ratio/up == locked variants.phi_features (BTC 1w)",
+   "ok": true,
+   "detail": "bars=517 valid=454"
+  },
+  {
+   "name": "P1 spectral ratio/up == locked variants.phi_features (ETH 1w)",
+   "ok": true,
+   "detail": "bars=517 valid=454"
+  },
+  {
+   "name": "P2 up_setups(zigzag_pivots) == locked signals.zigzag_up_setups (BTC 4h)",
+   "ok": true,
+   "detail": "legs=454"
+  },
+  {
+   "name": "P3 pivots alternate L/H and are confirmed after they form (BTC 4h)",
+   "ok": true,
+   "detail": "pivots=908"
+  },
+  {
+   "name": "P2 up_setups(zigzag_pivots) == locked signals.zigzag_up_setups (ETH 4h)",
+   "ok": true,
+   "detail": "legs=428"
+  },
+  {
+   "name": "P3 pivots alternate L/H and are confirmed after they form (ETH 4h)",
+   "ok": true,
+   "detail": "pivots=856"
+  },
+  {
+   "name": "P2 up_setups(zigzag_pivots) == locked signals.zigzag_up_setups (BTC 1d)",
+   "ok": true,
+   "detail": "legs=77"
+  },
+  {
+   "name": "P3 pivots alternate L/H and are confirmed after they form (BTC 1d)",
+   "ok": true,
+   "detail": "pivots=155"
+  },
+  {
+   "name": "P2 up_setups(zigzag_pivots) == locked signals.zigzag_up_setups (ETH 1d)",
+   "ok": true,
+   "detail": "legs=75"
+  },
+  {
+   "name": "P3 pivots alternate L/H and are confirmed after they form (ETH 1d)",
+   "ok": true,
+   "detail": "pivots=151"
+  },
+  {
+   "name": "P4 swings run per contiguous segment; no segment contains a gap; >= 2 segments (4h)",
+   "ok": true,
+   "detail": "segments=2"
+  },
+  {
+   "name": "P5 no signal inside a 400-day data gap (4h)",
+   "ok": true,
+   "detail": "signals=226"
+  },
+  {
+   "name": "P4 swings run per contiguous segment; no segment contains a gap; >= 2 segments (1d)",
+   "ok": true,
+   "detail": "segments=2"
+  },
+  {
+   "name": "P5 no signal inside a 400-day data gap (1d)",
+   "ok": true,
+   "detail": "signals=21"
+  },
+  {
+   "name": "L1 no lookahead PHI-TIME-4h tau=2019-01-01 00:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=110 trunc=110 perturbed=110"
+  },
+  {
+   "name": "L1 no lookahead PHI-TIME-1d tau=2019-01-01 00:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=14 trunc=14 perturbed=14"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-ST tau=2019-01-01 00:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=2 trunc=2 perturbed=2"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-S tau=2019-01-01 00:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=16 trunc=16 perturbed=16"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-T tau=2019-01-01 00:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=29 trunc=29 perturbed=29"
+  },
+  {
+   "name": "L1 no lookahead PHI-CONF-4h tau=2019-01-01 00:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=8 trunc=8 perturbed=8"
+  },
+  {
+   "name": "L1 no lookahead PHI-NEST-4h tau=2019-01-01 00:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=0 trunc=0 perturbed=0"
+  },
+  {
+   "name": "L1 no lookahead PHI-TIME-4h tau=2021-01-02 04:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=241 trunc=241 perturbed=241"
+  },
+  {
+   "name": "L1 no lookahead PHI-TIME-1d tau=2021-01-02 04:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=29 trunc=29 perturbed=29"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-ST tau=2021-01-02 04:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=6 trunc=6 perturbed=6"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-S tau=2021-01-02 04:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=31 trunc=31 perturbed=31"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-T tau=2021-01-02 04:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=71 trunc=71 perturbed=71"
+  },
+  {
+   "name": "L1 no lookahead PHI-CONF-4h tau=2021-01-02 04:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=12 trunc=12 perturbed=12"
+  },
+  {
+   "name": "L1 no lookahead PHI-NEST-4h tau=2021-01-02 04:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=12 trunc=12 perturbed=12"
+  },
+  {
+   "name": "L1 no lookahead PHI-TIME-4h tau=2023-01-04 05:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=350 trunc=350 perturbed=350"
+  },
+  {
+   "name": "L1 no lookahead PHI-TIME-1d tau=2023-01-04 05:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=48 trunc=48 perturbed=48"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-ST tau=2023-01-04 05:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=9 trunc=9 perturbed=9"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-S tau=2023-01-04 05:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=50 trunc=50 perturbed=50"
+  },
+  {
+   "name": "L1 no lookahead PHI-SWING-4h-T tau=2023-01-04 05:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=103 trunc=103 perturbed=103"
+  },
+  {
+   "name": "L1 no lookahead PHI-CONF-4h tau=2023-01-04 05:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=17 trunc=17 perturbed=17"
+  },
+  {
+   "name": "L1 no lookahead PHI-NEST-4h tau=2023-01-04 05:00:00+00:00: signals due <= tau identical on full / truncated / future-perturbed data",
+   "ok": true,
+   "detail": "full=15 trunc=15 perturbed=15"
+  },
+  {
+   "name": "L2 no lookahead, placebo generator q=1.85 (CONF r=0.5) PHI-TIME-4h",
+   "ok": true,
+   "detail": "240 vs 240"
+  },
+  {
+   "name": "L2 no lookahead, placebo generator q=1.85 (CONF r=0.5) PHI-TIME-1d",
+   "ok": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "name": "L2 no lookahead, placebo generator q=1.85 (CONF r=0.5) PHI-SWING-4h-ST",
+   "ok": true,
+   "detail": "2 vs 2"
+  },
+  {
+   "name": "L2 no lookahead, placebo generator q=1.85 (CONF r=0.5) PHI-SWING-4h-S",
+   "ok": true,
+   "detail": "28 vs 28"
+  },
+  {
+   "name": "L2 no lookahead, placebo generator q=1.85 (CONF r=0.5) PHI-SWING-4h-T",
+   "ok": true,
+   "detail": "61 vs 61"
+  },
+  {
+   "name": "L2 no lookahead, placebo generator q=1.85 (CONF r=0.5) PHI-CONF-4h",
+   "ok": true,
+   "detail": "8 vs 8"
+  },
+  {
+   "name": "L2 no lookahead, placebo generator q=1.85 (CONF r=0.5) PHI-NEST-4h",
+   "ok": true,
+   "detail": "5 vs 5"
+  },
+  {
+   "name": "L3 PHI-NEST uses, at each 4h close, the latest 1d and 1w bars with close <= that time (800 random checks vs slow recompute)",
+   "ok": true,
+   "detail": "checks=800 mismatches=0"
+  },
+  {
+   "name": "L4 every entry fills at the open of the 1h bar starting at the signal-bar close (never inside the signal bar)",
+   "ok": true,
+   "detail": "trades=672 bad=0"
+  },
+  {
+   "name": "B1 placebo q never in [1.52378, 1.71812]; range [1.30, 2.00]",
+   "ok": true,
+   "detail": "band=(1.5237795815912618, 1.7181185653206186) min=1.3000 max=2.0000"
+  },
+  {
+   "name": "B2 CONF placebo r grid excludes [0.598, 0.638]; 105 values 0.45..0.75",
+   "ok": true,
+   "detail": "n=105"
+  },
+  {
+   "name": "B3 is_qpow: within 3% of q^n, n >= 1 (q^0 = 1 excluded)",
+   "ok": true,
+   "detail": "[np.True_, np.False_, np.True_, np.False_]"
+  },
+  {
+   "name": "B4 pass/fail cost >= team floor max(0.70% RT, 2 x 0.80% Kraken taker) (+ measured spread); 2x row = 2 x pass/fail",
+   "ok": true,
+   "detail": "BTC pf=0.0172 APT pf=0.016 BTC 2x=0.0344"
+  },
+  {
+   "name": "H1 Holm m=7 known answer",
+   "ok": true,
+   "detail": "[0.007, 0.06, 0.15, 1.0, 1.0, 1.0, 1.0]"
+  },
+  {
+   "name": "H2 Holm refuses m < number of p-values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H3 verdict: both blocks pass -> CANDIDATE (SCREEN) or information-only pass; any block fail -> FAIL; 'confirmed' never appears",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H4 set_stats: gate names carry m=7 / n_trials 209, G7 PBO present; t = 2.99 fails G2 (bar is t > 3 in every block)",
+   "ok": true,
+   "detail": "{\"G1_n>=100\": true, \"G2_t>3\": false, \"G3_net>0_pf_and_2x\": true, \"G4_holm7<0.05\": true, \"G5_controls<=0.05\": true, \"G6_dsr209>=0.95\": false, \"passed\": false, \"G7_pbo<=0.5(set)\": false}"
+  },
+  {
+   "name": "H5 positive pass/fail mean with negative 2x mean -> G3 fails and the note reads 'not robust to cost doubling'",
+   "ok": true,
+   "detail": "['not robust to cost doubling']"
+  },
+  {
+   "name": "G1 guard_text: empty log (zero rows) -> REFUSE",
+   "ok": true,
+   "detail": "no phi-designs CODE LOCK row with the CODE-HASHES sha"
+  },
+  {
+   "name": "G1 guard_text: lock row only (zero clearance rows) -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "name": "G1 guard_text: one key (O3) -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=True"
+  },
+  {
+   "name": "G1 guard_text: one key (Lead Brain) -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "name": "G1 guard_text: one COMBINED row naming both -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "name": "G1 guard_text: combined row + O3 row -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=True"
+  },
+  {
+   "name": "G1 guard_text: two distinct keys after lock -> ACCEPT",
+   "ok": true,
+   "detail": "both keys present (two distinct rows)"
+  },
+  {
+   "name": "G1 guard_text: keys before the lock row -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "name": "G1 guard_text: NOT CLEARED -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=True, Overseer 3 row found=False"
+  },
+  {
+   "name": "G1 guard_text: wrong PREREG sha -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "name": "G1 guard_text: wrong code sha -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "name": "G1 guard_text: lock-row wording that mentions Overseer 3 AND Lead Brain -> REFUSE",
+   "ok": true,
+   "detail": "two distinct CLEARED keys required after the CODE LOCK row: Lead Brain row found=False, Overseer 3 row found=False"
+  },
+  {
+   "name": "G2 guard_text on the real PREREG-LOG.md (no phi-designs clearance rows) -> REFUSE",
+   "ok": true,
+   "detail": "no phi-designs CODE LOCK row with the CODE-HASHES sha"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-TIME-4h (6 synthetic coins)",
+   "ok": true,
+   "detail": "planted 1234; after planting 1383 phi signals, 1067 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-TIME-4h: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 927, \"signals\": 986, \"mean_pf\": 0.0011414714493662716, \"t\": 6.837304267471205, \"clusters\": 345, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 0.035, \"dsr209\": 0.9999998607170034, \"mean_2x\": -0.002412476381574664, \"sec\": 105.4}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-TIME-4h: expected none",
+   "ok": true,
+   "detail": "{\"n\": 825, \"signals\": 882, \"mean_pf\": -0.0031085121181389183, \"t\": -15.937766358514152, \"clusters\": 334, \"ctrl_ps\": {\"primary_placebo\": 0.24, \"random_entry\": 0.025, \"shuffle\": 0.01}, \"holm7\": 1.0, \"dsr209\": 1.7496631825585619e-65, \"mean_2x\": -0.007008323977005514, \"sec\": 105.8}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-TIME-4h: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 851, \"signals\": 919, \"mean_pf\": -0.00030701876648688903, \"t\": -1.6691089992769155, \"clusters\": 339, \"ctrl_ps\": {\"primary_placebo\": 0.515, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 1.0, \"dsr209\": 0.0015448231994160725, \"mean_2x\": -0.003789674367721193, \"sec\": 106.7}"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-SWING-4h-ST (80 synthetic coins)",
+   "ok": true,
+   "detail": "planted 258; after planting 259 phi signals, 257 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-SWING-4h-ST: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 192, \"signals\": 193, \"mean_pf\": 0.0018729987222101212, \"t\": 6.309790505131975, \"clusters\": 157, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 0.035, \"dsr209\": 0.9999407252616038, \"mean_2x\": -0.0017934267299457736, \"sec\": 162.1}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-SWING-4h-ST: expected none",
+   "ok": true,
+   "detail": "{\"n\": 192, \"signals\": 192, \"mean_pf\": -0.0036845717713787844, \"t\": -8.995389206518636, \"clusters\": 156, \"ctrl_ps\": {\"primary_placebo\": 0.755, \"random_entry\": 0.59, \"shuffle\": 0.55}, \"holm7\": 1.0, \"dsr209\": 4.416259971304855e-27, \"mean_2x\": -0.0072952279518641765, \"sec\": 203.2}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-SWING-4h-ST: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 191, \"signals\": 191, \"mean_pf\": -0.0037236148712015177, \"t\": -9.007517028273408, \"clusters\": 155, \"ctrl_ps\": {\"primary_placebo\": 0.785, \"random_entry\": 0.645, \"shuffle\": 0.6}, \"holm7\": 1.0, \"dsr209\": 2.2756076421274814e-27, \"mean_2x\": -0.007333660142665913, \"sec\": 191.2}"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-SWING-4h-S (30 synthetic coins)",
+   "ok": true,
+   "detail": "planted 714; after planting 717 phi signals, 671 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-SWING-4h-S: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 505, \"signals\": 508, \"mean_pf\": 0.0019042830687520198, \"t\": 10.214256087222433, \"clusters\": 275, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 0.035, \"dsr209\": 0.9999999999986888, \"mean_2x\": -0.0017587471141957446, \"sec\": 121.3}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-SWING-4h-S: expected none",
+   "ok": true,
+   "detail": "{\"n\": 501, \"signals\": 503, \"mean_pf\": -0.0031628178155869977, \"t\": -11.827816243518107, \"clusters\": 272, \"ctrl_ps\": {\"primary_placebo\": 0.155, \"random_entry\": 0.125, \"shuffle\": 0.08}, \"holm7\": 1.0, \"dsr209\": 4.9798184757345015e-43, \"mean_2x\": -0.006837592425613588, \"sec\": 116.9}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-SWING-4h-S: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 502, \"signals\": 504, \"mean_pf\": -0.003145040197475322, \"t\": -11.677358728357714, \"clusters\": 269, \"ctrl_ps\": {\"primary_placebo\": 0.555, \"random_entry\": 0.16, \"shuffle\": 0.165}, \"holm7\": 1.0, \"dsr209\": 4.3407008353797335e-42, \"mean_2x\": -0.0068274368495462034, \"sec\": 119.7}"
+  },
+  {
+   "name": "E planted generic structure effect (no phi condition) PHI-SWING-4h-S: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 454, \"signals\": 456, \"mean_pf\": 0.002020336944651019, \"t\": 10.102627374617258, \"clusters\": 263, \"ctrl_ps\": {\"primary_placebo\": 0.975, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 1.0, \"dsr209\": 0.9999999999999879, \"mean_2x\": -0.0016405047632162984, \"sec\": 106.1}"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-NEST-4h (80 synthetic coins)",
+   "ok": true,
+   "detail": "planted 609; after planting 629 phi signals, 517 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-NEST-4h: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 365, \"signals\": 420, \"mean_pf\": 0.0011857574983699876, \"t\": 4.598875013419802, \"clusters\": 191, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 0.035, \"dsr209\": 0.9986197242291367, \"mean_2x\": -0.0024510773723900973, \"sec\": 196.4}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-NEST-4h: expected none",
+   "ok": true,
+   "detail": "{\"n\": 328, \"signals\": 401, \"mean_pf\": -0.003207292545740878, \"t\": -10.52374181206048, \"clusters\": 189, \"ctrl_ps\": {\"primary_placebo\": 0.18, \"random_entry\": 0.1, \"shuffle\": 0.15}, \"holm7\": 1.0, \"dsr209\": 4.126906499325204e-32, \"mean_2x\": -0.00687510489231883, \"sec\": 205.3}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-NEST-4h: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 322, \"signals\": 395, \"mean_pf\": -0.0032519900486956076, \"t\": -10.724167601053429, \"clusters\": 188, \"ctrl_ps\": {\"primary_placebo\": 0.29, \"random_entry\": 0.17, \"shuffle\": 0.155}, \"holm7\": 1.0, \"dsr209\": 3.998004064748663e-33, \"mean_2x\": -0.006890655861598067, \"sec\": 253.4}"
+  },
+  {
+   "name": "E planted generic structure effect (no phi condition) PHI-NEST-4h: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 134, \"signals\": 155, \"mean_pf\": -0.0006995948930981656, \"t\": -1.3494903073539382, \"clusters\": 95, \"ctrl_ps\": {\"primary_placebo\": 0.835, \"random_entry\": 0.07, \"shuffle\": 0.085}, \"holm7\": 1.0, \"dsr209\": 0.0026382703961261747, \"mean_2x\": -0.004353948925617504, \"sec\": 177.9}"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-TIME-1d (6 synthetic coins)",
+   "ok": true,
+   "detail": "planted 200; after planting 239 phi signals, 169 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-TIME-1d: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 168, \"signals\": 170, \"mean_pf\": 0.003909411704569117, \"t\": 12.640236541867036, \"clusters\": 116, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 0.035, \"dsr209\": 1.0, \"mean_2x\": 0.002418042507425438, \"sec\": 63.5}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-TIME-1d: expected none",
+   "ok": true,
+   "detail": "{\"n\": 136, \"signals\": 144, \"mean_pf\": -0.0018932188660977355, \"t\": -4.73531209187676, \"clusters\": 104, \"ctrl_ps\": {\"primary_placebo\": 0.59, \"random_entry\": 0.81, \"shuffle\": 0.83}, \"holm7\": 1.0, \"dsr209\": 2.0152578714543226e-08, \"mean_2x\": -0.0033357768015936616, \"sec\": 61.7}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-TIME-1d: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 150, \"signals\": 161, \"mean_pf\": 0.0023286861825958776, \"t\": 5.564688074274201, \"clusters\": 107, \"ctrl_ps\": {\"primary_placebo\": 0.545, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 1.0, \"dsr209\": 0.9999948843321802, \"mean_2x\": 0.0008512671733896145, \"sec\": 59.6}"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-SWING-4h-T (6 synthetic coins)",
+   "ok": true,
+   "detail": "planted 338; after planting 338 phi signals, 323 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-SWING-4h-T: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 228, \"signals\": 228, \"mean_pf\": 0.0017019100287036539, \"t\": 5.754983292489592, \"clusters\": 175, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 0.035, \"dsr209\": 0.9999121190648673, \"mean_2x\": -0.001963359502122772, \"sec\": 34.4}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-SWING-4h-T: expected none",
+   "ok": true,
+   "detail": "{\"n\": 228, \"signals\": 230, \"mean_pf\": -0.003781864254824316, \"t\": -9.653097673233601, \"clusters\": 170, \"ctrl_ps\": {\"primary_placebo\": 0.575, \"random_entry\": 0.74, \"shuffle\": 0.725}, \"holm7\": 1.0, \"dsr209\": 1.7998445691821392e-33, \"mean_2x\": -0.007397694166490253, \"sec\": 34.8}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-SWING-4h-T: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 229, \"signals\": 231, \"mean_pf\": -0.0020688347089625214, \"t\": -5.094127368414501, \"clusters\": 169, \"ctrl_ps\": {\"primary_placebo\": 0.575, \"random_entry\": 0.005, \"shuffle\": 0.005}, \"holm7\": 1.0, \"dsr209\": 6.249456857978546e-14, \"mean_2x\": -0.005693059817422207, \"sec\": 32.9}"
+  },
+  {
+   "name": "E0 plant bookkeeping PHI-CONF-4h (80 synthetic coins)",
+   "ok": true,
+   "detail": "planted 538; after planting 553 phi signals, 523 coincide"
+  },
+  {
+   "name": "E planted phi effect PHI-CONF-4h: expected detect",
+   "ok": true,
+   "detail": "{\"n\": 358, \"signals\": 358, \"mean_pf\": 0.003101455839008974, \"t\": 20.095085424030977, \"clusters\": 221, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005, \"placebo_q_only\": 0.005, \"placebo_r_only\": 0.005}, \"holm7\": 0.035, \"dsr209\": 1.0, \"mean_2x\": -0.000440325746520577, \"sec\": 310.9}"
+  },
+  {
+   "name": "E no effect (same base market) PHI-CONF-4h: expected none",
+   "ok": true,
+   "detail": "{\"n\": 345, \"signals\": 346, \"mean_pf\": -0.003966879664697178, \"t\": -13.610063041777506, \"clusters\": 221, \"ctrl_ps\": {\"primary_placebo\": 0.98, \"random_entry\": 0.92, \"shuffle\": 0.96, \"placebo_q_only\": 0.97, \"placebo_r_only\": 0.67}, \"holm7\": 1.0, \"dsr209\": 3.276468793542138e-50, \"mean_2x\": -0.007476832538734847, \"sec\": 314.7}"
+  },
+  {
+   "name": "E planted NON-phi effect (q=1.85; CONF r=0.5) PHI-CONF-4h: expected placebo",
+   "ok": true,
+   "detail": "{\"n\": 341, \"signals\": 342, \"mean_pf\": -0.0038423408036058673, \"t\": -12.938884570918226, \"clusters\": 219, \"ctrl_ps\": {\"primary_placebo\": 0.98, \"random_entry\": 0.835, \"shuffle\": 0.895, \"placebo_q_only\": 0.97, \"placebo_r_only\": 0.62}, \"holm7\": 1.0, \"dsr209\": 1.0790557425723983e-46, \"mean_2x\": -0.007354359777344051, \"sec\": 329.1}"
+  },
+  {
+   "name": "E planted generic structure effect (no phi condition) PHI-CONF-4h: expected placebo_q",
+   "ok": true,
+   "detail": "{\"n\": 360, \"signals\": 360, \"mean_pf\": 0.00209570977387186, \"t\": 9.541720728625991, \"clusters\": 222, \"ctrl_ps\": {\"primary_placebo\": 0.005, \"random_entry\": 0.005, \"shuffle\": 0.005, \"placebo_q_only\": 1.0, \"placebo_r_only\": 0.005}, \"holm7\": 0.035, \"dsr209\": 0.999999999997964, \"mean_2x\": -0.0014241551932216918, \"sec\": 319.0}"
+  }
+ ],
+ "banner": "SYNTHETIC DATA ONLY - no real price was read"
+}

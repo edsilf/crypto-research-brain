@@ -1,0 +1,2 @@
+book,strategy,row,block,coin,side,entry_t,exit_t,entry_utc,exit_utc,entry_px,exit_px,notional,eq_entry,gross_usd,cost_usd,net_usd,gross_ret,net_ret,gross_ret_on_eq,net_ret_on_eq,reason,scored,asset,entry_mst
+C3,C3,KRK_MAKER,A,ETH,long,1483254000,1704128400,2017-01-01 07:00 UTC,2024-01-01 17:00 UTC,8.46,2309.99,995.8879983724801,1000.0,270929.7996328857,1126.8877273432327,269802.9119055425,272.0484633569739,270.9169227327422,270.9297996328857,269.8029119055425,end_sale,True,ETH,2017-01-01 00:00 MST

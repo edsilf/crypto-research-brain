@@ -1,0 +1,1 @@
+CROSS-CHECK, NOT OFFICIAL. Every file in this folder was produced by the fast-check copy (train block only). Trade/per-trade CSVs are left byte-comparable with the official ones.

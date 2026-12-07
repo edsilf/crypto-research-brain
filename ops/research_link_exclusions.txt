@@ -1,0 +1,46 @@
+# Manual exclusions for R-RESEARCH (Lead Technician 2026-12-06).
+# Format: <references-file>  <M-####>  # reason
+# Used when an ID appears in a file but is not a subject of that research
+# (auto-detected skip/coverage-notes already handle "were skipped" / "next block starts at").
+references/2026-12-06-method-variants-block2.md  M-0010  # brief cross-reference to the team's older Fib-gap DCA test in a phi time-projection row; this block is not about M-0010
+# TA code-ready file (references/2026-12-06-ta-strategies-code-ready-rules.md), verified 2026-12-06 15:59 MST.
+# This file's code-ready sections (Part A, and the SOURCES sidecar list) cover only M-0125, M-0128, M-0131, M-0136 and M-0139.
+# The 16 IDs below appear only in the title range "M-0125 to M-0141" and/or as cross-references; the file does not cover them.
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0011  # named once as a team control to wrap in the A3 M-0139 grid ("named in T0"); not a subject of this file
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0035  # "already tested (M-0035 to M-0037 ...) and is not repeated here"; also a B2 cross-reference on L81
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0036  # same "M-0035 to M-0037 ... not repeated here" range; the ID never appears on its own
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0037  # same "not repeated here" range / B2 cross-reference
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0126  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0127  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0129  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0130  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0132  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0133  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0134  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0135  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0137  # only inside the title range "M-0125 to M-0141"; no section or rule
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0138  # "untested here; M-0138 in T0" (Wyckoff point-and-figure count); not a code-ready subject
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0140  # cross-reference only: "M-0140 inputs" / "M-0140 style" are named as not available / not codable on the ten-year set
+references/2026-12-06-ta-strategies-code-ready-rules.md  M-0141  # cited only as the source of the log-vs-arithmetic scale switch on line/channel rules; no standalone code-ready rule for M-0141
+
+# Overseer 3 variants errata (references/2026-12-06-variants-o3-fixes-da2a346d.md), verified 2026-12-06 17:39 MST.
+# Coverage is the sidecar covers line (29 M-#### plus idea-level DMA-D, RSI-D, MACD-D, DON-W, WY-D).
+# The 14 IDs below appear only in drop / not-queued / "no source-backed timing variant" lists; the file does not cover them.
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0019  # only in the dropped CLAIM/SIM T-label table (T1–T3); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0026  # only in the dropped CLAIM/SIM T-label table (T1–T3); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0051  # only in the dropped data-lack T-label table (T1–T3); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0065  # only in dropped CLAIM/SIM (T3, T5) and data-lack (T1, T2, T4) tables; not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0074  # only in the dropped data-lack T-label table (T1, T2); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0075  # only in "Hard-trim survivors, not queued" (T1–T4); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0086  # only in dropped CLAIM/SIM (T2) and data-lack (T1, T3–T6) tables; not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0090  # only in "Hard-trim survivors, not queued" (T1–T6); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0093  # only in the dropped data-lack T-label table (T1–T5); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0094  # only in the dropped data-lack T-label table (T1–T4); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0097  # only in the dropped data-lack T-label table (T1–T3); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0100  # only in the dropped data-lack T-label table (T1–T5); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0101  # only in the dropped data-lack T-label table (T1–T4); not on the covers or ready list
+references/2026-12-06-variants-o3-fixes-da2a346d.md  M-0102  # named only as "M-0102 has no source-backed timing variant"; not on the covers or ready list
+
+# Lead Brain TA research (references/2026-12-06-ta-strategies-lead-brain-research.md), verified 2026-12-06 18:15 MST.
+# Sidecar covers M-0125 to M-0141 only.
+references/2026-12-06-ta-strategies-lead-brain-research.md  M-0035  # cross-reference only: "earlier M-0035/36/37 in team tests" (L25, L221); not a subject of this file

@@ -1,0 +1,5623 @@
+{
+ "methods": {
+  "trend_momentum@v1": {
+   "st": {
+    "last_bar": {
+     "CEX:XRP": 1796360400
+    }
+   },
+   "rules_sha256": "00454176cbb153c05e6d9b96ed5c41b7fff70e194ceade10e3c68e1d40653749",
+   "prereg_file_sha256": "7051f946fd2e911c92a042913037a32200452b2f24cab7ab1e51997f11aad1ff",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 998.8499272756991,
+     "passfail_2x": 997.6998545513982,
+     "binanceus_advanced": 999.96143578991,
+     "binanceus_advanced_2x": 999.9228715798199,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 999.1349294588301,
+     "kraken_t1_maker": 999.419931641961,
+     "coinbase_adv_intro": 998.7074261841336,
+     "legacy_2220": 999.5012461795208,
+     "legacy_2220_2x": 999.0024923590415,
+     "okx_us_ref": 999.4911821877438,
+     "bitstamp_ref": 999.419931641961
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [
+     {
+      "trade_id": "S-trend_momentum-v1-1796366449-1",
+      "coin_key": "CEX:XRP",
+      "sym": "XRP",
+      "venue": "coinbase",
+      "source": "coinbase:/products/XRP-USD/candles",
+      "tier": "alt",
+      "side": "short",
+      "entry": 0.8495699999999999,
+      "stop": 0.8793792453421494,
+      "target": 0.8048561319867756,
+      "size": 167.73319628223317,
+      "notional": 142.5010915654968,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796539249.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "passfail": 1.1500727243009,
+       "passfail_2x": 2.3001454486018,
+       "legacy_2220": 0.49875382047923883,
+       "legacy_2220_2x": 0.9975076409584777,
+       "kraken_t1_maker": 0.5800683580389127,
+       "kraken_t1_mixed": 0.8650705411699062,
+       "binanceus_advanced": 0.038564210090024795,
+       "binanceus_advanced_2x": 0.07712842018004959,
+       "okx_us_ref": 0.5088178122561643,
+       "bitstamp_ref": 0.5800683580389127,
+       "binanceus_buy_convert": null,
+       "coinbase_adv_intro": 1.2925738158663966
+      },
+      "cost_entry": {
+       "mid": 0.8495699999999999,
+       "bid": 0.84951,
+       "ask": 0.84963,
+       "spread_bps": 1.4124792542110596,
+       "half_spread_bps": 0.7062396271055298,
+       "slippage_bps": 0.0,
+       "cost_frac": 7.062396271048764e-05,
+       "vwap": 0.84951,
+       "depth_exhausted": false,
+       "book_source": "kraken:/0/public/Depth?pair=XRPUSD",
+       "book_ts": 1796366536.8952653
+      },
+      "meas_entry": 7.062396271048764e-05,
+      "last_mark": 0.8495699999999999,
+      "equity_at_entry": 1000.0,
+      "note": ""
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 998.859536653284,
+     "passfail_2x": 997.7190733065679,
+     "binanceus_advanced": 999.9002492359042,
+     "binanceus_advanced_2x": 999.8004984718083,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 999.144538836415,
+     "kraken_t1_maker": 999.4295410195459,
+     "coinbase_adv_intro": 998.7170355617185,
+     "legacy_2220": 999.5012461795208,
+     "legacy_2220_2x": 999.0024923590415,
+     "okx_us_ref": 999.5007915653288,
+     "bitstamp_ref": 999.4295410195459
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [
+     {
+      "trade_id": "R-trend_momentum-v1-1796366449-1",
+      "coin_key": "CEX:ETH",
+      "sym": "ETH",
+      "venue": "coinbase",
+      "source": "coinbase:/products/ETH-USD/candles",
+      "tier": "major",
+      "side": "short",
+      "entry": 1567.275,
+      "stop": 1622.266684020878,
+      "target": 1484.787473968683,
+      "size": 0.09092283840774387,
+      "notional": 142.50109156549678,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796539249.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "passfail": 1.140463346716023,
+       "passfail_2x": 2.280926693432046,
+       "legacy_2220": 0.4987538204792387,
+       "legacy_2220_2x": 0.9975076409584774,
+       "kraken_t1_maker": 0.5704589804540358,
+       "kraken_t1_mixed": 0.8554611635850293,
+       "binanceus_advanced": 0.09975076409584774,
+       "binanceus_advanced_2x": 0.19950152819169548,
+       "okx_us_ref": 0.4992084346712874,
+       "bitstamp_ref": 0.5704589804540358,
+       "binanceus_buy_convert": null,
+       "coinbase_adv_intro": 1.2829644382815195
+      },
+      "cost_entry": {
+       "mid": 1567.275,
+       "bid": 1567.27,
+       "ask": 1567.28,
+       "spread_bps": 0.06380501188362543,
+       "half_spread_bps": 0.031902505941812716,
+       "slippage_bps": 0.0,
+       "cost_frac": 3.1902505942538095e-06,
+       "vwap": 1567.27,
+       "depth_exhausted": false,
+       "book_source": "kraken:/0/public/Depth?pair=ETHUSD",
+       "book_ts": 1796366534.6146722
+      },
+      "meas_entry": 3.1902505942538095e-06,
+      "last_mark": 1567.275,
+      "equity_at_entry": 1000.0,
+      "note": "control_for=S-trend_momentum-v1-1796366449-1"
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8499
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1002.6953
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8595
+     ]
+    ],
+    "sens_binanceus_advanced": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.9614
+     ]
+    ],
+    "sens_binanceus_advanced_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.3198
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1010.3094
+     ]
+    ],
+    "sens_binanceus_advanced_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.9002
+     ]
+    ],
+    "sens_binanceus_advanced_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.9229
+     ]
+    ],
+    "sens_binanceus_advanced_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.6396
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1009.6292
+     ]
+    ],
+    "sens_binanceus_advanced_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.8005
+     ]
+    ],
+    "sens_binanceus_buy_convert": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_kraken_t1_taker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_taker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      991.6021
+     ]
+    ],
+    "sens_kraken_t1_taker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_mixed": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.1349
+     ]
+    ],
+    "sens_kraken_t1_mixed_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1004.5918
+     ]
+    ],
+    "sens_kraken_t1_mixed_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.1445
+     ]
+    ],
+    "sens_kraken_t1_maker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.4199
+     ]
+    ],
+    "sens_kraken_t1_maker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      995.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1006.5918
+     ]
+    ],
+    "sens_kraken_t1_maker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.4295
+     ]
+    ],
+    "sens_coinbase_adv_intro": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.7074
+     ]
+    ],
+    "sens_coinbase_adv_intro_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      990.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1001.5918
+     ]
+    ],
+    "sens_coinbase_adv_intro_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.717
+     ]
+    ],
+    "sens_legacy_2220": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.5012
+     ]
+    ],
+    "sens_legacy_2220_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.4896
+     ]
+    ],
+    "sens_legacy_2220_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.5012
+     ]
+    ],
+    "sens_legacy_2220_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.0025
+     ]
+    ],
+    "sens_legacy_2220_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1003.9896
+     ]
+    ],
+    "sens_legacy_2220_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.0025
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T06:40:49Z",
+      997.6999
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      994.401
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      997.7191
+     ]
+    ],
+    "sens_okx_us_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.4912
+     ]
+    ],
+    "sens_okx_us_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1007.1953
+     ]
+    ],
+    "sens_okx_us_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.5008
+     ]
+    ],
+    "sens_bitstamp_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.4199
+     ]
+    ],
+    "sens_bitstamp_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1006.6953
+     ]
+    ],
+    "sens_bitstamp_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.4295
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "CEX:BTC": [
+      0.001019973950987263,
+      "major"
+     ],
+     "CEX:ETH": [
+      0.03348331066234174,
+      "major"
+     ],
+     "CEX:SOL": [
+      0.7833828823006388,
+      "major"
+     ],
+     "CEX:XRP": [
+      62.38556148564976,
+      "alt"
+     ],
+     "CEX:DOGE": [
+      946.0156187178649,
+      "alt"
+     ],
+     "CEX:ADA": [
+      378.3722426122819,
+      "alt"
+     ],
+     "CEX:AVAX": [
+      8.603445679994838,
+      "alt"
+     ],
+     "CEX:LINK": [
+      6.185037775118212,
+      "alt"
+     ],
+     "CEX:LTC": [
+      1.3283758347181651,
+      "alt"
+     ],
+     "CEX:DOT": [
+      85.45474743849394,
+      "alt"
+     ],
+     "CEX:BCH": [
+      0.2605717204117554,
+      "alt"
+     ],
+     "CEX:UNI": [
+      12.033650901380621,
+      "alt"
+     ],
+     "CEX:AAVE": [
+      0.5856086670082716,
+      "alt"
+     ],
+     "CEX:SUI": [
+      82.01897919178498,
+      "alt"
+     ],
+     "CEX:XLM": [
+      461.74329796918374,
+      "alt"
+     ],
+     "CEX:BONK": [
+      25990903.183885638,
+      "alt"
+     ],
+     "CEX:WIF": [
+      388.59700935741597,
+      "alt"
+     ],
+     "CEX:TRUMP": [
+      64.02868485081315,
+      "alt"
+     ],
+     "CEX:PEPE": [
+      16169455.897809036,
+      "alt"
+     ]
+    },
+    "cash": {
+     "passfail": -8.294337401808479,
+     "passfail_2x": -16.588674803616957,
+     "binanceus_advanced": -0.6802209389934433,
+     "binanceus_advanced_2x": -1.360441877987114,
+     "binanceus_buy_convert": null,
+     "kraken_t1_mixed": -6.397850183577361,
+     "kraken_t1_maker": -4.397850183577134,
+     "coinbase_adv_intro": -9.397850183577134,
+     "legacy_2220": -3.500000000000796,
+     "legacy_2220_2x": -6.999999999999545,
+     "okx_us_ref": -3.7943374018084794,
+     "bitstamp_ref": -4.29433740180848
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 19,
+    "migration_note": "new-rule entry cost measured on the Kraken book at the migration run (formation books were not stored)"
+   },
+   "baseline_values": {
+    "passfail": 1002.6953070215569,
+    "passfail_2x": 994.4009696197484,
+    "legacy_2220": 1007.4896444233646,
+    "legacy_2220_2x": 1003.9896444233658,
+    "kraken_t1_maker": 1006.5917942397882,
+    "kraken_t1_mixed": 1004.591794239788,
+    "binanceus_advanced": 1010.3094234843719,
+    "binanceus_advanced_2x": 1009.6292025453782,
+    "okx_us_ref": 1007.1953070215569,
+    "bitstamp_ref": 1006.6953070215569,
+    "binanceus_buy_convert": null,
+    "coinbase_adv_intro": 1001.5917942397882
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "kraken_primary_2326",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md",
+     "sha": "1660d5a2a9a94fa62d2ab6465585a15d01d022302c034193e00dd91d3295650c",
+     "new_rules_sha256": "54e3f01c13cf02cd9427f5c56fcd790f75ffa8e39f906c1a9f2a89fb90e511ee",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "00454176cbb153c05e6d9b96ed5c41b7fff70e194ceade10e3c68e1d40653749"
+    }
+   ],
+   "migrations": {
+    "kraken_primary_2326": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "kraken_primary_2326",
+     "note": "from this point 'strategy'/'baseline'/'random' (and *_2x) use the Kraken-primary pass/fail cost; the previous history of those curves was accounted under COST-RULE-2220 and is kept unchanged (copied to sens_legacy_2220*)"
+    }
+   ],
+   "ever_traded": true
+  },
+  "pulse_veto@v1": {
+   "st": {
+    "last_bar": {
+     "CEX:XRP": 1796360400
+    }
+   },
+   "rules_sha256": "24538a746989066a91d97e7d2095f1c79ac609789299560bb4cd17e4ba8781b2",
+   "prereg_file_sha256": "fe7cdab690135e3ff85af29c6ffed3edc34f43c0663ab2956a6adb8d4ff41f1c",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "binanceus_advanced": 1000.0,
+     "binanceus_advanced_2x": 1000.0,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 1000.0,
+     "kraken_t1_maker": 1000.0,
+     "coinbase_adv_intro": 1000.0,
+     "legacy_2220": 1000.0,
+     "legacy_2220_2x": 1000.0,
+     "okx_us_ref": 1000.0,
+     "bitstamp_ref": 1000.0
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "binanceus_advanced": 1000.0,
+     "binanceus_advanced_2x": 1000.0,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 1000.0,
+     "kraken_t1_maker": 1000.0,
+     "coinbase_adv_intro": 1000.0,
+     "legacy_2220": 1000.0,
+     "legacy_2220_2x": 1000.0,
+     "okx_us_ref": 1000.0,
+     "bitstamp_ref": 1000.0
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1002.6953
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_advanced": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_advanced_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.3198
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1010.3094
+     ]
+    ],
+    "sens_binanceus_advanced_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_advanced_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_advanced_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.6396
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1009.6292
+     ]
+    ],
+    "sens_binanceus_advanced_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_buy_convert": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_kraken_t1_taker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_taker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      991.6021
+     ]
+    ],
+    "sens_kraken_t1_taker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_mixed": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_mixed_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1004.5918
+     ]
+    ],
+    "sens_kraken_t1_mixed_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_maker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_maker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      995.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1006.5918
+     ]
+    ],
+    "sens_kraken_t1_maker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_coinbase_adv_intro": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_coinbase_adv_intro_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      990.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1001.5918
+     ]
+    ],
+    "sens_coinbase_adv_intro_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_legacy_2220": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_legacy_2220_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.4896
+     ]
+    ],
+    "sens_legacy_2220_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_legacy_2220_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_legacy_2220_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1003.9896
+     ]
+    ],
+    "sens_legacy_2220_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      994.401
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_okx_us_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_okx_us_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1007.1953
+     ]
+    ],
+    "sens_okx_us_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_bitstamp_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_bitstamp_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1006.6953
+     ]
+    ],
+    "sens_bitstamp_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "CEX:BTC": [
+      0.001019973950987263,
+      "major"
+     ],
+     "CEX:ETH": [
+      0.03348331066234174,
+      "major"
+     ],
+     "CEX:SOL": [
+      0.7833828823006388,
+      "major"
+     ],
+     "CEX:XRP": [
+      62.38556148564976,
+      "alt"
+     ],
+     "CEX:DOGE": [
+      946.0156187178649,
+      "alt"
+     ],
+     "CEX:ADA": [
+      378.3722426122819,
+      "alt"
+     ],
+     "CEX:AVAX": [
+      8.603445679994838,
+      "alt"
+     ],
+     "CEX:LINK": [
+      6.185037775118212,
+      "alt"
+     ],
+     "CEX:LTC": [
+      1.3283758347181651,
+      "alt"
+     ],
+     "CEX:DOT": [
+      85.45474743849394,
+      "alt"
+     ],
+     "CEX:BCH": [
+      0.2605717204117554,
+      "alt"
+     ],
+     "CEX:UNI": [
+      12.033650901380621,
+      "alt"
+     ],
+     "CEX:AAVE": [
+      0.5856086670082716,
+      "alt"
+     ],
+     "CEX:SUI": [
+      82.01897919178498,
+      "alt"
+     ],
+     "CEX:XLM": [
+      461.74329796918374,
+      "alt"
+     ],
+     "CEX:BONK": [
+      25990903.183885638,
+      "alt"
+     ],
+     "CEX:WIF": [
+      388.59700935741597,
+      "alt"
+     ],
+     "CEX:TRUMP": [
+      64.02868485081315,
+      "alt"
+     ],
+     "CEX:PEPE": [
+      16169455.897809036,
+      "alt"
+     ]
+    },
+    "cash": {
+     "passfail": -8.294337401808479,
+     "passfail_2x": -16.588674803616957,
+     "binanceus_advanced": -0.6802209389934433,
+     "binanceus_advanced_2x": -1.360441877987114,
+     "binanceus_buy_convert": null,
+     "kraken_t1_mixed": -6.397850183577361,
+     "kraken_t1_maker": -4.397850183577134,
+     "coinbase_adv_intro": -9.397850183577134,
+     "legacy_2220": -3.500000000000796,
+     "legacy_2220_2x": -6.999999999999545,
+     "okx_us_ref": -3.7943374018084794,
+     "bitstamp_ref": -4.29433740180848
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 19,
+    "migration_note": "new-rule entry cost measured on the Kraken book at the migration run (formation books were not stored)"
+   },
+   "baseline_values": {
+    "passfail": 1002.6953070215569,
+    "passfail_2x": 994.4009696197484,
+    "legacy_2220": 1007.4896444233646,
+    "legacy_2220_2x": 1003.9896444233658,
+    "kraken_t1_maker": 1006.5917942397882,
+    "kraken_t1_mixed": 1004.591794239788,
+    "binanceus_advanced": 1010.3094234843719,
+    "binanceus_advanced_2x": 1009.6292025453782,
+    "okx_us_ref": 1007.1953070215569,
+    "bitstamp_ref": 1006.6953070215569,
+    "binanceus_buy_convert": null,
+    "coinbase_adv_intro": 1001.5917942397882
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "kraken_primary_2326",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md",
+     "sha": "1660d5a2a9a94fa62d2ab6465585a15d01d022302c034193e00dd91d3295650c",
+     "new_rules_sha256": "adf2c58a16d51feb62d13865bc49adddf257afce9297814f178e4b3536adcafb",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "24538a746989066a91d97e7d2095f1c79ac609789299560bb4cd17e4ba8781b2"
+    }
+   ],
+   "migrations": {
+    "kraken_primary_2326": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "kraken_primary_2326",
+     "note": "from this point 'strategy'/'baseline'/'random' (and *_2x) use the Kraken-primary pass/fail cost; the previous history of those curves was accounted under COST-RULE-2220 and is kept unchanged (copied to sens_legacy_2220*)"
+    }
+   ]
+  },
+  "pulse_fade@v1": {
+   "st": {
+    "last_bar": {
+     "CEX:XRP": 1796360400
+    }
+   },
+   "rules_sha256": "b7b0c704e627c995ba7d4327fc1374fb7f0733e82e6edd0634cb30700b0c3d98",
+   "prereg_file_sha256": "3608913ff6240b457587094650c2ebb29def0b5e7b62218c6362af1b42375d90",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 998.8525744431971,
+     "passfail_2x": 997.7051488863943,
+     "binanceus_advanced": 999.961524554665,
+     "binanceus_advanced_2x": 999.9230491093298,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 999.1369206256247,
+     "kraken_t1_maker": 999.4212668080525,
+     "coinbase_adv_intro": 998.7104013519834,
+     "legacy_2220": 999.5023941807516,
+     "legacy_2220_2x": 999.0047883615033,
+     "okx_us_ref": 999.4923533536593,
+     "bitstamp_ref": 999.4212668080525
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [
+     {
+      "trade_id": "S-pulse_fade-v1-1796366449-1",
+      "coin_key": "CEX:XRP",
+      "sym": "XRP",
+      "venue": "coinbase",
+      "source": "coinbase:/products/XRP-USD/candles",
+      "tier": "alt",
+      "side": "short",
+      "entry": 0.8495699999999999,
+      "stop": 0.8794480167451775,
+      "target": 0.8047529748822334,
+      "size": 167.34711820546204,
+      "notional": 142.17309121381436,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796539249.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "passfail": 1.1474255568028526,
+       "passfail_2x": 2.2948511136057053,
+       "legacy_2220": 0.4976058192483503,
+       "legacy_2220_2x": 0.9952116384967006,
+       "kraken_t1_maker": 0.5787331919475952,
+       "kraken_t1_mixed": 0.863079374375224,
+       "binanceus_advanced": 0.03847544533510064,
+       "binanceus_advanced_2x": 0.07695089067020128,
+       "okx_us_ref": 0.507646646340688,
+       "bitstamp_ref": 0.5787331919475952,
+       "binanceus_buy_convert": null,
+       "coinbase_adv_intro": 1.289598648016667
+      },
+      "cost_entry": {
+       "mid": 0.8495699999999999,
+       "bid": 0.84951,
+       "ask": 0.84963,
+       "spread_bps": 1.4124792542110596,
+       "half_spread_bps": 0.7062396271055298,
+       "slippage_bps": 1.3068058248586422e-12,
+       "cost_frac": 7.062396271061833e-05,
+       "vwap": 0.8495099999999999,
+       "depth_exhausted": false,
+       "book_source": "kraken:/0/public/Depth?pair=XRPUSD",
+       "book_ts": 1796366536.8952653
+      },
+      "meas_entry": 7.062396271061833e-05,
+      "last_mark": 0.8495699999999999,
+      "equity_at_entry": 1000.0,
+      "note": ""
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 998.7627505579516,
+     "passfail_2x": 997.5255011159031,
+     "binanceus_advanced": 999.8717006694193,
+     "binanceus_advanced_2x": 999.7434013388387,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 999.0470967403792,
+     "kraken_t1_maker": 999.3314429228068,
+     "coinbase_adv_intro": 998.6205774667377,
+     "legacy_2220": 999.5023941807516,
+     "legacy_2220_2x": 999.0047883615033,
+     "okx_us_ref": 999.4025294684137,
+     "bitstamp_ref": 999.3314429228068
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [
+     {
+      "trade_id": "R-pulse_fade-v1-1796366449-1",
+      "coin_key": "CEX:DOT",
+      "sym": "DOT",
+      "venue": "coinbase",
+      "source": "coinbase:/products/DOT-USD/candles",
+      "tier": "alt",
+      "side": "short",
+      "entry": 0.62125,
+      "stop": 0.6430983678836841,
+      "target": 0.5884774481744736,
+      "size": 228.85004621941945,
+      "notional": 142.17309121381433,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796539249.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "passfail": 1.2372494420484392,
+       "passfail_2x": 2.4744988840968785,
+       "legacy_2220": 0.4976058192483502,
+       "legacy_2220_2x": 0.9952116384967004,
+       "kraken_t1_maker": 0.6685570771931818,
+       "kraken_t1_mixed": 0.9529032596208105,
+       "binanceus_advanced": 0.12829933058068735,
+       "binanceus_advanced_2x": 0.2565986611613747,
+       "okx_us_ref": 0.5974705315862746,
+       "bitstamp_ref": 0.6685570771931818,
+       "binanceus_buy_convert": null,
+       "coinbase_adv_intro": 1.3794225332622534
+      },
+      "cost_entry": {
+       "mid": 0.62125,
+       "bid": 0.6212,
+       "ask": 0.6213,
+       "spread_bps": 1.6096579476859396,
+       "half_spread_bps": 0.8048289738429698,
+       "slippage_bps": 6.219335126784045,
+       "cost_frac": 0.0007024164100627015,
+       "vwap": 0.6208136238052485,
+       "depth_exhausted": false,
+       "book_source": "kraken:/0/public/Depth?pair=DOTUSD",
+       "book_ts": 1796366543.493838
+      },
+      "meas_entry": 0.0007024164100627015,
+      "last_mark": 0.62125,
+      "equity_at_entry": 1000.0,
+      "note": "control_for=S-pulse_fade-v1-1796366449-1"
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8526
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1002.6056
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.7628
+     ]
+    ],
+    "sens_binanceus_advanced": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.9615
+     ]
+    ],
+    "sens_binanceus_advanced_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.3198
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1010.2197
+     ]
+    ],
+    "sens_binanceus_advanced_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.8717
+     ]
+    ],
+    "sens_binanceus_advanced_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.923
+     ]
+    ],
+    "sens_binanceus_advanced_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.6396
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1009.5395
+     ]
+    ],
+    "sens_binanceus_advanced_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.7434
+     ]
+    ],
+    "sens_binanceus_buy_convert": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_kraken_t1_taker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_taker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      991.6021
+     ]
+    ],
+    "sens_kraken_t1_taker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_mixed": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.1369
+     ]
+    ],
+    "sens_kraken_t1_mixed_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1004.5021
+     ]
+    ],
+    "sens_kraken_t1_mixed_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.0471
+     ]
+    ],
+    "sens_kraken_t1_maker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.4213
+     ]
+    ],
+    "sens_kraken_t1_maker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      995.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1006.5021
+     ]
+    ],
+    "sens_kraken_t1_maker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.3314
+     ]
+    ],
+    "sens_coinbase_adv_intro": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.7104
+     ]
+    ],
+    "sens_coinbase_adv_intro_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      990.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1001.5021
+     ]
+    ],
+    "sens_coinbase_adv_intro_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.6206
+     ]
+    ],
+    "sens_legacy_2220": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.5024
+     ]
+    ],
+    "sens_legacy_2220_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.3999
+     ]
+    ],
+    "sens_legacy_2220_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.5024
+     ]
+    ],
+    "sens_legacy_2220_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.0048
+     ]
+    ],
+    "sens_legacy_2220_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1003.8999
+     ]
+    ],
+    "sens_legacy_2220_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.0048
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T06:40:49Z",
+      997.7051
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      994.3112
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      997.5255
+     ]
+    ],
+    "sens_okx_us_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.4924
+     ]
+    ],
+    "sens_okx_us_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1007.1056
+     ]
+    ],
+    "sens_okx_us_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.4025
+     ]
+    ],
+    "sens_bitstamp_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.4213
+     ]
+    ],
+    "sens_bitstamp_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1006.6056
+     ]
+    ],
+    "sens_bitstamp_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.3314
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "CEX:BTC": [
+      0.001019973950987263,
+      "major"
+     ],
+     "CEX:ETH": [
+      0.03348331066234174,
+      "major"
+     ],
+     "CEX:SOL": [
+      0.7833828823006388,
+      "major"
+     ],
+     "CEX:XRP": [
+      62.38556148564976,
+      "alt"
+     ],
+     "CEX:DOGE": [
+      946.0156187178649,
+      "alt"
+     ],
+     "CEX:ADA": [
+      378.3722426122819,
+      "alt"
+     ],
+     "CEX:AVAX": [
+      8.603445679994838,
+      "alt"
+     ],
+     "CEX:LINK": [
+      6.185037775118212,
+      "alt"
+     ],
+     "CEX:LTC": [
+      1.3283758347181651,
+      "alt"
+     ],
+     "CEX:DOT": [
+      85.45474743849394,
+      "alt"
+     ],
+     "CEX:BCH": [
+      0.2605717204117554,
+      "alt"
+     ],
+     "CEX:UNI": [
+      12.033650901380621,
+      "alt"
+     ],
+     "CEX:AAVE": [
+      0.5856086670082716,
+      "alt"
+     ],
+     "CEX:SUI": [
+      82.01897919178498,
+      "alt"
+     ],
+     "CEX:XLM": [
+      461.74329796918374,
+      "alt"
+     ],
+     "CEX:BONK": [
+      25990903.183885638,
+      "alt"
+     ],
+     "CEX:WIF": [
+      388.59700935741597,
+      "alt"
+     ],
+     "CEX:TRUMP": [
+      64.02868485081315,
+      "alt"
+     ],
+     "CEX:PEPE": [
+      16169455.897809036,
+      "alt"
+     ]
+    },
+    "cash": {
+     "passfail": -8.294337401808479,
+     "passfail_2x": -16.588674803616957,
+     "binanceus_advanced": -0.6802209389934433,
+     "binanceus_advanced_2x": -1.360441877987114,
+     "binanceus_buy_convert": null,
+     "kraken_t1_mixed": -6.397850183577361,
+     "kraken_t1_maker": -4.397850183577134,
+     "coinbase_adv_intro": -9.397850183577134,
+     "legacy_2220": -3.500000000000796,
+     "legacy_2220_2x": -6.999999999999545,
+     "okx_us_ref": -3.7943374018084794,
+     "bitstamp_ref": -4.29433740180848
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 19,
+    "migration_note": "new-rule entry cost measured on the Kraken book at the migration run (formation books were not stored)"
+   },
+   "baseline_values": {
+    "passfail": 1002.6055795367465,
+    "passfail_2x": 994.311242134938,
+    "legacy_2220": 1007.3999169385542,
+    "legacy_2220_2x": 1003.8999169385554,
+    "kraken_t1_maker": 1006.5020667549778,
+    "kraken_t1_mixed": 1004.5020667549776,
+    "binanceus_advanced": 1010.2196959995615,
+    "binanceus_advanced_2x": 1009.5394750605678,
+    "okx_us_ref": 1007.1055795367465,
+    "bitstamp_ref": 1006.6055795367465,
+    "binanceus_buy_convert": null,
+    "coinbase_adv_intro": 1001.5020667549778
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "kraken_primary_2326",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md",
+     "sha": "1660d5a2a9a94fa62d2ab6465585a15d01d022302c034193e00dd91d3295650c",
+     "new_rules_sha256": "6f18e034b7cc6d2c2b6d86451d0a39b69c08d8d3868d7eb49331ae8ed68da5c0",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "b7b0c704e627c995ba7d4327fc1374fb7f0733e82e6edd0634cb30700b0c3d98"
+    }
+   ],
+   "migrations": {
+    "kraken_primary_2326": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "kraken_primary_2326",
+     "note": "from this point 'strategy'/'baseline'/'random' (and *_2x) use the Kraken-primary pass/fail cost; the previous history of those curves was accounted under COST-RULE-2220 and is kept unchanged (copied to sens_legacy_2220*)"
+    }
+   ],
+   "ever_traded": true
+  },
+  "timing_macro_weekend@v1": {
+   "st": {
+    "last_bar": {
+     "CEX:XRP": 1796360400
+    }
+   },
+   "rules_sha256": "59e34fd76fb37f66457e157e07739d6bd7f72dfdd69f725dfb04c07e5380ef89",
+   "prereg_file_sha256": "b3a64e3d02f184a4adb7c922ea24bc487a5c18077a0690205f0e0d2c14ba3e42",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 998.8525744431971,
+     "passfail_2x": 997.7051488863943,
+     "binanceus_advanced": 999.961524554665,
+     "binanceus_advanced_2x": 999.9230491093298,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 999.1369206256247,
+     "kraken_t1_maker": 999.4212668080525,
+     "coinbase_adv_intro": 998.7104013519834,
+     "legacy_2220": 999.5023941807516,
+     "legacy_2220_2x": 999.0047883615033,
+     "okx_us_ref": 999.4923533536593,
+     "bitstamp_ref": 999.4212668080525
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [
+     {
+      "trade_id": "S-timing_macro_weekend-v1-1796366449-1",
+      "coin_key": "CEX:XRP",
+      "sym": "XRP",
+      "venue": "coinbase",
+      "source": "coinbase:/products/XRP-USD/candles",
+      "tier": "alt",
+      "side": "short",
+      "entry": 0.8495699999999999,
+      "stop": 0.8794480167451775,
+      "target": 0.8047529748822334,
+      "size": 167.34711820546204,
+      "notional": 142.17309121381436,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796539249.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "passfail": 1.1474255568028526,
+       "passfail_2x": 2.2948511136057053,
+       "legacy_2220": 0.4976058192483503,
+       "legacy_2220_2x": 0.9952116384967006,
+       "kraken_t1_maker": 0.5787331919475952,
+       "kraken_t1_mixed": 0.863079374375224,
+       "binanceus_advanced": 0.03847544533510064,
+       "binanceus_advanced_2x": 0.07695089067020128,
+       "okx_us_ref": 0.507646646340688,
+       "bitstamp_ref": 0.5787331919475952,
+       "binanceus_buy_convert": null,
+       "coinbase_adv_intro": 1.289598648016667
+      },
+      "cost_entry": {
+       "mid": 0.8495699999999999,
+       "bid": 0.84951,
+       "ask": 0.84963,
+       "spread_bps": 1.4124792542110596,
+       "half_spread_bps": 0.7062396271055298,
+       "slippage_bps": 1.3068058248586422e-12,
+       "cost_frac": 7.062396271061833e-05,
+       "vwap": 0.8495099999999999,
+       "depth_exhausted": false,
+       "book_source": "kraken:/0/public/Depth?pair=XRPUSD",
+       "book_ts": 1796366536.8952653
+      },
+      "meas_entry": 7.062396271061833e-05,
+      "last_mark": 0.8495699999999999,
+      "equity_at_entry": 1000.0,
+      "note": ""
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 998.7007354396991,
+     "passfail_2x": 997.4014708793981,
+     "binanceus_advanced": 999.8096855511668,
+     "binanceus_advanced_2x": 999.6193711023336,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 998.9850816221267,
+     "kraken_t1_maker": 999.2694278045543,
+     "coinbase_adv_intro": 998.5585623484852,
+     "legacy_2220": 999.5023941807516,
+     "legacy_2220_2x": 999.0047883615033,
+     "okx_us_ref": 999.3405143501612,
+     "bitstamp_ref": 999.2694278045543
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [
+     {
+      "trade_id": "R-timing_macro_weekend-v1-1796366449-1",
+      "coin_key": "CEX:TRUMP",
+      "sym": "TRUMP",
+      "venue": "coinbase",
+      "source": "coinbase:/products/TRUMP-USD/candles",
+      "tier": "alt",
+      "side": "short",
+      "entry": 0.83435,
+      "stop": 0.8636927537122767,
+      "target": 0.7903358694315848,
+      "size": 170.39982167413467,
+      "notional": 142.17309121381427,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796539249.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "passfail": 1.2992645603009434,
+       "passfail_2x": 2.598529120601887,
+       "legacy_2220": 0.49760581924834996,
+       "legacy_2220_2x": 0.9952116384966999,
+       "kraken_t1_maker": 0.7305721954456862,
+       "kraken_t1_mixed": 1.0149183778733146,
+       "binanceus_advanced": 0.1903144488331919,
+       "binanceus_advanced_2x": 0.3806288976663838,
+       "okx_us_ref": 0.659485649838779,
+       "bitstamp_ref": 0.7305721954456862,
+       "binanceus_buy_convert": null,
+       "coinbase_adv_intro": 1.4414376515147573
+      },
+      "cost_entry": {
+       "mid": 0.83435,
+       "bid": 0.8334,
+       "ask": 0.8353,
+       "spread_bps": 22.772217894169266,
+       "half_spread_bps": 11.386108947084633,
+       "slippage_bps": 0.0,
+       "cost_frac": 0.0011386108947084633,
+       "vwap": 0.8334,
+       "depth_exhausted": false,
+       "book_source": "kraken:/0/public/Depth?pair=TRUMPUSD",
+       "book_ts": 1796366552.3138287
+      },
+      "meas_entry": 0.0011386108947084633,
+      "last_mark": 0.83435,
+      "equity_at_entry": 1000.0,
+      "note": "control_for=S-timing_macro_weekend-v1-1796366449-1"
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8526
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1002.7657
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.7007
+     ]
+    ],
+    "sens_binanceus_advanced": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.9615
+     ]
+    ],
+    "sens_binanceus_advanced_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.3198
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1010.3798
+     ]
+    ],
+    "sens_binanceus_advanced_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.8097
+     ]
+    ],
+    "sens_binanceus_advanced_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.923
+     ]
+    ],
+    "sens_binanceus_advanced_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.6396
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1009.6995
+     ]
+    ],
+    "sens_binanceus_advanced_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.6194
+     ]
+    ],
+    "sens_binanceus_buy_convert": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_kraken_t1_taker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_taker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      991.6021
+     ]
+    ],
+    "sens_kraken_t1_taker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_mixed": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.1369
+     ]
+    ],
+    "sens_kraken_t1_mixed_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1004.6621
+     ]
+    ],
+    "sens_kraken_t1_mixed_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.9851
+     ]
+    ],
+    "sens_kraken_t1_maker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.4213
+     ]
+    ],
+    "sens_kraken_t1_maker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      995.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1006.6621
+     ]
+    ],
+    "sens_kraken_t1_maker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.2694
+     ]
+    ],
+    "sens_coinbase_adv_intro": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.7104
+     ]
+    ],
+    "sens_coinbase_adv_intro_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      990.6021
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1001.6621
+     ]
+    ],
+    "sens_coinbase_adv_intro_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.5586
+     ]
+    ],
+    "sens_legacy_2220": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.5024
+     ]
+    ],
+    "sens_legacy_2220_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.56
+     ]
+    ],
+    "sens_legacy_2220_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.5024
+     ]
+    ],
+    "sens_legacy_2220_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.0048
+     ]
+    ],
+    "sens_legacy_2220_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1004.06
+     ]
+    ],
+    "sens_legacy_2220_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.0048
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T06:40:49Z",
+      997.7051
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      994.4713
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      997.4015
+     ]
+    ],
+    "sens_okx_us_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.4924
+     ]
+    ],
+    "sens_okx_us_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1007.2657
+     ]
+    ],
+    "sens_okx_us_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.3405
+     ]
+    ],
+    "sens_bitstamp_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.4213
+     ]
+    ],
+    "sens_bitstamp_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1006.7657
+     ]
+    ],
+    "sens_bitstamp_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.2694
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "CEX:BTC": [
+      0.001019973950987263,
+      "major"
+     ],
+     "CEX:ETH": [
+      0.03348331066234174,
+      "major"
+     ],
+     "CEX:SOL": [
+      0.7833828823006388,
+      "major"
+     ],
+     "CEX:XRP": [
+      62.38556148564976,
+      "alt"
+     ],
+     "CEX:DOGE": [
+      946.0156187178649,
+      "alt"
+     ],
+     "CEX:ADA": [
+      378.3722426122819,
+      "alt"
+     ],
+     "CEX:AVAX": [
+      8.603445679994838,
+      "alt"
+     ],
+     "CEX:LINK": [
+      6.185037775118212,
+      "alt"
+     ],
+     "CEX:LTC": [
+      1.3283758347181651,
+      "alt"
+     ],
+     "CEX:DOT": [
+      85.45474743849394,
+      "alt"
+     ],
+     "CEX:BCH": [
+      0.2605717204117554,
+      "alt"
+     ],
+     "CEX:UNI": [
+      12.033650901380621,
+      "alt"
+     ],
+     "CEX:AAVE": [
+      0.5856086670082716,
+      "alt"
+     ],
+     "CEX:SUI": [
+      82.01897919178498,
+      "alt"
+     ],
+     "CEX:XLM": [
+      461.74329796918374,
+      "alt"
+     ],
+     "CEX:BONK": [
+      25990903.183885638,
+      "alt"
+     ],
+     "CEX:WIF": [
+      388.59700935741597,
+      "alt"
+     ],
+     "CEX:TRUMP": [
+      64.02868485081315,
+      "alt"
+     ],
+     "CEX:PEPE": [
+      16169455.897809036,
+      "alt"
+     ]
+    },
+    "cash": {
+     "passfail": -8.294337401808479,
+     "passfail_2x": -16.588674803616957,
+     "binanceus_advanced": -0.6802209389934433,
+     "binanceus_advanced_2x": -1.360441877987114,
+     "binanceus_buy_convert": null,
+     "kraken_t1_mixed": -6.397850183577361,
+     "kraken_t1_maker": -4.397850183577134,
+     "coinbase_adv_intro": -9.397850183577134,
+     "legacy_2220": -3.500000000000796,
+     "legacy_2220_2x": -6.999999999999545,
+     "okx_us_ref": -3.7943374018084794,
+     "bitstamp_ref": -4.29433740180848
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 19,
+    "migration_note": "new-rule entry cost measured on the Kraken book at the migration run (formation books were not stored)"
+   },
+   "baseline_values": {
+    "passfail": 1002.7656512488735,
+    "passfail_2x": 994.471313847065,
+    "legacy_2220": 1007.5599886506811,
+    "legacy_2220_2x": 1004.0599886506824,
+    "kraken_t1_maker": 1006.6621384671048,
+    "kraken_t1_mixed": 1004.6621384671046,
+    "binanceus_advanced": 1010.3797677116885,
+    "binanceus_advanced_2x": 1009.6995467726948,
+    "okx_us_ref": 1007.2656512488735,
+    "bitstamp_ref": 1006.7656512488735,
+    "binanceus_buy_convert": null,
+    "coinbase_adv_intro": 1001.6621384671048
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "kraken_primary_2326",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md",
+     "sha": "1660d5a2a9a94fa62d2ab6465585a15d01d022302c034193e00dd91d3295650c",
+     "new_rules_sha256": "ded66eb77fee2e3447082de63ad8f749b4a2b4df006efc56dcb90a5b78e8de92",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "59e34fd76fb37f66457e157e07739d6bd7f72dfdd69f725dfb04c07e5380ef89"
+    }
+   ],
+   "migrations": {
+    "kraken_primary_2326": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "kraken_primary_2326",
+     "note": "from this point 'strategy'/'baseline'/'random' (and *_2x) use the Kraken-primary pass/fail cost; the previous history of those curves was accounted under COST-RULE-2220 and is kept unchanged (copied to sens_legacy_2220*)"
+    }
+   ],
+   "ever_traded": true
+  },
+  "timing_hour21@v1": {
+   "st": {},
+   "rules_sha256": "5334b2d41420f87b3e43c06721bb54873063b6c1702188f00add2c2151e93812",
+   "prereg_file_sha256": "b7b0423ce41c4a1d2f41d66f582c66c9b970c46a959354b5dc244630856f2bbe",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "binanceus_advanced": 1000.0,
+     "binanceus_advanced_2x": 1000.0,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 1000.0,
+     "kraken_t1_maker": 1000.0,
+     "coinbase_adv_intro": 1000.0,
+     "legacy_2220": 1000.0,
+     "legacy_2220_2x": 1000.0,
+     "okx_us_ref": 1000.0,
+     "bitstamp_ref": 1000.0
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "binanceus_advanced": 1000.0,
+     "binanceus_advanced_2x": 1000.0,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 1000.0,
+     "kraken_t1_maker": 1000.0,
+     "coinbase_adv_intro": 1000.0,
+     "legacy_2220": 1000.0,
+     "legacy_2220_2x": 1000.0,
+     "okx_us_ref": 1000.0,
+     "bitstamp_ref": 1000.0
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1001.0328
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_advanced": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_advanced_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.2333
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1008.3473
+     ]
+    ],
+    "sens_binanceus_advanced_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_advanced_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_advanced_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.4667
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.5806
+     ]
+    ],
+    "sens_binanceus_advanced_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_binanceus_buy_convert": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_kraken_t1_taker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_taker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      991.955
+     ]
+    ],
+    "sens_kraken_t1_taker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_mixed": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_mixed_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.955
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1003.069
+     ]
+    ],
+    "sens_kraken_t1_mixed_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_maker": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_kraken_t1_maker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      995.955
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1005.069
+     ]
+    ],
+    "sens_kraken_t1_maker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_coinbase_adv_intro": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_coinbase_adv_intro_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      990.955
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.069
+     ]
+    ],
+    "sens_coinbase_adv_intro_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_legacy_2220": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_legacy_2220_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1005.614
+     ]
+    ],
+    "sens_legacy_2220_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_legacy_2220_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_legacy_2220_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1002.114
+     ]
+    ],
+    "sens_legacy_2220_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      992.9517
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_okx_us_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_okx_us_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1005.5328
+     ]
+    ],
+    "sens_okx_us_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_bitstamp_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_bitstamp_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1005.0328
+     ]
+    ],
+    "sens_bitstamp_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "CEX:BTC": [
+      0.006459835022919333,
+      "major"
+     ],
+     "CEX:ETH": [
+      0.21206096752816433,
+      "major"
+     ],
+     "CEX:SOL": [
+      4.961424921237379,
+      "major"
+     ]
+    },
+    "cash": {
+     "passfail": -8.08114601421611,
+     "passfail_2x": -16.16229202843222,
+     "binanceus_advanced": -0.7666666666666515,
+     "binanceus_advanced_2x": -1.5333333333334167,
+     "binanceus_buy_convert": null,
+     "kraken_t1_mixed": -6.0449852156964425,
+     "kraken_t1_maker": -4.044985215696556,
+     "coinbase_adv_intro": -9.044985215696443,
+     "legacy_2220": -3.4999999999998863,
+     "legacy_2220_2x": -7.000000000000114,
+     "okx_us_ref": -3.5811460142161113,
+     "bitstamp_ref": -4.081146014216111
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 3,
+    "migration_note": "new-rule entry cost measured on the Kraken book at the migration run (formation books were not stored)"
+   },
+   "baseline_values": {
+    "passfail": 1001.0328089969746,
+    "passfail_2x": 992.9516629827584,
+    "legacy_2220": 1005.6139550111908,
+    "legacy_2220_2x": 1002.1139550111906,
+    "kraken_t1_maker": 1005.0689697954941,
+    "kraken_t1_mixed": 1003.0689697954942,
+    "binanceus_advanced": 1008.347288344524,
+    "binanceus_advanced_2x": 1007.5806216778573,
+    "okx_us_ref": 1005.5328089969746,
+    "bitstamp_ref": 1005.0328089969746,
+    "binanceus_buy_convert": null,
+    "coinbase_adv_intro": 1000.0689697954942
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "kraken_primary_2326",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md",
+     "sha": "1660d5a2a9a94fa62d2ab6465585a15d01d022302c034193e00dd91d3295650c",
+     "new_rules_sha256": "993e913159847f0f9847b4892d2da94f843baf361274372c7e9bc39941a16d0f",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "5334b2d41420f87b3e43c06721bb54873063b6c1702188f00add2c2151e93812"
+    }
+   ],
+   "migrations": {
+    "kraken_primary_2326": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "kraken_primary_2326",
+     "note": "from this point 'strategy'/'baseline'/'random' (and *_2x) use the Kraken-primary pass/fail cost; the previous history of those curves was accounted under COST-RULE-2220 and is kept unchanged (copied to sens_legacy_2220*)"
+    }
+   ]
+  },
+  "round_number_osler@v1": {
+   "st": {
+    "last_bar": {
+     "CEX:BTC": 1796360400,
+     "CEX:ETH": 1796360400,
+     "CEX:SOL": 1796360400
+    },
+    "kind_stats": {
+     "bounce": 2
+    }
+   },
+   "rules_sha256": "4bfc7a6300df2c00fad2c9a17c97227471c974d4e1acf900915882ae5b08e0f4",
+   "prereg_file_sha256": "f5d1ded1156e21d4ed85170dec92041f9ebfb083330846a8d0a05616ff3e584b",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 986.2369077101304,
+     "passfail_2x": 977.7550040288498,
+     "binanceus_advanced": 993.9251953188103,
+     "binanceus_advanced_2x": 993.1315792462094,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 988.3361608421303,
+     "kraken_t1_maker": 990.4354139741301,
+     "coinbase_adv_intro": 985.1872811441305,
+     "legacy_2220": 991.0451184104113,
+     "legacy_2220_2x": 987.3714254294115,
+     "okx_us_ref": 990.9602272571301,
+     "bitstamp_ref": 990.4354139741301
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [
+     {
+      "trade_id": "S-round_number_osler-v1-1796362028-2",
+      "coin_key": "CEX:SOL",
+      "sym": "SOL",
+      "venue": "coinbase",
+      "source": "coinbase:/products/SOL-USD/candles",
+      "tier": "major",
+      "side": "short",
+      "entry": 67.185,
+      "stop": 68.32460089201834,
+      "target": 64.90579821596333,
+      "size": 4.381742680717397,
+      "notional": 294.3873820039983,
+      "entry_ts": 1796362028.6842914,
+      "max_hold_until": 1796534828.6842914,
+      "checked_through": 1796360400,
+      "entry_cost": {
+       "passfail": 2.377007769435554,
+       "passfail_2x": 4.754015538871108,
+       "binanceus_advanced": 0.26494864380359845,
+       "binanceus_advanced_2x": 0.5298972876071969,
+       "binanceus_buy_convert": null,
+       "kraken_t1_mixed": 1.788233005427557,
+       "kraken_t1_maker": 1.1994582414195605,
+       "coinbase_adv_intro": 2.671395151439552,
+       "legacy_2220": 1.030355837013994,
+       "legacy_2220_2x": 2.060711674027988,
+       "okx_us_ref": 1.0522645504175612,
+       "bitstamp_ref": 1.1994582414195605
+      },
+      "cost_entry": {
+       "mid": 67.185,
+       "bid": 67.18,
+       "ask": 67.19,
+       "spread_bps": 1.4884274763698602,
+       "half_spread_bps": 0.7442137381849301,
+       "slippage_bps": 0.0,
+       "cost_frac": 7.4421373818493e-05,
+       "vwap": 67.18,
+       "depth_exhausted": false,
+       "book_source": "coinbase:/products/SOL-USD/book?level=2",
+       "book_ts": 1796362088.5040178
+      },
+      "meas_entry": 7.4421373818493e-05,
+      "last_mark": 68.065,
+      "equity_at_entry": 998.6875735080722,
+      "note": "bounce L=68 offset=0.000"
+     }
+    ],
+    "closed": 1,
+    "wins": 0,
+    "trade_rets": [
+     -0.011386084520434029
+    ],
+    "trade_rets_by": {},
+    "seq": 2,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 988.6139160822704,
+     "passfail_2x": 982.5090207731297,
+     "binanceus_advanced": 994.1901439626139,
+     "binanceus_advanced_2x": 993.6614765338167,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 990.1243944502621,
+     "kraken_t1_maker": 991.634872818254,
+     "coinbase_adv_intro": 987.8586768982744,
+     "legacy_2220": 992.0754742474253,
+     "legacy_2220_2x": 989.4321371034395,
+     "okx_us_ref": 992.012492410252,
+     "bitstamp_ref": 991.634872818254
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [],
+    "closed": 1,
+    "wins": 0,
+    "trade_rets": [
+     -0.011386083917729663
+    ],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": [
+     [
+      "2026-12-04T05:27:08Z",
+      "S-round_number_osler-v1-1796362028-2",
+      "already_open_on_coin"
+     ]
+    ]
+   },
+   "random_level": {
+    "segment": "cex",
+    "cash": {
+     "passfail": 994.1247552177161,
+     "passfail_2x": 988.2495104354323,
+     "binanceus_advanced": 999.4472733049679,
+     "binanceus_advanced_2x": 998.8945466099358,
+     "binanceus_buy_convert": 1000.0,
+     "kraken_t1_mixed": 995.5894529544902,
+     "kraken_t1_maker": 997.0541506912643,
+     "coinbase_adv_intro": 993.3924063493291,
+     "legacy_2220": 997.4367789606453,
+     "legacy_2220_2x": 994.8735579212906,
+     "okx_us_ref": 997.420325125458,
+     "bitstamp_ref": 997.0541506912643
+    },
+    "null_profiles": [
+     "binanceus_buy_convert"
+    ],
+    "open": [
+     {
+      "trade_id": "L-round_number_osler-v1-1796366449-1",
+      "coin_key": "CEX:ETH",
+      "sym": "ETH",
+      "venue": "coinbase",
+      "source": "coinbase:/products/ETH-USD/candles",
+      "tier": "major",
+      "side": "short",
+      "entry": 1567.275,
+      "stop": 1582.0067884619655,
+      "target": 1537.8114230760693,
+      "size": 0.3394021040221308,
+      "notional": 531.9364325812851,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796539249.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "passfail": 4.257188471170428,
+       "passfail_2x": 8.514376942340856,
+       "legacy_2220": 1.8617775140344979,
+       "legacy_2220_2x": 3.7235550280689957,
+       "kraken_t1_maker": 2.1294427408452883,
+       "kraken_t1_mixed": 3.1933156060078582,
+       "binanceus_advanced": 0.37235550280689955,
+       "binanceus_advanced_2x": 0.7447110056137991,
+       "okx_us_ref": 1.8634745245546456,
+       "bitstamp_ref": 2.1294427408452883,
+       "binanceus_buy_convert": null,
+       "coinbase_adv_intro": 4.789124903751713
+      },
+      "cost_entry": {
+       "mid": 1567.275,
+       "bid": 1567.27,
+       "ask": 1567.28,
+       "spread_bps": 0.06380501188362543,
+       "half_spread_bps": 0.031902505941812716,
+       "slippage_bps": 0.0,
+       "cost_frac": 3.1902505942538095e-06,
+       "vwap": 1567.27,
+       "depth_exhausted": false,
+       "book_source": "kraken:/0/public/Depth?pair=ETHUSD",
+       "book_ts": 1796366534.6146722
+      },
+      "meas_entry": 3.1902505942538095e-06,
+      "last_mark": 1567.275,
+      "equity_at_entry": 1000.0,
+      "note": "bounce L=1574.9 offset=0.749"
+     },
+     {
+      "trade_id": "L-round_number_osler-v1-1796366449-2",
+      "coin_key": "CEX:SOL",
+      "sym": "SOL",
+      "venue": "coinbase",
+      "source": "coinbase:/products/SOL-USD/candles",
+      "tier": "major",
+      "side": "long",
+      "entry": 67.905,
+      "stop": 66.21808083889582,
+      "target": 71.75883832220836,
+      "size": 2.951364933447844,
+      "notional": 200.41243580577583,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796539249.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "passfail": 1.6180563111134325,
+       "passfail_2x": 3.236112622226865,
+       "legacy_2220": 0.7014435253202154,
+       "legacy_2220_2x": 1.4028870506404307,
+       "kraken_t1_maker": 0.8164065678903291,
+       "kraken_t1_mixed": 1.2172314395018808,
+       "binanceus_advanced": 0.18037119222519823,
+       "binanceus_advanced_2x": 0.36074238445039647,
+       "okx_us_ref": 0.7162003499874412,
+       "bitstamp_ref": 0.8164065678903291,
+       "binanceus_buy_convert": null,
+       "coinbase_adv_intro": 1.818468746919208
+      },
+      "cost_entry": {
+       "mid": 67.905,
+       "bid": 67.9,
+       "ask": 67.91,
+       "spread_bps": 1.4726456078331354,
+       "half_spread_bps": 0.7363228039165677,
+       "slippage_bps": 0.0,
+       "cost_frac": 7.363228039165677e-05,
+       "vwap": 67.91,
+       "depth_exhausted": false,
+       "book_source": "kraken:/0/public/Depth?pair=SOLUSD",
+       "book_ts": 1796366535.7130756
+      },
+      "meas_entry": 7.363228039165677e-05,
+      "last_mark": 67.905,
+      "equity_at_entry": 995.7428115288295,
+      "note": "bounce L=66.5375 offset=0.538"
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 2,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      997.6572
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      983.0821
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      999.2103
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.6876
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      988.6139
+     ]
+    ],
+    "random_level": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      994.1248
+     ]
+    ],
+    "sens_binanceus_advanced": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.4726
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      990.7703
+     ]
+    ],
+    "sens_binanceus_advanced_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.2333
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1006.5247
+     ]
+    ],
+    "sens_binanceus_advanced_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.7375
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      994.1901
+     ]
+    ],
+    "sens_binanceus_advanced_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.9451
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      989.9767
+     ]
+    ],
+    "sens_binanceus_advanced_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.4667
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1005.7581
+     ]
+    ],
+    "sens_binanceus_advanced_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      999.475
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      993.6615
+     ]
+    ],
+    "sens_binanceus_buy_convert": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_binanceus_buy_convert_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      null
+     ]
+    ],
+    "sens_kraken_t1_taker": [
+     [
+      "2026-12-04T05:27:08Z",
+      994.6231
+     ]
+    ],
+    "sens_kraken_t1_taker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      991.955
+     ]
+    ],
+    "sens_kraken_t1_taker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      997.0001
+     ]
+    ],
+    "sens_kraken_t1_mixed": [
+     [
+      "2026-12-04T05:27:08Z",
+      995.9619
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      985.1813
+     ]
+    ],
+    "sens_kraken_t1_mixed_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.955
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1001.2464
+     ]
+    ],
+    "sens_kraken_t1_mixed_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      997.7501
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      990.1244
+     ]
+    ],
+    "sens_kraken_t1_maker": [
+     [
+      "2026-12-04T05:27:08Z",
+      997.3006
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.2806
+     ]
+    ],
+    "sens_kraken_t1_maker_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      995.955
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1003.2464
+     ]
+    ],
+    "sens_kraken_t1_maker_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      991.6349
+     ]
+    ],
+    "sens_coinbase_adv_intro": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.9538
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      982.0324
+     ]
+    ],
+    "sens_coinbase_adv_intro_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      990.955
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.2464
+     ]
+    ],
+    "sens_coinbase_adv_intro_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.6252
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.8587
+     ]
+    ],
+    "sens_legacy_2220": [
+     [
+      "2026-12-04T05:27:08Z",
+      997.6572
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.8903
+     ]
+    ],
+    "sens_legacy_2220_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      996.5
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1003.7914
+     ]
+    ],
+    "sens_legacy_2220_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      998.6876
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      992.0755
+     ]
+    ],
+    "sens_legacy_2220_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      995.3144
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      984.2166
+     ]
+    ],
+    "sens_legacy_2220_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      993.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.2914
+     ]
+    ],
+    "sens_legacy_2220_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      997.3751
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      989.4321
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T06:40:49Z",
+      974.6001
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      991.1291
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      982.509
+     ]
+    ],
+    "sens_okx_us_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      987.8054
+     ]
+    ],
+    "sens_okx_us_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1003.7103
+     ]
+    ],
+    "sens_okx_us_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      992.0125
+     ]
+    ],
+    "sens_bitstamp_ref": [
+     [
+      "2026-12-04T06:40:49Z",
+      987.2806
+     ]
+    ],
+    "sens_bitstamp_ref_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1003.2103
+     ]
+    ],
+    "sens_bitstamp_ref_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      991.6349
+     ]
+    ]
+   },
+   "ever_traded": true,
+   "baseline": {
+    "holdings": {
+     "CEX:BTC": [
+      0.006459835022919333,
+      "major"
+     ],
+     "CEX:ETH": [
+      0.21206096752816433,
+      "major"
+     ],
+     "CEX:SOL": [
+      4.961424921237379,
+      "major"
+     ]
+    },
+    "cash": {
+     "passfail": -8.08114601421611,
+     "passfail_2x": -16.16229202843222,
+     "binanceus_advanced": -0.7666666666666515,
+     "binanceus_advanced_2x": -1.5333333333334167,
+     "binanceus_buy_convert": null,
+     "kraken_t1_mixed": -6.0449852156964425,
+     "kraken_t1_maker": -4.044985215696556,
+     "coinbase_adv_intro": -9.044985215696443,
+     "legacy_2220": -3.4999999999998863,
+     "legacy_2220_2x": -7.000000000000114,
+     "okx_us_ref": -3.5811460142161113,
+     "bitstamp_ref": -4.081146014216111
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 3,
+    "migration_note": "new-rule entry cost measured on the Kraken book at the migration run (formation books were not stored)"
+   },
+   "baseline_values": {
+    "passfail": 999.2102522821767,
+    "passfail_2x": 991.1291062679605,
+    "legacy_2220": 1003.7913982963929,
+    "legacy_2220_2x": 1000.2913982963927,
+    "kraken_t1_maker": 1003.2464130806962,
+    "kraken_t1_mixed": 1001.2464130806964,
+    "binanceus_advanced": 1006.5247316297261,
+    "binanceus_advanced_2x": 1005.7580649630594,
+    "okx_us_ref": 1003.7102522821767,
+    "bitstamp_ref": 1003.2102522821767,
+    "binanceus_buy_convert": null,
+    "coinbase_adv_intro": 998.2464130806964
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "kraken_primary_2326",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md",
+     "sha": "1660d5a2a9a94fa62d2ab6465585a15d01d022302c034193e00dd91d3295650c",
+     "new_rules_sha256": "f006b172b6b19f04b9b8a250c72d49b3e83b7b8bf75c88b65f2d2ac1ace62cf6",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "4bfc7a6300df2c00fad2c9a17c97227471c974d4e1acf900915882ae5b08e0f4"
+    }
+   ],
+   "migrations": {
+    "kraken_primary_2326": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "kraken_primary_2326",
+     "note": "from this point 'strategy'/'baseline'/'random' (and *_2x) use the Kraken-primary pass/fail cost; the previous history of those curves was accounted under COST-RULE-2220 and is kept unchanged (copied to sens_legacy_2220*)"
+    }
+   ]
+  },
+  "trend_momentum_dex@v1": {
+   "st": {
+    "last_bar": {
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 1796360400
+    }
+   },
+   "rules_sha256": "e5d3e8e8b2928490b6351a6f237b42f4b585140594b80dda82426422b248ec68",
+   "prereg_file_sha256": "cdde081996ed245c0504e011d768736b0bf827e6f15f2ee2b215bc9e9b4b5e66",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 998.8994146311894,
+     "passfail_2x": 997.7988292623788,
+     "measured_allin_no_floor": 999.9964570465875
+    },
+    "null_profiles": [],
+    "open": [
+     {
+      "trade_id": "S-trend_momentum_dex-v1-1796366449-1",
+      "coin_key": "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "sym": "USELESS",
+      "venue": "solana-dex:raydium",
+      "source": "geckoterminal:/networks/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp/ohlcv/hour | price dexscreener:/tokens/v1/solana/Dz9mQ9.. pair Q2sPHP..",
+      "tier": "meme",
+      "side": "short",
+      "entry": 0.08141,
+      "stop": 0.08880697276622727,
+      "target": 0.07031454085065907,
+      "size": 675.952198016565,
+      "notional": 55.029268440528554,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796452849.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "gross": 0.0,
+       "passfail": 1.1005853688105711,
+       "passfail_2x": 2.2011707376211422,
+       "measured_allin_no_floor": 0.003542953412499999
+      },
+      "cost_entry": {
+       "dex_quote_cost_bps": -18.010335641396313,
+       "price_impact_pct": "0.0041129607901809894023603169",
+       "price_impact_bps": 41.1296079018099,
+       "network_cost_bps": 0.6438307309734553,
+       "mev_allowance_bps": 0.0,
+       "allin_leg_frac": 6.438307309734553e-05,
+       "allin_leg_bps": 0.6438307309734553,
+       "route": "Scorch|Deriverse",
+       "quote_source": "jupiter:lite-api.jup.ag/swap/v1/quote"
+      },
+      "meas_entry": 6.438307309734553e-05,
+      "last_mark": 0.08141,
+      "equity_at_entry": 1000.0,
+      "note": ""
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 998.8994146311894,
+     "passfail_2x": 997.7988292623788,
+     "measured_allin_no_floor": 999.9964570465875
+    },
+    "null_profiles": [],
+    "open": [
+     {
+      "trade_id": "R-trend_momentum_dex-v1-1796366449-1",
+      "coin_key": "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "sym": "USELESS",
+      "venue": "solana-dex:raydium",
+      "source": "geckoterminal:/networks/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp/ohlcv/hour | price dexscreener:/tokens/v1/solana/Dz9mQ9.. pair Q2sPHP..",
+      "tier": "meme",
+      "side": "short",
+      "entry": 0.08141,
+      "stop": 0.08880697276622727,
+      "target": 0.07031454085065907,
+      "size": 675.952198016565,
+      "notional": 55.029268440528554,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796452849.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "gross": 0.0,
+       "passfail": 1.1005853688105711,
+       "passfail_2x": 2.2011707376211422,
+       "measured_allin_no_floor": 0.003542953412499999
+      },
+      "cost_entry": {
+       "dex_quote_cost_bps": -18.021602373039514,
+       "price_impact_pct": "0.0041118407681765145241286908",
+       "price_impact_bps": 41.11840768176515,
+       "network_cost_bps": 0.6438307309734553,
+       "mev_allowance_bps": 0.0,
+       "allin_leg_frac": 6.438307309734553e-05,
+       "allin_leg_bps": 0.6438307309734553,
+       "route": "Scorch|Quantum",
+       "quote_source": "jupiter:lite-api.jup.ag/swap/v1/quote"
+      },
+      "meas_entry": 6.438307309734553e-05,
+      "last_mark": 0.08141,
+      "equity_at_entry": 1000.0,
+      "note": "control_for=S-trend_momentum_dex-v1-1796366449-1"
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8994
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.4066
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8994
+     ]
+    ],
+    "passfail": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      997.7988
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      967.4066
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      997.7988
+     ]
+    ],
+    "sens_dex_floor": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      980.0
+     ]
+    ],
+    "sens_dex_floor_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_gross": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_gross_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.4066
+     ]
+    ],
+    "sens_gross_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.9965
+     ]
+    ],
+    "sens_measured_allin_no_floor_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1004.2321
+     ]
+    ],
+    "sens_measured_allin_no_floor_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.9965
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": [
+      42365.70072869005,
+      "meme"
+     ],
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": [
+      2096.4360587002093,
+      "meme"
+     ],
+     "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": [
+      2119.6320318792655,
+      "meme"
+     ],
+     "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": [
+      343855.30568736675,
+      "meme"
+     ],
+     "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": [
+      3185.5249745158003,
+      "meme"
+     ],
+     "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": [
+      64624.53147214682,
+      "meme"
+     ]
+    },
+    "cash": {
+     "gross": -0.0,
+     "passfail": -19.999999999999996,
+     "passfail_2x": -39.99999999999999,
+     "measured_allin_no_floor": -3.1745007899716398
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 6,
+    "migration_note": "per-leg DEX entry cost measured on the Jupiter quote + network + MEV at the migration run (formation costs were not stored; no trades existed)"
+   },
+   "baseline_values": {
+    "gross": 1007.4065928932271,
+    "passfail": 987.4065928932271,
+    "passfail_2x": 967.4065928932271,
+    "measured_allin_no_floor": 1004.2320921032555
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "dex_measured_components_2340",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+     "sha": "d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c",
+     "new_rules_sha256": "5f76d25ab39c9a093fbe89752141e3c2c22959763b4a401bc5eb504eac796767",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "e5d3e8e8b2928490b6351a6f237b42f4b585140594b80dda82426422b248ec68"
+    }
+   ],
+   "migrations": {
+    "dex_measured_components_2340": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "dex_measured_components_2340",
+     "note": "from this point 'strategy'/'baseline'/'random' use the DEX pass/fail cost (per leg max(measured all-in, 2%)); earlier history of those curves was GROSS (net was null) and is kept unchanged (copied to sens_gross*)"
+    }
+   ],
+   "ever_traded": true
+  },
+  "pulse_veto_dex@v1": {
+   "st": {
+    "last_bar": {
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 1796360400
+    }
+   },
+   "rules_sha256": "c1a30756f6f7b8ac4add3585a50cd3e003a233dd6ccc3f980375e4fc17a40985",
+   "prereg_file_sha256": "ebd4229aac78ffa77decbb4bf3f80943dcc6b531a2de8e24a85c15df93027d62",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "measured_allin_no_floor": 1000.0
+    },
+    "null_profiles": [],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "measured_allin_no_floor": 1000.0
+    },
+    "null_profiles": [],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.4066
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      967.4066
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      980.0
+     ]
+    ],
+    "sens_dex_floor_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_gross": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_gross_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.4066
+     ]
+    ],
+    "sens_gross_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1004.42
+     ]
+    ],
+    "sens_measured_allin_no_floor_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": [
+      42365.70072869005,
+      "meme"
+     ],
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": [
+      2096.4360587002093,
+      "meme"
+     ],
+     "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": [
+      2119.6320318792655,
+      "meme"
+     ],
+     "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": [
+      343855.30568736675,
+      "meme"
+     ],
+     "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": [
+      3185.5249745158003,
+      "meme"
+     ],
+     "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": [
+      64624.53147214682,
+      "meme"
+     ]
+    },
+    "cash": {
+     "gross": -0.0,
+     "passfail": -19.999999999999996,
+     "passfail_2x": -39.99999999999999,
+     "measured_allin_no_floor": -2.986582581776669
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 6,
+    "migration_note": "per-leg DEX entry cost measured on the Jupiter quote + network + MEV at the migration run (formation costs were not stored; no trades existed)"
+   },
+   "baseline_values": {
+    "gross": 1007.4065928932271,
+    "passfail": 987.4065928932271,
+    "passfail_2x": 967.4065928932271,
+    "measured_allin_no_floor": 1004.4200103114504
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "dex_measured_components_2340",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+     "sha": "d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c",
+     "new_rules_sha256": "1abcb386e0defdebd82d1a42f38e2edf10d715f751720f8fb5739e9aa3b631a3",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "c1a30756f6f7b8ac4add3585a50cd3e003a233dd6ccc3f980375e4fc17a40985"
+    }
+   ],
+   "migrations": {
+    "dex_measured_components_2340": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "dex_measured_components_2340",
+     "note": "from this point 'strategy'/'baseline'/'random' use the DEX pass/fail cost (per leg max(measured all-in, 2%)); earlier history of those curves was GROSS (net was null) and is kept unchanged (copied to sens_gross*)"
+    }
+   ]
+  },
+  "pulse_fade_dex@v1": {
+   "st": {
+    "last_bar": {
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 1796360400
+    }
+   },
+   "rules_sha256": "3e8c28978949cf7d9e8cae02b3cfc00bab92a2bb630d8473ec338f00f1f87836",
+   "prereg_file_sha256": "b899336b5691ff4273a71550302e95ad82f8ad1cf95b37bd813923de52ba5ce6",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 998.8994146311894,
+     "passfail_2x": 997.7988292623788,
+     "measured_allin_no_floor": 999.9964570465875
+    },
+    "null_profiles": [],
+    "open": [
+     {
+      "trade_id": "S-pulse_fade_dex-v1-1796366449-1",
+      "coin_key": "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "sym": "USELESS",
+      "venue": "solana-dex:raydium",
+      "source": "geckoterminal:/networks/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp/ohlcv/hour | price dexscreener:/tokens/v1/solana/Dz9mQ9.. pair Q2sPHP..",
+      "tier": "meme",
+      "side": "short",
+      "entry": 0.08141,
+      "stop": 0.08880697276622727,
+      "target": 0.07031454085065907,
+      "size": 675.952198016565,
+      "notional": 55.029268440528554,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796452849.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "gross": 0.0,
+       "passfail": 1.1005853688105711,
+       "passfail_2x": 2.2011707376211422,
+       "measured_allin_no_floor": 0.003542953412499999
+      },
+      "cost_entry": {
+       "dex_quote_cost_bps": -9.401462337692568,
+       "price_impact_pct": "0.004968765990826035875667632",
+       "price_impact_bps": 49.68765990826036,
+       "network_cost_bps": 0.6438307309734553,
+       "mev_allowance_bps": 0.0,
+       "allin_leg_frac": 6.438307309734553e-05,
+       "allin_leg_bps": 0.6438307309734553,
+       "route": "Hadron",
+       "quote_source": "jupiter:lite-api.jup.ag/swap/v1/quote"
+      },
+      "meas_entry": 6.438307309734553e-05,
+      "last_mark": 0.08141,
+      "equity_at_entry": 1000.0,
+      "note": ""
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 998.8994146311894,
+     "passfail_2x": 997.7988292623788,
+     "measured_allin_no_floor": 999.7238636060589
+    },
+    "null_profiles": [],
+    "open": [
+     {
+      "trade_id": "R-pulse_fade_dex-v1-1796366449-1",
+      "coin_key": "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "sym": "PUMP",
+      "venue": "solana-dex:pumpswap",
+      "source": "geckoterminal:/networks/solana/pools/2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd/ohlcv/hour | price dexscreener:/tokens/v1/solana/pumpCm.. pair 2uF4Xh..",
+      "tier": "meme",
+      "side": "short",
+      "entry": 0.002616,
+      "stop": 0.002853691693360159,
+      "target": 0.0022594624599597607,
+      "size": 21035.653073596546,
+      "notional": 55.02926844052856,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796452849.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "gross": 0.0,
+       "passfail": 1.1005853688105713,
+       "passfail_2x": 2.2011707376211427,
+       "measured_allin_no_floor": 0.2761363939410622
+      },
+      "cost_entry": {
+       "dex_quote_cost_bps": 49.536082934331645,
+       "price_impact_pct": "0.0024263545298473964885756148",
+       "price_impact_bps": 24.263545298473964,
+       "network_cost_bps": 0.6438307309734553,
+       "mev_allowance_bps": 0.0,
+       "allin_leg_frac": 0.00501799136653051,
+       "allin_leg_bps": 50.1799136653051,
+       "route": "Meteora DLMM|BisonFi|Deriverse",
+       "quote_source": "jupiter:lite-api.jup.ag/swap/v1/quote"
+      },
+      "meas_entry": 0.00501799136653051,
+      "last_mark": 0.002616,
+      "equity_at_entry": 1000.0,
+      "note": "control_for=S-pulse_fade_dex-v1-1796366449-1"
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8994
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.4066
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8994
+     ]
+    ],
+    "passfail": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      997.7988
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      967.4066
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      997.7988
+     ]
+    ],
+    "sens_dex_floor": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      980.0
+     ]
+    ],
+    "sens_dex_floor_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_gross": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_gross_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.4066
+     ]
+    ],
+    "sens_gross_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.9965
+     ]
+    ],
+    "sens_measured_allin_no_floor_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1004.5251
+     ]
+    ],
+    "sens_measured_allin_no_floor_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.7239
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": [
+      42365.70072869005,
+      "meme"
+     ],
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": [
+      2096.4360587002093,
+      "meme"
+     ],
+     "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": [
+      2119.6320318792655,
+      "meme"
+     ],
+     "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": [
+      343855.30568736675,
+      "meme"
+     ],
+     "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": [
+      3185.5249745158003,
+      "meme"
+     ],
+     "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": [
+      64624.53147214682,
+      "meme"
+     ]
+    },
+    "cash": {
+     "gross": -0.0,
+     "passfail": -19.999999999999996,
+     "passfail_2x": -39.99999999999999,
+     "measured_allin_no_floor": -2.881476248751614
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 6,
+    "migration_note": "per-leg DEX entry cost measured on the Jupiter quote + network + MEV at the migration run (formation costs were not stored; no trades existed)"
+   },
+   "baseline_values": {
+    "gross": 1007.4065928932271,
+    "passfail": 987.4065928932271,
+    "passfail_2x": 967.4065928932271,
+    "measured_allin_no_floor": 1004.5251166444755
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "dex_measured_components_2340",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+     "sha": "d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c",
+     "new_rules_sha256": "a4e8e63f35416d8ae76fee755d9534b360be7f09d22278c40027f69d45de9b6c",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "3e8c28978949cf7d9e8cae02b3cfc00bab92a2bb630d8473ec338f00f1f87836"
+    }
+   ],
+   "migrations": {
+    "dex_measured_components_2340": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "dex_measured_components_2340",
+     "note": "from this point 'strategy'/'baseline'/'random' use the DEX pass/fail cost (per leg max(measured all-in, 2%)); earlier history of those curves was GROSS (net was null) and is kept unchanged (copied to sens_gross*)"
+    }
+   ],
+   "ever_traded": true
+  },
+  "lineage_graveyard@v1": {
+   "st": {
+    "checked_mints": [
+     "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+     "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+     "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+     "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+     "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+     "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+     "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump"
+    ],
+    "last_bar": {
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 1796360400
+    }
+   },
+   "rules_sha256": "945a646da593be9c62e7b29c9810341ca17351f927852603b295d753ab35d46a",
+   "prereg_file_sha256": "88f75c7c6e8eb8d7bccb1fe6f5b2ff81dda8ad52c08591cb74b5a0e58aeb107c",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 998.8994146311894,
+     "passfail_2x": 997.7988292623788,
+     "measured_allin_no_floor": 999.9964570465875
+    },
+    "null_profiles": [],
+    "open": [
+     {
+      "trade_id": "S-lineage_graveyard-v1-1796366449-1",
+      "coin_key": "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "sym": "USELESS",
+      "venue": "solana-dex:raydium",
+      "source": "geckoterminal:/networks/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp/ohlcv/hour | price dexscreener:/tokens/v1/solana/Dz9mQ9.. pair Q2sPHP..",
+      "tier": "meme",
+      "side": "short",
+      "entry": 0.08141,
+      "stop": 0.08880697276622727,
+      "target": 0.07031454085065907,
+      "size": 675.952198016565,
+      "notional": 55.029268440528554,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796452849.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "gross": 0.0,
+       "passfail": 1.1005853688105711,
+       "passfail_2x": 2.2011707376211422,
+       "measured_allin_no_floor": 0.003542953412499999
+      },
+      "cost_entry": {
+       "dex_quote_cost_bps": -24.005690647006528,
+       "price_impact_pct": "0.0035169645648320348440085851",
+       "price_impact_bps": 35.16964564832035,
+       "network_cost_bps": 0.6438307309734553,
+       "mev_allowance_bps": 0.0,
+       "allin_leg_frac": 6.438307309734553e-05,
+       "allin_leg_bps": 0.6438307309734553,
+       "route": "Scorch|Deriverse",
+       "quote_source": "jupiter:lite-api.jup.ag/swap/v1/quote"
+      },
+      "meas_entry": 6.438307309734553e-05,
+      "last_mark": 0.08141,
+      "equity_at_entry": 1000.0,
+      "note": "lineage:not_measured"
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 998.8994146311894,
+     "passfail_2x": 997.7988292623788,
+     "measured_allin_no_floor": 999.9964570465875
+    },
+    "null_profiles": [],
+    "open": [
+     {
+      "trade_id": "R-lineage_graveyard-v1-1796366449-1",
+      "coin_key": "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "sym": "FARTCOIN",
+      "venue": "solana-dex:raydium",
+      "source": "geckoterminal:/networks/solana/pools/Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw/ohlcv/hour | price dexscreener:/tokens/v1/solana/9BB6NF.. pair Bzc9NZ..",
+      "tier": "meme",
+      "side": "short",
+      "entry": 0.07889,
+      "stop": 0.08605800370381611,
+      "target": 0.06813799444427582,
+      "size": 697.5442824252581,
+      "notional": 55.02926844052861,
+      "entry_ts": 1796366449.6555395,
+      "max_hold_until": 1796452849.6555395,
+      "checked_through": 1796364000,
+      "entry_cost": {
+       "gross": 0.0,
+       "passfail": 1.1005853688105722,
+       "passfail_2x": 2.2011707376211445,
+       "measured_allin_no_floor": 0.003542953412499999
+      },
+      "cost_entry": {
+       "dex_quote_cost_bps": -27.759329498715513,
+       "price_impact_pct": "0.0026140932786913736630834723",
+       "price_impact_bps": 26.140932786913737,
+       "network_cost_bps": 0.6438307309734546,
+       "mev_allowance_bps": 0.0,
+       "allin_leg_frac": 6.438307309734546e-05,
+       "allin_leg_bps": 0.6438307309734546,
+       "route": "Scorch|Hadron",
+       "quote_source": "jupiter:lite-api.jup.ag/swap/v1/quote"
+      },
+      "meas_entry": 6.438307309734546e-05,
+      "last_mark": 0.07889,
+      "equity_at_entry": 1000.0,
+      "note": "control_for=S-lineage_graveyard-v1-1796366449-1"
+     }
+    ],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 1,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8994
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.4066
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      998.8994
+     ]
+    ],
+    "passfail": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      997.7988
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      967.4066
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      997.7988
+     ]
+    ],
+    "sens_dex_floor": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      980.0
+     ]
+    ],
+    "sens_dex_floor_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_gross": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_gross_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.4066
+     ]
+    ],
+    "sens_gross_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.9965
+     ]
+    ],
+    "sens_measured_allin_no_floor_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1004.5737
+     ]
+    ],
+    "sens_measured_allin_no_floor_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      999.9965
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": [
+      42365.70072869005,
+      "meme"
+     ],
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": [
+      2096.4360587002093,
+      "meme"
+     ],
+     "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": [
+      2119.6320318792655,
+      "meme"
+     ],
+     "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": [
+      343855.30568736675,
+      "meme"
+     ],
+     "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": [
+      3185.5249745158003,
+      "meme"
+     ],
+     "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": [
+      64624.53147214682,
+      "meme"
+     ]
+    },
+    "cash": {
+     "gross": -0.0,
+     "passfail": -19.999999999999996,
+     "passfail_2x": -39.99999999999999,
+     "measured_allin_no_floor": -2.8328557550166362
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 6,
+    "migration_note": "per-leg DEX entry cost measured on the Jupiter quote + network + MEV at the migration run (formation costs were not stored; no trades existed)"
+   },
+   "baseline_values": {
+    "gross": 1007.4065928932271,
+    "passfail": 987.4065928932271,
+    "passfail_2x": 967.4065928932271,
+    "measured_allin_no_floor": 1004.5737371382104
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "dex_measured_components_2340",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+     "sha": "d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c",
+     "new_rules_sha256": "56abfc6797a2034a6bed98fecea5582b709405b0f5038343a603f2c345591122",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "945a646da593be9c62e7b29c9810341ca17351f927852603b295d753ab35d46a"
+    }
+   ],
+   "migrations": {
+    "dex_measured_components_2340": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "dex_measured_components_2340",
+     "note": "from this point 'strategy'/'baseline'/'random' use the DEX pass/fail cost (per leg max(measured all-in, 2%)); earlier history of those curves was GROSS (net was null) and is kept unchanged (copied to sens_gross*)"
+    }
+   ],
+   "ever_traded": true
+  },
+  "smart_money_shadow@v1": {
+   "st": {
+    "last_stats": {
+     "new_trades": 1410,
+     "wallets": 455,
+     "smart": 0
+    }
+   },
+   "rules_sha256": "83f2026ce97a1d688685f160d60125fb109ddebe18eac95e639dfca8b6159cd6",
+   "prereg_file_sha256": "17c63266f6d4835a726ef92ca7b4cc8301444ee7a74970b3719196c6532928c6",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "measured_allin_no_floor": 1000.0
+    },
+    "null_profiles": [],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "measured_allin_no_floor": 1000.0
+    },
+    "null_profiles": [],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.4066
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      967.4066
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      980.0
+     ]
+    ],
+    "sens_dex_floor_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_gross": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_gross_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.4066
+     ]
+    ],
+    "sens_gross_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1003.7146
+     ]
+    ],
+    "sens_measured_allin_no_floor_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": [
+      42365.70072869005,
+      "meme"
+     ],
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": [
+      2096.4360587002093,
+      "meme"
+     ],
+     "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": [
+      2119.6320318792655,
+      "meme"
+     ],
+     "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": [
+      343855.30568736675,
+      "meme"
+     ],
+     "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": [
+      3185.5249745158003,
+      "meme"
+     ],
+     "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": [
+      64624.53147214682,
+      "meme"
+     ]
+    },
+    "cash": {
+     "gross": -0.0,
+     "passfail": -19.999999999999996,
+     "passfail_2x": -39.99999999999999,
+     "measured_allin_no_floor": -3.6919765103716653
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 6,
+    "migration_note": "per-leg DEX entry cost measured on the Jupiter quote + network + MEV at the migration run (formation costs were not stored; no trades existed)"
+   },
+   "baseline_values": {
+    "gross": 1007.4065928932271,
+    "passfail": 987.4065928932271,
+    "passfail_2x": 967.4065928932271,
+    "measured_allin_no_floor": 1003.7146163828554
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "dex_measured_components_2340",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+     "sha": "d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c",
+     "new_rules_sha256": "af070211aa65a7c1fc3d4f2d117d9619c79ff26f5bc6a56aaac56870c44bd975",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "83f2026ce97a1d688685f160d60125fb109ddebe18eac95e639dfca8b6159cd6"
+    }
+   ],
+   "migrations": {
+    "dex_measured_components_2340": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "dex_measured_components_2340",
+     "note": "from this point 'strategy'/'baseline'/'random' use the DEX pass/fail cost (per leg max(measured all-in, 2%)); earlier history of those curves was GROSS (net was null) and is kept unchanged (copied to sens_gross*)"
+    }
+   ]
+  },
+  "launch_bundle_screen@v1": {
+   "st": {},
+   "rules_sha256": "c53c2063473d52f8d56756ddfb0631a77e1a80fa21b97d1c1437e01bd9a8ee70",
+   "prereg_file_sha256": "900f7f251ebea98e7ec5bd0c982b7f45cdedd2874fe5759c2cc1563952be826d",
+   "registered_ts": 1796362028.6842914,
+   "registered_iso": "2026-12-04T05:27:08Z",
+   "strategy": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "measured_allin_no_floor": 1000.0
+    },
+    "null_profiles": [],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "control": {
+    "segment": "dex",
+    "cash": {
+     "gross": 1000.0,
+     "passfail": 1000.0,
+     "passfail_2x": 1000.0,
+     "measured_allin_no_floor": 1000.0
+    },
+    "null_profiles": [],
+    "open": [],
+    "closed": 0,
+    "wins": 0,
+    "trade_rets": [],
+    "trade_rets_by": {},
+    "seq": 0,
+    "day": "2026-12-04",
+    "day_start_equity": 1000.0,
+    "skipped": []
+   },
+   "curves": {
+    "strategy": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      987.4066
+     ]
+    ],
+    "random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ]
+    ],
+    "passfail_2x": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "passfail_2x_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      967.4066
+     ]
+    ],
+    "passfail_2x_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      null
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_dex_floor_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      980.0
+     ]
+    ],
+    "sens_dex_floor_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ]
+    ],
+    "sens_gross": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_gross_baseline": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1007.4066
+     ]
+    ],
+    "sens_gross_random": [
+     [
+      "2026-12-04T05:27:08Z",
+      1000.0
+     ],
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ],
+    "sens_measured_allin_no_floor_baseline": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.3863
+     ]
+    ],
+    "sens_measured_allin_no_floor_random": [
+     [
+      "2026-12-04T06:40:49Z",
+      1000.0
+     ]
+    ]
+   },
+   "baseline": {
+    "holdings": {
+     "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": [
+      42365.70072869005,
+      "meme"
+     ],
+     "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": [
+      2096.4360587002093,
+      "meme"
+     ],
+     "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": [
+      2119.6320318792655,
+      "meme"
+     ],
+     "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": [
+      343855.30568736675,
+      "meme"
+     ],
+     "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": [
+      3185.5249745158003,
+      "meme"
+     ],
+     "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": [
+      64624.53147214682,
+      "meme"
+     ]
+    },
+    "cash": {
+     "gross": -0.0,
+     "passfail": -19.999999999999996,
+     "passfail_2x": -39.99999999999999,
+     "measured_allin_no_floor": -7.020262483227966
+    },
+    "rotation_id": "2026-12-04",
+    "formed": "2026-12-04T05:27:08Z",
+    "n_coins": 6,
+    "migration_note": "per-leg DEX entry cost measured on the Jupiter quote + network + MEV at the migration run (formation costs were not stored; no trades existed)"
+   },
+   "baseline_values": {
+    "gross": 1007.4065928932271,
+    "passfail": 987.4065928932271,
+    "passfail_2x": 967.4065928932271,
+    "measured_allin_no_floor": 1000.3863304099991
+   },
+   "amendments": [
+    {
+     "fleet_amendment": true,
+     "id": "dex_measured_components_2340",
+     "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md",
+     "sha": "d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c",
+     "new_rules_sha256": "a29f85e81fa0f1b6e15b32ecaebc6f2c0de67917334f320e023b6c697e5c1d81",
+     "accepted_ts": 1796366449.6555395,
+     "accepted_iso": "2026-12-04T06:40:49Z",
+     "prior_rules_sha256": "c53c2063473d52f8d56756ddfb0631a77e1a80fa21b97d1c1437e01bd9a8ee70"
+    }
+   ],
+   "migrations": {
+    "dex_measured_components_2340": "2026-12-04T06:40:49Z"
+   },
+   "curve_rule_changes": [
+    {
+     "ts": "2026-12-04T06:40:49Z",
+     "amendment": "dex_measured_components_2340",
+     "note": "from this point 'strategy'/'baseline'/'random' use the DEX pass/fail cost (per leg max(measured all-in, 2%)); earlier history of those curves was GROSS (net was null) and is kept unchanged (copied to sens_gross*)"
+    }
+   ]
+  }
+ },
+ "creators": {
+  "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": {
+   "creator": null,
+   "note": "not a pump.fun mint (no 'pump' suffix); creator not measured"
+  },
+  "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
+   "creator": null,
+   "note": "not a pump.fun mint (no 'pump' suffix); creator not measured"
+  },
+  "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": {
+   "creator": null,
+   "note": "creator field empty",
+   "checked": "2026-12-04T05:27:08Z"
+  },
+  "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": {
+   "creator": null,
+   "note": "not a pump.fun mint (no 'pump' suffix); creator not measured"
+  },
+  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
+   "creator": null,
+   "note": "not a pump.fun mint (no 'pump' suffix); creator not measured"
+  },
+  "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": {
+   "creator": null,
+   "note": "not a pump.fun mint (no 'pump' suffix); creator not measured"
+  },
+  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
+   "creator": "9ENSWnedBEAvVB7jJKZrLRZ9vuVuJdBE7uJt2oAsG1jr",
+   "note": "ok",
+   "checked": "2026-12-04T06:40:49Z"
+  }
+ },
+ "meme_registry": {
+  "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": {
+   "key": "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "sym": "PENGU",
+   "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "pool": "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
+   "dex": "orca",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 2111412.5,
+   "vol24_usd": 517942.66,
+   "pool_age_days": 716.7,
+   "coingecko_id": "pudgy-penguins"
+  },
+  "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
+   "key": "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "sym": "USELESS",
+   "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "dex": "raydium",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 2379629.99,
+   "vol24_usd": 1962575.83,
+   "pool_age_days": 572.6,
+   "coingecko_id": "useless-3"
+  },
+  "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": {
+   "key": "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "sym": "FARTCOIN",
+   "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+   "dex": "raydium",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 4458602.22,
+   "vol24_usd": 624541.6,
+   "pool_age_days": 777.0,
+   "coingecko_id": "fartcoin"
+  },
+  "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": {
+   "key": "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+   "sym": "BOME",
+   "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+   "pool": "DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt",
+   "dex": "raydium",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 9415243.06,
+   "vol24_usd": 1291196.93,
+   "pool_age_days": 994.9,
+   "coingecko_id": "book-of-meme"
+  },
+  "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
+   "key": "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "sym": "BIRB",
+   "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "pool": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+   "dex": "raydium",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 1464193.11,
+   "vol24_usd": 3296746.51,
+   "pool_age_days": 309.8,
+   "coingecko_id": "moonbirds"
+  },
+  "DEX:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
+   "key": "DEX:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "sym": "ANSEM",
+   "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "pool": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+   "dex": "pumpswap",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 706103.87,
+   "vol24_usd": 1263943.63,
+   "pool_age_days": 170.3,
+   "coingecko_id": "the-black-bull"
+  },
+  "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": {
+   "key": "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "sym": "PUMP",
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "pool": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+   "dex": "pumpswap",
+   "tier": "meme",
+   "meme_tier": "fresh",
+   "liquidity_usd": 18225820.25,
+   "vol24_usd": 7784754.76,
+   "pool_age_days": 217.22
+  }
+ },
+ "last_marks": {
+  "CEX:BTC": 52327.649999999994,
+  "CEX:ETH": 1567.275,
+  "CEX:SOL": 67.905,
+  "CEX:XRP": 0.8495699999999999,
+  "CEX:DOGE": 0.05641155,
+  "CEX:ADA": 0.141191,
+  "CEX:AVAX": 6.176500000000001,
+  "CEX:LINK": 8.576899999999998,
+  "CEX:LTC": 39.945,
+  "CEX:DOT": 0.62125,
+  "CEX:BCH": 204.015,
+  "CEX:UNI": 4.405749999999999,
+  "CEX:AAVE": 90.255,
+  "CEX:SUI": 0.6483,
+  "CEX:XLM": 0.114553,
+  "CEX:BONK": 2.041e-06,
+  "CEX:WIF": 0.1395,
+  "CEX:TRUMP": 0.83435,
+  "CEX:PEPE": 3.3285e-06,
+  "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": 0.003971,
+  "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 0.08141,
+  "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": 0.07889,
+  "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": 0.000485,
+  "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 0.05194,
+  "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": 0.002616,
+  "DEX:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 0.01672
+ },
+ "created": "2026-12-04T05:27:08Z",
+ "decimals": {
+  "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": 6,
+  "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 6,
+  "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": 6,
+  "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": 6,
+  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 6,
+  "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": 6
+ }
+}

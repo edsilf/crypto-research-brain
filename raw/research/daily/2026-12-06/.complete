@@ -1,0 +1,51 @@
+{
+  "day_america_denver": "2026-12-06",
+  "completed_at_utc": "2026-12-06T13:01:05.955446+00:00",
+  "completed_at_america_denver": "2026-12-06T06:01:05.955462-07:00",
+  "ok": 6,
+  "total": 6,
+  "sources": [
+    {
+      "source": "alternative.me Fear & Greed",
+      "status": "OK",
+      "sha256": "268fe20b28fdde884f360afec6c52ca9c20907f4e1d8a07ed987cfa366292cc5",
+      "file": "alternative-me-fng.json",
+      "error": ""
+    },
+    {
+      "source": "DefiLlama total stablecoin supply",
+      "status": "OK",
+      "sha256": "2caa4e8e2026f28447d6dac2ea4bf366e277e44245038275f4627113d50530c2",
+      "file": "defillama-stablecoins.json",
+      "error": ""
+    },
+    {
+      "source": "Coinbase Exchange public candles",
+      "status": "OK",
+      "sha256": "8e00f3a1594a493c3648766bf285096d52f0d86a29014d6b982803ce12fda8b8",
+      "file": "coinbase-candles.json",
+      "error": ""
+    },
+    {
+      "source": "Kraken public OHLC daily",
+      "status": "OK",
+      "sha256": "68ea08c228b1969826b31c0adb1f645b5839def7c1d0d231b71196094fb6bdd0",
+      "file": "kraken-ohlc.json",
+      "error": ""
+    },
+    {
+      "source": "Binance.US public klines daily",
+      "status": "OK",
+      "sha256": "0d35ac12516514e4f4b5ee230b708c1a3eb95d49cdc61efa1d60f72f0b40e07c",
+      "file": "binanceus-klines.json",
+      "error": ""
+    },
+    {
+      "source": "mempool.space hashrate and difficulty",
+      "status": "OK",
+      "sha256": "034f7deb05d599479dc7ea4ee2b36b03b7519ea802e08a33b7e63ff9c8fd1956",
+      "file": "mempool-hashrate-difficulty.json",
+      "error": ""
+    }
+  ]
+}

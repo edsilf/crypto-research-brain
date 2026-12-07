@@ -1,0 +1,6 @@
+url=https://defillama.com/terms
+fetch_utc=2026-12-04T15:08:35Z
+fetch_mst=2026-12-04 08:08:35 MST (America/Denver)
+curl_result=200 https://defillama.com/terms
+d2733fb9d9a68586f139c1ab27480ae5560408d99ce55e8ef0527618b58a3354  <brain-root>/references/snapshots/2026-12-04-terms-checks/defillama-terms.body
+31177 <brain-root>/references/snapshots/2026-12-04-terms-checks/defillama-terms.body

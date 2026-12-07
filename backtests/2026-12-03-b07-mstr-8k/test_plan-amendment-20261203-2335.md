@@ -1,0 +1,4 @@
+# Amendment 1 to B07 item 9 plan (2026-12-03 ~23:35 MST)
+Reason: inspecting filing TEXT (not returns) showed that since ~2025 Strategy reports purchases in a "BTC Update" table ("BTC Acquired" / "BTC Purchased" columns), which the plan's sentence regex misses. No BTC return, event-study or trading statistic had been computed for this item when this amendment was written.
+Change (classification only): a filing is ALSO a purchase 8-K if, after the text "BTC Update", the first value following the header "BTC Acquired" or "BTC Purchased" (regex `BTC (?:Acquired|Purchased)[^$]{0,400}?Average Purchase Price(?: \(\d\))? ([0-9][0-9,]*) \$`) is a positive integer. A "-" (no purchase) or a parenthesised sale amount is not a purchase. Several 8-Ks on the same Monday count as one event.
+Everything else in test_plan.md is unchanged.

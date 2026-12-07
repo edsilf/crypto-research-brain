@@ -1,0 +1,6376 @@
+
+        Bitstamp API: Trade Crypto with custom written software
+            Institutions
+            Derivatives
+            Pro
+            Mobile App
+            Earn Stake
+            Earn Lend
+            Markets
+            Tradeview
+                Blog
+        Learn 
+        Crypto Categories
+        Blockchain technology
+        Company profiles
+        Crypto 101
+        Crypto definitions
+        Crypto trading
+        Cryptocurrency guide
+        People profiles
+        Security
+        Tutorials
+        Web3
+                Go to platform
+                Log in
+                Get started
+            Institutions & Partners
+            Derivatives
+            Pro
+            Mobile App
+            Earn Stake
+            Earn Lend
+            Markets
+            Tradeview
+                Blog
+                Learn
+            Get Bitstamp by Robinhood app
+                Log in
+                Get started
+        Back
+Learn
+            Crypto Categories
+            Learn Center
+            Blockchain technology
+            Company profiles
+            Crypto 101
+            Crypto definitions
+            Crypto trading
+            Cryptocurrency guide
+            People profiles
+            Security
+            Tutorials
+            Web3
+           HTTP API
+            Websocket API v2
+            FIX v2
+            Open Banking API (PSD2)
+What is API?
+Response codes
+Request limits
+Commercial Use of Bitstamp's Exchange Data
+Authentication
+Possible authentication errors
+Authentication examples
+Changelog
+Public data functions
+Tickers
+getCurrencies
+getTickers for all markets
+getMarket ticker
+getHourly  ticker
+Order book
+getOrder book
+Transactions
+getTransactions
+Market info
+getMarkets
+getOHLC data
+getEUR/USD conversion rate
+getCurrent funding rate data
+getFunding rate history data
+Travel Rule
+getVASP list
+Private functions
+Account balances
+postAccount balances
+postAccount balance for currency
+Fees
+postTrading fees
+postTrading fee for market
+postWithdrawal fees
+postWithdrawal fee for currency
+Orders
+postOrder status
+postOrder event data for gap recovery
+postPublic order event data for gap recovery
+postOpen orders
+postOpen orders for market
+postBuy limit order
+postBuy instant order
+postBuy market order
+postSell limit order
+postSell instant order
+postSell market order
+postCancel order
+postCancel all orders
+postCancel all orders for market
+postReplace order
+getTrading markets
+postMax buy/sell order amount
+Derivatives
+getMargin Tiers
+getMarket hours
+getMarket hours for market
+getOpen positions list
+getOpen positions list by market
+getPosition status
+getPositions history list
+getPositions history list by market
+postClose positions
+postClose position
+getPosition settlement transaction list
+getPosition settlement transaction list by market transaction
+getDerivatives Trade history
+getDerivatives trade history for market
+getMargin info
+postEstimated order impact
+postEstimated collateral change impact
+getCollateral currencies
+postAdjusts collateral value for position
+getLeverage settings list
+postUpdate leverage setting with override
+Withdrawals
+postWithdrawal requests
+postOpen bank withdrawal
+postCancel bank or crypto withdrawal
+postFiat withdrawal status
+postCrypto withdrawal
+postRipple IOU withdrawal
+Deposits
+postCrypto deposit address
+postUnconfirmed bitcoin deposits
+postRipple IOU deposit address
+Sub account
+postTransfer balance from Sub to Main account
+postTransfer balance from Main to Sub Account
+Instant convert
+postNew instant convert address
+postInstant convert address
+Websocket
+postWebsockets token
+Transactions
+postUser transactions
+postUser transactions for market
+postCrypto transactions
+getList crypto deposits with review status
+postUpdate deposit originator information
+postRejects pending deposit.
+Travel Rule
+getGet contact
+getGet all contacts
+postCreate contact
+postSubmit counterparty info for a crypto address
+getGet all satoshi tests
+postCreate satoshi test
+getRetrieve a Satoshi test
+getList xpub registrations
+postRegister an xpub for UTXO address derivation
+postRevoke an xpub registration
+getGet an xpub registration
+getValidate ownership status of a crypto address for the authenticated user.
+Earn
+postSubscribe to earn
+postUnsubscribe from earn
+postManage subscription settings
+getGet earn transactions
+getGet earn subscriptions
+Security
+postRevoke all API access
+API docs by Redocly
+Bitstamp Public API (v2)
+Download OpenAPI specification:
+E-mail: [email redacted]   
+What is API?
+Bitstamp application programming interface (API) allows our clients to access and control their accounts, using custom
+written software.
+Response codes
+Response code is a key that can be appended to an API response as response_code (string). Additionally, also
+explanation may or may not be included as the response_explanation (string) key, which defines further explanation
+to what has gone wrong when processing a request.
+Below is the list of all available response codes and it's explanations:
+response_code
+response_explanation (optional)
+400.001
+Unknown validation error.
+400.002
+Request rejected due to exceeded rate limit.
+400.003
+Trading for provided market is disabled.
+400.004
+POST parameter(s) is missing from request.
+400.005
+POST parameter(s) is missing from request: amount.
+400.006
+POST parameter(s) is missing from request: price.
+400.007
+POST parameter(s) is malformed.
+400.008
+POST parameter(s) is malformed: client_order_id.
+400.009
+Insufficient balance for provided user.
+400.010
+POST parameter(s) is malformed: offset.
+400.011
+POST parameter(s) is malformed: limit.
+400.012
+POST parameter(s) is malformed: sort.
+400.013
+POST parameter(s) is malformed: since_timestamp.
+400.014
+POST parameter(s) is missing from request: order_id.
+400.015
+POST parameter(s) is missing from request: client_order_id.
+400.016
+POST parameter(s) is malformed: order_id.
+400.017
+POST parameter(s) is malformed: client_cancel_id.
+400.018
+GET parameters not allowed for this request.
+400.019
+Provided client_order_id already exists.
+400.020
+Provided order size is lower than minimum order value.
+400.021
+Provided price is out of range.
+400.022
+POST parameter(s) is missing from request: expire_time.
+400.023
+POST parameter(s) is malformed: expire_time.
+400.024
+Only one of optional parameters can be set.
+400.025
+Both limit_price and any optional parameter cannot be set.
+400.026
+POST parameter(s) is malformed: amount.
+400.027
+Sell if executed price must be higher than buy price.
+400.028
+Buy if executed price must be lower than sell price.
+400.029
+'stop_order_id' is None.
+400.030
+'stop_order_price' is None.
+400.031
+'expire_time' is None.
+400.032
+'expire_time' must be set in future date.
+400.033
+'expire_time' must be None.
+400.034
+POST parameter(s) is malformed: until_timestamp.
+400.035
+POST parameter(s) is missing from request: id.
+400.036
+POST parameter(s) is malformed: id.
+400.037
+Provided order size is too large.
+400.038
+Provided order amount is too large.
+400.039
+Provided order size is higher than maximum order value.
+400.040
+Provided leverage differs from ones on open orders.
+400.041
+POST parameter(s) is malformed: price.
+400.042
+Position management mode already active
+400.043
+No positions present
+400.044
+POST parameter(s) is malformed: leverage.
+400.045
+Open orders present.
+400.046
+Provided order amount is too low.
+400.047
+POST parameter(s) is malformed: stop_price.
+400.048
+POST parameter(s) is malformed: activation_price.
+400.049
+POST parameter(s) is missing: subtype.
+400.050
+POST parameter(s) is missing: trigger.
+400.051
+POST parameter(s) is missing: reduce_only.
+400.052
+Too many stop orders on market.
+400.053
+Too many trailing stop orders on trade account.
+400.054
+Invalid value for trailing_delta.
+400.055
+Current price is lower than order price.
+400.056
+Current price is higher than order price.
+400.057
+Reduce only not supported with provided order parameters.
+400.058
+Only GTC, FOK and IOC time in force allowed for take profit and stop loss orders.
+400.059
+Either stop price or trailing price with trailing delta must be specified.
+400.060
+Trailing delta is required for activation price.
+400.061
+Date range exceeds limit.
+400.062
+Position not found.
+400.063
+Leverage not allowed.
+400.064
+Collateral not allowed.
+400.065
+Price should be less than 20% above trigger price.
+400.066
+Price should be less than 20% below trigger price.
+400.067
+Request rejected due to exceeded client rate limit.
+400.068
+Request rejected due to exceeded market rate limit.
+400.069
+Slippage tolerance is not supported for this order type.
+400.070
+Price should be less than 500% of trigger price.
+400.071
+Price should be less than 80% below trigger price.
+400.072
+At least one of POST parameters must be set in request: id, orig_client_order_id.
+400.073
+POST parameter(s) is malformed: orig_client_order_id.
+400.074
+Modification rejected: leverage, margin_mode, and reduce_only fields cannot be updated once the order is created
+400.075
+Insufficient margin for provided user.
+400.076
+Failed to close position due to order size limitations. You should close this position by placing orders instead.
+400.077
+Reduced leverage state active. You have to reduce your leverage to place this order.
+400.078
+POST parameter(s) is missing from request: order_source.
+400.079
+POST parameter(s) is missing from request: market.
+400.080
+POST parameter(s) is malformed: order_source.
+400.081
+POST parameter(s) is malformed: since_id.
+400.082
+POST parameter(s) is malformed: until_id.
+400.083
+Event ID market mismatch: event ID does not match requested market.
+400.084
+Event ID source mismatch: event ID does not match requested order source.
+400.085
+Invalid event ID range: until_id must be greater than since_id.
+400.086
+Invalid time in force for replace order.
+400.087
+Order rejected because a cancel request was processed before the order was accepted.
+400.088
+Order leverage exceeds the market leverage limit. Reduce your leverage to place this order.
+403.001
+User verification failed.
+403.002
+Trading is not allowed on lending account.
+403.003
+Trading is not allowed on collateral account.
+403.004
+Trading is blocked for user.
+403.005
+Action not allowed at cross margin mode.
+403.006
+Trading of this market type is not allowed on trade account.
+403.007
+Position in liquidation.
+403.008
+Account in liquidation.
+403.009
+Maximum number of positions on system exceeded.
+403.010
+The maximum size of open orders and positions on the market reached.
+404.001
+Unknown not found error.
+404.002
+Order not found for corresponding request.
+404.003
+Currency pair not found for corresponding request.
+404.004
+Trade account not found for provided API key.
+404.005
+Order book not found.
+404.006
+Currency not found for corresponding request.
+404.007
+Market not found for corresponding request.
+404.008
+No events found for the provided parameters.
+405.001
+GET method not allowed.
+410.001
+Requested endpoint is deprecated.
+500.001
+Unknown server error.
+500.002
+One of Bitstamp internal services failed to process request.
+500.003
+Unknown error while processing order.
+500.004
+No sell orders for provided market.
+500.005
+No buy orders for provided market.
+500.006
+Cash sell order types are currently disabled.
+500.007
+Error while serializing data.
+500.008
+Margin option for provided market is disabled.
+500.009
+Order book is currently unavailable.
+500.010
+Instant trading for provided market is disabled.
+500.011
+Market trading for provided market is disabled.
+500.012
+Matching blocked for this order book.
+500.013
+Unknown matching engine error.
+500.014
+Cash order for provided market is disabled.
+500.015
+Cannot place order. There are currently no orders for provided market.
+500.016
+Your request timed out before order confirmation. Please check order status with id in "order_id" field.
+500.017
+Order rejected by matching engine.
+500.018
+No orders for provided market.
+500.019
+Error at canceling orders
+500.020
+Pre reserved orders present
+500.021
+Post reserved orders present
+500.022
+More than one position present
+500.023
+Position management order not filled
+500.024
+Service temporarily unavailable. Please try again.
+500.025
+Insufficient order book liquidity to price this order.
+Request limits
+As standard, all clients can make 400 requests per second. There is a default limit threshold of 10,000 requests per 10
+minutes in place. The rate limits mentioned above can be increased upon request and the client entering a bespoke
+agreement with Bitstamp. For real time data please refer to the
+websocket API.
+Commercial Use of Bitstamp's Exchange Data
+Companies seeking to utilize Bitstamp's exchange data for their own commercial purposes are directed to contact
+[email redacted] to receive and sign a commercial use Data License Agreement.
+Bitstamp allows the incorporation and redistribution of our exchange data for commercial purposes.
+This includes the right to create ratios, calculations, new original works, statistics, and similar, based on the
+exchange data.
+Authentication
+All private API calls require authentication. For a successful authentication you need to provide the following
+authorization headers in your request:
+Possible authentication errors
+CodeReasonAction
+API0001API key not foundCheck your API key value.
+API0002IP address not allowedThis IP address has no permission to use this API key.
+API0003No permission foundAPI key doesn't have permission for calling this api endpoint.
+API0004Invalid nonceCheck your nonce value. It must be different than last nonce used in the last 300 seconds.
+API0005Invalid signaturePosted signature doesn't match with ours.
+API0006Your account is frozenContact support to unfreeze your account.
+API0008Authentication failedCan't find customer with selected API key.
+API0009Please update your profile with your FATCA information, before using API.Check that you filled out the FATCA information form on your account.
+API0010Invalid versionCheck that you send "v2" in the version authorization header.
+API0011Wrong API key formatCheck that your API key string is correct.
+API0012X-Auth header is requiredX-Auth header is probably missing in your request.
+API0013X-Auth-Signature header is requiredX-Auth-Signature header is probably missing in your request.
+API0014X-Auth-Nonce header is requiredX-Auth-Nonce header is probably missing in your request.
+API0015X-Auth-Timestamp header is requiredX-Auth-Timestamp header is probably missing in your request.
+API0016X-Auth-Version header is requiredX-Auth-Version header is probably missing in your request.
+API0017X-Auth-Timestamp header is out of boundariesTimestamp you added in the header is either too old or too new. Check that timestamp is within 150 second timeframe.
+API0018X-Auth-Timestamp header is invalidCheck the format of X-Auth-Timestamp header.
+API0019Content-Type header is not acceptedPlease specify the correct content type.
+API0020Content-Type header should not be presentPlease make sure you're not sending any body in the request.
+API0021Please make sure url query string is not too longPlease make sure the total length of the url does not exceed 2000 characters.
+x_auth
+Format: BITSTAMP {api_key}
+Security Scheme Type: API Key
+Header parameter name: X-Auth
+x_auth_signature
+sha256.hmac({string_to_sign}, {api_secret})
+{string_to_sign} is your signature message.
+Content-Type should not be added to the string if request.body is empty.
+The following have to be combined into a single string:
+"BITSTAMP" + " " + api_key + 
+HTTP Verb + 
+url.host + 
+url.path + 
+url.query + 
+Content-Type + 
+X-Auth-Nonce + 
+X-Auth-Timestamp + 
+X-Auth-Version + 
+request.body
+Security Scheme Type: API Key
+Header parameter name: X-Auth-Signature
+x_auth_nonce
+Client generated random nonce:
+lowercase,
+36 char string,
+each nonce can be used only once within a timeframe of 150 seconds.
+Security Scheme Type: API Key
+Header parameter name: X-Auth-Nonce
+x_auth_timestamp
+Request departure timestamp UTC in milliseconds.
+If timestamp is more than 150 seconds from current server time, it will not allow to make the request.
+Security Scheme Type: API Key
+Header parameter name: X-Auth-Timestamp
+x_auth_version
+Format: v2
+Security Scheme Type: API Key
+Header parameter name: X-Auth-Version
+x_content_type
+Please note that you you should not set Content-Type header if there is no body.
+Security Scheme Type: API Key
+Header parameter name: Content-Type
+x_auth_subaccount_id
+Make requests for specific sub account. Set this header to the sub account Unique ID.
+Security Scheme Type: API Key
+Header parameter name: X-Auth-Sub-Account-Id
+Authentication examples
+Note: if the request body is empty, the Content-Type header has to be removed both from the headers and from the
+signature
+        Python
+import hashlib
+import hmac
+import time
+import requests
+import uuid
+import sys
+from urllib.parse import urlencode
+api_key = 'api_key'
+API_SECRET = b'api_key_secret'
+timestamp = str(int(round(time.time() * 1000)))
+nonce = str(uuid.uuid4())
+content_type = 'application/x-www-form-urlencoded'
+payload = {'offset': '1'}
+payload_string = urlencode(payload)
+# '' (empty string) in message represents any query parameters or an empty string in case there are none
+message = 'BITSTAMP ' + api_key + \
+    'POST' + \
+    'www.bitstamp.net' + \
+    '/api/v2/user_transactions/' + \
+    '' + \
+    content_type + \
+    nonce + \
+    timestamp + \
+    'v2' + \
+    payload_string
+message = message.encode('utf-8')
+signature = hmac.new(API_SECRET, msg=message, digestmod=hashlib.sha256).hexdigest()
+headers = {
+    'X-Auth': 'BITSTAMP ' + api_key,
+    'X-Auth-Signature': signature,
+    'X-Auth-Nonce': nonce,
+    'X-Auth-Timestamp': timestamp,
+    'X-Auth-Version': 'v2',
+    'Content-Type': content_type
+}
+r = requests.post(
+    'https://www.bitstamp.net/api/v2/user_transactions/',
+    headers=headers,
+    data=payload_string
+    )
+if not r.status_code == 200:
+    raise Exception('Status code not 200')
+string_to_sign = (nonce + timestamp + r.headers.get('Content-Type')).encode('utf-8') + r.content
+signature_check = hmac.new(API_SECRET, msg=string_to_sign, digestmod=hashlib.sha256).hexdigest()
+if not r.headers.get('X-Server-Auth-Signature') == signature_check:
+    raise Exception('Signatures do not match')
+print(r.content)
+        Java
+package com.example.AuthenticationExample;
+import org.apache.commons.codec.binary.Hex;
+import javax.crypto.Mac;
+import javax.crypto.spec.SecretKeySpec;
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.util.UUID;
+public class Authentication {
+    public static void main(String[] args) {
+        String apiKey = String.format("%s %s", "BITSTAMP", "api_key");
+        String apiKeySecret = "api_key_secret";
+        String httpVerb = "POST";
+        String urlHost = "www.bitstamp.net";
+        String urlPath = "/api/v2/user_transactions/";
+        String urlQuery = "";
+        String timestamp = String.valueOf(System.currentTimeMillis());
+        String nonce = UUID.randomUUID().toString();
+        String contentType = "application/x-www-form-urlencoded";
+        String version = "v2";
+        String payloadString = "offset=1";
+        String signature = apiKey +
+            httpVerb +
+            urlHost +
+            urlPath +
+            urlQuery +
+            contentType +
+            nonce +
+            timestamp +
+            version +
+            payloadString;
+        try {
+            SecretKeySpec secretKey = new SecretKeySpec(apiKeySecret.getBytes(), "HmacSHA256");
+            Mac mac = Mac.getInstance("HmacSHA256");
+            mac.init(secretKey);
+            byte[] rawHmac = mac.doFinal(signature.getBytes());
+            signature = new String(Hex.encodeHex(rawHmac)).toUpperCase();
+            HttpClient client = HttpClient.newHttpClient();
+            HttpRequest request = HttpRequest.newBuilder()
+                .uri(URI.create("https://www.bitstamp.net/api/v2/user_transactions/"))
+                .POST(HttpRequest.BodyPublishers.ofString(payloadString))
+                .setHeader("X-Auth", apiKey)
+                .setHeader("X-Auth-Signature", signature)
+                .setHeader("X-Auth-Nonce", nonce)
+                .setHeader("X-Auth-Timestamp", timestamp)
+                .setHeader("X-Auth-Version", version)
+                .setHeader("Content-Type", contentType)
+                .build();
+            HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+            if (response.statusCode() != 200) {
+                throw new RuntimeException("Status code not 200");
+            }
+            String serverSignature = response.headers().map().get("x-server-auth-signature").get(0);
+            String responseContentType = response.headers().map().get("Content-Type").get(0);
+            String stringToSign = nonce + timestamp + responseContentType + response.body();
+            mac.init(secretKey);
+            byte[] rawHmacServerCheck = mac.doFinal(stringToSign.getBytes());
+            String newSignature = new String(Hex.encodeHex(rawHmacServerCheck));
+            if (!newSignature.equals(serverSignature)) {
+                throw new RuntimeException("Signatures do not match");
+            }
+            System.out.println(response.body());
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+    }
+}
+        C++
+#include <curl/curl.h>
+#include <openssl/hmac.h>
+#include <uuid/uuid.h>
+#include <iostream>
+#include <string>
+#include <chrono>
+#include <iomanip>
+static size_t write_call_back(void *contents, size_t size, size_t nmemb, void *userp)
+{
+    ((std::string*)userp)->append((char*)contents, size * nmemb);
+    return size * nmemb;
+}
+std::string b2a_hex(char *byte_arr, int n)
+{
+    const static std::string hex_codes = "0123456789abcdef";
+    std::string hex_string;
+    for ( int i = 0; i < n ; ++i ) {
+        unsigned char bin_value = byte_arr[i];
+        hex_string += hex_codes[( bin_value >> 4 ) & 0x0F];
+        hex_string += hex_codes[bin_value & 0x0F];
+    }
+    return hex_string;
+}
+std::string url_encode(std::string data)
+{
+    std::string res = data;
+    CURL *curl = curl_easy_init();
+    if(curl) {
+        char *output = curl_easy_escape(curl, data.c_str(), data.length());
+        if(output) {
+            res = output;
+            curl_free(output);
+        }
+    }
+    return res;
+}
+int main() {
+    const std::string api_key = "api_key";
+    const std::string api_secret = "api_key_secret";
+    std::chrono::milliseconds timestamp = std::chrono::duration_cast< std::chrono::milliseconds >(
+            std::chrono::system_clock::now().time_since_epoch()
+    );
+    uuid_t uuid;
+    uuid_string_t nonce;
+    uuid_generate(uuid);
+    uuid_unparse_lower(uuid, nonce);
+    std::string x_auth = "BITSTAMP " + api_key;
+    std::string x_auth_nonce = nonce;
+    std::string x_auth_timestamp = std::to_string(timestamp.count());
+    std::string x_auth_version = "v2";
+    std::string content_type = "application/x-www-form-urlencoded";
+    std::string payload = url_encode("{offset:1}");
+    std::string http_method = "POST";
+    std::string url_host = "www.bitstamp.net";
+    std::string url_path = "/api/v2/user_transactions/";
+    std::string url_query = "";
+    std::string data_to_sign = "";
+    data_to_sign.append(x_auth);
+    data_to_sign.append(http_method);
+    data_to_sign.append(url_host);
+    data_to_sign.append(url_path);
+    data_to_sign.append(url_query);
+    data_to_sign.append(content_type);
+    data_to_sign.append(x_auth_nonce);
+    data_to_sign.append(x_auth_timestamp);
+    data_to_sign.append(x_auth_version);
+    data_to_sign.append(payload);
+    // calculate hmac signature
+    unsigned char* result;
+    unsigned int len = 20;
+    result = (unsigned char*)malloc(sizeof(char) * len);
+    HMAC_CTX ctx;
+    HMAC_CTX_init(&ctx);
+    HMAC_Init_ex(&ctx, api_secret.c_str(), api_secret.length(), EVP_sha256(), NULL);
+    HMAC_Update(&ctx, (unsigned char*)data_to_sign.c_str(), data_to_sign.length());
+    HMAC_Final(&ctx, result, &len);
+    HMAC_CTX_cleanup(&ctx);
+    std::string x_auth_signature = b2a_hex( (char *)result, 32 );
+    free(result);
+    // send request
+    CURL *curl;
+    CURLcode res;
+    std::string read_buffer;
+    curl = curl_easy_init();
+    if(curl) {
+        struct curl_slist *headers = NULL;
+        headers = curl_slist_append(headers, ("X-Auth: " + x_auth).c_str());
+        headers = curl_slist_append(headers, ("X-Auth-Signature: " + x_auth_signature).c_str());
+        headers = curl_slist_append(headers, ("X-Auth-Nonce: " + x_auth_nonce).c_str());
+        headers = curl_slist_append(headers, ("X-Auth-Timestamp: " + x_auth_timestamp).c_str());
+        headers = curl_slist_append(headers, ("X-Auth-Version: " + x_auth_version).c_str());
+        headers = curl_slist_append(headers, ("Content-Type: " + content_type).c_str());
+        std::string url = "https://" + url_host + url_path + url_query;
+        curl_easy_setopt(curl, CURLOPT_URL, url.c_str());
+        curl_easy_setopt(curl, CURLOPT_POSTFIELDS, payload.c_str());
+        curl_easy_setopt(curl, CURLOPT_HTTPHEADER, headers);
+        curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, write_call_back);
+        curl_easy_setopt(curl, CURLOPT_WRITEDATA, &read_buffer);
+        res = curl_easy_perform(curl);
+        if(res != CURLE_OK) {
+            std::cout << "curl_easy_perform() failed: " << curl_easy_strerror(res) << std::endl;
+        }
+        std::cout << "curl_easy_perform() response: " << read_buffer << std::endl;
+        curl_easy_cleanup(curl);
+    }
+    return 0;
+}
+Changelog
+2026-11-09
+New property added to markets/ endpoint, and trading now reports order entry:
+GET /api/v2/markets/ endpoint responses now include matching (Enabled/Disabled).
+GET /api/v2/markets/ and GET /api/v2/trading-pairs-info/: trading now stays Enabled during a "no matching" trade halt, when limit orders can still be placed and orders cancelled. Previously it was Disabled.
+Market states:
+Operational: trading: Enabled, matching: Enabled.
+"No matching" trade halt: trading: Enabled, matching: Disabled. Limit orders, including stop-loss limit and take-profit limit orders, can be placed and orders cancelled, but nothing is matched. Instant and market orders, including stop-loss and take-profit market orders, are rejected.
+Full trade halt: trading: Disabled, matching: Disabled. No order entry actions are permitted.
+2026-10-29
+Documentation corrections, no change in API behaviour:
+More endpoints now show their authentication (the five X-Auth* headers every authenticated request sends) and the 403 authentication error response. Some private endpoints, such as open orders and order status, still show no authentication here; they require it all the same.
+The sub-account header is now documented with its correct name, X-Auth-Sub-Account-Id.
+Form requests now show the content type application/x-www-form-urlencoded.
+POST /api/v2/{currency}_address/ and POST /api/v2/fees/withdrawal/{currency}/ are now documented as form requests. They read form data only: send network as a form field. A JSON body is rejected for API-key requests, and its network is ignored for OAuth requests.
+2026-08-28
+Added Get Satoshi test endpoint to the public documentation:
+GET /api/v2/travel_rule/satoshi_test/{satoshi_test_uid}/: Retrieve a specific Satoshi test owned by the authenticated user using its unique identifier.
+2026-07-01
+4 new properties added to markets/ endpoint:
+GET /api/v2/markets/ endpoint responses now include max_leverage, has_market_hours, asset_class and exchange properties
+Added 2 new Market Hours endpoints which publish Index Publishing Hours schedules for markets with has_market_hours: True:
+GET /api/v2/derivatives/market_hours/{market_symbol}/: Returns the index publishing schedule for requested market for the next 30 days
+GET /api/v2/derivatives/market_hours/: Returns the index publishing schedule for all supported markets for the next 30 days
+2026-06-12
+Added deposit originator address information to Crypto transaction endpoints' successful response payload:
+POST /api/v2/crypto-transactions/
+GET /api/v2/crypto-transactions/deposits/
+2026-05-13
+Added UTXO xpub registration endpoints:
+GET /api/v2/travel_rule/utxo/xpub_registrations/: List xpub registrations for the authenticated account.
+POST /api/v2/travel_rule/utxo/xpub_registrations/: Register a master extended public key for UTXO address derivation.
+GET /api/v2/travel_rule/utxo/xpub_registrations/{id}/: Get a single xpub registration.
+POST /api/v2/travel_rule/utxo/xpub_registrations/{id}/revoke/: Revoke an xpub registration.
+Added address verification endpoint:
+GET /api/v2/travel_rule/address_verification/: Validate ownership status of a crypto address for the authenticated user.
+2026-04-20
+Derivatives trade history response now includes position identifiers:
+GET /api/v2/trade_history/: added position_id (and self_trade_position_id for self trades) to the trade object.
+GET /api/v2/trade_history/{market_symbol}/: same fields added.
+2026-03-13
+Added endpoint for crypto transaction deposit rejection
+POST /api/v2/crypto-transactions/deposits/{deposit_id}/reject/
+2026-02-16
+Introduced new order data endpoints for WebSocket gap recovery:
+POST /api/v2/order_data/: Retrieve historical public order events for a specific market.
+POST /api/v2/account_order_data/: Retrieve historical order events for authenticated user's account.
+2026-02-05
+Introduced a new replace order endpoint:
+POST /api/v2/replace_order/: Replace existing order.
+2025-10-23
+Cancel Order endpoint enhancement
+The POST /api/v2/cancel_order/ endpoint’s successful response payload now includes a new field: { "status": Cancel pending }
+Status values:
+Canceled — indicates the order was successfully canceled.
+Cancel pending — indicates a repeated cancel request while cancellation is still in progress; the API returns HTTP 200 OK immediately with this status.
+2025-06-16
+Derivatives related private endpoints
+see all endpoints under the Derivatives section
+derivatives added to order related endpoints
+GET api/v2/trade_history/ added for derivatives under Orders
+POST api/v2/get_max_order_amount/ added for derivatives under Orders
+Derivatives related public endpoints
+new endpoint GET api/v2/funding_rate_history/{market_symbol}/
+new endpoint GET api/v2/funding_rate/{market_symbol}/
+derivatives markets are being returned on public endpoints like  api/v2/ticker/{market_symbol}/  and  api/v2/markets/
+2024-12-04
+Updated withdrawal endpoints:
+Crypto withdrawals subject to Travel rule may require address verification
+2024-11-20
+Updated Contacts endpoint:
+POST /api/v2/travel_rule/contacts: Fields retail_info.first_name and retail_info.last_name are now required.
+2024-10-15
+GET /api/v2/trading-pairs-info/ is obsolete and replaced by endpoint api/v2/markets/
+We will no longer guarantee /api/v2/trading-pairs-info/ to work after Dec 31st 2024
+Added new error code API5012 to /api/v2/earn/unsubscribe/
+GET /api/v2/currencies/ has been extended with the following information:
+networks: which blockchains are supported for withdrawals, minimum withdrawal amounts, deposits, decimal precision and status per blockchain
+2024-07-17
+Updated descriptions for Ripple IOU endpoint by adding support for ETH-IOU:
+POST /api/v2/ripple_address/
+POST /api/v2/ripple_withdrawal/
+2024-03-13
+Added transfer_id param to crypto endpoints:
+POST /api/v2/{currency}_address/ response
+POST /api/v2/{currency}_withdrawal/ request
+2023-10-12
+New API changes due to compliance with Travel Rule requirements:
+Travel Rule endpoints: https://www.bitstamp.net/api/#tag/Travel-rule-public
+Changes to all crypto withdrawals to provide optional Travel Rule data (this data will become mandatory in the near future which will be a breaking change!).
+All endpoints for creating new orders have an optional client_order_id field. If submitted, up until now client_order_id had to be unique. We are deprecating the checking of duplicate client_order_id and will allow duplicates beginning November 2023. If you currently rely on us checking for duplicates and us rejecting those, this change may cause you to submit multiple orders so please make the necessary changes to not rely on that check.
+New API endpoints that enable you to access full Earn (Staking and Lending) functionality.
+2023-09-29
+Added revoke_all_api_keys as a kill switch functionality to terminate all API connectivity:
+POST /api/v2/revoke_all_api_keys/
+2023-09-25
+Updated GTD order description by noting that the orders expire at midnight:
+POST /api/v2/buy/{market_symbol}/
+POST /api/v2/sell/{market_symbol}/
+2023-09-22
+Extended error responses for /api/v2/cancel_order:
+POST /api/v2/cancel_order/
+2023-08-31
+Added market property with the goal of deprecating currency_pair long term:
+GET /api/v2/fees/trading/
+Added datetime and type properties to order status endpoint:
+GET /api/v2/order_status/
+2023-07-05
+Introduced a new side field (0 - buy; 1 - sell) to all Ticker endpoints:
+GET /api/v2/ticker/
+GET /api/v2/ticker/{currency_pair}/
+GET /api/v2/ticker_hour/
+2023-06-29
+Updated destination_tag field description for Ripple IOU address endpoint:
+POST /api/v2/ripple_address/
+2023-04-07
+Introduced a new Currencies endpoint:
+GET /api/v2/currencies/: Get listed currencies info.
+Tickers
+Collection of endpoints that return ticker info.
+Currencies 
+Returns list of all currencies with basic data.
+Responses
+200 
+Get operation
+get/api/v2/currencies/
+Production server
+https://www.bitstamp.net/api/v2/currencies/
+Test server
+https://sandbox.bitstamp.net/api/v2/currencies/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"name": "Bitcoin",
+"currency": "BTC",
+"type": "crypto",
+"symbol": "₿",
+"decimals": 8,
+"logo": "https://assets.bitstamp.net/static/webapp/images/currencies/btc.8f1b1e09e4fa24d3fde4d2a158a6df9a34261bb3.svg",
+"available_supply": "234565.232",
+"deposit": "Enabled",
+"withdrawal": "Enabled",
+"networks": [
+{
+"network": "ethereum",
+"withdrawal_minimum_amount": "0.01",
+"withdrawal_decimals": 8,
+"deposit": "Enabled",
+"withdrawal": "Enabled"}]}]
+Tickers for all markets 
+Return ticker data for all markets. Passing any GET parameters, will result in your request being rejected.
+Responses
+200 
+Get operation
+get/api/v2/ticker/
+Production server
+https://www.bitstamp.net/api/v2/ticker/
+Test server
+https://sandbox.bitstamp.net/api/v2/ticker/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"last": "2211.00",
+"high": "2811.00",
+"low": "2188.97",
+"vwap": "2189.80",
+"volume": "213.26801100",
+"bid": "2188.97",
+"ask": "2211.00",
+"timestamp": "1643640186",
+"open": "2211.00",
+"open_24": "2211.00",
+"percent_change_24": "13.57",
+"side": "0",
+"market_type": "SPOT",
+"mark_price": "2812.00",
+"index_price": "2814.00",
+"open_interest": "10.1",
+"open_interest_value": "10234.00",
+"pair": "BTC/USD",
+"market": "BTC/USD"}]
+Market ticker 
+Return ticker data for the requested currency pair. Passing any GET parameters, will result in your request being rejected.
+path Parameters
+market_symbol
+required
+string 
+Responses
+200 
+Get operation
+get/api/v2/ticker/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/ticker/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/ticker/{market_symbol}/
+ Response samples 
+200
+Content type
+application/json
+Copy
+{
+"last": "2211.00",
+"high": "2811.00",
+"low": "2188.97",
+"vwap": "2189.80",
+"volume": "213.26801100",
+"bid": "2188.97",
+"ask": "2211.00",
+"timestamp": "1643640186",
+"open": "2211.00",
+"open_24": "2211.00",
+"percent_change_24": "13.57",
+"side": "0",
+"market_type": "SPOT",
+"mark_price": "2812.00",
+"index_price": "2814.00",
+"open_interest": "10.1",
+"open_interest_value": "10234.00"}
+Hourly  ticker 
+Return hourly ticker data for the requested currency pair. Passing any GET parameters, will result in your request being rejected.
+path Parameters
+market_symbol
+required
+string 
+Responses
+200 
+Get operation
+get/api/v2/ticker_hour/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/ticker_hour/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/ticker_hour/{market_symbol}/
+ Response samples 
+200
+Content type
+application/json
+Copy
+{
+"last": "43505.90",
+"high": "43701.83",
+"low": "43416.85",
+"vwap": "43578.11",
+"volume": "26.24890063",
+"bid": "43499.58",
+"ask": "43521.92",
+"timestamp": "1644405321",
+"open": "43640.06",
+"side": "0",
+"market_type": "SPOT",
+"mark_price": "2812.00",
+"index_price": "2814.00",
+"open_interest": "10.1",
+"open_interest_value": "10234.00"}
+Order book
+Collection of endpoints that return order book info.
+Order book 
+Returns order book data.
+Possible errors
+Reason
+Action
+POST method not allowed for this request.
+HTTP method other than GET used.
+Invalid GET parameter.
+Missing group parameter.
+Internal error.
+Order book unavailable.
+path Parameters
+market_symbol
+required
+string 
+query Parameters
+group
+integer  [ 0 .. 2 ]  
+ Example:  group=0
+The group parameter is used for accessing different data from order book. Possible values are 0 (orders are not grouped at same price), 1 (orders are grouped at same price - default) or 2 (orders with their order ids are not grouped at same price).
+Responses
+200 
+Get operation
+get/api/v2/order_book/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/order_book/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/order_book/{market_symbol}/
+ Response samples 
+200
+Content type
+application/json
+Example
+OrderBookResponseErrorResponseOrderBookResponse
+Copy Expand all  Collapse all 
+{
+"timestamp": "1643643584",
+"microtimestamp": "1643643584684047",
+"bids": [
+[
+"9484.34",
+"1.00000000"]],
+"asks": [
+[
+"9484.34",
+"1.00000000"]]}
+Transactions
+Collection of endpoints that return transaction info.
+Transactions 
+Return transaction data from a given time frame.
+path Parameters
+market_symbol
+required
+string 
+query Parameters
+time
+string
+ Enum: "day" "hour" "minute"  
+ Example:  time=minute
+The time interval from which we want the transactions to be returned. Possible values are minute, hour (default) or day.
+Responses
+200 
+Get operation
+get/api/v2/transactions/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/transactions/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/transactions/{market_symbol}/
+ Response samples 
+200
+Content type
+application/json
+Copy
+{
+"date": "1644406050",
+"tid": "220744838",
+"price": "43524.69",
+"amount": "0.00676053",
+"type": "string"}
+Market info
+Collection of endpoints that return market info.
+Markets 
+View that returns list of all available markets.
+query Parameters
+entity
+string
+ Enum: "UK_LTD" "EUROPE_SA" "US_INC" "BVI_LTD" "EUROPE_BEL" "UK" "SI_BROKER" "SI_MTF" "ASIA_SG"  
+ Example:  entity=EUROPE_SA
+Filter markets by broker entity. Returns only markets whose current exchange assignment includes this entity.
+Responses
+200 
+Get operation
+get/api/v2/markets/
+Production server
+https://www.bitstamp.net/api/v2/markets/
+Test server
+https://sandbox.bitstamp.net/api/v2/markets/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"name": "BTC/USD",
+"market_symbol": "btcusd",
+"base_currency": "BTC",
+"base_decimals": 8,
+"counter_currency": "USD",
+"counter_decimals": 2,
+"minimum_order_value": "20.0",
+"maximum_order_value": "200.0",
+"minimum_order_amount": "0.01",
+"maximum_order_amount": "10",
+"trading": "Enabled",
+"instant_order_counter_decimals": 2,
+"instant_and_market_orders": "Enabled",
+"description": "Bitcoin / U.S. dollar",
+"market_type": "SPOT",
+"underlying_asset": "Kaiko BTC Benchmark Reference Rate",
+"payoff_type": "Linear",
+"contract_size": "1",
+"max_leverage": "10.0",
+"tick_size": "0.0001",
+"isin": "EZHKD4DNKHY3",
+"asset_class": "COMMODITIES",
+"has_market_hours": false,
+"exchange": "BESA",
+"matching": "Enabled"}]
+OHLC data 
+Returns OHLC (Open High Low Close) data.
+Possible errors
+Reason
+Action
+Missing data for required field.
+Step and limit parameters are missing.
+Not a valid choice.
+Value entered in parameter is invalid.
+Must be between 1 and 1000.
+Limit value must be between 1 and 1000.
+path Parameters
+market_symbol
+required
+string[a-z0-9\-]+ 
+query Parameters
+step
+required
+integer
+ Enum: 60 180 300 900 1800 3600 7200 14400 21600 43200 86400 259200  
+ Example:  step=60
+Timeframe in seconds.
+limit
+required
+integer  [ 1 .. 1000 ]  
+ Example:  limit=50
+Limit OHLC results.
+start
+integer  [ 0 .. 253402297199 ]  
+ Example:  start=10000
+Unix timestamp from when OHLC data will be started.
+end
+integer  [ 0 .. 253402297199 ]  
+ Example:  end=60
+Unix timestamp to when OHLC data will be shown.If none from start or end timestamps are posted then endpoint returns OHLC data to current unixtime. If both start and end timestamps are posted, end timestamp will be used.
+exclude_current_candle
+boolean
+ Default:  false 
+ Example:  exclude_current_candle=true
+If set, results won't include current (open) candle.
+Responses
+200 
+Get operation
+get/api/v2/ohlc/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/ohlc/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/ohlc/{market_symbol}/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"data": {
+"pair": "BTC/USD",
+"market": "BTC/USD",
+"ohlc": [
+{
+"timestamp": "1643630400",
+"open": "2188.97",
+"high": "2211.00",
+"low": "2188.97",
+"close": "2188.97",
+"volume": "4.01560417"}]}}
+EUR/USD conversion rate 
+Return EUR/USD conversion rate.
+Responses
+200 
+Get operation
+get/api/v2/eur_usd/
+Production server
+https://www.bitstamp.net/api/v2/eur_usd/
+Test server
+https://sandbox.bitstamp.net/api/v2/eur_usd/
+ Response samples 
+200
+Content type
+application/json
+Copy
+{
+"buy": "16.52234567",
+"sell": "0.06577932"}
+Current funding rate data 
+Returns current funding rate data.
+path Parameters
+market_symbol
+required
+string[a-z0-9\-]+ 
+Responses
+200 
+Get operation
+400 
+RequestError
+get/api/v2/funding_rate/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/funding_rate/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/funding_rate/{market_symbol}/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy
+{
+"funding_rate": "0.0024",
+"timestamp": "1644406050",
+"market": "BTC/USD-PERP",
+"next_funding_time": "1644406050"}
+Funding rate history data 
+Returns historic funding rate data.
+path Parameters
+market_symbol
+required
+string[a-z0-9\-]+ 
+query Parameters
+limit
+integer 
+ Example:  limit=50
+Max number of results.
+since_timestamp
+integer  [ 0 .. 253402300799 ]  
+ Example:  since_timestamp=1644406050
+(Optional) Show only funding rates from unix timestamp (for max 30 days old).
+until_timestamp
+integer  [ 0 .. 253402300799 ]  
+ Example:  until_timestamp=1644406050
+Show only funding rates to unix timestamp (for max 30 days old).
+Responses
+200 
+Get operation
+400 
+RequestError
+get/api/v2/funding_rate_history/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/funding_rate_history/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/funding_rate_history/{market_symbol}/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"market": "BTC/USD-PERP",
+"funding_rate_history": [
+{
+"funding_rate": "0.0024",
+"timestamp": "1644406050"}]}
+Travel Rule
+Collection of Travel Rule related endpoints
+VASP list 
+A list of Virtual Asset Service Providers needed to comply with the Travel Rule.
+These may be needed when transferring cryptocurrency from/to the platform.
+This is required in cases where the originating or destination address of the crypto transfer
+is hosted by a VASP.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully retrieved the vasp list.
+400
+Could not fetch VASP list, service unavailable.
+query Parameters
+per_page
+integer 
+page
+integer 
+Responses
+200 
+Get operation
+400 
+RequestError
+get/api/v2/travel_rule/vasps/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/vasps/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/vasps/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"data": [
+{
+"uuid": "[agent-id]",
+"name": "Bitstamp"}],
+"pagination": {
+"page": 0,
+"size": 0,
+"count": 0}}
+Account balances
+Collection of endpoints that return account balances.
+Account balances 
+Return account balances.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/account_balances/
+Production server
+https://www.bitstamp.net/api/v2/account_balances/
+Test server
+https://sandbox.bitstamp.net/api/v2/account_balances/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"currency": "usd",
+"total": "100.00",
+"available": "90.00",
+"reserved": "10.00"}]
+Account balance for currency 
+Return account balances for currency.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+currency
+required
+string 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/account_balances/{currency}/
+Production server
+https://www.bitstamp.net/api/v2/account_balances/{currency}/
+Test server
+https://sandbox.bitstamp.net/api/v2/account_balances/{currency}/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy
+{
+"currency": "usd",
+"total": "100.00",
+"available": "90.00",
+"reserved": "10.00"}
+Fees
+Collection of endpoints that return fee info.
+Trading fees 
+Return all trading fees.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/fees/trading/
+Production server
+https://www.bitstamp.net/api/v2/fees/trading/
+Test server
+https://sandbox.bitstamp.net/api/v2/fees/trading/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"currency_pair": "btcusd",
+"market": "btcusd",
+"fees": {
+"maker": "0.15000",
+"taker": "0.16000"}}]
+Trading fee for market 
+Return trading fees for market.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/fees/trading/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/fees/trading/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/fees/trading/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"currency_pair": "btcusd",
+"market": "btcusd",
+"fees": {
+"maker": "0.15000",
+"taker": "0.16000"}}
+Withdrawal fees 
+Return withdrawal fees.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/fees/withdrawal/
+Production server
+https://www.bitstamp.net/api/v2/fees/withdrawal/
+Test server
+https://sandbox.bitstamp.net/api/v2/fees/withdrawal/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"currency": "btc",
+"fee": "0.00015000",
+"network": "bitcoin"}]
+Withdrawal fee for currency 
+Return withdrawal fee for currency.
+Possible errors
+Reason
+Action
+Invalid network selection
+The selected network is not supported for 'currency'. Please select a compatible network for it.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+currency
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+network
+string 
+Cryptocurrency network.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/fees/withdrawal/{currency}/
+Production server
+https://www.bitstamp.net/api/v2/fees/withdrawal/{currency}/
+Test server
+https://sandbox.bitstamp.net/api/v2/fees/withdrawal/{currency}/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy
+{
+"currency": "btc",
+"fee": "0.00015000",
+"network": "bitcoin"}
+Orders
+Collection of endpoints for managing orders.
+Order status 
+Returns order status. This call will be executed on the account (Sub or Main), to which the
+used API key is bound to. Order can be fetched by using either id or client_order_id parameter. For closed
+orders, this call only returns information for the last 30 days. 'Order not found' error will be returned
+for orders outside this time range.
+Possible errors
+Reason
+Action
+Missing id POST param
+Id parameter missing.
+Invalid order id
+Order id parameter can only be number.
+Order not found.
+Order with that id was not found in our system.
+Request Body schema: application/json
+id
+string 
+Order ID.
+client_order_id
+string 
+(Optional) Client order id. (Can only be used if order was placed with client order id parameter.).
+omit_transactions
+string 
+(Optional) Omits list of transactions for order ID. Possible value: True
+Responses
+200 
+Post operation
+post/api/v2/order_status/
+Production server
+https://www.bitstamp.net/api/v2/order_status/
+Test server
+https://sandbox.bitstamp.net/api/v2/order_status/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"id": "1234123412341234",
+"client_order_id": "1234123412341234",
+"omit_transactions": true}
+ Response samples 
+200
+Content type
+application/json
+Example
+OrderStatusResponseErrorResponseOrderStatusResponse
+Copy Expand all  Collapse all 
+{
+"id": 1458532827766784,
+"datetime": "2022-01-31 14:43:15",
+"type": "0",
+"subtype": "LIMIT",
+"status": "Open",
+"market": "BTC/USD",
+"transactions": [
+{
+"tid": 1,
+"price": "100.00",
+"{from_currency}": "101.00",
+"{to_currency}": "1",
+"fee": "1.00",
+"datetime": "2022-01-31 14:43:15",
+"type": 0}],
+"amount_remaining": "100.00",
+"client_order_id": "0.50000000",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50}
+Order event data for gap recovery 
+Retrieve historical order events for a specific market to enable gap recovery.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+order_source
+required
+string
+ Enum: "orderbook" "stop_order" "tokenized_securities"  
+Order source type: orderbook, stop_order or tokenized_securities.
+market
+required
+string 
+Market symbol (e.g., "BTC/USD").
+since_id
+string 
+Starting MarketEventID (inclusive, hex format). If omitted, defaults to 24h before until_id.
+until_id
+string 
+Ending MarketEventID (exclusive, hex format). If omitted, defaults to now.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/account_order_data/
+Production server
+https://www.bitstamp.net/api/v2/account_order_data/
+Test server
+https://sandbox.bitstamp.net/api/v2/account_order_data/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+AccountOrderEventErrorResponseAccountOrderEvent
+Copy Expand all  Collapse all 
+[
+{
+"event": "order_created",
+"event_id": "[agent-id]",
+"order_source": "orderbook",
+"trade_account_id": 0,
+"data": {
+"id": 1458532827766784,
+"id_str": "1458532827766784",
+"order_type": 0,
+"order_subtype": 0,
+"datetime": "1643698764",
+"microtimestamp": "1643698764000000",
+"amount": 0.5,
+"amount_str": "0.5",
+"amount_traded": "0.5",
+"amount_at_create": "1.0",
+"price": 50000,
+"price_str": "50000.00",
+"is_liquidation": false,
+"trade_account_id": 0,
+"client_order_id": "my-order-123",
+"stop_price": "48000.00"}}]
+Public order event data for gap recovery 
+Retrieve historical public order events for a specific market to enable gap recovery.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+market
+required
+string 
+Market symbol (e.g., "BTC/USD").
+since_id
+string 
+Starting MarketEventID (inclusive, hex format). If omitted, defaults to 24h before until_id.
+until_id
+string 
+Ending MarketEventID (exclusive, hex format). If omitted, defaults to now.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/order_data/
+Production server
+https://www.bitstamp.net/api/v2/order_data/
+Test server
+https://sandbox.bitstamp.net/api/v2/order_data/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+OrderEventErrorResponseOrderEvent
+Copy Expand all  Collapse all 
+[
+{
+"event": "order_created",
+"event_id": "[agent-id]",
+"order_source": "orderbook",
+"data": {
+"id": 1458532827766784,
+"id_str": "1458532827766784",
+"order_type": 0,
+"order_subtype": 0,
+"datetime": "1643698764",
+"microtimestamp": "1643698764000000",
+"amount": 0.5,
+"amount_str": "0.5",
+"amount_traded": "0.5",
+"amount_at_create": "1.0",
+"price": 50000,
+"price_str": "50000.00",
+"is_liquidation": false}}]
+Open orders 
+Return user's open orders. This API call is cached for 10 seconds. This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+Responses
+200 
+Post operation
+post/api/v2/open_orders/
+Production server
+https://www.bitstamp.net/api/v2/open_orders/
+Test server
+https://sandbox.bitstamp.net/api/v2/open_orders/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": "1234123412341234",
+"datetime": "2022-01-31 14:43:15",
+"type": "0",
+"subtype": "LIMIT",
+"price": "100.00",
+"amount": "0.50000000",
+"amount_at_create": "0.50000000",
+"currency_pair": "BTC/USD",
+"market": "BTC/USD",
+"limit_price": "110.00",
+"client_order_id": "1234123412341234",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"reserved_margin": "100.00",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50,
+"reduce_only": false}]
+Open orders for market 
+Return user's open orders for market. This API call is cached for 10 seconds. This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+path Parameters
+market_symbol
+required
+string[a-z0-9\-]+ 
+Responses
+200 
+Post operation
+post/api/v2/open_orders/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/open_orders/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/open_orders/{market_symbol}/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": "1234123412341234",
+"datetime": "2022-01-31 14:43:15",
+"type": "0",
+"subtype": "LIMIT",
+"price": "100.00",
+"amount": "0.50000000",
+"amount_at_create": "0.50000000",
+"market": "BTC/USD",
+"limit_price": "110.00",
+"client_order_id": "1234123412341234",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"reserved_margin": "100.00",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50,
+"reduce_only": false}]
+Buy limit order 
+Open a buy limit order. This call will be executed on the account (Sub or Main), to which the used API key
+is bound to.
+Possible errors
+Reason
+Action
+Missing amount and/or price POST parameters
+Missing one or both parameters.
+'parameter': Enter a number. Use "." as a decimal point.
+'parameter' can only be number.
+Minimum order size is 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+Order value must be at least 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+Price is more than 20% above market price.
+Order price must not exceed 20% of current price.
+You need 'order_value' USD to open that order. You have only 'available_fiat' USD available. Check your account balance for details.
+Account has less 'available_fiat' than is required to make this order.
+Sell if executed price must be higher than buy price.
+'limit_price' must be larger than 'price' parameter.
+Both limit_price and daily_order cannot be set.
+Only one of those parameters can be set.
+Order could not be placed.
+Order could not be placed (perhaps due to internal error or trade halt). Please retry placing order.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+subtype
+string
+ Enum: "LIMIT" "STOP_LOSS_LIMIT" "TAKE_PROFIT_LIMIT" "TRAILING_STOP_LOSS_LIMIT" "TRAILING_TAKE_PROFIT_LIMIT"  
+Order subtype. (Derivatives only)
+amount
+number or null  [ 1e-8 .. 92233720368 ]  
+Amount.
+price
+required
+number  [ 1e-8 .. 99999999.99999 ]  
+Price.
+limit_price
+number  [ 1e-8 .. 99999999.99999 ]  
+If the order gets executed, a new opposite order will be placed, with "limit_price" as its price.
+daily_order
+boolean 
+Opens limit order which will be canceled at 0:00 UTC unless it already has been executed.
+ioc_order
+boolean 
+An Immediate-Or-Cancel (IOC) order is an order that must be executed immediately. Any portion of an IOC order that cannot be filled immediately will be cancelled.
+fok_order
+boolean 
+A Fill-Or-Kill (FOK) order is an order that must be executed immediately in its entirety. If the order cannot be immediately executed in its entirety, it will be cancelled.
+moc_order
+boolean 
+A Maker-Or-Cancel (MOC) order is an order that ensures it is not fully or partially filled when placed. In case it would be, the order is cancelled.
+gtd_order
+boolean 
+A Good-Till-Date (GTD) lets you select an expiration time up until which the order will be open. Note that all GTD orders are cancelled at 00:00:00 UTC.
+expire_time
+integer 
+Unix timestamp in milliseconds. Required in case of GTD order.
+client_order_id
+string 
+Client order ID set by the client for internal reference. It should be unique, but there are no additional constraints or checks guaranteed on the field by Bitstamp.
+margin_mode
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode. Required for derivatives markets.
+leverage
+string 
+Leverage rate. Required for derivatives markets.
+stop_price
+string <decimal>  
+When the stop price is reached, a stop order becomes a limit/market order. (Derivatives only)
+trigger
+string
+ Enum: "LAST_TRADED_PRICE" "INDEX_PRICE" "MARK_PRICE"  
+Trigger price type that stop price is matching or goes over a market price. (Derivatives only)
+activation_price
+string <decimal>  
+When the activation price is reached, a trailing order starts trailing the market price in favorable direction. (Derivatives only)
+trailing_delta
+integer 
+Trailing delta is the percentage of movement in the unfavorable direction from highest or lowest price. The range you can set is in BPS (5% equals 500) and should be between 1 to 2000. (Derivatives only)
+reduce_only
+boolean 
+A reduce-only order can only reduce your current position. (Derivatives only)
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/buy/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/buy/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/buy/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+BuySellOrderResponseErrorResponseBuySellOrderResponse
+Copy
+{
+"subtype": "LIMIT",
+"id": "1234123412341234",
+"market": "BTC/USD",
+"datetime": "2022-01-31 14:43:15.796000",
+"type": "0",
+"price": "2211.00",
+"amount": "45.00000000",
+"client_order_id": "123456789",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50}
+Buy instant order 
+Open a buy instant order. By placing an instant order you acknowledge that the execution of your order
+depends on the market conditions and that these conditions may be subject to sudden changes that cannot be
+foreseen. This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+Possible errors
+Reason
+Action
+Missing amount and/or price POST parameters
+Missing one or both parameters.
+'parameter': Enter a number. Use "." as a decimal point.
+'parameter' can only be number.
+Minimum order size is 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+Order value must be at least 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+You can only buy 'amount' 'currency'. Check your account balance for details.
+Account has less 'available_currency' than is required to make this order.
+Maximum instant/market buy amount at the moment is 'amount' 'currency'. Please use limit order instead. (instant on spot, market on perpetual markets)
+The order book cannot fill this amount within 5% of the best price at the moment. Use a limit order instead.
+Order could not be placed.
+Order could not be placed (perhaps due to internal error or trade halt). Please retry placing order.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+amount
+required
+number 
+Amount in counter currency (Example: For BTC/USD pair, amount is quoted in USD)
+client_order_id
+string 
+Client order ID set by the client for internal reference. It should be unique, but there are no additional constraints or checks guaranteed on the field by Bitstamp.
+margin_mode
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode. Required for derivatives markets.
+leverage
+string 
+Leverage rate. Required for derivatives markets.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/buy/instant/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/buy/instant/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/buy/instant/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+BuySellOrderResponseErrorResponseBuySellOrderResponse
+Copy
+{
+"subtype": "LIMIT",
+"id": "1234123412341234",
+"market": "BTC/USD",
+"datetime": "2022-01-31 14:43:15.796000",
+"type": "0",
+"price": "2211.00",
+"amount": "45.00000000",
+"client_order_id": "123456789",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50}
+Buy market order 
+Open a buy market order. By placing a market order you acknowledge that the execution of your order depends
+on the market conditions and that these conditions may be subject to sudden changes that cannot be
+foreseen. This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+Possible errors
+Reason
+Action
+Missing amount and/or price POST parameters
+Missing one or both parameters.
+'parameter': Enter a number. Use "." as a decimal point.
+'parameter' can only be number.
+Minimum order size is 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+Order value must be at least 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+You can only buy 'amount' 'currency'. Check your account balance for details.
+Account has less 'available_currency' than is required to make this order.
+Maximum market buy amount at the moment is 'amount' 'currency'. Please use limit order instead.
+The order book cannot fill this amount within 5% of the best price at the moment. Use a limit order instead.
+Order could not be placed.
+Order could not be placed (perhaps due to internal error or trade halt). Please retry placing order.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+subtype
+string
+ Enum: "MARKET" "STOP_LOSS" "TAKE_PROFIT" "TRAILING_STOP_LOSS" "TRAILING_TAKE_PROFIT"  
+Order subtype. (Derivatives only)
+amount
+number or null 
+Amount in base currency (Example: For BTC/USD pair, amount is quoted in BTC)
+client_order_id
+string 
+Client order ID set by the client for internal reference. It should be unique, but there are no additional constraints or checks guaranteed on the field by Bitstamp.
+margin_mode
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode. Required for derivatives markets.
+leverage
+string 
+Leverage rate. Required for derivatives markets.
+stop_price
+string <decimal>  
+When the stop price is reached, a stop order becomes a limit/market order. (Derivatives only)
+trigger
+string
+ Enum: "LAST_TRADED_PRICE" "INDEX_PRICE" "MARK_PRICE"  
+Trigger price type that stop price is matching or goes over a market price. (Derivatives only)
+activation_price
+string <decimal>  
+When the activation price is reached, a trailing order starts trailing the market price in favorable direction. (Derivatives only)
+trailing_delta
+integer 
+Trailing delta is the percentage of movement in the unfavorable direction from highest or lowest price. The range you can set is in BPS (5% equals 500) and should be between 1 to 2000. (Derivatives only)
+reduce_only
+boolean 
+A reduce-only order can only reduce your current position. (Derivatives only)
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/buy/market/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/buy/market/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/buy/market/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+BuySellOrderResponseErrorResponseBuySellOrderResponse
+Copy
+{
+"subtype": "LIMIT",
+"id": "1234123412341234",
+"market": "BTC/USD",
+"datetime": "2022-01-31 14:43:15.796000",
+"type": "0",
+"price": "2211.00",
+"amount": "45.00000000",
+"client_order_id": "123456789",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50}
+Sell limit order 
+Open a sell limit order. This call will be executed on the account (Sub or Main), to which the used API key
+is bound to.
+Possible errors
+Reason
+Action
+Missing amount and/or price POST parameters
+Missing one or both parameters.
+'parameter': Enter a number. Use "." as a decimal point.
+'parameter' can only be number.
+Minimum order size is 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+Order value must be at least 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+Price is more than 20% below market price.
+Order price must not exceed 20% of current price.
+You have only 'available_btc' BTC available. Check your account balance for details.
+Account has less 'available_btc' than is required to make this order.
+Buy if executed price must be lower than sell price.
+'limit_price' must be lower than 'price' parameter.
+Both limit_price and daily_order cannot be set.
+Only one of those parameters can be set.
+Order could not be placed.
+Order could not be placed (perhaps due to internal error or trade halt). Please retry placing order.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+subtype
+string
+ Enum: "LIMIT" "STOP_LOSS_LIMIT" "TAKE_PROFIT_LIMIT" "TRAILING_STOP_LOSS_LIMIT" "TRAILING_TAKE_PROFIT_LIMIT"  
+Order subtype. (Derivatives only)
+amount
+number or null  [ 1e-8 .. 92233720368 ]  
+Amount.
+price
+required
+number  [ 1e-8 .. 99999999.99999 ]  
+Price.
+limit_price
+number  [ 1e-8 .. 99999999.99999 ]  
+If the order gets executed, a new opposite order will be placed, with "limit_price" as its price.
+daily_order
+boolean 
+Opens limit order which will be canceled at 0:00 UTC unless it already has been executed.
+ioc_order
+boolean 
+An Immediate-Or-Cancel (IOC) order is an order that must be executed immediately. Any portion of an IOC order that cannot be filled immediately will be cancelled.
+fok_order
+boolean 
+A Fill-Or-Kill (FOK) order is an order that must be executed immediately in its entirety. If the order cannot be immediately executed in its entirety, it will be cancelled.
+moc_order
+boolean 
+A Maker-Or-Cancel (MOC) order is an order that ensures it is not fully or partially filled when placed. In case it would be, the order is cancelled.
+gtd_order
+boolean 
+A Good-Till-Date (GTD) lets you select an expiration time up until which the order will be open. Note that all GTD orders are cancelled at 00:00:00 UTC.
+expire_time
+integer 
+Unix timestamp in milliseconds. Required in case of GTD order.
+client_order_id
+string 
+Client order ID set by the client for internal reference. It should be unique, but there are no additional constraints or checks guaranteed on the field by Bitstamp.
+margin_mode
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode. Required for derivatives markets.
+leverage
+string 
+Leverage rate. Required for derivatives markets.
+stop_price
+string <decimal>  
+When the stop price is reached, a stop order becomes a limit/market order. (Derivatives only)
+trigger
+string
+ Enum: "LAST_TRADED_PRICE" "INDEX_PRICE" "MARK_PRICE"  
+Trigger price type that stop price is matching or goes over a market price. (Derivatives only)
+activation_price
+string <decimal>  
+When the activation price is reached, a trailing order starts trailing the market price in favorable direction. (Derivatives only)
+trailing_delta
+integer 
+Trailing delta is the percentage of movement in the unfavorable direction from highest or lowest price. The range you can set is in BPS (5% equals 500) and should be between 1 to 2000. (Derivatives only)
+reduce_only
+boolean 
+A reduce-only order can only reduce your current position. (Derivatives only)
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/sell/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/sell/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/sell/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+BuySellOrderResponseErrorResponseBuySellOrderResponse
+Copy
+{
+"subtype": "LIMIT",
+"id": "1234123412341234",
+"market": "BTC/USD",
+"datetime": "2022-01-31 14:43:15.796000",
+"type": "0",
+"price": "2211.00",
+"amount": "45.00000000",
+"client_order_id": "123456789",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50}
+Sell instant order 
+Open an instant sell order. By placing an instant order you acknowledge that the execution of your order
+depends on the market conditions and that these conditions may be subject to sudden changes that cannot be
+foreseen. This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+Possible errors
+Reason
+Action
+Missing amount and/or price POST parameters
+Missing one or both parameters.
+'parameter': Enter a number. Use "." as a decimal point.
+'parameter' can only be number.
+Minimum order size is 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+Order value must be at least 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+You can only sell 'amount' 'currency'. Check your account balance for details.
+Account has less 'available_currency' than is required to make this order.
+Maximum instant/market sell amount at the moment is 'amount' 'currency'. Please use limit order instead. (instant on spot, market on perpetual markets)
+The order book cannot fill this amount within 5% of the best price at the moment. Use a limit order instead.
+Order could not be placed.
+Order could not be placed (perhaps due to internal error or trade halt). Please retry placing order.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+amount
+required
+number 
+Amount in base currency (Example: For BTC/USD pair, amount is quoted in BTC)
+amount_in_counter
+boolean 
+(Optional) Instant sell orders allow you to sell an amount of the base currency determined by the value of it in the counter currency. Amount_in_counter sets the amount parameter to refer to the counter currency instead of the base currency of the selected market.
+client_order_id
+string 
+Client order ID set by the client for internal reference. It should be unique, but there are no additional constraints or checks guaranteed on the field by Bitstamp.
+margin_mode
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode. (Derivatives only)
+leverage
+string 
+Leverage rate. (Derivatives only)
+reduce_only
+boolean 
+A reduce-only order can only reduce your current position. Can not be set to True when using amount_in_counter. (Derivatives only)
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/sell/instant/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/sell/instant/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/sell/instant/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+BuySellOrderResponseErrorResponseBuySellOrderResponse
+Copy
+{
+"subtype": "LIMIT",
+"id": "1234123412341234",
+"market": "BTC/USD",
+"datetime": "2022-01-31 14:43:15.796000",
+"type": "0",
+"price": "2211.00",
+"amount": "45.00000000",
+"client_order_id": "123456789",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50}
+Sell market order 
+Open a sell market order. By placing a market order you acknowledge that the execution of your order depends
+on the market conditions and that these conditions may be subject to sudden changes that cannot be
+foreseen. This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+Possible errors
+Reason
+Action
+Missing amount and/or price POST parameters
+Missing one or both parameters.
+'parameter': Enter a number. Use "." as a decimal point.
+'parameter' can only be number.
+Minimum order size is 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+Order value must be at least 10 USD / 10 EUR / 10 GBP / 10 USDT / 10 USDC / 10 PAX / 10 GUSD / 0.0002 BTC / 0.002 ETH
+You can only sell 'amount' 'currency'. Check your account balance for details.
+Account has less 'available_currency' than is required to make this order.
+No buy orders for currency pair 'currency_pair'
+The buy side of the orderbook for 'currency_pair' is empty, therefore a market sell order cannot be placed.
+Maximum market sell amount at the moment is 'amount' 'currency'. Please use limit order instead.
+The order book cannot fill this amount within 5% of the best price at the moment. Use a limit order instead.
+Order could not be placed.
+Order could not be placed (perhaps due to internal error or trade halt). Please retry placing order.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+subtype
+string
+ Enum: "MARKET" "STOP_LOSS" "TAKE_PROFIT" "TRAILING_STOP_LOSS" "TRAILING_TAKE_PROFIT"  
+Order subtype. (Derivatives only)
+amount
+number or null 
+Amount in base currency (Example: For BTC/USD pair, amount is quoted in BTC)
+client_order_id
+string 
+Client order ID set by the client for internal reference. It should be unique, but there are no additional constraints or checks guaranteed on the field by Bitstamp.
+margin_mode
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode. Required for derivatives markets.
+leverage
+string 
+Leverage rate. Required for derivatives markets.
+stop_price
+string <decimal>  
+When the stop price is reached, a stop order becomes a limit/market order. (Derivatives only)
+trigger
+string
+ Enum: "LAST_TRADED_PRICE" "INDEX_PRICE" "MARK_PRICE"  
+Trigger price type that stop price is matching or goes over a market price. (Derivatives only)
+activation_price
+string <decimal>  
+When the activation price is reached, a trailing order starts trailing the market price in favorable direction. (Derivatives only)
+trailing_delta
+integer 
+Trailing delta is the percentage of movement in the unfavorable direction from highest or lowest price. The range you can set is in BPS (5% equals 500) and should be between 1 to 2000. (Derivatives only)
+reduce_only
+boolean 
+A reduce-only order can only reduce your current position. (Derivatives only)
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/sell/market/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/sell/market/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/sell/market/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+BuySellOrderResponseErrorResponseBuySellOrderResponse
+Copy
+{
+"subtype": "LIMIT",
+"id": "1234123412341234",
+"market": "BTC/USD",
+"datetime": "2022-01-31 14:43:15.796000",
+"type": "0",
+"price": "2211.00",
+"amount": "45.00000000",
+"client_order_id": "123456789",
+"margin_mode": "ISOLATED",
+"leverage": "3.1",
+"stop_price": "10.123",
+"trigger": "LAST_TRADED_PRICE",
+"activation_price": "10.123",
+"trailing_delta": 50}
+Cancel order 
+Cancel an order. This call will be executed on the account (Sub or Main), to which the used API key is
+bound to.
+Possible errors
+Reason
+Action
+Missing id POST param.
+Id parameter missing.
+Invalid id POST param.
+Id parameter must be a positive integer.
+Invalid client_cancel_id POST param.
+client_cancel_id parameter can contain at most 180 characters.
+Invalid client_order_id POST param.
+client_order_id parameter can contain at most 180 characters.
+Order not found
+Order with that id was not found in orderbook. Order might already be filled or canceled. Please check order status.
+Order cancellation failed due to internal error. Please try again.
+Please retry cancelling order.
+Order cancelattion failed due to trade halt.
+You can cancel order after trade halt is lifted.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+id
+string 
+Order ID.
+client_order_id
+string 
+Client Order ID.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/cancel_order/
+Production server
+https://www.bitstamp.net/api/v2/cancel_order/
+Test server
+https://sandbox.bitstamp.net/api/v2/cancel_order/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+CancelOrderResponseSimpleErrorResponseErrorResponseStatusValuesCancelOrderResponse
+Copy
+{
+"id": 1453282316578816,
+"amount": "0.02035278",
+"price": "2100.45",
+"type": 0,
+"market": "BTC/USD",
+"status": "Canceled"}
+Cancel all orders 
+Cancel all open orders. This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/cancel_all_orders/
+Production server
+https://www.bitstamp.net/api/v2/cancel_all_orders/
+Test server
+https://sandbox.bitstamp.net/api/v2/cancel_all_orders/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"canceled": [
+{
+"id": 1453282316578816,
+"amount": "0.02035278",
+"price": "2100.45",
+"type": 0,
+"currency_pair": "BTC/USD",
+"market": "BTC/USD"}],
+"success": true}
+Cancel all orders for market 
+Cancel all open orders for a market. This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/cancel_all_orders/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/cancel_all_orders/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/cancel_all_orders/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"canceled": [
+{
+"id": 1453282316578816,
+"amount": "0.02035278",
+"price": "2100.45",
+"type": 0,
+"currency_pair": "BTC/USD",
+"market": "BTC/USD"}],
+"success": true}
+Replace order 
+Replace an existing order with a new one by atomically canceling the existing order and placing
+a new order with updated price and/or amount. This call will be executed on the account (Sub or Main),
+to which the used API key is bound to.
+Order Identification: You must provide either id (order ID) or orig_client_order_id to identify
+the order to be replaced.
+Required Parameters:
+amount: New order amount (decimal, min: 0.00000001, max: 92233720368)
+price: New order price (decimal, min: 0.00000001, max: 99999999.99999)
+Either id or orig_client_order_id
+Optional Parameters:
+client_order_id: Client-specified ID for the new order (max 180 characters)
+Possible errors
+Error
+Description
+Missing id POST param.
+Neither id nor orig_client_order_id parameter provided.
+Invalid id POST param.
+The id parameter must be a positive integer.
+Invalid orig_client_order_id POST param.
+The orig_client_order_id parameter exceeds 180 characters.
+Invalid client_order_id POST param.
+The client_order_id parameter exceeds 180 characters.
+Enter a number. Use "." as a decimal point.
+Invalid amount or price format.
+The minimum allowed amount is 0.00000001.
+The amount is below the minimum threshold.
+The maximum allowed amount is 92233720368.
+The amount exceeds the maximum threshold.
+The minimum allowed price is 0.00000001.
+The price is below the minimum threshold.
+The maximum allowed price is 99999999.99999.
+The price exceeds the maximum threshold.
+Order not found
+Order with that id was not found in orderbook. Order might already be filled or canceled.
+No permission found
+API key lacks required permissions (cancel_order and buy/sell based on order type).
+Insufficient balance
+User does not have sufficient balance to increase the order size.
+Order replacement failed due to trade halt.
+Trading is currently halted. Try again after trade halt is lifted.
+Provided client_order_id already exists.
+The specified client_order_id is already in use.
+Modification rejected: leverage, margin_mode, and reduce_only fields cannot be updated once the order is created
+Perpetuals only: Cannot modify leverage, margin_mode, or reduce_only after order creation.
+Order replacement failed due to internal error. Please try again.
+Internal error occurred. Retry the request.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+id
+string 
+Order ID.
+orig_client_order_id
+string 
+Original client Order ID of the order being replaced.
+client_order_id
+string 
+Client Order ID of the new (updated) order.
+amount
+required
+number  [ 1e-8 .. 92233720368 ]  
+Amount.
+price
+required
+number  [ 1e-8 .. 99999999.99999 ]  
+Price.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/replace_order/
+Production server
+https://www.bitstamp.net/api/v2/replace_order/
+Test server
+https://sandbox.bitstamp.net/api/v2/replace_order/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+ReplaceOrderResponseSimpleErrorResponseErrorResponseReplaceOrderResponse
+Copy
+{
+"order_id": 1453282316578816,
+"order_type": "0",
+"market": "BTC/USD",
+"amount": "0.02035278",
+"price": "2100.45",
+"datetime": "2025-10-17T14:23:01.725000Z",
+"orig_order_id": 1453282316578816,
+"orig_client_order_id": "my-original-order-123",
+"status": "Open"}
+Trading markets 
+Returns all markets that can be traded on selected account.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+Responses
+200 
+Get operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+get/api/v2/my_markets/
+Production server
+https://www.bitstamp.net/api/v2/my_markets/
+Test server
+https://sandbox.bitstamp.net/api/v2/my_markets/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"name": "BTC/USD",
+"url_symbol": "btcusd"}]
+Max buy/sell order amount 
+Returns max buy/sell order amount for given parameters.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned max amount, amount currency, value and value currency for given params.
+400
+API5502
+Something went wrong, try again later.
+400
+API5503
+Unknown order type.
+400
+API5504
+Selected market is not supported.
+400
+API5505
+Invalid arguments.
+400
+API5506
+Trade account does not support derivatives.
+400
+400.002
+Request rejected due to exceeded rate limit.
+400
+500.003
+Unknown error while processing order.
+400
+500.025
+Insufficient order book liquidity to price this order.
+Request Body schema: application/json
+market
+required
+string 
+Market name.
+margin_mode
+required
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode.
+leverage
+required
+number  [ 1 .. 25 ]  
+Leverage.
+order_type
+required
+string
+ Enum: "LIMIT" "MARKET" "INSTANT" "CASH" "STOP_LOSS" "TAKE_PROFIT" "STOP_LOSS_LIMIT" "TAKE_PROFIT_LIMIT" "TRAILING_STOP_LOSS" "TRAILING_TAKE_PROFIT" "TRAILING_STOP_LOSS_LIMIT" "TRAILING_TAKE_PROFIT_LIMIT"  
+Order type.
+side
+required
+string
+ Enum: "BUY" "SELL"  
+Order side.
+price
+number 
+Order limit price.
+stop_price
+number  >= 0  
+Stop price for Stop Loss, Take Profit, Stop Loss Limit and Take Profit Limit orders.
+activation_price
+number  >= 0  
+Activation price for trailing orders.
+trailing_delta
+integer  [ 1 .. 2000 ]  
+Trailing delta for trailing orders.
+additional_collateral
+object 
+Dictionary of additional collateral to take into account when estimating max buy/sell. Keys should be supported collateral currencies, like {"BTC": "1.01"}.
+Responses
+200 
+Post operation
+400 
+RequestError | Provided data is invalid.
+post/api/v2/get_max_order_amount/
+Production server
+https://www.bitstamp.net/api/v2/get_max_order_amount/
+Test server
+https://sandbox.bitstamp.net/api/v2/get_max_order_amount/
+ Request samples 
+Payload
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"market": "BTC/USD-PERP",
+"margin_mode": "ISOLATED",
+"leverage": "3.00",
+"order_type": "LIMIT",
+"side": "BUY",
+"price": "123.45",
+"stop_price": "45000",
+"activation_price": "32000",
+"trailing_delta": "500",
+"additional_collateral": {
+"BTC": "1.01",
+"USD": "120.00"}}
+ Response samples 
+200
+400
+Content type
+application/json
+Copy
+{
+"maximum_order_amount": "string",
+"maximum_order_value": "string",
+"maximum_order_amount_currency": "string",
+"maximum_order_value_currency": "string"}
+Derivatives
+Collection of endpoints that return derivatives info.
+Margin Tiers 
+Returns a list of Margin Tiers for each Market
+Responses
+200 
+Get operation
+get/api/v2/margin_tiers/
+Production server
+https://www.bitstamp.net/api/v2/margin_tiers/
+Test server
+https://sandbox.bitstamp.net/api/v2/margin_tiers/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"market": "BTC/USD-PERP",
+"tiers": [
+{
+"tier": "1",
+"size_limit_low": "0",
+"size_limit_high": "10000000",
+"max_leverage": "10",
+"initial_margin_rate": "10",
+"maintenance_margin_rate": "5",
+"close_out_margin_rate": "5",
+"initial_margin_previous_level_max": "5000",
+"maintenance_margin_previous_level_max": "2500",
+"close_out_margin_previous_level_max": "5000"}]}]
+Market hours 
+Returns the index publishing schedule for all markets with index publishing schedules for the next 30 days.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned the index publishing schedules for all applicable markets.
+400
+Market hours could not be fetched at this time; try again later.
+Responses
+200 
+Get operation
+400 
+RequestError
+get/api/v2/derivatives/market_hours/
+Production server
+https://www.bitstamp.net/api/v2/derivatives/market_hours/
+Test server
+https://sandbox.bitstamp.net/api/v2/derivatives/market_hours/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"market": "GOLD/USD-PERP",
+"trading_hours": "24/7",
+"reference_index_publishing_hours": {
+"is_reference_index_publishing": true,
+"current_open": "2026-04-27T13:30:00+00:00",
+"current_close": "2026-05-01T20:00:00+00:00",
+"next_open": "2026-05-04T13:30:00+00:00",
+"next_close": "2026-05-08T20:00:00+00:00",
+"schedule": [
+{
+"start": "2026-04-27T13:30:00+00:00",
+"end": "2026-05-01T20:00:00+00:00",
+"type": "OPEN_HOURS"}]}}]
+Market hours for market 
+Returns the index publishing schedule for the requested market for the next 30 days.
+Schedules for markets that don't follow an index publishing schedule are not returned.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned the index publishing schedule for the requested market.
+400
+Market hours could not be fetched at this time; try again later.
+404
+Market not found, or the market has no index publishing schedule.
+path Parameters
+market_symbol
+required
+string[a-z0-9\-]+ 
+Responses
+200 
+Get operation
+400 
+RequestError
+get/api/v2/derivatives/market_hours/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/derivatives/market_hours/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/derivatives/market_hours/{market_symbol}/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"market": "GOLD/USD-PERP",
+"trading_hours": "24/7",
+"reference_index_publishing_hours": {
+"is_reference_index_publishing": true,
+"current_open": "2026-04-27T13:30:00+00:00",
+"current_close": "2026-05-01T20:00:00+00:00",
+"next_open": "2026-05-04T13:30:00+00:00",
+"next_close": "2026-05-08T20:00:00+00:00",
+"schedule": [
+{
+"start": "2026-04-27T13:30:00+00:00",
+"end": "2026-05-01T20:00:00+00:00",
+"type": "OPEN_HOURS"}]}}
+Open positions list 
+Returns open positions list
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned open positions.
+400
+API5506
+Trade account does not support derivatives.
+400
+API5507
+Missing trade account and user params.
+400
+400.007
+Market not found for corresponding request.
+Responses
+200 
+Get operation
+get/api/v2/open_positions/
+Production server
+https://www.bitstamp.net/api/v2/open_positions/
+Test server
+https://sandbox.bitstamp.net/api/v2/open_positions/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": "1234567890",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"margin_mode": "ISOLATED",
+"settlement_currency": "USD",
+"entry_price": "20000.00",
+"pnl_percentage": "20.00",
+"pnl_realized": "-200.00",
+"pnl_settled_since_inception": "-200.00",
+"leverage": "3.00",
+"pnl": "-200.00",
+"cumulative_price_pnl": "122.22",
+"cumulative_trading_fees": "0.1",
+"cumulative_liquidation_fees": "2.5",
+"cumulative_funding": "50.25",
+"cumulative_socialized_loss": "-17.23",
+"size": "3.00",
+"pnl_unrealized": "-200.00",
+"pnl_in_settlement": "122.12",
+"implied_leverage": "3.00",
+"initial_margin": "1012.12",
+"initial_margin_ratio": "3.00",
+"current_margin": "1012.12",
+"collateral_reserved": "1000.12",
+"maintenance_margin": "1012.12",
+"maintenance_margin_ratio": "3.12",
+"estimated_liquidation_price": "200.00",
+"estimated_closing_fee_amount": "3.12",
+"mark_price": "3.00",
+"current_value": "3.00",
+"entry_value": "3.00",
+"strike_price": "3.00",
+"side": "SHORT",
+"margin_tier": "1"}]
+Open positions list by market 
+Returns open positions list by market
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned open positions for given market.
+400
+API5504
+Selected market is not supported.
+400
+API5506
+Trade account does not support derivatives.
+400
+400.007
+Market not found for corresponding request.
+path Parameters
+market_symbol
+required
+string[a-z0-9\-]+ 
+Responses
+200 
+Get operation
+400 
+NotFoundError | InvalidMarketTypeError
+get/api/v2/open_positions/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/open_positions/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/open_positions/{market_symbol}/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": "1234567890",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"margin_mode": "ISOLATED",
+"settlement_currency": "USD",
+"entry_price": "20000.00",
+"pnl_percentage": "20.00",
+"pnl_realized": "-200.00",
+"pnl_settled_since_inception": "-200.00",
+"leverage": "3.00",
+"pnl": "-200.00",
+"cumulative_price_pnl": "122.22",
+"cumulative_trading_fees": "0.1",
+"cumulative_liquidation_fees": "2.5",
+"cumulative_funding": "50.25",
+"cumulative_socialized_loss": "-17.23",
+"size": "3.00",
+"pnl_unrealized": "-200.00",
+"pnl_in_settlement": "122.12",
+"implied_leverage": "3.00",
+"initial_margin": "1012.12",
+"initial_margin_ratio": "3.00",
+"current_margin": "1012.12",
+"collateral_reserved": "1000.12",
+"maintenance_margin": "1012.12",
+"maintenance_margin_ratio": "3.12",
+"estimated_liquidation_price": "200.00",
+"estimated_closing_fee_amount": "3.12",
+"mark_price": "3.00",
+"current_value": "3.00",
+"entry_value": "3.00",
+"strike_price": "3.00",
+"side": "SHORT",
+"margin_tier": "1"}]
+Position status 
+Returns the position's status and metadata. This call will be executed on the trade account, to which the
+used API key is bound to.
+path Parameters
+position_id
+required
+string\d+ 
+Responses
+200 
+Get operation
+get/api/v2/position_status/{position_id}/
+Production server
+https://www.bitstamp.net/api/v2/position_status/{position_id}/
+Test server
+https://sandbox.bitstamp.net/api/v2/position_status/{position_id}/
+ Response samples 
+200
+Content type
+application/json
+Copy
+{
+"id": "1234567890",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"margin_mode": "ISOLATED",
+"settlement_currency": "USD",
+"entry_price": "20000.00",
+"pnl_percentage": "20.00",
+"pnl_realized": "-200.00",
+"pnl_settled_since_inception": "-200.00",
+"leverage": "3.00",
+"pnl": "-200.00",
+"cumulative_price_pnl": "122.22",
+"cumulative_trading_fees": "0.1",
+"cumulative_liquidation_fees": "2.5",
+"cumulative_funding": "50.25",
+"cumulative_socialized_loss": "-17.23",
+"pnl_in_settlement": "122.12",
+"time_opened": "1643643584684047",
+"status": "OPEN",
+"margin_tier": "1",
+"side": "SHORT",
+"size": "3.00",
+"pnl_unrealized": "-200.00",
+"implied_leverage": "3.00",
+"initial_margin": "1012.12",
+"initial_margin_ratio": "3.00",
+"current_margin": "1012.12",
+"collateral_reserved": "1000.12",
+"maintenance_margin": "1012.12",
+"maintenance_margin_ratio": "3.12",
+"estimated_liquidation_price": "200.00",
+"estimated_closing_fee_amount": "3.12",
+"mark_price": "3.00",
+"current_value": "3.00",
+"entry_value": "3.00",
+"strike_price": "3.00",
+"exit_price": "string",
+"settlement_price": "string",
+"amount_delta": "string",
+"time_closed": "string"}
+Positions history list 
+Returns positions history list
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned positions history.
+400
+API5506
+Trade account does not support derivatives.
+400
+API5507
+Missing trade account and user params.
+503
+Service currently unavailable. Try again later.
+query Parameters
+offset
+string 
+ Example:  offset=0
+(Optional) Skip that many records before returning results (default: 0, maximum: 200000). If you need to export older history contact support or use a combination of limit and since_id parameters.
+limit
+string 
+ Example:  limit=100
+(Optional) Limit result to that many records (default: 100; maximum: 1000).
+since_id
+string 
+ Example:  since_id=1
+(Optional) Show only records from specified id. If since_id parameter is used, limit parameter is set to 1000.
+sort
+string
+ Enum: "asc" "desc"  
+ Example:  sort=desc
+Sorting order: asc - ascending; desc - descending (default: desc).
+Responses
+200 
+Get operation
+get/api/v2/position_history/
+Production server
+https://www.bitstamp.net/api/v2/position_history/
+Test server
+https://sandbox.bitstamp.net/api/v2/position_history/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": "1234567890",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"margin_mode": "ISOLATED",
+"pnl_currency": "USD",
+"entry_price": "20000.00",
+"pnl_percentage": "20.00",
+"pnl_realized": "-200.00",
+"pnl_settled": "-200.00",
+"leverage": "3.00",
+"pnl": "-200.00",
+"cumulative_price_pnl": "122.22",
+"cumulative_trading_fees": "0.1",
+"cumulative_liquidation_fees": "2.5",
+"cumulative_funding": "50.25",
+"cumulative_socialized_loss": "-17.23",
+"amount_delta": "20000.00",
+"time_opened": "1643643584684047",
+"time_closed": "1712143108684047",
+"status": "SETTLED",
+"exit_price": "20000.00",
+"settlement_price": "20000.00"}]
+Positions history list by market 
+Returns positions history list by market
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned positions history for given market.
+400
+API5504
+Selected market is not supported.
+400
+API5506
+Trade account does not support derivatives.
+400
+API5507
+Missing trade account and user params.
+404
+400.007
+Market not found for corresponding request.
+503
+Service currently unavailable. Try again later.
+path Parameters
+market_symbol
+required
+string[a-z0-9\-]+ 
+query Parameters
+offset
+string 
+ Example:  offset=0
+(Optional) Skip that many records before returning results (default: 0, maximum: 200000). If you need to export older history contact support or use a combination of limit and since_id parameters.
+limit
+string 
+ Example:  limit=100
+(Optional) Limit result to that many records (default: 100; maximum: 1000).
+since_id
+string 
+ Example:  since_id=1
+(Optional) Show only records from specified id. If since_id parameter is used, limit parameter is set to 1000.
+sort
+string
+ Enum: "asc" "desc"  
+ Example:  sort=desc
+Sorting order: asc - ascending; desc - descending (default: desc).
+Responses
+200 
+Get operation
+400 
+NotFoundError | InvalidMarketTypeError
+get/api/v2/position_history/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/position_history/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/position_history/{market_symbol}/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": "1234567890",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"margin_mode": "ISOLATED",
+"pnl_currency": "USD",
+"entry_price": "20000.00",
+"pnl_percentage": "20.00",
+"pnl_realized": "-200.00",
+"pnl_settled": "-200.00",
+"leverage": "3.00",
+"pnl": "-200.00",
+"cumulative_price_pnl": "122.22",
+"cumulative_trading_fees": "0.1",
+"cumulative_liquidation_fees": "2.5",
+"cumulative_funding": "50.25",
+"cumulative_socialized_loss": "-17.23",
+"amount_delta": "20000.00",
+"time_opened": "1643643584684047",
+"time_closed": "1712143108684047",
+"status": "SETTLED",
+"exit_price": "20000.00",
+"settlement_price": "20000.00"}]
+Close positions 
+Closes positions corresponding to the inputs and returns 2 lists,
+one containing closed positions and another containing positions which failed to close.
+The below table defines the HTTP Status codes that this API may return
+Status Code
+Response Code
+Reason
+200
+Returned 2 lists, one containing closed positions with data and another containing positions with data which failed to close.
+200
+400.043
+No positions present
+400
+API5504
+Selected market is not supported.
+400
+API5505
+Invalid arguments.
+400
+API5506
+Trade account does not support derivatives.
+400
+400.002
+Request rejected due to exceeded rate limit.
+400
+500.001
+Unknown server error.
+400
+500.003
+Unknown error while processing order.
+400
+500.009
+Order book is currently unavailable.
+400
+500.013
+Unknown matching engine error.
+400
+500.016
+Your request timed out. Check order status using order_id.
+Request Body schema: application/json
+market
+string 
+Market name.
+margin_mode
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode.
+order_type
+required
+string
+ Value: "MARKET"  
+Order type.
+Responses
+200 
+Post operation
+400 
+Provided data is invalid.
+post/api/v2/close_positions/
+Production server
+https://www.bitstamp.net/api/v2/close_positions/
+Test server
+https://sandbox.bitstamp.net/api/v2/close_positions/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"market": "BTC/USD-PERP",
+"margin_mode": "ISOLATED",
+"order_type": "MARKET"}
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"closed": [
+{
+"id": "1234567890",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"margin_mode": "ISOLATED",
+"pnl_currency": "USD",
+"entry_price": "20000.00",
+"pnl_percentage": "20.00",
+"pnl_realized": "-200.00",
+"pnl_settled": "-200.00",
+"leverage": "3.00",
+"pnl": "-200.00",
+"cumulative_price_pnl": "122.22",
+"cumulative_trading_fees": "0.1",
+"cumulative_liquidation_fees": "2.5",
+"cumulative_funding": "50.25",
+"cumulative_socialized_loss": "-17.23",
+"amount_delta": "20000.00",
+"time_opened": "1643643584684047",
+"time_closed": "1712143108684047",
+"status": "SETTLED",
+"exit_price": "20000.00",
+"settlement_price": "20000.00",
+"closing_fee_amount": "3.12"}],
+"failed": [
+{
+"id": "1234567890",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"margin_mode": "ISOLATED",
+"pnl_currency": "USD",
+"entry_price": "20000.00",
+"pnl_percentage": "20.00",
+"pnl_realized": "-200.00",
+"pnl_settled": "-200.00",
+"leverage": "3.00",
+"pnl": "-200.00",
+"cumulative_price_pnl": "122.22",
+"cumulative_trading_fees": "0.1",
+"cumulative_liquidation_fees": "2.5",
+"cumulative_funding": "50.25",
+"cumulative_socialized_loss": "-17.23",
+"amount_delta": "20000.00",
+"time_opened": "1643643584684047",
+"time_closed": "1712143108684047",
+"status": "SETTLED",
+"exit_price": "20000.00",
+"settlement_price": "20000.00",
+"closing_fee_amount": "3.12"}]}
+Close position 
+Closes position based on position id and returns details of the closed position.
+The below table defines the HTTP Status codes that this API may return
+Status Code
+Response Code
+Reason
+200
+Returned closed position data.
+200
+400.043
+No positions present.
+400
+API5505
+Invalid arguments.
+400
+400.002
+Request rejected due to exceeded rate limit.
+400
+400.037
+Maximum close amount at the moment is 'amount' 'currency'. Please use limit order instead. The order book cannot fill the position within 5% of the best price at the moment.
+400
+400.076
+Failed to close position due to order size limitations. You should close this position by placing orders instead. See Markets for order size limits.
+400
+500.001
+Unknown server error.
+400
+500.003
+Unknown error while processing order.
+400
+500.009
+Order book is currently unavailable.
+400
+500.013
+Unknown matching engine error.
+400
+500.016
+Your request timed out. Check order status using order_id.
+403
+403.004
+Trading is blocked for user.
+Request Body schema: application/json
+position_id
+required
+string 
+Position id.
+Responses
+200 
+Post operation
+400 
+PositionNotFound | NoPositionsPresentException | Provided data is invalid.
+post/api/v2/close_position/
+Production server
+https://www.bitstamp.net/api/v2/close_position/
+Test server
+https://sandbox.bitstamp.net/api/v2/close_position/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"position_id": "1234567890"}
+ Response samples 
+200
+400
+Content type
+application/json
+Copy
+{
+"id": "1234567890",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"margin_mode": "ISOLATED",
+"pnl_currency": "USD",
+"entry_price": "20000.00",
+"pnl_percentage": "20.00",
+"pnl_realized": "-200.00",
+"pnl_settled": "-200.00",
+"leverage": "3.00",
+"pnl": "-200.00",
+"cumulative_price_pnl": "122.22",
+"cumulative_trading_fees": "0.1",
+"cumulative_liquidation_fees": "2.5",
+"cumulative_funding": "50.25",
+"cumulative_socialized_loss": "-17.23",
+"amount_delta": "20000.00",
+"time_opened": "1643643584684047",
+"time_closed": "1712143108684047",
+"status": "SETTLED",
+"exit_price": "20000.00",
+"settlement_price": "20000.00",
+"closing_fee_amount": "3.12"}
+Position settlement transaction list 
+Returns position settlement transaction list
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned position settlement transactions.
+400
+API5506
+Trade account does not support derivatives.
+503
+Service currently unavailable. Try again later.
+query Parameters
+offset
+string 
+ Example:  offset=0
+(Optional) Skip that many records before returning results (default: 0, maximum: 200000). If you need to export older history contact support or use a combination of limit and since_id parameters.
+limit
+string 
+ Example:  limit=100
+(Optional) Limit result to that many records (default: 100; maximum: 1000).
+since_id
+string 
+ Example:  since_id=1
+(Optional) Show only records from specified id. If since_id parameter is used, limit parameter is set to 1000.
+sort
+string
+ Enum: "asc" "desc"  
+ Example:  sort=desc
+Sorting order: asc - ascending; desc - descending (default: desc).
+since_timestamp
+string 
+ Example:  since_timestamp=1644406050
+(Optional) Show only settlement transactions from unix timestamp (for max 30 days old).
+until_timestamp
+string 
+ Example:  until_timestamp=1644406050
+(Optional) Show only settlement transactions to unix timestamp (for max 30 days old).
+Responses
+200 
+Get operation
+400 
+ValidationError
+get/api/v2/position_settlement_transactions/
+Production server
+https://www.bitstamp.net/api/v2/position_settlement_transactions/
+Test server
+https://sandbox.bitstamp.net/api/v2/position_settlement_transactions/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"transaction_id": "123123",
+"position_id": "123123",
+"settlement_time": 123123123,
+"settlement_type": "PERIODIC",
+"settlement_price": "20.00",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"pnl_currency": "USD",
+"pnl_settled": "-200.00",
+"pnl_component_price": "-200.00",
+"pnl_component_fees": "-200.00",
+"pnl_component_funding": "-200.00",
+"pnl_component_socialized_loss": "-200.00",
+"margin_mode": "ISOLATED",
+"size": "3.00",
+"strike_price": "20000.00",
+"fees_component_trading": "50.00",
+"fees_component_liquidation": "50.00"}]
+Position settlement transaction list by market transaction 
+Returns position settlement transaction list by market transaction
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned position settlement transactions.
+400
+API5506
+Trade account does not support derivatives.
+503
+Service currently unavailable. Try again later.
+path Parameters
+transaction_id
+required
+string\d+ 
+query Parameters
+offset
+string 
+ Example:  offset=0
+(Optional) Skip that many records before returning results (default: 0, maximum: 200000). If you need to export older history contact support or use a combination of limit and since_id parameters.
+limit
+string 
+ Example:  limit=100
+(Optional) Limit result to that many records (default: 100; maximum: 1000).
+since_id
+string 
+ Example:  since_id=1
+(Optional) Show only records from specified id. If since_id parameter is used, limit parameter is set to 1000.
+sort
+string
+ Enum: "asc" "desc"  
+ Example:  sort=desc
+Sorting order: asc - ascending; desc - descending (default: desc).
+since_timestamp
+string 
+ Example:  since_timestamp=1644406050
+(Optional) Show only settlement transactions from unix timestamp (for max 30 days old).
+until_timestamp
+string 
+ Example:  until_timestamp=1644406050
+(Optional) Show only settlement transactions to unix timestamp (for max 30 days old).
+Responses
+200 
+Get operation
+get/api/v2/position_settlement_transactions/{transaction_id}/
+Production server
+https://www.bitstamp.net/api/v2/position_settlement_transactions/{transaction_id}/
+Test server
+https://sandbox.bitstamp.net/api/v2/position_settlement_transactions/{transaction_id}/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"transaction_id": "123123",
+"position_id": "123123",
+"settlement_time": 123123123,
+"settlement_type": "PERIODIC",
+"settlement_price": "20.00",
+"market": "BTC/USD-PERP",
+"market_type": "PERPETUAL",
+"pnl_currency": "USD",
+"pnl_settled": "-200.00",
+"pnl_component_price": "-200.00",
+"pnl_component_fees": "-200.00",
+"pnl_component_funding": "-200.00",
+"pnl_component_socialized_loss": "-200.00",
+"margin_mode": "ISOLATED",
+"size": "3.00",
+"strike_price": "20000.00",
+"fees_component_trading": "50.00",
+"fees_component_liquidation": "50.00"}]
+Derivatives Trade history 
+Returns derivatives trade history
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned derivatives trade history for.
+400
+API5501
+One of "market" or "order_id" parameter is required in request.
+400
+API5502
+Something went wrong, try again later.
+503
+Service currently unavailable. Try again later.
+query Parameters
+limit
+string 
+ Example:  limit=100
+(Optional) Limit result to that many records (default: 100; maximum: 1000).
+sort
+string
+ Enum: "asc" "desc"  
+ Example:  sort=desc
+Sorting order: asc - ascending; desc - descending (default: desc).
+order_id
+string 
+ Example:  order_id=1234123412341234
+Order ID.
+since_timestamp
+integer 
+ Example:  since_timestamp=1644406050
+(Optional) Show only trades from unix timestamp.
+until_timestamp
+integer 
+ Example:  until_timestamp=1644406050
+Show only trades to unix timestamp.
+after_id
+string 
+ Example:  after_id=1
+(Optional) Show only records from specified id. If after_id parameter is used, limit parameter is set to 1000.
+Responses
+200 
+Get operation
+400 
+ValidationError
+get/api/v2/trade_history/
+Production server
+https://www.bitstamp.net/api/v2/trade_history/
+Test server
+https://sandbox.bitstamp.net/api/v2/trade_history/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"trade_id": "1234123412341234",
+"order_id": "1234123412341235",
+"self_trade_order_id": "1234123412341236",
+"position_id": "987654321",
+"self_trade_position_id": "987654322",
+"datetime": "2022-03-01 10:54:53.849000",
+"fee": "0.62563",
+"liquidation_fee": "0.5",
+"fee_currency": "USD",
+"market": "BTC/USD",
+"margin_mode": "ISOLATED",
+"leverage": "1.90",
+"side": "BUY",
+"type": "TRADE",
+"self_trade_type": "TRADE",
+"price": "100.00",
+"amount": "0.5",
+"trade_uti": "4851007IRIW87EC5H6978f171f98ee8973c09fecb910a08d173f"}]
+Derivatives trade history for market 
+Returns derivatives trade history for requested market
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned derivatives trade history for given market.
+400
+API5501
+One of "market" or "order_id" parameter is required in request.
+400
+API5502
+Something went wrong, try again later.
+400
+API5503
+Unknown order type.
+400
+400.007
+Market not found for corresponding request.
+503
+Service currently unavailable. Try again later.
+path Parameters
+market_symbol
+required
+string[a-z0-9\-]+ 
+query Parameters
+limit
+string 
+ Example:  limit=100
+(Optional) Limit result to that many records (default: 100; maximum: 1000).
+sort
+string
+ Enum: "asc" "desc"  
+ Example:  sort=desc
+Sorting order: asc - ascending; desc - descending (default: desc).
+order_id
+string 
+ Example:  order_id=1234123412341234
+Order ID.
+since_timestamp
+integer 
+ Example:  since_timestamp=1644406050
+(Optional) Show only trades from unix timestamp.
+until_timestamp
+integer 
+ Example:  until_timestamp=1644406050
+Show only trades to unix timestamp.
+after_id
+string 
+ Example:  after_id=1
+(Optional) Show only records from specified id. If after_id parameter is used, limit parameter is set to 1000.
+Responses
+200 
+Get operation
+400 
+ValidationError | NotFoundError | NotFoundError
+get/api/v2/trade_history/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/trade_history/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/trade_history/{market_symbol}/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"trade_id": "1234123412341234",
+"order_id": "1234123412341235",
+"self_trade_order_id": "1234123412341236",
+"position_id": "987654321",
+"self_trade_position_id": "987654322",
+"datetime": "2022-03-01 10:54:53.849000",
+"fee": "0.62563",
+"liquidation_fee": "0.5",
+"fee_currency": "USD",
+"market": "BTC/USD",
+"margin_mode": "ISOLATED",
+"leverage": "1.90",
+"side": "BUY",
+"type": "TRADE",
+"self_trade_type": "TRADE",
+"price": "100.00",
+"amount": "0.5",
+"trade_uti": "4851007IRIW87EC5H6978f171f98ee8973c09fecb910a08d173f"}]
+Margin info 
+Returns margin information
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned margin information.
+400
+API5506
+Trade account does not support derivatives.
+503
+Service currently unavailable. Try again later.
+Responses
+200 
+Get operation
+get/api/v2/margin_info/
+Production server
+https://www.bitstamp.net/api/v2/margin_info/
+Test server
+https://sandbox.bitstamp.net/api/v2/margin_info/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"account_margin": "20000.00",
+"account_margin_available": "20000.00",
+"account_margin_reserved": "20000.00",
+"account_margin_currency": "USD",
+"assets": [
+{
+"asset": "USD",
+"total_amount": "20000.00",
+"available": "20000.00",
+"reserved": "20000.00",
+"margin_available": "20000.00"}],
+"initial_margin_ratio": "3.00",
+"maintenance_margin_ratio": "3.12",
+"implied_leverage": "3.12"}
+Estimated order impact 
+Returns estimated order impact
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned estimated margin impact of order parameters.
+400
+API5504
+Selected market is not supported.
+400
+API5506
+Trade account does not support derivatives.
+400
+500.025
+Insufficient order book liquidity to price this order.
+503
+Service currently unavailable. Try again later.
+Request Body schema: application/json
+market
+required
+string 
+Market name.
+order_type
+required
+string
+ Enum: "LIMIT" "MARKET" "INSTANT" "CASH"  
+Order type.
+amount
+required
+number  >= 0  
+New order amount.
+order_side
+required
+string
+ Enum: "BUY" "SELL"  
+Order side.
+margin_mode
+required
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode.
+leverage
+required
+number  [ 1 .. 25 ]  
+Leverage value.
+price
+number  >= 0  
+Price.
+reduce_only
+boolean
+ Default:  false 
+A reduce-only order can only reduce your current position.
+additional_collateral
+object 
+Dictionary of additional collateral to take into account when estimating the order impact, as if it were already posted. Lets an under-collateralized account preview the liquidation price it would have once the collateral is added. Keys should be supported collateral currencies, like {"USD": "120.00"}.
+Responses
+200 
+Post operation
+400 
+Provided data is invalid.
+post/api/v2/estimated_order_impact/
+Production server
+https://www.bitstamp.net/api/v2/estimated_order_impact/
+Test server
+https://sandbox.bitstamp.net/api/v2/estimated_order_impact/
+ Request samples 
+Payload
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"market": "BTC/USD-PERP",
+"order_type": "LIMIT",
+"amount": "12.5",
+"order_side": "BUY",
+"margin_mode": "ISOLATED",
+"leverage": "2.0",
+"price": "100.00",
+"reduce_only": false,
+"additional_collateral": {
+"USD": "120.00"}}
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"margin_currency": "USD",
+"additional_required_margin": "100.00",
+"margin_required_for_order": "100.00",
+"estimated_liquidation_prices": {
+"BTC/USD-PERP": "90000.00",
+"ETH/USD-PERP": "900.00"},
+"estimated_fee": "0.61",
+"is_order_placeable": "YES",
+"margin_tier": {
+"breakdown": [
+{
+"tier": "1",
+"exposure": "1000.00",
+"leverage": "5.00"}]}}
+Estimated collateral change impact 
+Returns estimated collateral change impact for open positions based on input.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned estimated collateral change impact
+400
+API5504
+Selected market is not supported.
+400
+API5506
+Trade account does not support derivatives.
+503
+Service currently unavailable. Try again later.
+Request Body schema: application/json
+margin_mode
+required
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode.
+market
+string 
+Market should be included only when using ISOLATED margin mode.
+target_collateral
+object 
+Dictionary of currencies with final collateral amounts. Exactly one of target_collateral or collateral_deltas should be specified.
+collateral_deltas
+object 
+Dictionary of currencies with collateral deltas. Exactly one of target_collateral or collateral_deltas should be specified.
+Responses
+200 
+Post operation
+400 
+Provided data is invalid.
+post/api/v2/collateral_change_impact/
+Production server
+https://www.bitstamp.net/api/v2/collateral_change_impact/
+Test server
+https://sandbox.bitstamp.net/api/v2/collateral_change_impact/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"margin_mode": "ISOLATED",
+"market": "BTC/USD-PERP",
+"target_collateral": "{\"BTC\": \"1.01\", \"USD\": \"120.00\"}",
+"collateral_deltas": "{\"BTC\": \"-0.01\", \"USD\": \"120.00\"}"}
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"margin_currency": "string",
+"estimated_initial_margin_ratio": "50.00",
+"estimated_maintenance_margin_ratio": "50.00",
+"estimated_liquidation_prices": {
+"<POSITION_ID>1": "9000.00",
+"<POSITION_ID>2": "9000.00"},
+"total_estimated_margin": "1200.61"}
+Collateral currencies 
+Returns collateral currencies with haircut
+Responses
+200 
+Get operation
+get/api/v2/collateral_currencies/
+Production server
+https://www.bitstamp.net/api/v2/collateral_currencies/
+Test server
+https://sandbox.bitstamp.net/api/v2/collateral_currencies/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"currency": "USD",
+"haircut": "0.5"}]
+Adjusts collateral value for position 
+Returns updated collateral setting.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+204
+Position collateral is adjusted successfully.
+400
+API5504
+Selected market is not supported.
+400
+API5506
+Trade account does not support derivatives.
+400
+API5508
+Collateral cannot be changed.
+400
+API5509
+Given position is not isolated. Collateral cannot be changed.
+400
+API5510
+Given position is not found.
+Request Body schema: application/json
+position_id
+required
+string 
+Position id.
+new_amount
+required
+number  >= 1e-8  
+New collateral amount.
+Responses
+204 
+Post operation
+400 
+ValidationError | ChangeCollateralException | ChangeCollateralException | ChangeCollateralException | Provided data is invalid.
+post/api/v2/adjust_position_collateral/
+Production server
+https://www.bitstamp.net/api/v2/adjust_position_collateral/
+Test server
+https://sandbox.bitstamp.net/api/v2/adjust_position_collateral/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"position_id": "1234567890",
+"new_amount": "12.5"}
+ Response samples 
+400
+Content type
+application/json
+Copy
+{
+"code": "string",
+"message": "string",
+"field": "string"}
+Leverage settings list 
+Returns leverage settings list
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned leverage settings list.
+503
+Service currently unavailable. Try again later.
+query Parameters
+margin_mode
+string
+ Enum: "CROSS" "ISOLATED"  
+ Example:  margin_mode=ISOLATED
+Margin mode.
+market
+string 
+ Example:  market=BTC/USD-PERP
+Market name.
+Responses
+200 
+Get operation
+get/api/v2/leverage_settings/
+Production server
+https://www.bitstamp.net/api/v2/leverage_settings/
+Test server
+https://sandbox.bitstamp.net/api/v2/leverage_settings/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"margin_mode": "ISOLATED",
+"market": "BTC/USD-PERP",
+"leverage_current": "1.90",
+"leverage_max": "1.90"}]
+Update leverage setting with override 
+Returns updated leverage setting.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+201
+Returned leverage settings list.
+503
+Service currently unavailable. Try again later.
+Request Body schema: application/json
+margin_mode
+required
+string
+ Enum: "CROSS" "ISOLATED"  
+Margin mode.
+market
+required
+string 
+Market name.
+leverage
+number  [ 1 .. 25 ]  
+Leverage value.
+Responses
+201 
+Post operation
+400 
+exception | Provided data is invalid.
+post/api/v2/leverage_settings/
+Production server
+https://www.bitstamp.net/api/v2/leverage_settings/
+Test server
+https://sandbox.bitstamp.net/api/v2/leverage_settings/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"margin_mode": "ISOLATED",
+"market": "BTC/USD-PERP",
+"leverage": "2.0"}
+ Response samples 
+201
+400
+Content type
+application/json
+Copy
+{
+"margin_mode": "ISOLATED",
+"market": "BTC/USD-PERP",
+"leverage_current": "1.90",
+"leverage_max": "1.90"}
+Withdrawals
+Collection of endpoints for managing withdrawals.
+Withdrawal requests 
+Return user's withdrawal requests. This call will be executed on the account (Sub or Main), to which the
+used API key is bound to.
+Possible errors
+Reason
+Action
+Invalid timedelta
+Timedelta needs to have only numeric characters.
+Timedelta too large
+Timedelta too large.
+Invalid offset
+Offset needs to be numeric characters between 0 and 200000.
+Invalid limit
+Limit needs to be numeric characters between 1 and 1000.
+Invalid id
+Id needs to have only numeric characters.
+Both limit and offset must be present
+Both limit and offset must be present.
+Too many parameters
+Pick one or combination of parameters and run again.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+id
+string 
+Withdrawal request id.
+timedelta
+string  <= 10 characters  
+Withdrawal requests from number of seconds ago to now (max. 50000000).
+limit
+string 
+Limit result to that many withdrawal requests (minimum: 1; maximum: 1000; default: 1000).
+offset
+string 
+Skip that many withdrawal requests before returning results (minimum: 0; maximum: 200000).
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/withdrawal-requests/
+Production server
+https://www.bitstamp.net/api/v2/withdrawal-requests/
+Test server
+https://sandbox.bitstamp.net/api/v2/withdrawal-requests/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+WithdrawalRequestsResponseErrorResponseWithdrawalRequestsResponse
+Copy
+{
+"id": 1,
+"datetime": "2022-01-31 16:07:32",
+"type": 0,
+"currency": "BTC",
+"network": "bitcoin",
+"amount": "0.00006000",
+"status": 2,
+"txid": 1,
+"address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"transaction_id": "NsOeFbQhRnpGzNIThWGBTkQwRJqTNOGPVhYavrVyMfkAyMUmIlUpFIwGTzSvpeOP"}
+Open bank withdrawal 
+Opens a bank withdrawal request (SEPA or international). Withdrawal requests opened via API are
+automatically confirmed (no confirmation e-mail will be sent), but are processed just like withdrawals
+opened through the platform's interface. This call can only be performed by your Main Account.
+Possible errors
+Reason
+Action
+Opening bank withdrawals with sub account API keys is not supported.
+This API endpoint can only be utilized by your main account.
+'X': ['This field is required.']
+Parameter X is required for this call.
+'X': ['Select a valid choice. Y is not one of the available choices.']
+Y is not a valid value for parameter X.
+Bank withdrawals temporarily disabled.
+No new bank withdrawals can be opened at this time.
+Unsupported withdrawal type (must be either SEPA or international).
+When opening bank withdrawals, you must specify one of the two supported types: SEPA or international.
+When opening bank withdrawals, you must specify one of the two supported types: SEPA or international.
+To open this withdrawal, your balance must have at least 'amount' of target currency available.
+'X': ['Enter a number. Use "." as a decimal point.']
+Parameter X can only be a decimal number.
+Your withdrawals are currently disabled
+No new withdrawals can be opened at this time. If a URL is provided you can follow it to resolve any issues which might be causing this.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+amount
+required
+string 
+The amount to withdraw.
+account_currency
+required
+string 
+The balance from which you wish to withdraw. Can be either "USD", "EUR" or "GBP".
+name
+required
+string 
+Full user or company name.
+iban
+required
+string 
+User or company IBAN.
+bic
+required
+string 
+The target bank BIC.
+address
+required
+string 
+User or company address.
+postal_code
+required
+string 
+User or company postal code.
+city
+required
+string 
+User or company city.
+country
+required
+string 
+User or company country. Country codes must be in accordance with the ISO 3166-1 standard (use two character Alpha-2 codes). Disclaimer: Not all country choices listed at this reference URL are supported. For a detailed list please refer to our platform's withdrawal interfaces.
+type
+required
+string 
+Type of the withdrawal request ("sepa" or "international").
+bank_name
+string 
+Target bank name (international withdrawals only).
+bank_address
+string 
+Target bank address (international withdrawals only).
+bank_postal_code
+string 
+Target bank postal code (international withdrawals only).
+bank_city
+string 
+Target bank city (international withdrawals only).
+bank_country
+string 
+Target bank country. Country codes must be in accordance with the ISO 3166-1 standard (use two character Alpha-2 codes). Disclaimer: Not all country choices listed at this reference URL are supported. For a detailed list please refer to our platform's withdrawal interfaces (international withdrawals only).
+currency
+string 
+The currency in which the funds should be withdrawn (may involve conversion fees). Currency codes must be in accordance with the ISO 4217 standard. Disclaimer: Not all currency choices listed at this reference URL are supported. For a detailed list please refer to our platform's withdrawal interfaces. (international withdrawals only)
+comment
+string 
+Withdrawal comment.
+intermed_routing_num_or_bic
+string 
+Intermediary bank routing number / bic
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/withdrawal/open/
+Production server
+https://www.bitstamp.net/api/v2/withdrawal/open/
+Test server
+https://sandbox.bitstamp.net/api/v2/withdrawal/open/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+OpenBankWithdrawalResponseErrorResponseOpenBankWithdrawalResponse
+Copy
+{
+"withdrawal_id": 1}
+Cancel bank or crypto withdrawal 
+Cancels a bank or crypto withdrawal request. This call can only be performed by your Main Account.
+Possible errors
+Reason
+Action
+Cancelling bank withdrawals with sub account API keys is not supported.
+This API endpoint can only be utilized by your main account.
+Missing parameters: [...]
+Parameters stated in the list ([...]) are required for this call.
+No active bank withdrawal with id=X found.
+Could not find any active bank withdrawal with the id X. Will return the same response for already cancelled withdrawal requests.
+Cannot cancel a withdrawal in process (id=X).
+The bank withdrawal request with id=X is currently being processed and cannot be cancelled.
+Your withdrawals are currently disabled
+No bank withdrawals can be canceled at this time. If a URL is provided you can follow it to resolve any issues which might be causing this.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+id
+required
+string 
+ID of the withdrawal request.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/withdrawal/cancel/
+Production server
+https://www.bitstamp.net/api/v2/withdrawal/cancel/
+Test server
+https://sandbox.bitstamp.net/api/v2/withdrawal/cancel/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+CancelBankWithdrawalResponseErrorResponseCancelBankWithdrawalResponse
+Copy
+{
+"id": "1",
+"amount": 100,
+"currency": "EUR",
+"account_currency": "EUR",
+"type": "EU bank transfer (SEPA)"}
+Fiat withdrawal status 
+Checks the status of a fiat withdrawal request. This call can only be performed by your Main Account.
+Possible errors
+Reason
+Action
+Performing bank withdrawal status checks with sub account API keys is not supported.
+This API endpoint can only be utilized by your main account.
+Missing parameters: [...].
+Parameters stated in the list ([...]) are required for this call.
+No bank withdrawal with id=X found.
+Could not find any bank withdrawal with the id X.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+id
+required
+string 
+ID of the withdrawal request.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/withdrawal/status/
+Production server
+https://www.bitstamp.net/api/v2/withdrawal/status/
+Test server
+https://sandbox.bitstamp.net/api/v2/withdrawal/status/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+BankWithdrawalStatusResponseErrorResponseBankWithdrawalStatusResponse
+Copy
+{
+"status": "Waiting to be processed"}
+Crypto withdrawal 
+Request a crypto withdrawal.
+Possible errors
+Reason
+Action
+Missing amount and/or address POST parameters
+One or both parameters missing.
+User not verified
+Your account needs to be verified before you can use this endpoint.
+'crypto_currency' withdrawals are currently unavailable for your account
+Contact support for additional information.
+Not allowed to withdraw to specified 'crypto_currency' address
+API key is set for withdrawing to another 'crypto_currency' address.
+Enter a number. Use "." as a decimal point
+Amount parameter can only be number.
+You have only 'available' 'crypto_currency' available. Check your account balance for details
+Account has less available 'crypto_currency' than are required to make this withdrawal.
+Your withdrawals are currently disabled
+No new withdrawals can be opened at this time. If a URL is provided you can follow it to resolve any issues which might be causing this.
+Ensure this value is greater than or equal to 'minimum_withdrawal_amount'
+Minimum withdrawal amount is 'minimum_withdrawal_amount'.
+Ensure this value has at least 'minimum_address_length' characters (it has x). Ensure this value has at most 'maximum_address_length' characters (it has x).
+Address parameter must be between 'minimum_address_length' and 'maximum_address_length' characters long.
+Contact does not exist
+Review and validate the contact_uuid to ensure it matches an existing contact, you may also create contacts at /v2/travel_rule/contacts/ endpoint
+Contact is missing required information
+Ensure that contact has all the required information in case of retail_info, first_name and last_name are required.
+Vasp does not exist
+Verify that the vasp_uuid exists within the /v2/travel_rule/vasps/ endpoint.
+contact_uuid: You must set this field because contact_thirdparty=True
+contact_uuid must be provided if withdrawing to a third party
+The address you provided is not verified
+You must verify this address before you can withdraw to it.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+currency
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+network
+string 
+Cryptocurrency network.
+amount
+required
+number 
+Cryptocurrency amount.
+address
+required
+string 
+Cryptocurrency address.
+memo_id
+string 
+Address memo id - applicable to: XLM, HBAR, INJ, ICP, TON, ATOM, ALGO.
+destination_tag
+required
+string 
+Address destination tag - applicable to: XRP.
+transfer_id
+integer 
+Address transfer id
+originator_info
+object 
+Processing of originator_info is enabled by request. You need to provide the contact object in JSON form and the contact information should represent the sender details (if the withdrawal is not being initiated in your name).For corporate users, the LEI or company ID is mandatory. For retail users, the date and place of birth or ID type and number are mandatory.
+beneficiary_info
+object 
+If setting the beneficiary_thirdparty field to True, you need to provide beneficiary_info in JSON form of the object from /v2/travel_rule/contacts/ endpoint or provide beneficiary_id.
+beneficiary_thirdparty
+boolean 
+If the address you are withdrawing to is in your name (regardless of if this is a hosted or unhosted wallet), this should be set to False. If you are withdrawing to a third party, set it to True.
+beneficiary_id
+string <uuid>  
+If setting the beneficiary_thirdparty field to True, you need to provide the UUID of the contact from the /v2/travel_rule/contacts/ endpoint or provide beneficiary_info.
+vasp_uuid
+string <uuid>  
+When withdrawing to a hosted wallet by a Virtual Asset Services Provider, provide the UUID from the /v2/travel_rule/vasps/ endpoint.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/{currency}_withdrawal/
+Production server
+https://www.bitstamp.net/api/v2/{currency}_withdrawal/
+Test server
+https://sandbox.bitstamp.net/api/v2/{currency}_withdrawal/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+CryptoWithdrawalResponseErrorResponseCryptoWithdrawalResponse
+Copy
+{
+"id": 1}
+Ripple IOU withdrawal 
+This call will be executed on the account (Sub or Main), to which the used
+API key is bound to. This endpoint supports withdrawals of USD, BTC, EUR or ETH IOU on the XRP Ledger.
+*IOU supported globally except in the US and Singapore. ETH-IOU is also unsupported in UK
+Possible errors
+Reason
+Action
+Missing amount and/or address POST parameters
+One or both parameters missing.
+User not verified
+Your account needs to be verified before you can use this endpoint.
+'crypto_currency' withdrawals are currently unavailable for your account
+Contact support for additional information.
+Not allowed to withdraw to specified 'crypto_currency' address
+API key is set for withdrawing to another 'crypto_currency' address.
+Enter a number. Use "." as a decimal point
+Amount parameter can only be number.
+You have only 'available' 'crypto_currency' available. Check your account balance for details
+Account has less available 'crypto_currency' than are required to make this withdrawal.
+Your withdrawals are currently disabled
+No new withdrawals can be opened at this time. If a URL is provided you can follow it to resolve any issues which might be causing this.
+Ensure this value is greater than or equal to 'minimum_withdrawal_amount'
+Minimum withdrawal amount is 'minimum_withdrawal_amount'.
+Ensure this value has at least 'minimum_address_length' characters (it has x). Ensure this value has at most 'maximum_address_length' characters (it has x).
+Address parameter must be between 'minimum_address_length' and 'maximum_address_length' characters long.
+Contact does not exist
+Review and validate the contact_uuid to ensure it matches an existing contact, you may also create contacts at the /v2/travel_rule/contacts endpoint
+Contact is missing required information
+Ensure that contact has all the required information in case of retail_info, first_name and last_name are required.
+Vasp does not exist
+Verify that the vasp_uuid exists within the /v2/travel_rule/vasps endpoint.
+contact_uuid: You must set this field because contact_thirdparty=True
+contact_uuid must be provided if withdrawing to a third party
+The address you provided is not verified
+You must verify this address before you can withdraw to it.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+currency
+required
+string 
+Currency to withdraw.
+amount
+required
+number 
+Currency amount.
+address
+required
+string 
+Ripple address.
+originator_info
+object 
+Processing of originator_info is enabled by request. You need to provide the contact object in JSON form and the contact information should represent the sender details (if the withdrawal is not being initiated in your name).For corporate users, the LEI or company ID is mandatory. For retail users, the date and place of birth or ID type and number are mandatory.
+beneficiary_info
+object 
+If setting the beneficiary_thirdparty field to True, you need to provide beneficiary_info in JSON form of the object from /v2/travel_rule/contacts/ endpoint or provide beneficiary_id.
+beneficiary_thirdparty
+boolean 
+If the address you are withdrawing to is in your name (regardless of if this is a hosted or unhosted wallet), this should be set to False. If you are withdrawing to a third party, set it to True.
+beneficiary_id
+string <uuid>  
+If setting the beneficiary_thirdparty field to True, you need to provide the UUID of the contact from the /v2/travel_rule/contacts/ endpoint or provide beneficiary_info.
+vasp_uuid
+string <uuid>  
+When withdrawing to a hosted wallet by a Virtual Asset Services Provider, provide the UUID from the /v2/travel_rule/vasps/ endpoint.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/ripple_withdrawal/
+Production server
+https://www.bitstamp.net/api/v2/ripple_withdrawal/
+Test server
+https://sandbox.bitstamp.net/api/v2/ripple_withdrawal/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+RippleIOUWithdrawalResponseErrorResponseRippleIOUWithdrawalResponse
+Copy
+{
+"id": 1}
+Deposits
+Collection of endpoints for managing deposits.
+Crypto deposit address 
+This call will be executed on the account (Sub or Main), to which the used API key is bound to.
+Possible errors
+Reason
+Action
+User not verified
+Your account needs to be verified before you can use this endpoint.
+Your deposits are currently disabled
+No new deposits can be made at this time. If a URL is provided you can follow it to resolve any issues which might be causing this.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+currency
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+network
+string 
+Cryptocurrency network.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/{currency}_address/
+Production server
+https://www.bitstamp.net/api/v2/{currency}_address/
+Test server
+https://sandbox.bitstamp.net/api/v2/{currency}_address/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+DepositAddressResponseErrorResponseDepositAddressResponse
+Copy
+{
+"address": "0x6a56f5b80f04b4fd70d64d72e1396698635e5436",
+"memo_id": "299576079",
+"destination_tag": 89473951,
+"transfer_id": 89473951}
+Unconfirmed bitcoin deposits 
+This API call is cached for 60 seconds. This call will be executed on the account (Sub or Main), to which
+the used API key is bound to.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/btc_unconfirmed/
+Production server
+https://www.bitstamp.net/api/v2/btc_unconfirmed/
+Test server
+https://sandbox.bitstamp.net/api/v2/btc_unconfirmed/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+DepositAddressResponseErrorResponseDepositAddressResponse
+Copy
+{
+"address": "0x6a56f5b80f04b4fd70d64d72e1396698635e5436",
+"memo_id": "299576079",
+"destination_tag": 89473951,
+"transfer_id": 89473951}
+Ripple IOU deposit address 
+This API call is cached for 60 seconds. This call will be executed on the account (Sub or Main), to which
+the used API key is bound to. This endpoint supports withdrawals of USD, BTC, EUR and ETH IOU on the XRP Ledger.
+*IOU supported globally except in the US and Singapore. ETH-IOU is also unsupported in UK.
+Possible errors
+Reason
+Action
+User not verified
+Your account needs to be verified before you can use this endpoint.
+Your deposits are currently disabled
+No new deposits can be made at this time. If a URL is provided you can follow it to resolve any issues which might be causing this.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/ripple_address/
+Production server
+https://www.bitstamp.net/api/v2/ripple_address/
+Test server
+https://sandbox.bitstamp.net/api/v2/ripple_address/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+RippleIOUDepositAddressResponseErrorResponseRippleIOUDepositAddressResponse
+Copy
+{
+"address": "rvYAfWj5gh67oV6fW32ZzP3Aw4Eubs59B",
+"destination_tag": 89473951}
+Sub account
+Collection of endpoints for managing Sub Accounts.
+Transfer balance from Sub to Main account 
+Transfers the desired balance from a Sub Account to your Main Account.
+Can be called by either the Main Account or a Sub Account, but requires a permission in both cases.
+The subAccount parameter must be provided if the Main Account is initiating the call.
+If a Sub Account is making the call, then it is the target Sub Account for the transfer and no further
+clarification is required.
+In that case, passing this parameter will have no additional effect.
+Possible errors
+Reason
+Action
+'parameter': Enter a number. Use "." as a decimal point.
+'parameter' can only be number.
+You have only 'available' 'currency' available. Check your account balance for details.
+Account has less 'available_currency' than is required to make this transfer.
+Select a valid choice. X is not one of the available choices.
+X is not valid currency. Select a valid currency.
+Sub account with identifier "X" does not exist.
+Can't find sub account with id X.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+amount
+required
+number 
+Amount.
+currency
+required
+string 
+Currency.
+subAccount
+required
+integer 
+The Sub Account unique identifier.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/transfer-to-main/
+Production server
+https://www.bitstamp.net/api/v2/transfer-to-main/
+Test server
+https://sandbox.bitstamp.net/api/v2/transfer-to-main/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+TransferToFromMainResponseErrorResponseTransferToFromMainResponse
+Copy
+{
+"status": "error",
+"reason": "Missing parameters: [\"subAccount\"]."}
+Transfer balance from Main to Sub Account 
+Transfers the desired balance from your Main Account to a Sub Account, specified by the subAccount
+parameter. This call can only be performed by your Main Account.
+Possible errors
+Reason
+Action
+'parameter': Enter a number. Use "." as a decimal point.
+'parameter' can only be number.
+You have only 'available' 'currency' available. Check your account balance for details.
+Account has less 'available_currency' than is required to make this transfer.
+Select a valid choice. X is not one of the available choices.
+X is not valid currency. Select a valid currency.
+Sub account with identifier "X" does not exist.
+Can't find sub account with id X.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+amount
+required
+number 
+Amount.
+currency
+required
+string 
+Currency.
+subAccount
+required
+integer 
+The Sub Account unique identifier.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/transfer-from-main/
+Production server
+https://www.bitstamp.net/api/v2/transfer-from-main/
+Test server
+https://sandbox.bitstamp.net/api/v2/transfer-from-main/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+TransferToFromMainResponseErrorResponseTransferToFromMainResponse
+Copy
+{
+"status": "error",
+"reason": "Missing parameters: [\"subAccount\"]."}
+Instant convert
+If you want us to convert your crypto directly to fiat upon deposit, you can use the following endpoints.
+New instant convert address 
+Creates a new instant convert address which will automatically sell your crypto for specified fiat currency.
+Possible errors
+Reason
+Action
+Missing liquidation_currency parameter.
+Parameter liquidation_currency is required for this call.
+Invalid currency / Currency [...] not supported.
+Invalid liquidation_currency.
+Cannot create new address, please try later.
+At the moment we can't create new deposit address. Try again later.
+Invalid address format.
+Invalid address_format.
+Your trading features are currently disabled
+No new liquidation addresses can be created at this time. If a URL is provided you can follow it to resolve any issues which might be causing this.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+liquidation_currency
+string 
+Deposited BTCs will be automatically converted to liquidation_currency.
+address_format
+string 
+Address format. Can be either "P2SHP2WSH" or "BECH32".
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/instant_convert_address/new/
+Production server
+https://www.bitstamp.net/api/v2/instant_convert_address/new/
+Test server
+https://sandbox.bitstamp.net/api/v2/instant_convert_address/new/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+NewInstantConvertAddressResponseErrorResponseNewInstantConvertAddressResponse
+Copy
+{
+"address": "3MDvHUAg41uJx1511gDotsf4ccKuc9frz1"}
+Instant convert address 
+Shows transactions for the instant convert address.
+Possible errors
+Reason
+Action
+Address not found.
+Provided address is wrong.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+address
+string 
+Shows transactions for specific instant convert address or for all users instant convert addresses.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/instant_convert_address/info/
+Production server
+https://www.bitstamp.net/api/v2/instant_convert_address/info/
+Test server
+https://sandbox.bitstamp.net/api/v2/instant_convert_address/info/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+InstantConvertAddressInfoResponseErrorResponseInstantConvertAddressInfoResponse
+Copy Expand all  Collapse all 
+[
+{
+"address": "3MDvHUAg41uJx1511gDotsf4ccKuc9frz1",
+"currency_pair": "BTC/USD",
+"transactions": [
+{
+"order_id": 1,
+"count": 1,
+"trades": [
+{
+"exchange_rate": "1.0",
+"btc_amount": "1.0",
+"fees": "0.0"}]}]}]
+Websocket
+Collection of endpoints for managing Websocket access.
+Websockets token 
+Generates the token required for subscribing to private WebSocket channels.
+The token is valid for 60 seconds (valid_sec) and must be used in the subscribe message within
+that window; the subscription itself then persists. A token minted with a sub-account API key only
+receives events for that sub-account; a main-account or all-subaccounts key receives the account's
+events.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/websockets_token/
+Production server
+https://www.bitstamp.net/api/v2/websockets_token/
+Test server
+https://sandbox.bitstamp.net/api/v2/websockets_token/
+ Response samples 
+200
+403
+Content type
+application/json
+Copy
+{
+"token": "vRQqHEFoxp23seihJnbhPGt0lgBG5EFe",
+"valid_sec": 60,
+"user_id": 1}
+Transactions
+Collection of endpoints that return transaction info.
+User transactions 
+Return user transactions from a given time frame. This call will be executed on the account (Sub
+or Main), to which the used API key is bound to.
+Possible errors
+Reason
+Action
+Invalid offset
+Offset parameter should be number from 0 to 200000.
+Limit too large
+Max value of limit parameter is 1000.
+Invalid limit
+Limit parameter should be number from 1 to 1000.
+Invalid sort parameter
+Sort parameter can only be 'asc' or 'desc'.
+Invalid since_timestamp parameter
+since_timestamp can only be digit.
+since_timestamp parameter must be higher than ..
+Make sure that since_timestamp is less than 30 days in the past.
+Failed to convert since_timestamp parameter
+Check the value of since_timestamp parameter.
+Invalid until_timestamp parameter
+until_timestamp can only be digit.
+until_timestamp parameter must be higher than ..
+Make sure that until_timestamp is less than 30 days in the past.
+Failed to convert until_timestamp parameter
+Check the value of until_timestamp parameter.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+offset
+string 
+Skip that many transactions before returning results (default: 0, maximum: 200000). If you need to export older history contact support OR use combination of limit and since_id parameters.
+limit
+string 
+Limit result to that many transactions (default: 100; maximum: 1000).
+sort
+string 
+Sorting by date and time: asc - ascending; desc - descending (default: desc).
+since_timestamp
+string 
+(Optional) Show only transactions from unix timestamp (for max 30 days old).
+until_timestamp
+string 
+Show only transactions to unix timestamp (for max 30 days old).
+since_id
+string 
+(Optional) Show only transactions from specified transaction id. If since_id parameter is used, limit parameter is set to 1000.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/user_transactions/
+Production server
+https://www.bitstamp.net/api/v2/user_transactions/
+Test server
+https://sandbox.bitstamp.net/api/v2/user_transactions/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+UserTransactionsResponseErrorResponseUserTransactionsResponse
+Copy Expand all  Collapse all 
+[
+{
+"id": 1,
+"datetime": "2022-03-01 10:54:53.849000",
+"type": "1",
+"fee": "0.62563",
+"{from_currency}": "-1.0",
+"{to_currency}": "1.0",
+"{currency_pair}": 1,
+"order_id": 1463489000206336,
+"self_trade": true,
+"self_trade_order_id": 1}]
+User transactions for market 
+Return user transactions for a market from a given time frame. This call will be executed on
+the account (Sub or Main), to which the used API key is bound to.
+Possible errors
+Reason
+Action
+Invalid offset
+Offset parameter should be number from 0 to 200000.
+Limit too large
+Max value of limit parameter is 1000.
+Invalid limit
+Limit parameter should be number from 1 to 1000.
+Invalid sort parameter
+Sort parameter can only be 'asc' or 'desc'.
+Invalid since_timestamp parameter
+since_timestamp can only be digit.
+since_timestamp parameter must be higher than ..
+Make sure that since_timestamp is less than 30 days in the past.
+Failed to convert since_timestamp parameter
+Check the value of since_timestamp parameter.
+Invalid until_timestamp parameter
+until_timestamp can only be digit.
+until_timestamp parameter must be higher than ..
+Make sure that until_timestamp is less than 30 days in the past.
+Failed to convert until_timestamp parameter
+Check the value of until_timestamp parameter.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) 
+path Parameters
+market_symbol
+required
+string 
+Request Body schema: application/x-www-form-urlencoded
+offset
+string 
+Skip that many transactions before returning results (default: 0, maximum: 200000). If you need to export older history contact support OR use combination of limit and since_id parameters.
+limit
+string 
+Limit result to that many transactions (default: 100; maximum: 1000).
+sort
+string 
+Sorting by date and time: asc - ascending; desc - descending (default: desc).
+since_timestamp
+string 
+(Optional) Show only transactions from unix timestamp (for max 30 days old).
+until_timestamp
+string 
+Show only transactions to unix timestamp (for max 30 days old).
+since_id
+string 
+(Optional) Show only transactions from specified transaction id. If since_id parameter is used, limit parameter is set to 1000.
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/user_transactions/{market_symbol}/
+Production server
+https://www.bitstamp.net/api/v2/user_transactions/{market_symbol}/
+Test server
+https://sandbox.bitstamp.net/api/v2/user_transactions/{market_symbol}/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+UserTransactionsResponseErrorResponseUserTransactionsResponse
+Copy Expand all  Collapse all 
+[
+{
+"id": 1,
+"datetime": "2022-03-01 10:54:53.849000",
+"type": "1",
+"fee": "0.62563",
+"{from_currency}": "-1.0",
+"{to_currency}": "1.0",
+"{currency_pair}": 1,
+"order_id": 1463489000206336,
+"self_trade": true,
+"self_trade_order_id": 1}]
+Crypto transactions 
+Return user's crypto transactions. This call will be executed on the account, to which the used API key is
+bound to. This call is for your main account only.
+Possible errors
+Reason
+Action
+Limit too large
+Max value of limit parameter is 1000.
+Invalid limit
+Limit parameter should be number from 1 to 1000.
+Offset too large
+Offset parameter cannot be larger than 200000.
+Invalid offset
+Offset parameter needs to be a number from 0 to 200000.
+Invalid since_timestamp parameter
+since_timestamp can only be digit.
+since_timestamp parameter must be higher than ..
+Make sure that since_timestamp is less than 30 days in the past.
+Failed to convert since_timestamp parameter
+Check the value of since_timestamp parameter.
+Invalid until_timestamp parameter
+until_timestamp can only be digit.
+until_timestamp parameter must be higher than ..
+Make sure that until_timestamp is less than 30 days in the past.
+Failed to convert until_timestamp parameter
+Check the value of until_timestamp parameter.
+Authorizations:
+(x_authx_auth_signaturex_auth_noncex_auth_timestampx_auth_version) Request Body schema: application/x-www-form-urlencoded
+limit
+integer 
+Limit result to that many transactions (default: 100; maximum: 1000).
+offset
+integer 
+Skip that many transactions before returning results (default: 0, maximum: 200000).
+include_ious
+boolean 
+True - shows also ripple IOU transactions.
+since_timestamp
+string 
+(Optional) Show only transactions from unix timestamp (for max 30 days old).
+until_timestamp
+string 
+(Optional) Show only transactions to unix timestamp (for max 30 days old).
+Responses
+200 
+Post operation
+403 
+There has been an issue with the authentication of your request. List of errors can be found here.
+post/api/v2/crypto-transactions/
+Production server
+https://www.bitstamp.net/api/v2/crypto-transactions/
+Test server
+https://sandbox.bitstamp.net/api/v2/crypto-transactions/
+ Response samples 
+200
+403
+Content type
+application/json
+Example
+CryptoTransactionsResponseErrorResponseCryptoTransactionsResponse
+Copy Expand all  Collapse all 
+{
+"ripple_iou_transactions": [
+{
+"currency": "BTC",
+"network": "bitcoin",
+"destinationAddress": "3FiKkjgZ6Sj4RWp3ZsCjYh5Pt7ZCBsL7uF",
+"txid": "e4123d1d57df4106aaae5ec4d77eb6cd42e226d020a0a2c1c7919d14b932494b",
+"amount": 0.00012,
+"datetime": 1642665114}],
+"deposits": [
+{
+"id": 1,
+"network": "bitcoin",
+"currency": "BTC",
+"originator_address": "1htZQJS6YUUPIGNNPC9425xENXQS2JwM7C",
+"txid": "e4123d1d57df4106aaae5ec4d77eb6cd42e226d020a0a2c1c7919d14b932494b",
+"amount": 1.23,
+"datetime": 1759995000,
+"status": "PENDING",
+"pending_reason": "ADDRESS_VERIFICATION_NEEDED",
+"destinationAddress": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"}],
+"withdrawals": [
+{
+"currency": "BTC",
+"network": "bitcoin",
+"destinationAddress": "3FiKkjgZ6Sj4RWp3ZsCjYh5Pt7ZCBsL7uF",
+"txid": "e4123d1d57df4106aaae5ec4d77eb6cd42e226d020a0a2c1c7919d14b932494b",
+"amount": 0.00012,
+"datetime": 1642665114}]}
+List crypto deposits with review status 
+Returns cryptocurrency deposits for the authenticated user with review status information.
+The below table defines the HTTP Status codes that this API may return
+Response code
+Reason
+200
+Successfully retrieved deposits
+400
+Invalid parameters (timestamp, limit, or offset)
+403
+Insufficient permissions
+query Parameters
+offset
+string
+ Default:  "0" 
+ Example:  offset=0
+Skip that many transactions before returning results (maximum: 200000).
+limit
+string
+ Default:  "100" 
+ Example:  limit=100
+Limit result to that many transactions (maximum: 1000).
+since_timestamp
+string 
+ Example:  since_timestamp=1644406050
+(Optional) Show only transactions from unix timestamp (for max 30 days old).
+until_timestamp
+string 
+ Example:  until_timestamp=1644406050
+Show only transactions to unix timestamp (for max 30 days old).
+status
+string
+ Enum: "PENDING" "FINALIZED" "IN_PROCESSING" "REVERTED" "REJECTED"  
+ Example:  status=FINALIZED
+If not provided, all deposits will be returned.
+Responses
+200 
+Get operation
+400 
+RequestError | RequestError
+get/api/v2/crypto-transactions/deposits/
+Production server
+https://www.bitstamp.net/api/v2/crypto-transactions/deposits/
+Test server
+https://sandbox.bitstamp.net/api/v2/crypto-transactions/deposits/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": 1,
+"network": "bitcoin",
+"currency": "BTC",
+"destination_address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+"originator_address": "1htZQJS6YUUPIGNNPC9425xENXQS2JwM7C",
+"txid": "e4123d1d57df4106aaae5ec4d77eb6cd42e226d020a0a2c1c7919d14b932494b",
+"amount": 1.23,
+"datetime": 1759995000,
+"status": "PENDING",
+"pending_reason": "ADDRESS_VERIFICATION_NEEDED"}]
+Update deposit originator information 
+Submit originator/beneficiary details for a pending cryptocurrency deposit requiring
+travel rule compliance information before it can be credited.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Reason
+204
+Successfully updated
+400
+VASP not found, contact not found, or service error
+403
+Insufficient permissions
+path Parameters
+deposit_id
+required
+string[a-z0-9\-]+ 
+Request Body schema: application/json
+originator_thirdparty
+boolean 
+If the address you are depositing from is in your name (regardless of if this is a hosted or unhosted wallet), this should be set to False. If you are depositing from a third party, set it to True.
+originator_id
+string <uuid>  
+If setting the originator_thirdparty field to True, you need to provide the UUID of the contact from the /v2/travel_rule/contacts/ endpoint or provide originator_info.
+originator_info
+object 
+If setting the originator_thirdparty field to True, you need to provide originator_info in JSON form of the object from /v2/travel_rule/contacts/ endpoint or provide originator_id.
+beneficiary_info
+object 
+Processing of beneficiary_info is enabled by request. You need to provide the contact object in JSON form and the contact information should represent the receiver details. For corporate users, the LEI or company ID is mandatory. For retail users, the date and place of birth or ID type and number are mandatory.
+vasp_uuid
+string <uuid>  
+When depositing from a hosted wallet by a Virtual Asset Services Provider, provide the UUID from the /v2/travel_rule/vasps/ endpoint.
+Responses
+204 
+Post operation
+400 
+ValidationError | ValidationError | ValidationError | RequestError | Provided data is invalid.
+post/api/v2/crypto-transactions/deposits/{deposit_id}/
+Production server
+https://www.bitstamp.net/api/v2/crypto-transactions/deposits/{deposit_id}/
+Test server
+https://sandbox.bitstamp.net/api/v2/crypto-transactions/deposits/{deposit_id}/
+ Request samples 
+Payload
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"originator_thirdparty": true,
+"originator_id": "[agent-id]",
+"originator_info": {
+"retail_info": {
+"first_name": "John",
+"last_name": "Doe"},
+"corporate_info": {
+"company_name": "Good company"}},
+"beneficiary_info": {
+"retail_info": {
+"first_name": "John",
+"last_name": "Doe"},
+"corporate_info": {
+"company_name": "Good company"}},
+"vasp_uuid": "[agent-id]"}
+ Response samples 
+400
+Content type
+application/json
+Copy
+{
+"code": "string",
+"message": "string",
+"field": "string"}
+Rejects pending deposit. 
+A pending deposit is required for rejection; if the deposit is not in a pending state, rejection is
+not possible. Rejecting a pending deposit means the funds will NOT automatically be returned to the
+originator address. To have the deposited funds sent back to the originator address, please contact our
+support team.
+Response Code
+Reason
+204
+The deposit was rejected successfully.
+403
+Access to this endpoint is restricted due to insufficient permissions.
+404
+Deposit does not exist.
+409
+Deposit is not in PENDING status.
+path Parameters
+deposit_id
+required
+string\d+ 
+Request Body schema: application/json
+any 
+Responses
+204 
+Post operation
+400 
+NotFoundError | ConflictError | RequestError | Provided data is invalid.
+post/api/v2/crypto-transactions/deposits/{deposit_id}/reject/
+Production server
+https://www.bitstamp.net/api/v2/crypto-transactions/deposits/{deposit_id}/reject/
+Test server
+https://sandbox.bitstamp.net/api/v2/crypto-transactions/deposits/{deposit_id}/reject/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+null
+ Response samples 
+400
+Content type
+application/json
+Copy
+{
+"code": "string",
+"message": "string",
+"field": "string"}
+Travel Rule
+Collection of Travel Rule related endpoints
+Get contact 
+Returns a specific contact that has been previously created.
+This can then be used to provide the originator or beneficiary details of a Travel Rule message, when
+transferring crypto from/to the platform.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully retrieved the contact.
+403
+You do not have sufficient permissions to access this endpoint.
+404
+Contact with given contact uuid is not found.
+path Parameters
+contact_uuid
+required
+string([0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-...Show pattern 
+Responses
+200 
+Get operation
+400 
+NotFoundError
+get/api/v2/travel_rule/contacts/{contact_uuid}/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/contacts/{contact_uuid}/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/contacts/{contact_uuid}/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"retail_info": {
+"first_name": "John",
+"last_name": "Doe"},
+"corporate_info": {
+"company_name": "Good company"},
+"id": "[agent-id]",
+"description": ""}
+Get all contacts 
+Returns all contacts that have been previously created.
+These can then be used to provide the originator or beneficiary details of a Travel Rule message, when
+transferring crypto from/to the platform.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully retrieved the list of contacts.
+403
+You do not have sufficient permissions to access this endpoint.
+query Parameters
+per_page
+integer 
+page
+integer 
+Responses
+200 
+Get operation
+get/api/v2/travel_rule/contacts/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/contacts/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/contacts/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"retail_info": {
+"first_name": "John",
+"last_name": "Doe"},
+"corporate_info": {
+"company_name": "Good company"},
+"id": "[agent-id]",
+"description": ""}]
+Create contact 
+Enables a contact to be created and relevant information to be provided and stored.
+This can then be used to provide the originator or beneficiary details of a Travel Rule message, when
+transferring crypto from/to the platform.
+Response Code
+Status Code
+Reason
+201
+Successfully created the contact.
+403
+You do not have sufficient permissions to access this endpoint.
+Request Body schema: application/json
+retail_info
+object 
+Additional info if the beneficiary is a retail client
+corporate_info
+object 
+Additional info if the beneficiary is a corporate client
+description
+required
+string 
+Alias for your internal usage of the contact
+Responses
+201 
+Post operation
+400 
+Provided data is invalid.
+post/api/v2/travel_rule/contacts/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/contacts/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/contacts/
+ Request samples 
+Payload
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"retail_info": {
+"first_name": "John",
+"last_name": "Doe"},
+"corporate_info": {
+"company_name": "Good company"},
+"description": ""}
+ Response samples 
+201
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"retail_info": {
+"first_name": "John",
+"last_name": "Doe"},
+"corporate_info": {
+"company_name": "Good company"},
+"id": "[agent-id]",
+"description": ""}
+Submit counterparty info for a crypto address 
+Enables an address to be registered with contact data and a vasp name,
+meeting Travel Rule requirements, before using the address to transfer crypto to/from the platform.
+Response Code
+Status Code
+Reason
+201
+Successfully submitted counterparty info.
+403
+You do not have sufficient permissions to access this endpoint.
+Request Body schema: application/json
+address
+required
+string 
+Cryptocurrency address.
+network
+required
+string 
+Cryptocurrency network.
+memo_id
+string 
+Address memo id - applicable to: XLM, HBAR, INJ, ICP, TON, ATOM, ALGO.
+destination_tag
+string 
+Address destination tag - applicable to: XRP.
+transfer_id
+integer 
+Address transfer id - applicable to: XRP.
+contact_thirdparty
+required
+boolean 
+If the address is in your name (regardless of whether this is a hosted or unhosted wallet), this should be set to False. If address is not in your name, set it to True.
+contact_uuid
+string <uuid>  
+If setting the contact_thirdparty field to True, you need to provide the UUID of the contact from the /v2/travel_rule/contacts/ endpoint.
+vasp_uuid
+string <uuid>  
+When address is hosted wallet by a Virtual Asset Services Provider, provide the UUID from the /v2/travel_rule/vasps/ endpoint.
+Responses
+201 
+Post operation
+400 
+ValidationError | ValidationError | ValidationError | ValidationError | RequestError | Provided data is invalid.
+post/api/v2/travel_rule/addresses/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/addresses/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/addresses/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"network": "bitcoin",
+"memo_id": "12345",
+"destination_tag": "12345",
+"transfer_id": 12345,
+"contact_thirdparty": true,
+"contact_uuid": "[agent-id]",
+"vasp_uuid": "[agent-id]"}
+ Response samples 
+201
+400
+Content type
+application/json
+Copy
+{
+"address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"network": "bitcoin",
+"memo_id": "12345",
+"destination_tag": "12345",
+"transfer_id": 12345,
+"contact_thirdparty": true,
+"contact_uuid": "[agent-id]",
+"vasp_uuid": "[agent-id]"}
+Get all satoshi tests 
+This function retrieves all active Satoshi tests previously created by the authenticated user
+for cryptocurrency address verification. These small cryptocurrency deposits are used to verify
+ownership of external wallet addresses, a requirement under Travel Rule regulations.
+Each test provides deposit instructions, including:
+The specific amount to deposit
+The source (user) address being verified
+The Bitstamp deposit address to send to
+The current verification status
+The expiration time for the test
+This endpoint allows you to view the status and details of all current and past satoshi tests
+associated with your account.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully retrieved the list of Satoshi tests.
+403
+You do not have sufficient permissions to access this endpoint.
+query Parameters
+network
+string 
+ Example:  network=bitcoin
+The cryptocurrency network (e.g., "bitcoin", "ethereum").
+address
+string 
+ Example:  address=aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO
+The external cryptocurrency address to verify.
+status
+string
+ Enum: "pending" "approved" "expired"  
+ Example:  status=pending
+The current status of the verification test.
+Responses
+200 
+Get operation
+get/api/v2/travel_rule/satoshi_test/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/satoshi_test/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/satoshi_test/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": "[agent-id]",
+"network": "bitcoin",
+"currency": "BTC",
+"amount": 1.15,
+"user_address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"deposit_address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"status": "pending",
+"expires": 1759995000}]
+Create satoshi test 
+Starts a new Satoshi test to verify a cryptocurrency address for a given external wallet.
+This process is necessary to comply with the Travel Rule for incoming cryptocurrency transfers,
+as it verifies the user's control over the designated external wallet address.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+201
+The Satoshi test was created successfully.
+400
+The address format is invalid, the network is not supported, or the currency is invalid.
+403
+Access to this endpoint is restricted due to insufficient permissions.
+Request Body schema: application/json
+address
+required
+string 
+The external cryptocurrency address to verify.
+network
+required
+string 
+The cryptocurrency network (e.g., "bitcoin", "ethereum").
+currency
+required
+string 
+The transaction currency for the verification test.
+Responses
+201 
+Post operation
+400 
+ValidationError | ValidationError | RequestError | Provided data is invalid.
+post/api/v2/travel_rule/satoshi_test/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/satoshi_test/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/satoshi_test/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"network": "bitcoin",
+"currency": "BTC"}
+ Response samples 
+201
+400
+Content type
+application/json
+Copy
+{
+"id": "[agent-id]",
+"network": "bitcoin",
+"currency": "BTC",
+"amount": 1.15,
+"user_address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"deposit_address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"status": "pending",
+"expires": 1759995000}
+Retrieve a Satoshi test 
+Retrieves a specific Satoshi test owned by the authenticated user using its unique identifier.
+HTTP Status Codes
+Response Code
+Status Code
+Reason
+200
+Successfully retrieved the Satoshi test.
+403
+Forbidden. The authenticated user lacks permission to access this resource.
+404
+Not Found. No Satoshi test matches the provided ID.
+path Parameters
+satoshi_test_uid
+required
+string([0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-...Show pattern 
+Responses
+200 
+Get operation
+get/api/v2/travel_rule/satoshi_test/{satoshi_test_uid}/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/satoshi_test/{satoshi_test_uid}/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/satoshi_test/{satoshi_test_uid}/
+ Response samples 
+200
+Content type
+application/json
+Copy
+{
+"id": "[agent-id]",
+"network": "bitcoin",
+"currency": "BTC",
+"amount": 1.15,
+"user_address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"deposit_address": "aMDHooGmAkyrsaQiKhAORhSNTmoRzxqWIO",
+"status": "pending",
+"expires": 1759995000}
+List xpub registrations 
+Returns all xpub registrations for the authenticated account.
+The extended_public_key and derived address lists are never returned.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully retrieved the list of xpub registrations.
+403
+Access to this endpoint is restricted due to insufficient permissions.
+query Parameters
+network
+string 
+ Example:  network=bitcoin
+The cryptocurrency network (e.g., "bitcoin", "ethereum").
+status
+string
+ Enum: "PENDING" "ACTIVE" "REVOKED" "FAILED"  
+ Example:  status=pending
+The current status of the xpub registration.
+offset
+string
+ Default:  "0" 
+ Example:  offset=0
+Skip that many registrations before returning results (maximum: 200000).
+limit
+string
+ Default:  "100" 
+ Example:  limit=100
+Limit result to that many registrations (maximum: 1000).
+Responses
+200 
+Get operation
+400 
+RequestError
+get/api/v2/travel_rule/utxo/xpub_registrations/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/utxo/xpub_registrations/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/utxo/xpub_registrations/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"id": "[agent-id]",
+"network": "bitcoin",
+"label": "btc cold wallet",
+"status": "pending",
+"proof": {
+"id": "[agent-id]",
+"method": "satoshi_test"},
+"created_at": "2019-08-24T14:15:22Z",
+"activated_at": "2019-08-24T14:15:22Z",
+"revoked_at": "2019-08-24T14:15:22Z"}]
+Register an xpub for UTXO address derivation 
+Registers a master extended public key (xpub / ypub / zpub) for a UTXO chain. Creates the registration
+in pending_proof status. Proof-of-control must be completed via the Satoshi test before the registration
+becomes active.
+Security note: The extended_public_key value is write-only. It is accepted once on creation and is
+never returned in any API response.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+201
+The xpub registration was created successfully.
+400
+The request body is invalid, or limits/duplicate checks rejected the key.
+403
+Access to this endpoint is restricted due to insufficient permissions.
+Request Body schema: application/json
+network
+required
+string 
+The cryptocurrency network (e.g., "bitcoin", "ethereum").
+extended_public_key
+required
+string  [ 1 .. 255 ] characters ^(xpub|ypub|zpub|Ltub|Mtub|dgub|trub)[1-9A-HJ...Show pattern 
+BIP32 extended public key (xpub/ypub/zpub) for UTXO address derivation.
+label
+string or null  <= 255 characters  
+Optional user-provided label for the registration.
+Responses
+201 
+Post operation
+400 
+ValidationError | RequestError | RequestError | RequestError | Provided data is invalid.
+post/api/v2/travel_rule/utxo/xpub_registrations/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/utxo/xpub_registrations/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/utxo/xpub_registrations/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"network": "bitcoin",
+"extended_public_key": "string",
+"label": "btc cold wallet"}
+ Response samples 
+201
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"id": "[agent-id]",
+"network": "bitcoin",
+"label": "btc cold wallet",
+"status": "pending",
+"proof": {
+"id": "[agent-id]",
+"method": "satoshi_test"},
+"created_at": "2019-08-24T14:15:22Z",
+"activated_at": "2019-08-24T14:15:22Z",
+"revoked_at": "2019-08-24T14:15:22Z"}
+Revoke an xpub registration 
+Revokes an active registration. After revocation, addresses derived from this xpub
+are no longer treated as ownership-verified — future deposits or withdrawals involving those addresses
+require fresh verification.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+The xpub registration was revoked successfully.
+400
+The registration is not in a state that allows revocation.
+404
+Registration with the given id was not found.
+path Parameters
+registration_id
+required
+string([0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-...Show pattern 
+Request Body schema: application/json
+any 
+Responses
+200 
+Post operation
+400 
+NotFoundError | RequestError | RequestError | Provided data is invalid.
+post/api/v2/travel_rule/utxo/xpub_registrations/{registration_id}/revoke/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/utxo/xpub_registrations/{registration_id}/revoke/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/utxo/xpub_registrations/{registration_id}/revoke/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+null
+ Response samples 
+200
+400
+Content type
+application/json
+Copy
+{
+"id": "[agent-id]",
+"status": "revoked"}
+Get an xpub registration 
+Returns a single xpub registration owned by the authenticated user.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully retrieved the xpub registration.
+403
+Access to this endpoint is restricted due to insufficient permissions.
+404
+Registration with the given id was not found.
+path Parameters
+registration_id
+required
+string([0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-...Show pattern 
+Responses
+200 
+Get operation
+400 
+NotFoundError | RequestError
+get/api/v2/travel_rule/utxo/xpub_registrations/{registration_id}/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/utxo/xpub_registrations/{registration_id}/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/utxo/xpub_registrations/{registration_id}/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"id": "[agent-id]",
+"network": "bitcoin",
+"label": "btc cold wallet",
+"status": "pending",
+"proof": {
+"id": "[agent-id]",
+"method": "satoshi_test"},
+"created_at": "2019-08-24T14:15:22Z",
+"activated_at": "2019-08-24T14:15:22Z",
+"revoked_at": "2019-08-24T14:15:22Z"}
+Validate ownership status of a crypto address for the authenticated user. 
+Returns the ownership status for a (network, address) pair using xPub derivation.
+Designed as a pre-flight verification for Travel Rule and internal compliance workflows.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully retrieved the address verification status.
+400
+The network or address is invalid.
+403
+Access to this endpoint is restricted due to insufficient permissions.
+query Parameters
+network
+required
+string 
+ Example:  network=bitcoin
+The cryptocurrency network (e.g., "bitcoin", "ethereum").
+address
+required
+string  non-empty  
+The crypto address to check.
+Responses
+200 
+Get operation
+400 
+ValidationError | ValidationError | RequestError | RequestError
+get/api/v2/travel_rule/address_verification/
+Production server
+https://www.bitstamp.net/api/v2/travel_rule/address_verification/
+Test server
+https://sandbox.bitstamp.net/api/v2/travel_rule/address_verification/
+ Response samples 
+200
+400
+Content type
+application/json
+Copy
+{
+"network": "bitcoin",
+"address": "string",
+"verified": true,
+"method": "satoshi_test",
+"verified_at": "2019-08-24T14:15:22Z",
+"revoked_at": "2019-08-24T14:15:22Z"}
+Earn
+Collection of endpoints for managing Earn.
+Subscribe to earn 
+Subscribe given amount to lending / staking.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully subscribed to earn.
+400
+API5001
+Earn request amount too low.
+400
+API5002
+Earn request amount too high.
+400
+API5003
+Decimal places in amount exceed maximum allowed.
+400
+API5004
+Operation is unsupported.
+400
+API5005
+Operation is currently unavailable, please try again later.
+400
+API5006
+Required personal information is missing, please reach out to [email redacted].
+400
+API5007
+Operation is unavailable, please reach out to [email redacted].
+400
+API5011
+Something went wrong, try again later.
+403
+This feature is not available for your account.
+Request Body schema: application/json
+currency
+required
+string 
+Currency
+earn_type
+required
+string
+ Enum: "STAKING" "LENDING"  
+Type of Earn product
+earn_term
+required
+string
+ Enum: "FLEXIBLE" "FIXED"  
+Type of Earn term
+amount
+required
+number 
+Amount to subscribe or unsubscribe with.
+Responses
+204 
+Post operation
+400 
+ForbiddenError | Provided data is invalid.
+post/api/v2/earn/subscribe/
+Production server
+https://www.bitstamp.net/api/v2/earn/subscribe/
+Test server
+https://sandbox.bitstamp.net/api/v2/earn/subscribe/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"currency": "ETH",
+"earn_type": "STAKING",
+"earn_term": "FLEXIBLE",
+"amount": 10}
+ Response samples 
+400
+Content type
+application/json
+Copy
+{
+"code": "string",
+"message": "string",
+"field": "string"}
+Unsubscribe from earn 
+Unsubscribe given amount from lending / staking.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully unsubscribed from earn.
+400
+API5001
+Earn request amount too low.
+400
+API5002
+Earn request amount too high.
+400
+API5003
+Decimal places in amount exceed maximum allowed.
+400
+API5004
+Operation is unsupported.
+400
+API5005
+Operation is currently unavailable, please try again later.
+400
+API5011
+Something went wrong, try again later.
+400
+API5012
+Staked balance is insufficient.
+403
+This feature is not available for your account.
+Request Body schema: application/json
+currency
+required
+string 
+Currency
+earn_type
+required
+string
+ Enum: "STAKING" "LENDING"  
+Type of Earn product
+earn_term
+required
+string
+ Enum: "FLEXIBLE" "FIXED"  
+Type of Earn term
+amount
+required
+number 
+Amount to subscribe or unsubscribe with.
+Responses
+204 
+Post operation
+400 
+ForbiddenError | Provided data is invalid.
+post/api/v2/earn/unsubscribe/
+Production server
+https://www.bitstamp.net/api/v2/earn/unsubscribe/
+Test server
+https://sandbox.bitstamp.net/api/v2/earn/unsubscribe/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"currency": "ETH",
+"earn_type": "STAKING",
+"earn_term": "FLEXIBLE",
+"amount": 10}
+ Response samples 
+400
+Content type
+application/json
+Copy
+{
+"code": "string",
+"message": "string",
+"field": "string"}
+Manage subscription settings 
+Manage subscription settings (opt in, opt out). Currently only supported for staking.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Successfully update subscription setting.
+400
+API5004
+Operation is unsupported.
+400
+API5005
+Operation is currently unavailable, please try again later.
+400
+API5008
+Already opted in.
+400
+API5009
+Not opted in.
+400
+API5010
+Insufficient balance.
+400
+API5011
+Something went wrong, try again later.
+403
+This feature is not available for your account.
+Request Body schema: application/json
+setting
+required
+string
+ Enum: "OPT_IN" "OPT_OUT"  
+Type of setting action.
+currency
+required
+string 
+Currency
+earn_type
+required
+string
+ Enum: "STAKING" "LENDING"  
+Type of Earn product
+Responses
+204 
+Post operation
+400 
+ForbiddenError | Provided data is invalid.
+post/api/v2/earn/subscriptions/setting/
+Production server
+https://www.bitstamp.net/api/v2/earn/subscriptions/setting/
+Test server
+https://sandbox.bitstamp.net/api/v2/earn/subscriptions/setting/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{
+"setting": "OPT_IN",
+"currency": "ADA",
+"earn_type": "STAKING"}
+ Response samples 
+400
+Content type
+application/json
+Copy
+{
+"code": "string",
+"message": "string",
+"field": "string"}
+Get earn transactions 
+Get earn transaction history.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned earn transaction history.
+400
+API5011
+Something went wrong, try again later.
+query Parameters
+limit
+integer  [ 0 .. 1000 ] 
+ Default:  100 
+ Example:  limit=100
+Limit result to that many events (default: 100; maximum: 1000)
+offset
+integer  [ 0 .. 200000 ] 
+ Default:  0 
+ Example:  offset=0
+Skip that many events before returning results (default: 0, maximum: 200000)
+currency
+string 
+ Example:  currency=ETH
+Currency
+quote_currency
+string 
+ Example:  quote_currency=USD
+Currency in which value is calculated
+Responses
+200 
+Get operation
+get/api/v2/earn/transactions/
+Production server
+https://www.bitstamp.net/api/v2/earn/transactions/
+Test server
+https://sandbox.bitstamp.net/api/v2/earn/transactions/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"datetime": "2022-01-31 14:43:15.796000",
+"type": "SUBSCRIBE",
+"amount": 10,
+"currency": "ETH",
+"value": 100,
+"quote_currency": "USD",
+"status": "COMPLETED"}]
+Get earn subscriptions 
+Get earn subscriptions for user.
+The below table defines the HTTP Status codes that this API may return
+Response Code
+Status Code
+Reason
+200
+Returned earn subscriptions
+400
+API5011
+Something went wrong, try again later.
+Responses
+200 
+Get operation
+get/api/v2/earn/subscriptions/
+Production server
+https://www.bitstamp.net/api/v2/earn/subscriptions/
+Test server
+https://sandbox.bitstamp.net/api/v2/earn/subscriptions/
+ Response samples 
+200
+Content type
+application/json
+Copy Expand all  Collapse all 
+[
+{
+"currency": "ETH",
+"type": "LENDING",
+"term": "FIXED",
+"estimated_annual_yield": 10,
+"distribution_period": "DAILY",
+"activation_period": "24 hours",
+"minimum_subscription_amount": 0,
+"amount": 1,
+"available_amount": 1,
+"amount_earned": 2}]
+Security
+Collection of security related endpoints.
+Revoke all API access 
+Revoke all API keys across all user's accounts.
+Request Body schema: application/json
+This endpoint does not expect a request body.
+object (EmptySchema)  
+Responses
+200 
+Post operation
+400 
+Provided data is invalid.
+post/api/v2/revoke_all_api_keys/
+Production server
+https://www.bitstamp.net/api/v2/revoke_all_api_keys/
+Test server
+https://sandbox.bitstamp.net/api/v2/revoke_all_api_keys/
+ Request samples 
+Payload
+Content type
+application/json
+Copy
+{ }
+ Response samples 
+200
+400
+Content type
+application/json
+Copy Expand all  Collapse all 
+{
+"revoked_api_keys": [
+"rkBWB2SMjCyU4lJKQvjRNwszMr11kSRU",
+"beXTolq77X3GU70rpmBNjwNrvazuHYx8",
+"ltIGEkaqvb79wdRuJk1RLa2MrLdSJMlC"]}
+About
+                    Who We Are
+                    The Bitstamp + Robinhood Way
+                    Careers
+                    Legal & Privacy
+                    Legal & Privacy - USA
+                    Fee Schedule
+                    FAQ
+Products
+                    Mobile App
+                    Tradeview
+                    Pro
+                  Earn Stake
+                  Earn Lend
+Institutional
+                    Institutional offering
+                    Bitstamp as a Service
+                    Derivatives
+                    Tokenized assets
+                    Partners
+Resources
+                    API Documentation
+                    HTTP API
+                        Websocket API v2
+                    FIX v2
+                    PGP Key
+                    Lightning Network
+                        Crypto Pulse
+                    Market Details
+Address
+                    Bitstamp Ltd.
+                    5 New Street Square
+                    London, EC4A 3TW
+                    United Kingdom
+Contact
+                    Customer support
+                    [email redacted]
+                    [email redacted]
+                    [email redacted]
+                    [email redacted]
+                        +44 20 3868 9628
+                        +1 800 712 5702
+                        +352 20 88 10 96
+                    Please read the general Risk
+                    Warning, and
+                    Risk Summary
+                    for UK residents before investing in crypto-assets.
+                    Crypto-assets services are provided by the following Bitstamp legal entities depending on client
+                    residency: (1) Bitstamp Europe S.A., which is authorized by the Commission de Surveillance du
+                    Secteur Financier (CSSF) in Luxembourg as a payment institution (licence number Z00000012) and
+                    crypto-asset service provider (licence number N00000003); Registered address: 40, avenue Monterey,
+                    L-2163 Luxembourg, Grand Duchy of Luxembourg; Registration number: B196856; (2) Bitstamp UK Ltd.,
+                    which is registered with the Financial Conduct Authority (FCA) in the UK for the provision of
+                    certain cryptoassets activities under the Money Laundering Regulations (Firm Reference Number
+                    978690); Registered address: 5 New Street Square, EC4A 3TW London, United Kingdom; Registration
+                    number: 14174243; (3) Bitstamp Ltd.with its registered address at 5 New Street Square, EC4A 3TW
+                    London, United Kingdom and registration number: 8157033; (4) Bitstamp Global Ltd., which is
+                    registered as a Virtual Asset Service Provider in the British Virgin Islands and is supervised by
+                    the British Virgin Islands Financial Services Commission (FSC); Registered address: Floor
+                    4, Banco Popular Building, Road Town, Tortola VG1110, British Virgin Islands; Registered number:
+                    2086429; and (5) Bitstamp Asia Pte Ltd, which is authorized by the Monetary Authority of Singapore
+                    (MAS) as a major payment institution (licence number PS20200667); Registered address: 21 Collyer
+                    Quay, Level 11, Singapore 049320 (Suite 11-101); Registered number: 202016687K;
+                    Virtual currency services to US residents are provided by Bitstamp USA, Inc., which is licensed to
+                    engage in virtual currency business activity by the New York State Department of Financial Services.
+                    Licensed as a Money Transmitter by the New York State Department of Financial Services. Review a
+                    list of its licenses and other registrations (NMLS number
+                    1905429) for more information; Registered address: 85 Willow Road, Menlo
+                    Park, CA 94025, United States of America; Registered number: 5481543.
+                    Investment services with regards to trading in derivatives are provided by Bitstamp Financial
+                    Services Ltd., Dalmatinova ulica 2, 1000 Ljubljana, Slovenia (Reg. No: 9776745000; VAT ID:
+                    SI59825707; Share Capital: 3,450,000.00 EUR) (BFS). BFS is authorized and supervised by the
+                    Slovenian Securities Market Agency (ATVP) as a MiFiD investment firm. Trading derivatives
+                    carries significant risks and may result in substantial losses. Please trade responsibly and
+                    ensure you understand the associated risks; refer to our
+                    Contract Specifications,
+                    General Terms and Conditions and
+                    Key Information Documents (KIDs) for specific contract details and risk
+                    disclosures. Derivatives trading is not available to customers in certain jurisdictions. BFS does
+                    not provide crypto-asset services.
+                    To find out more about which Bitstamp entity you receive services from, please check the Profile/My
+                    information in your Bitstamp account. You can read more about our legal terms, policies and
+                    disclosures here.
+                All rights reserved © 2026 Bitstamp by Robinhood. 
+                NMLS #1905429

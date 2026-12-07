@@ -1,0 +1,194 @@
+{
+ "captured": "2026-12-03 23:10:28 MST",
+ "note": "top-of-book only; touch spread, not size-aware; bid/ask are the venue ticker not retail instant-buy quotes",
+ "data": {
+  "Kraken": {
+   "BTC": {
+    "bid": 51636.2,
+    "ask": 51636.3,
+    "spread_bps": 0.019,
+    "note": ""
+   },
+   "ETH": {
+    "bid": 1550.51,
+    "ask": 1550.71,
+    "spread_bps": 1.29,
+    "note": ""
+   },
+   "SOL": {
+    "bid": 66.93,
+    "ask": 66.94,
+    "spread_bps": 1.494,
+    "note": ""
+   }
+  },
+  "Coinbase Exchange/Advanced book": {
+   "BTC": {
+    "bid": 51617.93,
+    "ask": 51617.94,
+    "spread_bps": 0.002,
+    "note": ""
+   },
+   "ETH": {
+    "bid": 1550.46,
+    "ask": 1550.49,
+    "spread_bps": 0.193,
+    "note": ""
+   },
+   "SOL": {
+    "bid": 66.91,
+    "ask": 66.93,
+    "spread_bps": 2.989,
+    "note": ""
+   }
+  },
+  "Gemini": {
+   "BTC": {
+    "bid": 51561.48,
+    "ask": 51630.4,
+    "spread_bps": 13.358,
+    "note": ""
+   },
+   "ETH": {
+    "bid": 1549.49,
+    "ask": 1551.2,
+    "spread_bps": 11.03,
+    "note": ""
+   },
+   "SOL": {
+    "bid": 66.839,
+    "ask": 66.967,
+    "spread_bps": 19.132,
+    "note": ""
+   }
+  },
+  "Bitstamp": {
+   "BTC": {
+    "bid": 51623.57,
+    "ask": 51623.58,
+    "spread_bps": 0.002,
+    "note": ""
+   },
+   "ETH": {
+    "bid": 1550.56,
+    "ask": 1550.57,
+    "spread_bps": 0.064,
+    "note": ""
+   },
+   "SOL": {
+    "bid": 66.931,
+    "ask": 66.932,
+    "spread_bps": 0.149,
+    "note": ""
+   }
+  },
+  "Binance.US": {
+   "BTC": {
+    "bid": 51646.15,
+    "ask": 51646.44,
+    "spread_bps": 0.056,
+    "note": ""
+   },
+   "ETH": {
+    "bid": 1550.95,
+    "ask": 1551.03,
+    "spread_bps": 0.516,
+    "note": ""
+   },
+   "SOL": {
+    "bid": 66.93,
+    "ask": 66.95,
+    "spread_bps": 2.988,
+    "note": ""
+   }
+  },
+  "Crypto.com Exchange": {
+   "BTC": {
+    "bid": 51635.54,
+    "ask": 51635.55,
+    "spread_bps": 0.002,
+    "note": ""
+   },
+   "ETH": {
+    "bid": 1551.14,
+    "ask": 1551.15,
+    "spread_bps": 0.064,
+    "note": ""
+   },
+   "SOL": {
+    "bid": 66.94,
+    "ask": 66.95,
+    "spread_bps": 1.494,
+    "note": ""
+   }
+  },
+  "Uphold ticker (reference quote, not a trade)": {
+   "BTC": {
+    "bid": 51517.9695201767,
+    "ask": 51743.9546015777,
+    "spread_bps": 43.769,
+    "note": ""
+   },
+   "ETH": {
+    "bid": 1547.2245069127,
+    "ask": 1554.7143342871,
+    "spread_bps": 48.291,
+    "note": ""
+   },
+   "SOL": {
+    "bid": 66.7364760895,
+    "ask": 67.1338833112,
+    "spread_bps": 59.372,
+    "note": ""
+   }
+  },
+  "Robinhood (UNOFFICIAL undocumented endpoint)": {
+   "BTC": {
+    "bid": 51138.87809204,
+    "ask": 52120.55020874,
+    "spread_bps": 190.137,
+    "note": "mark 51629.71415039"
+   },
+   "ETH": {
+    "bid": 1536.24267843,
+    "ask": 1565.4747294,
+    "spread_bps": 188.489,
+    "note": "mark 1550.858703915"
+   },
+   "SOL": {
+    "bid": 66.293,
+    "ask": 67.55725129,
+    "spread_bps": 188.905,
+    "note": "mark 66.925125645"
+   }
+  },
+  "OKX GLOBAL (USDT pair; not the US entity)": {
+   "BTC": {
+    "bid": 51726.7,
+    "ask": 51726.8,
+    "spread_bps": 0.019,
+    "note": ""
+   },
+   "ETH": {
+    "bid": 1553.68,
+    "ask": 1553.69,
+    "spread_bps": 0.064,
+    "note": ""
+   },
+   "SOL": {
+    "bid": 67.04,
+    "ask": 67.05,
+    "spread_bps": 1.492,
+    "note": ""
+   }
+  },
+  "bitFlyer (board top)": {
+   "BTC": {
+    "bid": 51679.14,
+    "ask": 51806.66,
+    "spread_bps": 24.645,
+    "note": "check: first row of unsorted board may not be best"
+   }
+  }
+ }
+}

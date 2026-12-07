@@ -1,0 +1,15 @@
+row,kind,RT bps,segment,n,net bps/trade,net t
+BUS2x,2x hurdle (pass/fail companion),140.00,fit,2557,-134.85,-95.17
+BUS2x,2x hurdle (pass/fail companion),140.00,holdout,337,-139.12,-62.78
+KT12x,2x hurdle (pass/fail companion),329.91,fit,2557,-324.77,-229.20
+KT12x,2x hurdle (pass/fail companion),329.91,holdout,337,-329.03,-148.49
+S_BA14,sensitivity only,14.00,fit,2557,-8.85,-6.25
+S_BA14,sensitivity only,14.00,holdout,337,-13.12,-5.92
+S_KT1_maker,sensitivity only,84.96,fit,2557,-79.81,-56.33
+S_KT1_maker,sensitivity only,84.96,holdout,337,-84.08,-37.94
+S_KT1_mixed,sensitivity only,124.96,fit,2557,-119.81,-84.56
+S_KT1_mixed,sensitivity only,124.96,holdout,337,-124.08,-55.99
+S_CBA_intro,sensitivity only,181.52,fit,2557,-176.37,-124.47
+S_CBA_intro,sensitivity only,181.52,holdout,337,-180.63,-81.52
+S_BCONV,sensitivity only,null (not measured),fit,2557,not measured,not measured
+S_BCONV,sensitivity only,null (not measured),holdout,337,not measured,not measured

@@ -1,0 +1,75 @@
+{
+  "block": "holdout",
+  "block_tag": "B",
+  "var_sr_source": "results-holdout.json",
+  "var_sr": 0.003348397359298759,
+  "n_trials_floor": 209,
+  "n_trials_coded_in_results": 209,
+  "n_trials_nstar": 330,
+  "stats_py_sha": "8b8c6efe1fa9a31b7a2c6d30df517733043e1eedbfe293e74af0aa0a1bb41031",
+  "per": {
+    "PHI-TIME-4h": {
+      "T": 1068,
+      "sr": -0.18175572384084654,
+      "dsr_floor": 2.66891840225929e-31,
+      "sr0_floor": 0.1608587656843347,
+      "dsr_nstar": 9.292992772511779e-33,
+      "sr0_nstar": 0.16927599794120138,
+      "csv": "results/PHI-TIME-4h/equity_daily_returns-holdout.csv"
+    },
+    "PHI-TIME-1d": {
+      "T": 1068,
+      "sr": -0.0724986772237483,
+      "dsr_floor": 3.358756887224129e-15,
+      "sr0_floor": 0.1608587656843347,
+      "dsr_nstar": 3.4958873381595716e-16,
+      "sr0_nstar": 0.16927599794120138,
+      "csv": "results/PHI-TIME-1d/equity_daily_returns-holdout.csv"
+    },
+    "PHI-SWING-4h-ST": {
+      "T": 1068,
+      "sr": -0.04654138403961715,
+      "dsr_floor": 5.803739963496817e-13,
+      "sr0_floor": 0.1608587656843347,
+      "dsr_nstar": 6.88571836299082e-14,
+      "sr0_nstar": 0.16927599794120138,
+      "csv": "results/PHI-SWING-4h-ST/equity_daily_returns-holdout.csv"
+    },
+    "PHI-SWING-4h-S": {
+      "T": 1068,
+      "sr": -0.167778203170286,
+      "dsr_floor": 5.835251660565141e-28,
+      "sr0_floor": 0.1608587656843347,
+      "dsr_nstar": 2.6123662691397814e-29,
+      "sr0_nstar": 0.16927599794120138,
+      "csv": "results/PHI-SWING-4h-S/equity_daily_returns-holdout.csv"
+    },
+    "PHI-SWING-4h-T": {
+      "T": 1068,
+      "sr": -0.12371055060483221,
+      "dsr_floor": 9.91918835951704e-21,
+      "sr0_floor": 0.1608587656843347,
+      "dsr_nstar": 7.336951351472541e-22,
+      "sr0_nstar": 0.16927599794120138,
+      "csv": "results/PHI-SWING-4h-T/equity_daily_returns-holdout.csv"
+    },
+    "PHI-CONF-4h": {
+      "T": 1068,
+      "sr": -0.0321650579369192,
+      "dsr_floor": 9.222907564215892e-11,
+      "sr0_floor": 0.1608587656843347,
+      "dsr_nstar": 1.4486915562516585e-11,
+      "sr0_nstar": 0.16927599794120138,
+      "csv": "results/PHI-CONF-4h/equity_daily_returns-holdout.csv"
+    },
+    "PHI-NEST-4h": {
+      "T": 1068,
+      "sr": -0.09156155161650532,
+      "dsr_floor": 5.868054505943889e-19,
+      "sr0_floor": 0.1608587656843347,
+      "dsr_nstar": 4.073198139112678e-20,
+      "sr0_nstar": 0.16927599794120138,
+      "csv": "results/PHI-NEST-4h/equity_daily_returns-holdout.csv"
+    }
+  }
+}

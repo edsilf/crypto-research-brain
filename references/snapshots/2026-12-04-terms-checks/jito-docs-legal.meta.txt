@@ -1,0 +1,6 @@
+url=https://docs.jito.wtf/legal/
+fetch_utc=2026-12-04T15:07:16Z
+fetch_mst=2026-12-04 08:07:16 MST (America/Denver)
+curl_result=200 https://docs.jito.wtf/legal/
+9b8577c75699bafb9cb898b0710303fd23dde9334ce2846d0b3cd90eea6ddcca  <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-docs-legal.body
+78856 <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-docs-legal.body

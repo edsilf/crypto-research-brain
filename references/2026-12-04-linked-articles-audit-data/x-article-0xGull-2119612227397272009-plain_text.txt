@@ -1,0 +1,119 @@
+what came back on my first test:
+$100 → $12,418.63 in 7 days. 112 trades. 71% win rate.
+ 
+most people use Grok Bot as a chat box. they paste a chart and ask "should I buy?". that's the wrong shape. a chat can't see a pumpfun launch the second it appears, can't remember last week's rug, and shouldn't be anywhere near your walle
+so I connected it. three free GitHub repos, GMGN for live pumpfun data, one separate wallet that only holds the trading bank. then I gave it the one thing no other desk has: the memory of 611 losing trades from 47 other bots.
+this is the full build, in two parts.
+part 1: how to connect Grok Bot to GitHub, GMGN and pumpfun. step by step, every prompt.
+part 2: how $100 became $12,418.63. day by day, the rules, the 9 things the bot never does, and the memory that took the win rate from 38% to 71%.
+every block is paste ready. save this.
+Grok finds. Memory remembers. Rules decide. I sign.
+What you need
+ 
+Grok Bot, one Bot per seat, all in one group chat
+mnemox-ai/tradememory-protocol: the memory layer. every loss stored as a record the bot can recall before a trade
+GMGNAI/gmgn-skills: live pumpfun launch data. holders, dev wallet, bundles, bonding curve
+HKUDS/Vibe-Trading: the agent framework that runs the desk and the paper mode
+a Solana wallet with a small bank. I started with $100
+all three repos are free. read each README for setup: I'm showing how they stack, not replacing their docs.
+already running a desk of your own? you're adding one seat and one rule.
+Part 1. connect Grok Bot to your platforms
+five steps. do them in order and test each one before the next. nothing here touches money until step 5.
+step 1. set up the desk
+ 
+create one Bot called HEAD and paste this:
+ 
+one Bot per job. a single Bot that scans, judges and buys is how you end up arguing with yourself at 2am.
+step 2. connect GitHub
+every Bot runs on its own computer in the cloud, so it can clone and run code from GitHub. send HEAD:
+ 
+tradememory-protocol becomes MEMORY's brain. Vibe-Trading runs the desk and gives you a paper mode. read both READMEs yourself too: setup changes, and I'm showing the stack, not replacing their docs.
+step 3. connect GMGN (your eyes on pumpfun)
+this is how the desk sees every new pumpfun launch the second it appears. send HEAD:
+ 
+ 
+if a table of 10 fresh launches comes back, the desk can see pumpfun.
+step 4. load the memory
+ 
+this is the step that turned the win rate around. part 2 shows how I built the 611 records. the connection is one prompt:
+ 
+step 5. connect a wallet. the safe way
+the only step that touches money, so the rules are strict:
+a brand new wallet, only for the desk. never your main one
+fund it with the trading bank only. I put in $100
+never paste a seed phrase or private key into any chat. not once
+only EXECUTOR can reach the wallet. every other seat reads
+withdrawals are always you, by hand
+ 
+then 24 hours in paper mode. every buy and sell goes to LOGGER, no real orders. if the log looks like what you'd have done on a good day, switch EXECUTOR to live.
+the connection test
+ 
+ 
+five green rows and the desk is connected. now the part everyone actually wants.
+Part 2. how $100 became $12,418.63
+ 
+no magic entry. three things, all boring: a fixed size, hard stops, and a memory that kills repeats. here's how the week actually went.
+day by day
+ 
+day 1. 11 trades, 7 green. memory blocked 4 coins, the first one 9 minutes after going live: a dev wallet funded from a known rugger. the bot also tried to average down at −20% once. RISK said no
+day 2. 14 trades, 10 green. 7 memory blocks, 3 of them bundled launches in the same hour. the balance more than doubled again, mostly from two coins that ran after graduation.
+day 3. 16 trades, 11 green. 9 blocks. first day over $1,000. this is where compounding starts doing the work: 8% of a bigger stack is a bigger trade.
+day 4. the worst morning. 3 reds in a row, so RISK paused the desk for 30 minutes. no revenge re-entry, no bigger size to "win it back". the afternoon was green.
+day 5. 18 trades, 13 green. 9 blocks, and one of them hurt: a skipped coin went 4x. I left it. a memory that never misses a winner is too loose.
+day 6. at $8k+ in the bank, liquidity matters. EXECUTOR started taking half off at +40% and trailing the rest, because one 8% order could move a small pool.
+day 7. 19 trades, 15 green. at the end of the day I closed everything and withdrew. the desk went back to $0 and the profit went to my wallet.
+why it worked
+size never changed with confidence. 8% of the current balance, every trade. a great setup and an average one get the same bet.
+losses stayed small. stop at −6%, set before entry. no red trade was allowed to grow into a disaster.
+the bot never paid for the same lesson twice. 57 coins passed every filter and got blocked by memory. 49 of them dumped within an hour. those are the trades that kill a normal bot's win rate.
+the rest of part 2 is how the memory works, piece by piece.
+01. Your win rate isn't low because of entries
+ 
+I went through my own bot's first week before memory. 63 trades, 38% win rate. I expected bad entries. what I found was repeats.
+24 of my 39 losses were the same 4 mistakes. a dev who had rugged before. a launch with a bundle in block 0. a coin already up 140% before the bot saw it. a revenge re-entry after a stop.
+that's the emotional part nobody talks about with bots. people say bots remove emotions. they don't. they remove the feeling, and the feeling was the only thing that made you remember. you got burned by a bundled launch, it hurt, you never touched one again. a bot gets burned and starts fresh on the next token.
+the fix isn't a smarter model. it's a bot that remembers what losing cost.
+02. Where the 611 losses came from
+ 
+my own 39 losses weren't enough data. so I looked at bots that post their logs
+47 Grok trading bots, all on pumpfun, all logging every trade in public. two weeks of history. I only kept the losses: 611 trades, $8,412.70 gone.
+then HEAD (the coordinator seat) tagged every loss with the one pattern that caused it. not five reasons. one. if a loss had two causes, it got the one that showed up first in time.
+every bot is anonymous in my files. BOT #07, BOT #19 and so on. you need the pattern, not the name.
+03. The 9 things your bot should never do
+this is the table I wish someone had given me on day one. 611 losses, 9 patterns, the money each one cost.
+ 
+look at #1. the most expensive loss on pumpfun isn't a bad chart. it's a dev you've already met.
+and #5 and #8 aren't token problems at all. they're tilt. 109 losses and $1,523.70 came from bots doing what a tired human does at 2am. that's the emotional part, and it's the easiest to fix, because a rule doesn't get tired.
+04. Turn every loss into a memory record
+a memory only works if every record looks the same. this is the format HEAD writes for each loss into tradememory-protocol:
+ 
+one rule for HEAD: if a field is missing, it writes "missing". a guessed field in memory is worse than no memory, because the bot will trust it.
+05. The MEMORY seat
+ 
+MEMORY sits between FILTER and EXECUTOR. it never sees a coin FILTER killed, and EXECUTOR never sees a coin MEMORY didn't clear.
+.
+ 
+06. The gate. memory answers, code decides
+the bot never gets to read a match score and "use judgment". the gate is written down and boring.
+ 
+the rule people skip: memory can only say no. a coin with a 0% match gets the same 8% as a coin with a 59% match. memory decides if, never how much.
+07. The desk
+the full desk, top to bottom:
+ 
+the seat that remembers never buys. the seat that buys never gets an opinion.
+08. Check if the memory is honest
+ 
+a block is only worth something if the coin really went bad. so every Sunday HEAD runs one check:
+ 
+my week: 57 skips. 49 dumped, 5 went flat, 3 went up. one of the 3 went 4x. I don't care. a memory that never misses a winner is a memory that's too loose.
+and every new loss becomes record #612, #613. the bot gets harder to fool every week.
+The important part
+this is my desk, not your strategy. every threshold in the gate, every pattern, every number is tuned on my bank and two weeks of other bots' losses. pumpfun is the riskiest place you can trade, and a memory of past losses can't see a new kind of rug.
+ 
+that second list isn't hedging. it's the reason the first one is believable. paper the gate first, log every skip, run the Sunday check before you trust any number. copy the shape, not the numbers. NFA, DYOR.
+The full prompt pack
+save it as one note.
+ 
+Grok finds. Memory remembers. Rules decide. I sign. the seat that remembers never buys, and the seat that buys never gets an opinion.
+if you're building your own desk, save this so the 9 patterns and the gate are open next to you when you write yours. I post every change to this desk here, including the weeks that go red. follow for the next one.
+and tell me: which mistake would you add as the 10th?

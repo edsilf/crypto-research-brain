@@ -1,0 +1,568 @@
+{
+ "stage": "TRAIN",
+ "cost_base": 0.154,
+ "data": {
+  "BTC-USD": {
+   "bars": 17365,
+   "start": "2019-01-01 00:00:00+00:00",
+   "split": "2024-07-18 20:00:00+00:00",
+   "end": "2026-12-04 00:00:00+00:00"
+  },
+  "ETH-USD": {
+   "bars": 17365,
+   "start": "2019-01-01 00:00:00+00:00",
+   "split": "2024-07-18 20:00:00+00:00",
+   "end": "2026-12-04 00:00:00+00:00"
+  },
+  "SOL-USD": {
+   "bars": 12073,
+   "start": "2021-06-01 00:00:00+00:00",
+   "split": "2025-04-09 12:00:00+00:00",
+   "end": "2026-12-04 00:00:00+00:00"
+  }
+ },
+ "diag": {
+  "540": {
+   "BTC-USD": {
+    "q80": 0.6308999027954704,
+    "share_topbin_at_band_edge": 0.3998573636039463,
+    "flag_share_train": 0.11837121212121213
+   },
+   "ETH-USD": {
+    "q80": 0.5971082956732338,
+    "share_topbin_at_band_edge": 0.4072863425650779,
+    "flag_share_train": 0.12215909090909091
+   },
+   "SOL-USD": {
+    "q80": 0.652310959037121,
+    "share_topbin_at_band_edge": 0.46948153285937233,
+    "flag_share_train": 0.11678463094034378
+   }
+  },
+  "1080": {
+   "BTC-USD": {
+    "q80": 0.4651436842515467,
+    "share_topbin_at_band_edge": 0.18261083138892298,
+    "flag_share_train": 0.15872156013001085
+   },
+   "ETH-USD": {
+    "q80": 0.4466245592628278,
+    "share_topbin_at_band_edge": 0.2394080805599902,
+    "flag_share_train": 0.1797580353918382
+   },
+   "SOL-USD": {
+    "q80": 0.4541477535483606,
+    "share_topbin_at_band_edge": 0.31326177915226483,
+    "flag_share_train": 0.15124796527400977
+   }
+  },
+  "1620": {
+   "BTC-USD": {
+    "q80": 0.3664897567169651,
+    "share_topbin_at_band_edge": 0.20513146195859266,
+    "flag_share_train": 0.13980637813211846
+   },
+   "ETH-USD": {
+    "q80": 0.35178509434107597,
+    "share_topbin_at_band_edge": 0.17426648037596848,
+    "flag_share_train": 0.20007593014426728
+   },
+   "SOL-USD": {
+    "q80": 0.3563317479838888,
+    "share_topbin_at_band_edge": 0.2802754926343983,
+    "flag_share_train": 0.1989168618266979
+   }
+  },
+  "2160": {
+   "BTC-USD": {
+    "q80": 0.30722458714708967,
+    "share_topbin_at_band_edge": 0.10837827173484149,
+    "flag_share_train": 0.16336534613845538
+   },
+   "ETH-USD": {
+    "q80": 0.29475363363742163,
+    "share_topbin_at_band_edge": 0.09483098776798637,
+    "flag_share_train": 0.14225690276110445
+   },
+   "SOL-USD": {
+    "q80": 0.3086342198513009,
+    "share_topbin_at_band_edge": 0.19608634254589474,
+    "flag_share_train": 0.13747616020343292
+   }
+  }
+ },
+ "cells": {
+  "W540_train_A_cost0.154": {
+   "n": 71,
+   "n_by_asset": {
+    "BTC-USD": 28,
+    "ETH-USD": 26,
+    "SOL-USD": 17
+   },
+   "mean_net": -0.17492571195534778,
+   "baseline_alwayslong_mean": 0.5584579401426072,
+   "mean_excess": -0.7333836520979548,
+   "se_excess": 1.307447769595129,
+   "t_excess": -0.5609276861017998,
+   "hit": 0.4507042253521127,
+   "H_median": 45.0,
+   "momentum_baseline_mean": 0.6837640332810564,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 1451.40818414697,
+    "ETH-USD": 2303.2049918457064,
+    "SOL-USD": 14.203015759845904
+   },
+   "p_boot": 1.0,
+   "boot_ci_mean_excess": [
+    -0.7333836520979548,
+    -0.7333836520979548
+   ]
+  },
+  "W540_train_A_cost0.3": {
+   "n": 71,
+   "n_by_asset": {
+    "BTC-USD": 28,
+    "ETH-USD": 26,
+    "SOL-USD": 17
+   },
+   "mean_net": -0.3209257119553479,
+   "baseline_alwayslong_mean": 0.41245794014260717,
+   "mean_excess": -0.733383652097955,
+   "se_excess": 1.307447769595129,
+   "t_excess": -0.5609276861018,
+   "hit": 0.43661971830985913,
+   "H_median": 45.0,
+   "momentum_baseline_mean": 0.537764033281056,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 1451.40818414697,
+    "ETH-USD": 2303.2049918457064,
+    "SOL-USD": 14.203015759845904
+   }
+  },
+  "W540_train_A_cost0.7": {
+   "n": 71,
+   "n_by_asset": {
+    "BTC-USD": 28,
+    "ETH-USD": 26,
+    "SOL-USD": 17
+   },
+   "mean_net": -0.7209257119553474,
+   "baseline_alwayslong_mean": 0.01245794014260738,
+   "mean_excess": -0.7333836520979545,
+   "se_excess": 1.307447769595129,
+   "t_excess": -0.5609276861017997,
+   "hit": 0.43661971830985913,
+   "H_median": 45.0,
+   "momentum_baseline_mean": 0.13776403328105635,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 1451.40818414697,
+    "ETH-USD": 2303.2049918457064,
+    "SOL-USD": 14.203015759845904
+   }
+  },
+  "W540_train_B_cost0.154": {
+   "n": 71,
+   "n_by_asset": {
+    "BTC-USD": 28,
+    "ETH-USD": 26,
+    "SOL-USD": 17
+   },
+   "mean_net": -0.04942172767602176,
+   "baseline_alwayslong_mean": -0.028293694650568857,
+   "mean_excess": -0.02112803302545291,
+   "se_excess": 0.14372775826115092,
+   "t_excess": -0.14700036569876523,
+   "hit": 0.4084507042253521,
+   "H_median": 45.0,
+   "p_boot": 1.0,
+   "boot_ci_mean_excess": [
+    -0.02112803302545291,
+    -0.02112803302545291
+   ]
+  },
+  "W540_train_B_cost0.3": {
+   "n": 71,
+   "n_by_asset": {
+    "BTC-USD": 28,
+    "ETH-USD": 26,
+    "SOL-USD": 17
+   },
+   "mean_net": -0.08819025676438838,
+   "baseline_alwayslong_mean": -0.06706639909572902,
+   "mean_excess": -0.02112385766865936,
+   "se_excess": 0.14376926682000823,
+   "t_excess": -0.14692888220057038,
+   "hit": 0.39436619718309857,
+   "H_median": 45.0
+  },
+  "W540_train_B_cost0.7": {
+   "n": 71,
+   "n_by_asset": {
+    "BTC-USD": 28,
+    "ETH-USD": 26,
+    "SOL-USD": 17
+   },
+   "mean_net": -0.19440540495169426,
+   "baseline_alwayslong_mean": -0.17329298661671574,
+   "mean_excess": -0.021112418334978553,
+   "se_excess": 0.1440154881810528,
+   "t_excess": -0.1465982485747403,
+   "hit": 0.39436619718309857,
+   "H_median": 45.0
+  },
+  "W1080_train_A_cost0.154": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 26,
+    "ETH-USD": 32,
+    "SOL-USD": 20
+   },
+   "mean_net": 1.4826552999826772,
+   "baseline_alwayslong_mean": 1.1933977602423909,
+   "mean_excess": 0.2892575397402865,
+   "se_excess": 1.2852645974637087,
+   "t_excess": 0.22505680177536683,
+   "hit": 0.5512820512820513,
+   "H_median": 45.0,
+   "momentum_baseline_mean": 1.566935866168813,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 435.64767153917956,
+    "ETH-USD": 996.167405155406,
+    "SOL-USD": -45.37004515166787
+   },
+   "p_boot": 0.0,
+   "boot_ci_mean_excess": [
+    0.2892575397402865,
+    0.2892575397402865
+   ]
+  },
+  "W1080_train_A_cost0.3": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 26,
+    "ETH-USD": 32,
+    "SOL-USD": 20
+   },
+   "mean_net": 1.3366552999826773,
+   "baseline_alwayslong_mean": 1.0473977602423905,
+   "mean_excess": 0.2892575397402865,
+   "se_excess": 1.2852645974637087,
+   "t_excess": 0.22505680177536683,
+   "hit": 0.5512820512820513,
+   "H_median": 45.0,
+   "momentum_baseline_mean": 1.4209358661688127,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 435.64767153917956,
+    "ETH-USD": 996.167405155406,
+    "SOL-USD": -45.37004515166787
+   }
+  },
+  "W1080_train_A_cost0.7": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 26,
+    "ETH-USD": 32,
+    "SOL-USD": 20
+   },
+   "mean_net": 0.9366552999826777,
+   "baseline_alwayslong_mean": 0.6473977602423909,
+   "mean_excess": 0.2892575397402865,
+   "se_excess": 1.2852645974637087,
+   "t_excess": 0.22505680177536683,
+   "hit": 0.5512820512820513,
+   "H_median": 45.0,
+   "momentum_baseline_mean": 1.0209358661688135,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 435.64767153917956,
+    "ETH-USD": 996.167405155406,
+    "SOL-USD": -45.37004515166787
+   }
+  },
+  "W1080_train_B_cost0.154": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 26,
+    "ETH-USD": 32,
+    "SOL-USD": 20
+   },
+   "mean_net": 0.08759217363244169,
+   "baseline_alwayslong_mean": -0.022966149441719572,
+   "mean_excess": 0.11055832307416129,
+   "se_excess": 0.13673752490614605,
+   "t_excess": 0.8085441297116235,
+   "hit": 0.47435897435897434,
+   "H_median": 45.0,
+   "p_boot": 0.0,
+   "boot_ci_mean_excess": [
+    0.11055832307416129,
+    0.11055832307416129
+   ]
+  },
+  "W1080_train_B_cost0.3": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 26,
+    "ETH-USD": 32,
+    "SOL-USD": 20
+   },
+   "mean_net": 0.051014947046532665,
+   "baseline_alwayslong_mean": -0.06270627503403442,
+   "mean_excess": 0.11372122208056702,
+   "se_excess": 0.13690515293171174,
+   "t_excess": 0.8306569887642662,
+   "hit": 0.47435897435897434,
+   "H_median": 45.0
+  },
+  "W1080_train_B_cost0.7": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 26,
+    "ETH-USD": 32,
+    "SOL-USD": 20
+   },
+   "mean_net": -0.049196632640889366,
+   "baseline_alwayslong_mean": -0.17158333145133522,
+   "mean_excess": 0.12238669881044589,
+   "se_excess": 0.13750130508528022,
+   "t_excess": 0.8900766340693272,
+   "hit": 0.47435897435897434,
+   "H_median": 45.0
+  },
+  "W1620_train_A_cost0.154": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 25,
+    "ETH-USD": 31,
+    "SOL-USD": 22
+   },
+   "mean_net": 1.306357424436572,
+   "baseline_alwayslong_mean": 2.592496382768966,
+   "mean_excess": -1.2861389583323954,
+   "se_excess": 1.1746303131155633,
+   "t_excess": -1.0949308424716786,
+   "hit": 0.5,
+   "H_median": 43.0,
+   "momentum_baseline_mean": 2.5424499230611404,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 694.1241323448346,
+    "ETH-USD": 1923.1852913085004,
+    "SOL-USD": 19.763419261243165
+   },
+   "p_boot": 1.0,
+   "boot_ci_mean_excess": [
+    -1.2861389583323954,
+    -1.2861389583323954
+   ]
+  },
+  "W1620_train_A_cost0.3": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 25,
+    "ETH-USD": 31,
+    "SOL-USD": 22
+   },
+   "mean_net": 1.1603574244365715,
+   "baseline_alwayslong_mean": 2.4464963827689665,
+   "mean_excess": -1.286138958332395,
+   "se_excess": 1.1746303131155633,
+   "t_excess": -1.0949308424716784,
+   "hit": 0.5,
+   "H_median": 43.0,
+   "momentum_baseline_mean": 2.3964499230611414,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 694.1241323448346,
+    "ETH-USD": 1923.1852913085004,
+    "SOL-USD": 19.763419261243165
+   }
+  },
+  "W1620_train_A_cost0.7": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 25,
+    "ETH-USD": 31,
+    "SOL-USD": 22
+   },
+   "mean_net": 0.7603574244365723,
+   "baseline_alwayslong_mean": 2.0464963827689666,
+   "mean_excess": -1.2861389583323946,
+   "se_excess": 1.1746303131155633,
+   "t_excess": -1.094930842471678,
+   "hit": 0.47435897435897434,
+   "H_median": 43.0,
+   "momentum_baseline_mean": 1.9964499230611414,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 694.1241323448346,
+    "ETH-USD": 1923.1852913085004,
+    "SOL-USD": 19.763419261243165
+   }
+  },
+  "W1620_train_B_cost0.154": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 25,
+    "ETH-USD": 31,
+    "SOL-USD": 22
+   },
+   "mean_net": -0.06835985184340744,
+   "baseline_alwayslong_mean": 0.01416093477484914,
+   "mean_excess": -0.08252078661825656,
+   "se_excess": 0.13660737007324783,
+   "t_excess": -0.6040727273646329,
+   "hit": 0.3974358974358974,
+   "H_median": 43.0,
+   "p_boot": 1.0,
+   "boot_ci_mean_excess": [
+    -0.08252078661825656,
+    -0.08252078661825656
+   ]
+  },
+  "W1620_train_B_cost0.3": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 25,
+    "ETH-USD": 31,
+    "SOL-USD": 22
+   },
+   "mean_net": -0.10748636922561507,
+   "baseline_alwayslong_mean": -0.026562251296433262,
+   "mean_excess": -0.0809241179291818,
+   "se_excess": 0.136524945432149,
+   "t_excess": -0.59274235688598,
+   "hit": 0.3974358974358974,
+   "H_median": 43.0
+  },
+  "W1620_train_B_cost0.7": {
+   "n": 78,
+   "n_by_asset": {
+    "BTC-USD": 25,
+    "ETH-USD": 31,
+    "SOL-USD": 22
+   },
+   "mean_net": -0.21468230725906054,
+   "baseline_alwayslong_mean": -0.13813262409446717,
+   "mean_excess": -0.07654968316459346,
+   "se_excess": 0.13646045853378452,
+   "t_excess": -0.5609660409109756,
+   "hit": 0.38461538461538464,
+   "H_median": 43.0
+  },
+  "W2160_train_A_cost0.154": {
+   "n": 57,
+   "n_by_asset": {
+    "BTC-USD": 22,
+    "ETH-USD": 20,
+    "SOL-USD": 15
+   },
+   "mean_net": 7.259124833200053,
+   "baseline_alwayslong_mean": 3.356689305511538,
+   "mean_excess": 3.9024355276885156,
+   "se_excess": 1.5191694216422478,
+   "t_excess": 2.568795469480894,
+   "hit": 0.6666666666666666,
+   "H_median": 51.0,
+   "momentum_baseline_mean": 3.2261485434234354,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 771.6663876822432,
+    "ETH-USD": 2533.2375106829304,
+    "SOL-USD": 143.79827351203994
+   },
+   "p_boot": 0.0,
+   "boot_ci_mean_excess": [
+    3.9024355276885156,
+    3.9024355276885156
+   ]
+  },
+  "W2160_train_A_cost0.3": {
+   "n": 57,
+   "n_by_asset": {
+    "BTC-USD": 22,
+    "ETH-USD": 20,
+    "SOL-USD": 15
+   },
+   "mean_net": 7.113124833200054,
+   "baseline_alwayslong_mean": 3.210689305511538,
+   "mean_excess": 3.9024355276885156,
+   "se_excess": 1.5191694216422478,
+   "t_excess": 2.568795469480894,
+   "hit": 0.6491228070175439,
+   "H_median": 51.0,
+   "momentum_baseline_mean": 3.0801485434234346,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 771.6663876822432,
+    "ETH-USD": 2533.2375106829304,
+    "SOL-USD": 143.79827351203994
+   }
+  },
+  "W2160_train_A_cost0.7": {
+   "n": 57,
+   "n_by_asset": {
+    "BTC-USD": 22,
+    "ETH-USD": 20,
+    "SOL-USD": 15
+   },
+   "mean_net": 6.713124833200054,
+   "baseline_alwayslong_mean": 2.8106893055115383,
+   "mean_excess": 3.9024355276885156,
+   "se_excess": 1.5191694216422478,
+   "t_excess": 2.568795469480894,
+   "hit": 0.6491228070175439,
+   "H_median": 51.0,
+   "momentum_baseline_mean": 2.6801485434234356,
+   "buyhold_by_asset_pct": {
+    "BTC-USD": 771.6663876822432,
+    "ETH-USD": 2533.2375106829304,
+    "SOL-USD": 143.79827351203994
+   }
+  },
+  "W2160_train_B_cost0.154": {
+   "n": 57,
+   "n_by_asset": {
+    "BTC-USD": 22,
+    "ETH-USD": 20,
+    "SOL-USD": 15
+   },
+   "mean_net": 0.12918862001241985,
+   "baseline_alwayslong_mean": 0.03597442499937258,
+   "mean_excess": 0.09321419501304726,
+   "se_excess": 0.15227231365533456,
+   "t_excess": 0.6121545852651572,
+   "hit": 0.47368421052631576,
+   "H_median": 51.0,
+   "p_boot": 0.0,
+   "boot_ci_mean_excess": [
+    0.09321419501304726,
+    0.09321419501304726
+   ]
+  },
+  "W2160_train_B_cost0.3": {
+   "n": 57,
+   "n_by_asset": {
+    "BTC-USD": 22,
+    "ETH-USD": 20,
+    "SOL-USD": 15
+   },
+   "mean_net": 0.08948797827011723,
+   "baseline_alwayslong_mean": -0.0045371862525768894,
+   "mean_excess": 0.09402516452269416,
+   "se_excess": 0.15231769701965694,
+   "t_excess": 0.617296390127012,
+   "hit": 0.45614035087719296,
+   "H_median": 51.0
+  },
+  "W2160_train_B_cost0.7": {
+   "n": 57,
+   "n_by_asset": {
+    "BTC-USD": 22,
+    "ETH-USD": 20,
+    "SOL-USD": 15
+   },
+   "mean_net": -0.019280903215643266,
+   "baseline_alwayslong_mean": -0.11552790201134253,
+   "mean_excess": 0.09624699879569923,
+   "se_excess": 0.1527006571302378,
+   "t_excess": 0.6302985239520648,
+   "hit": 0.45614035087719296,
+   "H_median": 51.0
+  }
+ }
+}

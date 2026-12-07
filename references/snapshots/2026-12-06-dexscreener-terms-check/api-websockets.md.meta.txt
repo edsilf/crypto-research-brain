@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/api/websockets.md
+fetch_utc=2026-12-07T00:43:05Z
+fetch_mst=2026-12-06 17:43:05 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/api/websockets.md
+size_download=9042
+bytes=9042
+sha256=a5060ee95fec5fee3cef259f00c0190a41c37d78c5f5316b708b79a8cdd8a39e

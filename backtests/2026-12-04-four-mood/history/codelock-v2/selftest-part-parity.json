@@ -1,0 +1,28 @@
+{
+ "part": "parity",
+ "written": "2026-12-04T22:40:49-07:00",
+ "elapsed_s": 6.0,
+ "n_checks": 3,
+ "n_pass": 3,
+ "checks": [
+  {
+   "name": "i_S1_copy_reproduces_lookback_exactly_filter_off",
+   "pass_": true,
+   "signals_equal": true,
+   "trades": 800,
+   "filter_all_false_trades": 0
+  },
+  {
+   "name": "i_S2_copy_reproduces_lookback_exactly_filter_off",
+   "pass_": true,
+   "trades": 230
+  },
+  {
+   "name": "a_S1_copy_signals_no_lookahead",
+   "pass_": true,
+   "k": 6000
+  }
+ ],
+ "extra": {},
+ "synthetic_only": true
+}

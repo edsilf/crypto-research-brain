@@ -1,0 +1,73 @@
+{
+ "frozen_at": "2026-12-06 17:58 MST",
+ "n_bars": 2556,
+ "W": 1461,
+ "B2": 2000,
+ "B4": 2000,
+ "holm_m": 14,
+ "cs": {
+  "btc": 0.00828414,
+  "eth": 0.00812898
+ },
+ "rt_pct": {
+  "btc": 1.656828,
+  "eth": 1.625796
+ },
+ "planted": {
+  "s_mu": 0.018,
+  "rho": 0.97,
+  "sigma0": 0.03,
+  "generator": "hx_synth.planted_series (harness v2) + cb23_synth OHLCV overlay"
+ },
+ "ladder": [
+  0.006,
+  0.008,
+  0.011,
+  0.014,
+  0.018,
+  0.024
+ ],
+ "calibration_seeds": "100001..100020",
+ "calibration_bar": ">= 18 of 20 Holm-adjusted chain passes",
+ "calibration_table": {
+  "0.006": {
+   "adj_pass": 2,
+   "n": 20,
+   "raw_pass": 6
+  },
+  "0.008": {
+   "adj_pass": 9,
+   "n": 20,
+   "raw_pass": 12
+  },
+  "0.011": {
+   "adj_pass": 13,
+   "n": 20,
+   "raw_pass": 16
+  },
+  "0.014": {
+   "adj_pass": 16,
+   "n": 20,
+   "raw_pass": 19
+  },
+  "0.018": {
+   "adj_pass": 18,
+   "n": 20,
+   "raw_pass": 19
+  }
+ },
+ "calibration_result": "chosen",
+ "control_seeds": "1..200",
+ "bars": {
+  "R3E": "<= 5% adjusted",
+  "R3bE": "<= 5% adjusted",
+  "R4E": ">= 80% adjusted"
+ },
+ "code_sha256": {
+  "hx_event.py": "825e2778fb2b8904276940c22e4f5798aafe6c1124299d4b8a16292613a12730",
+  "cb23_fast.py": "2494cf154fd5afa36986c80ff0f235ade0dd3c576b441ef9154803519a9f749d",
+  "cb23_synth.py": "e7300e2e5139c6bd78a2b6d80220441a1798fbe9e13ca2675fe7d5fc65096c5e",
+  "cb23_holm.py": "4694cf1136f5634ee231cdc0f8cf4071bc66e22f1dc12748bcbc431e03d671d5",
+  "cb23_controls.py": "ef24b95fa59f38f79be249fd0d7841640a7f5885109ccde52f9ab3a8b0cdb1ac"
+ }
+}

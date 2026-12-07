@@ -1,0 +1,545 @@
+{
+ "method": "MELT first-15-min features: logistic AUC (gap vs size/netting vs combined) for WT1; raw vs cluster-adjusted unique buyer rules",
+ "category": "experimental",
+ "status": "backtested",
+ "test_window": {
+  "start": "2025-02-15",
+  "end": "2025-02-28"
+ },
+ "trade_count": null,
+ "win_rate": null,
+ "total_return_pct": null,
+ "max_drawdown_pct": null,
+ "sharpe": null,
+ "t_stat": null,
+ "baseline_return_pct": null,
+ "holdout_pass": null,
+ "equity_curve": {
+  "strategy": [],
+  "baseline": []
+ },
+ "venue": "DEX (Solana pump.fun bonding curve; MELT migrated tokens)",
+ "cost_model": "DEX: max(measured all-in, 2%/side) and 2x; measured components unavailable; returns not measured",
+ "cost_passfail": {
+  "dex": {
+   "floor_rt": 0.04,
+   "measured_allin_rt": null,
+   "passfail_rt": null,
+   "passfail_rt_if_measured_missing_is_floor": 0.04,
+   "hurdle_2x_rt": 0.08,
+   "status": "measured all-in components (swap fee, priority/gas, tips, MEV, slippage) NOT available: results at the floor are provisional and not counted as pass; a fail at the floor is a fail"
+  }
+ },
+ "cost_sensitivity": {
+  "note": "not applicable to unlisted DEX tokens"
+ },
+ "dsr": null,
+ "pbo": null,
+ "dsr_pbo_null_reason": "filter/veto study: no strategy return series, so DSR/PBO do not apply",
+ "n_trials": 7,
+ "verdict": "BLOCKED",
+ "verdict_note": "vs pre-registered bar; pending Overseer review (never self-approved)",
+ "blocked_reasons": [
+  "spec-3/5 return tests not measured: no price path after migration in MELT, migrated-only survivorship, no measured DEX swap fee/priority/MEV/slippage"
+ ],
+ "classification_verdict": "detection not evaluable: pre-registered WT1 label degenerate (>=99.8% positive)",
+ "not_applicable_trade_metrics": "null = not applicable to a filter/veto study (no strategy trades); equity_curve empty until a paper/shadow run appends to 'runs'",
+ "blocked_reasons_extra": null,
+ "summary": {
+  "auc": {
+   "gap": {
+    "holdout": 0.5316027088036117,
+    "train": 0.9578630549285176
+   },
+   "size_netting": {
+    "holdout": 0.6687358916478555,
+    "train": 0.9984951091045899
+   },
+   "combined": {
+    "holdout": 0.47460496613995484,
+    "train": 1.0
+   }
+  },
+  "incremental_auc_ci": [
+   -0.34068396304077236,
+   -0.04744525547445255
+  ]
+ },
+ "runs": [
+  {
+   "date": "2026-12-03T22:16:55.573225-07:00",
+   "auc": {
+    "gap": {
+     "holdout": 0.5316027088036117,
+     "train": 0.9578630549285176
+    },
+    "size_netting": {
+     "holdout": 0.6687358916478555,
+     "train": 0.9984951091045899
+    },
+    "combined": {
+     "holdout": 0.47460496613995484,
+     "train": 1.0
+    }
+   },
+   "incremental_auc_ci": [
+    -0.34068396304077236,
+    -0.04744525547445255
+   ],
+   "gap_auc_ci": [
+    0.40865892291446676,
+    0.6629086809470124
+   ],
+   "rules": {
+    "A": {
+     "n_signals": 115,
+     "high_risk_rate": 0.5304347826086957,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.7896305720830136,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": -0.058663747571909994
+    },
+    "B": {
+     "n_signals": 113,
+     "high_risk_rate": 0.5309734513274337,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.7844949845172065,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": 0.002169197763505609
+    },
+    "C": {
+     "n_signals": 128,
+     "high_risk_rate": 0.7109375,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -1.072258021400807,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": -3.599041488732715
+    },
+    "D": {
+     "n_signals": 113,
+     "high_risk_rate": 0.4690265486725664,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.68885218805671,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": 1.058624824544127
+    }
+   },
+   "share_removed": {
+    "median": 0.07926829268292679,
+    "q25": 0.04408442287230169,
+    "q75": 0.21606265356265358,
+    "n": 2579
+   },
+   "cohort": {
+    "days": [
+     "2025-02-15",
+     "2025-02-16",
+     "2025-02-17",
+     "2025-02-18",
+     "2025-02-19",
+     "2025-02-20",
+     "2025-02-21",
+     "2025-02-22",
+     "2025-02-23",
+     "2025-02-24",
+     "2025-02-25",
+     "2025-02-26",
+     "2025-02-27",
+     "2025-02-28"
+    ],
+    "n": 2579,
+    "n_used": 2218,
+    "extension": []
+   },
+   "ledger": [
+    {
+     "date": "2026-12-03 22:16",
+     "test": "Fresh-token gap vs netting/size AUC (spec 3, MELT cohort)",
+     "folder": "2026-12-03-pulse-fresh-token-auc-unique-buyers",
+     "data_range": "creation days 2025-02-15..2025-02-28 (holdout from 2025-02-22)",
+     "n": "2218 tokens (holdout 888)",
+     "metrics": "holdout AUC gap 0.532, size/netting 0.669, combined 0.475; combined-size diff CI -0.3407..-0.0474",
+     "t_stat": "n/a (AUC study)",
+     "verdict": "detection: gap does not add; trading BLOCKED (not measured) - pending Overseer"
+    },
+    {
+     "date": "2026-12-03 22:16",
+     "test": "Raw vs cluster-adjusted unique buyers (spec 5, MELT cohort)",
+     "folder": "2026-12-03-pulse-fresh-token-auc-unique-buyers",
+     "data_range": "holdout 2025-02-22..2025-02-28",
+     "n": "1044 holdout tokens",
+     "metrics": "median share of buyers removed by clustering 0.079; gross only",
+     "t_stat": "not measured (net return not measurable)",
+     "verdict": "BLOCKED (net return/costs not measured) - pending Overseer"
+    }
+   ],
+   "rerun": "bash run.sh"
+  },
+  {
+   "date": "2026-12-03T22:17:49.765440-07:00",
+   "auc": {
+    "gap": {
+     "holdout": 0.5316027088036117,
+     "train": 0.9578630549285176
+    },
+    "size_netting": {
+     "holdout": 0.6687358916478555,
+     "train": 0.9984951091045899
+    },
+    "combined": {
+     "holdout": 0.47460496613995484,
+     "train": 1.0
+    }
+   },
+   "incremental_auc_ci": [
+    -0.34068396304077236,
+    -0.04744525547445255
+   ],
+   "exploratory_graded_label": {
+    "median": 0.07748897431312951,
+    "auc": {
+     "gap": 0.5774211179616585,
+     "size_netting": 0.6577972794189011,
+     "combined": 0.6532970316754101
+    },
+    "incremental_ci": [
+     -0.016386207955177867,
+     0.0058592065559508475
+    ]
+   },
+   "label_degenerate": true,
+   "gap_auc_ci": [
+    0.40865892291446676,
+    0.6629086809470124
+   ],
+   "rules": {
+    "A": {
+     "n_signals": 115,
+     "high_risk_rate": 0.5304347826086957,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.7896305720830136,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": -0.058663747571909994
+    },
+    "B": {
+     "n_signals": 113,
+     "high_risk_rate": 0.5309734513274337,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.7844949845172065,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": 0.002169197763505609
+    },
+    "C": {
+     "n_signals": 128,
+     "high_risk_rate": 0.7109375,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -1.072258021400807,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": -3.599041488732715
+    },
+    "D": {
+     "n_signals": 113,
+     "high_risk_rate": 0.4690265486725664,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.68885218805671,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": 1.058624824544127
+    }
+   },
+   "share_removed": {
+    "median": 0.07926829268292679,
+    "q25": 0.04408442287230169,
+    "q75": 0.21606265356265358,
+    "n": 2579
+   },
+   "cohort": {
+    "days": [
+     "2025-02-15",
+     "2025-02-16",
+     "2025-02-17",
+     "2025-02-18",
+     "2025-02-19",
+     "2025-02-20",
+     "2025-02-21",
+     "2025-02-22",
+     "2025-02-23",
+     "2025-02-24",
+     "2025-02-25",
+     "2025-02-26",
+     "2025-02-27",
+     "2025-02-28"
+    ],
+    "n": 2579,
+    "n_used": 2218,
+    "extension": []
+   },
+   "ledger": [
+    {
+     "date": "2026-12-03 22:17",
+     "test": "Fresh-token gap vs netting/size AUC (spec 3, MELT cohort)",
+     "folder": "2026-12-03-pulse-fresh-token-auc-unique-buyers",
+     "data_range": "creation days 2025-02-15..2025-02-28 (holdout from 2025-02-22)",
+     "n": "2218 tokens (holdout 888)",
+     "metrics": "holdout AUC gap 0.532, size/netting 0.669, combined 0.475; combined-size diff CI -0.3407..-0.0474",
+     "t_stat": "n/a (AUC study)",
+     "verdict": "detection: gap does not add; trading BLOCKED (not measured) - pending Overseer"
+    },
+    {
+     "date": "2026-12-03 22:17",
+     "test": "Raw vs cluster-adjusted unique buyers (spec 5, MELT cohort)",
+     "folder": "2026-12-03-pulse-fresh-token-auc-unique-buyers",
+     "data_range": "holdout 2025-02-22..2025-02-28",
+     "n": "1044 holdout tokens",
+     "metrics": "median share of buyers removed by clustering 0.079; gross only",
+     "t_stat": "not measured (net return not measurable)",
+     "verdict": "BLOCKED (net return/costs not measured) - pending Overseer"
+    }
+   ],
+   "rerun": "bash run.sh"
+  },
+  {
+   "date": "2026-12-03T22:18:22.338345-07:00",
+   "auc": {
+    "gap": {
+     "holdout": 0.5316027088036117,
+     "train": 0.9578630549285176
+    },
+    "size_netting": {
+     "holdout": 0.6687358916478555,
+     "train": 0.9984951091045899
+    },
+    "combined": {
+     "holdout": 0.47460496613995484,
+     "train": 1.0
+    }
+   },
+   "incremental_auc_ci": [
+    -0.34068396304077236,
+    -0.04744525547445255
+   ],
+   "exploratory_graded_label": {
+    "median": 0.07748897431312951,
+    "auc": {
+     "gap": 0.5774211179616585,
+     "size_netting": 0.6577972794189011,
+     "combined": 0.6532970316754101
+    },
+    "incremental_ci": [
+     -0.016386207955177867,
+     0.0058592065559508475
+    ]
+   },
+   "label_degenerate": true,
+   "gap_auc_ci": [
+    0.40865892291446676,
+    0.6629086809470124
+   ],
+   "rules": {
+    "A": {
+     "n_signals": 115,
+     "high_risk_rate": 0.5304347826086957,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.7896305720830136,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": -0.058663747571909994
+    },
+    "B": {
+     "n_signals": 113,
+     "high_risk_rate": 0.5309734513274337,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.7844949845172065,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": 0.002169197763505609
+    },
+    "C": {
+     "n_signals": 128,
+     "high_risk_rate": 0.7109375,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -1.072258021400807,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": -3.599041488732715
+    },
+    "D": {
+     "n_signals": 113,
+     "high_risk_rate": 0.4690265486725664,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.68885218805671,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": 1.058624824544127
+    }
+   },
+   "share_removed": {
+    "median": 0.07926829268292679,
+    "q25": 0.04408442287230169,
+    "q75": 0.21606265356265358,
+    "n": 2579
+   },
+   "cohort": {
+    "days": [
+     "2025-02-15",
+     "2025-02-16",
+     "2025-02-17",
+     "2025-02-18",
+     "2025-02-19",
+     "2025-02-20",
+     "2025-02-21",
+     "2025-02-22",
+     "2025-02-23",
+     "2025-02-24",
+     "2025-02-25",
+     "2025-02-26",
+     "2025-02-27",
+     "2025-02-28"
+    ],
+    "n": 2579,
+    "n_used": 2218,
+    "extension": []
+   },
+   "ledger": [
+    {
+     "date": "2026-12-03 22:18",
+     "test": "Fresh-token gap vs netting/size AUC (spec 3, MELT cohort)",
+     "folder": "2026-12-03-pulse-fresh-token-auc-unique-buyers",
+     "data_range": "creation days 2025-02-15..2025-02-28 (holdout from 2025-02-22)",
+     "n": "2218 tokens (holdout 888)",
+     "metrics": "holdout AUC gap 0.532, size/netting 0.669, combined 0.475; combined-size diff CI -0.3407..-0.0474",
+     "t_stat": "n/a (AUC study)",
+     "verdict": "detection NOT EVALUABLE (WT1 label degenerate); exploratory graded label: no gain from gap; trading BLOCKED - pending Overseer"
+    },
+    {
+     "date": "2026-12-03 22:18",
+     "test": "Raw vs cluster-adjusted unique buyers (spec 5, MELT cohort)",
+     "folder": "2026-12-03-pulse-fresh-token-auc-unique-buyers",
+     "data_range": "holdout 2025-02-22..2025-02-28",
+     "n": "1044 holdout tokens",
+     "metrics": "median share of buyers removed by clustering 0.079; gross only",
+     "t_stat": "not measured (net return not measurable)",
+     "verdict": "BLOCKED (net return/costs not measured) - pending Overseer"
+    }
+   ],
+   "rerun": "bash run.sh"
+  },
+  {
+   "date": "2026-12-03T22:30:17.995587-07:00",
+   "auc": {
+    "gap": {
+     "holdout": 0.5316027088036117,
+     "train": 0.9578630549285176
+    },
+    "size_netting": {
+     "holdout": 0.6687358916478555,
+     "train": 0.9984951091045899
+    },
+    "combined": {
+     "holdout": 0.47460496613995484,
+     "train": 1.0
+    }
+   },
+   "incremental_auc_ci": [
+    -0.34068396304077236,
+    -0.04744525547445255
+   ],
+   "exploratory_graded_label": {
+    "median": 0.07748897431312951,
+    "auc": {
+     "gap": 0.5774211179616585,
+     "size_netting": 0.6577972794189011,
+     "combined": 0.6532970316754101
+    },
+    "incremental_ci": [
+     -0.016386207955177867,
+     0.0058592065559508475
+    ]
+   },
+   "label_degenerate": true,
+   "gap_auc_ci": [
+    0.40865892291446676,
+    0.6629086809470124
+   ],
+   "rules": {
+    "A": {
+     "n_signals": 115,
+     "high_risk_rate": 0.5304347826086957,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.7896305720830136,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": -0.058663747571909994
+    },
+    "B": {
+     "n_signals": 113,
+     "high_risk_rate": 0.5309734513274337,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.7844949845172065,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": 0.002169197763505609
+    },
+    "C": {
+     "n_signals": 128,
+     "high_risk_rate": 0.7109375,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -1.072258021400807,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": -3.599041488732715
+    },
+    "D": {
+     "n_signals": 113,
+     "high_risk_rate": 0.4690265486725664,
+     "base_high_risk_rate": 0.6992337164750958,
+     "gross_mean_ln": -0.68885218805671,
+     "gross_mean_ln_all": -0.7846803023503292,
+     "gross_welch_t_vs_rest": 1.058624824544127
+    }
+   },
+   "share_removed": {
+    "median": 0.07926829268292679,
+    "q25": 0.04408442287230169,
+    "q75": 0.21606265356265358,
+    "n": 2579
+   },
+   "cohort": {
+    "days": [
+     "2025-02-15",
+     "2025-02-16",
+     "2025-02-17",
+     "2025-02-18",
+     "2025-02-19",
+     "2025-02-20",
+     "2025-02-21",
+     "2025-02-22",
+     "2025-02-23",
+     "2025-02-24",
+     "2025-02-25",
+     "2025-02-26",
+     "2025-02-27",
+     "2025-02-28"
+    ],
+    "n": 2579,
+    "n_used": 2218,
+    "extension": []
+   },
+   "ledger": [
+    {
+     "date": "2026-12-03 22:30",
+     "test": "Fresh-token gap vs netting/size AUC (spec 3, MELT cohort)",
+     "folder": "2026-12-03-pulse-fresh-token-auc-unique-buyers",
+     "data_range": "creation days 2025-02-15..2025-02-28 (holdout from 2025-02-22)",
+     "n": "2218 tokens (holdout 888)",
+     "metrics": "holdout AUC gap 0.532, size/netting 0.669, combined 0.475; combined-size diff CI -0.3407..-0.0474",
+     "t_stat": "n/a (AUC study)",
+     "verdict": "detection NOT EVALUABLE (WT1 label degenerate); exploratory graded label: no gain from gap; trading BLOCKED - pending Overseer"
+    },
+    {
+     "date": "2026-12-03 22:30",
+     "test": "Raw vs cluster-adjusted unique buyers (spec 5, MELT cohort)",
+     "folder": "2026-12-03-pulse-fresh-token-auc-unique-buyers",
+     "data_range": "holdout 2025-02-22..2025-02-28",
+     "n": "1044 holdout tokens",
+     "metrics": "median share of buyers removed by clustering 0.079; gross only",
+     "t_stat": "not measured (net return not measurable)",
+     "verdict": "BLOCKED (net return/costs not measured) - pending Overseer"
+    }
+   ],
+   "rerun": "bash run.sh"
+  }
+ ]
+}

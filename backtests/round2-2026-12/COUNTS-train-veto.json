@@ -1,0 +1,172 @@
+{
+ "s1_signals_upper": 34428,
+ "s1_signals_lower_48h": 8852,
+ "would_be_vetoed_upper": 4662,
+ "would_be_vetoed_lower": 636,
+ "per_coin": {
+  "AAVE": {
+   "signals_upper": 1799,
+   "signals_lower_48h": 420,
+   "vetoed_upper": 268,
+   "vetoed_lower": 27
+  },
+  "ADA": {
+   "signals_upper": 1561,
+   "signals_lower_48h": 408,
+   "vetoed_upper": 186,
+   "vetoed_lower": 26
+  },
+  "APT": {
+   "signals_upper": 1149,
+   "signals_lower_48h": 307,
+   "vetoed_upper": 179,
+   "vetoed_lower": 21
+  },
+  "ATOM": {
+   "signals_upper": 1805,
+   "signals_lower_48h": 422,
+   "vetoed_upper": 160,
+   "vetoed_lower": 25
+  },
+  "AVAX": {
+   "signals_upper": 1788,
+   "signals_lower_48h": 423,
+   "vetoed_upper": 232,
+   "vetoed_lower": 28
+  },
+  "BCH": {
+   "signals_upper": 1472,
+   "signals_lower_48h": 411,
+   "vetoed_upper": 223,
+   "vetoed_lower": 41
+  },
+  "BONK": {
+   "signals_upper": 750,
+   "signals_lower_48h": 183,
+   "vetoed_upper": 97,
+   "vetoed_lower": 12
+  },
+  "BTC": {
+   "signals_upper": 1430,
+   "signals_lower_48h": 393,
+   "vetoed_upper": 340,
+   "vetoed_lower": 48
+  },
+  "DOGE": {
+   "signals_upper": 1340,
+   "signals_lower_48h": 397,
+   "vetoed_upper": 248,
+   "vetoed_lower": 39
+  },
+  "DOT": {
+   "signals_upper": 1689,
+   "signals_lower_48h": 422,
+   "vetoed_upper": 145,
+   "vetoed_lower": 25
+  },
+  "ETC": {
+   "signals_upper": 1441,
+   "signals_lower_48h": 415,
+   "vetoed_upper": 282,
+   "vetoed_lower": 45
+  },
+  "ETH": {
+   "signals_upper": 1451,
+   "signals_lower_48h": 405,
+   "vetoed_upper": 257,
+   "vetoed_lower": 31
+  },
+  "FIL": {
+   "signals_upper": 1444,
+   "signals_lower_48h": 397,
+   "vetoed_upper": 179,
+   "vetoed_lower": 29
+  },
+  "HBAR": {
+   "signals_upper": 1382,
+   "signals_lower_48h": 315,
+   "vetoed_upper": 124,
+   "vetoed_lower": 15
+  },
+  "LINK": {
+   "signals_upper": 1769,
+   "signals_lower_48h": 409,
+   "vetoed_upper": 206,
+   "vetoed_lower": 26
+  },
+  "LTC": {
+   "signals_upper": 1464,
+   "signals_lower_48h": 399,
+   "vetoed_upper": 140,
+   "vetoed_lower": 21
+  },
+  "NEAR": {
+   "signals_upper": 1394,
+   "signals_lower_48h": 349,
+   "vetoed_upper": 127,
+   "vetoed_lower": 16
+  },
+  "PEPE": {
+   "signals_upper": 295,
+   "signals_lower_48h": 68,
+   "vetoed_upper": 33,
+   "vetoed_lower": 4
+  },
+  "POL": {
+   "signals_upper": 435,
+   "signals_lower_48h": 94,
+   "vetoed_upper": 46,
+   "vetoed_lower": 5
+  },
+  "SHIB": {
+   "signals_upper": 1212,
+   "signals_lower_48h": 378,
+   "vetoed_upper": 217,
+   "vetoed_lower": 30
+  },
+  "SOL": {
+   "signals_upper": 1645,
+   "signals_lower_48h": 430,
+   "vetoed_upper": 243,
+   "vetoed_lower": 31
+  },
+  "SUI": {
+   "signals_upper": 963,
+   "signals_lower_48h": 239,
+   "vetoed_upper": 109,
+   "vetoed_lower": 13
+  },
+  "TRUMP": {
+   "signals_upper": 155,
+   "signals_lower_48h": 46,
+   "vetoed_upper": 22,
+   "vetoed_lower": 4
+  },
+  "UNI": {
+   "signals_upper": 1791,
+   "signals_lower_48h": 423,
+   "vetoed_upper": 254,
+   "vetoed_lower": 33
+  },
+  "WIF": {
+   "signals_upper": 338,
+   "signals_lower_48h": 71,
+   "vetoed_upper": 43,
+   "vetoed_lower": 5
+  },
+  "XLM": {
+   "signals_upper": 1764,
+   "signals_lower_48h": 416,
+   "vetoed_upper": 206,
+   "vetoed_lower": 28
+  },
+  "XRP": {
+   "signals_upper": 702,
+   "signals_lower_48h": 212,
+   "vetoed_upper": 96,
+   "vetoed_lower": 8
+  }
+ },
+ "note": "approximate: BURST history available only after 43 4h bars; coins' S1 eligibility = 300 bars; no exit or return used",
+ "seconds": 1.3
+}

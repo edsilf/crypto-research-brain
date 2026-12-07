@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/api
+fetch_utc=2026-12-07T00:42:44Z
+fetch_mst=2026-12-06 17:42:44 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/api/reference
+size_download=679060
+bytes=679060
+sha256=9640ce3fda717c651febfb31a3b68979f1d7ed237107eca0cf8be64eacfcdcd3

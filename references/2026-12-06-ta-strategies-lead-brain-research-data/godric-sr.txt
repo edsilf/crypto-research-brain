@@ -1,0 +1,208 @@
+Every strategy, ranked
+Updated when the backtests are re-run
+Does support and resistance work on bitcoin?
+Page 
+Actions
+cite
+.json
+.csv
+Share
+Copy link
+Page permalink
+On this page
+?
+In our backtest through Oct 31, 2026, Range trading: buy within 
+3%
+ above support, sell near resistance made 
+−5.9%
+ a year on bitcoin since the ETFs, before exchange fees, with spread and slippage, against 
++20.1%
+ for holding.
+This strategy
+Holding bitcoin
+This strategy's drop
+Holding bitcoin's drop
+Since the ETFs
+Last 5 years
+Since 2016
+Log scale above
+Chart controls
+Each period starts at $10,000 · hover for values · drag to scroll
+Each period starts at $10,000 · tap for values · drag to scroll
+Distribution in view
+First
+Low
+High
+Last
+Range trading (buy just above support, sell near resistance) lost 
+5.9%
+ a year since the ETFs while bitcoin made 
++20.1%
+, and lost 
+3.6%
+ a year over the last 5 years. The weekly pivot made 
++10.4%
+ and 
++3.1%
+ a year, still behind bitcoin in both periods.
+Backtest readings
++20.1%
+holding bitcoin, same dates
+33%
+its worst drop, same dates
+10
+round trips a year
+By the numbers
+Price bounces off support and stalls at resistance; pivot points mark the week's key level, and round numbers like $100,000 act as magnets. Buy support, sell resistance, ride the breaks.
+Yearly growth
+Since the ETFs
+Last 5 years
+Since 2016
+Worst drop
+Round trips a year
+Range trading: buy within 3% above support, sell near resistance
+↓
+−5.9%
+↓
+−3.6%
+↓
+−5.1%
+33%
+10
+Weekly floor pivot: long above the pivot
+↑
++10.4%
+↑
++3.1%
+↑
++55.4%
+39%
+30
+Round-number breakouts ($1,000s, then $10,000s)
+↑
++5.8%
+↓
+−12.8%
+↑
++23.4%
+42%
+19
+Holding bitcoin
+↑
++20.1%
+↑
++4.9%
+↑
++61.5%
+53%
+0
+Our backtests on Kraken prices, before exchange fees, with spread and slippage; worst drop and round trips for the first column.  
+Does it work on bitcoin?
+Against holding bitcoin: trailed it in every period.
+You can 
+hold it against the luck line
+ and 
+see what its 10 round trips a year cost in fees
+. 
+See it among the strategies we tested →
+Hypothetical backtests.
+More strategies tested on bitcoin
+Yearly growth since the ETFs.
+Do Japanese indicators work on bitcoin?
+This strategy
++6.7%
+Holding bitcoin
++20.1%
+Trailed it since the ETFs and over all years; beat it over the last 5 years.
+Do return anomalies work on bitcoin?
+This strategy
+−6.7%
+Holding bitcoin
++20.1%
+Trailed it in every period.
+Does the RSI oversold rule work on bitcoin?
+This strategy
+−2.2%
+Holding bitcoin
++20.1%
+Trailed it in every period.
+Does head and shoulders work on bitcoin?
+This strategy
+−13.4%
+Holding bitcoin
++20.1%
+Trailed it in every period.
+Do bull flags and triangles work on bitcoin?
+This strategy
+−6.6%
+Holding bitcoin
++20.1%
+Trailed it in every period.
+Do Heikin-Ashi candles work on bitcoin?
+This strategy
++8.6%
+Holding bitcoin
++20.1%
+Trailed it in every period.
+Cite & export
+In our backtest through Oct 31, 2026, Range trading: buy within 3% above support, sell near resistance made −5.9% a year on bitcoin since the ETFs, before exchange fees, with spread and slippage, against +20.1% for holding.
+ Source: Godric, https://godric.io/support-resistance-bitcoin-backtest
+Copy citation
+Copy page link
+https://godric.io/support-resistance-bitcoin-backtest
+Download published data
+JSON
+Use in code
+Download JSON
+CSV
+Open in a spreadsheet
+Download CSV
+updates when the backtests are re-run · 
+every figure today
+Embed this chart on your site
+Put the chart on your site
+Embed HTML
+Copy HTML
+<iframe
+  src="https://godric.io/chart-embed?chart=support-resistance-bitcoin-backtest"
+  title="Does support and resistance work on bitcoin? · Godric"
+  width="100%" height="760"
+  style="border:0;border-radius:16px"
+  loading="lazy" allow="clipboard-write; fullscreen"
+  allowfullscreen>
+</iframe>
+Post the chart on X
+Copy image
+Download PNG
+Open X
+More tools
+Backtest luck calculator
+→
+Crypto trading fee calculator
+→
+All tools
+→
+See the strategy we do run, and its record →
+Questions
+Does support and resistance work on bitcoin?
+Against holding bitcoin: trailed it in every period.
+Range trading (buy just above support, sell near resistance) lost 
+5.9%
+ a year since the ETFs while bitcoin made 
++20.1%
+, and lost 
+3.6%
+ a year over the last 5 years. The weekly pivot made 
++10.4%
+ and 
++3.1%
+ a year, still behind bitcoin in both periods. Nothing here is a signal to buy or sell.
+How was it tested?
+On Kraken's bitcoin prices, before exchange fees, with spread and slippage (at least 
+0.05%
+ a trade).
+Reported valuation dates: Jan 11, 2024 – Oct 31, 2026; Nov 1, 2021 – Oct 31, 2026; Dec 31, 2015 – Oct 31, 2026. 3 versions shown.
+Why is holding bitcoin the yardstick?
+It shows what the same money earned without trading: 
++20.1%
+ a year since the ETFs.

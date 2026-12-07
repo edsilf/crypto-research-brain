@@ -1,0 +1,26 @@
+{
+ "part": "driver",
+ "written": "2026-12-04T22:41:06-07:00",
+ "elapsed_s": 15.9,
+ "n_checks": 1,
+ "n_pass": 1,
+ "checks": [
+  {
+   "name": "j_driver_smoke_synthetic_25_members_9_rows_holm_m25",
+   "pass_": true,
+   "s1rf_btc_trades": 255,
+   "s2rf_trades": 38,
+   "verdicts": {
+    "FM-FULL|BTC": "INSUFFICIENT SAMPLE",
+    "FM-CALM|BTC": "INSUFFICIENT SAMPLE",
+    "FM-RANGE|BTC": "INSUFFICIENT SAMPLE",
+    "FM-NERV|BTC": "INSUFFICIENT SAMPLE",
+    "S1+RF|BTC": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "RF-HOLD|BTC": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)"
+   },
+   "screen_passes": 0
+  }
+ ],
+ "extra": {},
+ "synthetic_only": true
+}

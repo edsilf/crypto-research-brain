@@ -1,0 +1,6 @@
+url=https://defillama.com/robots.txt
+fetch_utc=2026-12-04T15:06:52Z
+fetch_mst=2026-12-04 08:06:52 MST (America/Denver)
+curl_result=200 https://defillama.com/robots.txt
+1d7188c396a799e9c184a07531c23d92674b9a8f93196c882b98aeffda2e3369  <brain-root>/references/snapshots/2026-12-04-terms-checks/defillama-robots.body
+129 <brain-root>/references/snapshots/2026-12-04-terms-checks/defillama-robots.body

@@ -1,0 +1,348 @@
+Page image: https://www.theblock.co/terms-service
+
+Live BTCUSD$51,082.20-4.74%ETHUSD$ 1,558.86-4.74%SOLUSD$64.43-7.84%PYTHUSD$ 0.0431-7.39%LINKUSD$8.32-4.09%
+
+01
+
+## Introduction
+
+These terms and conditions (the “Terms of Use”) between you and Block Bond Holdings, Inc. and its affiliates and subsidiaries (“The Block”, "us", "we", or "our"), a Delaware corporation, govern your use of our websites,   www.theblock.co and www.theblock.pro (each, the "Website"), The Block newsletters, (each, the “Newsletter”) and any online research, search, data or membership services, dashboards, applications and any other content, materials, products or services The Block makes available to its users, members, subscribers and customers, in any media, form or format, now known or hereafter to become known (collectively, the “Service”); by using or accessing the Service you accept these Terms of in full along with the Block’s Privacy Policy, which can be found at  www.theblock.co/privacy-policy. If you disagree with any part of these Terms of use or the Block’s Privacy Policy, you must not use or access any Service or portion thereof.
+
+02
+
+## Eligibility
+
+You may use the Service only if you can form a binding contract with The Block, and only in compliance with this Agreement and all applicable local, state, national, and international laws, rules and regulations. Any use or access to the Service by anyone under 13 is strictly prohibited and in violation of this Agreement. You shall not access a Service if you have been previously removed from any Service by The Block.
+
+03
+
+## Ownership of the Service
+
+Unless otherwise stated, The Block owns the right, title and interest in the Service (including any content, data and/or analytics made available through the Service) and all enhancements, modifications or derivative works thereof. Subject to the license below, all of these intellectual property rights are reserved by us. All rights not specifically granted to you in these Terms of Use are retained by us. You acknowledge the proprietary rights of The Block and its licensors in the Service.
+
+04
+
+## Your Use of the Service
+
+You may view, download for caching purposes only, and print pages from the Newsletter, Website and any other content or content platform included in the Service for your own personal use, subject to the restrictions set out below and elsewhere in these Terms of Use.
+
+#### You must not:
+
+- sell, rent or sub-license the Service, including any content posted, emailed, transmitted, or otherwise made available through the service, including content in a Newsletter or on a Website (the “Content”);
+- reproduce, duplicate, copy, alter, change, modify, adapt, translate, make derivative works of or otherwise exploit any Content for a commercial purpose;
+- republish or redistribute Content (including republication on another website or app) except for as provided in Permitted Sharing below;
+- show any Content in public except for as provided in Permitted Sharing below;
+- use a group inbox to subscribe to a Newsletter;
+- share Newsletters or any Content therein beyond the limits provided in Permitted Sharing below.
+- attempt to gain, or assist others with attempting to gain unauthorized access to our network, systems, the Service or Content; or
+- decipher, decompile, disassemble, or reverse engineer the Service or assist or encourage any third party to do so;
+- train artificial intelligence or machine learning using the Content;
+- process the Content using artificial intelligence or machine learning, including to summarize, reword, or paraphrase the Content.
+
+05
+
+## Permitted Sharing
+
+- Newsletters designated Signal Boost, Weekend Wrap and any other Newsletters that are designated as “daily” may be forwarded without limit.
+- Newsletters designated Wonk Talk, Interchange, Deepfi and Pixiu may be forwarded privately to friend(s) or colleague(s) no more than four times per month provided it does not result in the Newsletter’s public redistribution or republication in any form.
+- You may take a screenshot of partial content from the Website or Newsletter for the purpose of sharing privately or on social media no more than four times per month provided such publication includes attribution to The Block.
+- You may reproduce a reasonable excerpt from the Website or Newsletter for a blog post or other publication provided such publication includes attribution and link to the Website. Such excerpt shall not to exceed 10% of content in the originating The Block post or Newsletter article.
+- The Block reserves the right to terminate any or all of these exceptions at any time globally or on an individual user basis.
+
+06
+
+## Acceptable Use
+
+#### You must not:
+
+- use the Service in any way that causes, or may cause, damage to the Service or impair the availability or accessibility of the Service;
+- use the Service or any Content in any way which is unlawful, illegal, fraudulent or harmful, or in connection with any unlawful, illegal, fraudulent or harmful purpose or activity;
+- conduct any systematic or automated data collection activities (including without limitation scraping, data mining, data extraction and data harvesting) on or in relation to the Service or the Content.
+- use the Service or any Content for any purposes related to marketing without The Block’s express written consent;
+- transmit any virus or programming routine intended to damage, surreptitiously intercept, or expropriate any system, data, or personal information; engage in any activity that violates the rights of others or that interferes with or disrupts the Service; or
+- upload any file containing any back door, time bomb, Trojan horse, worm, virus or similar malicious code.
+
+07
+
+## Restricted access
+
+Access to certain areas of the Website is restricted. The Block reserves the right to restrict access to other areas of the Service in whole or in part, at The Block’s discretion.
+
+If The Block provides you with a user ID and password, you must ensure that the user ID and password are kept confidential. You are solely responsible for maintaining the security of your password. If you believe an unauthorized person has access to your password, you must immediately (i) contact us at [email protected], and (ii) and change your password.
+
+If The Block provides you with an RSS feed that includes restricted Content, you may not share that feed or use it in any application other than an RSS feed reader. The Block may disable your RSS access at any time at its sole discretion without notice or explanation.
+
+The Block may disable your user ID and password in The Block’s sole discretion without notice or explanation; provided that you shall be reimbursed for the pro rata portion of the unused Service if paid for prior to the termination.
+
+08
+
+## Our Right to Change the Service and Content
+
+The Block reserves the right to update or remove any features, functionality and other characteristics of the Service or Content at any time for any reason.
+
+09
+
+## User Content
+
+In these Terms of Use, “your user content” means material (including without limitation text, images, audio material, video material and audio-visual material) that you submit to us, for whatever purpose.
+
+You grant to The Block a worldwide, perpetual, irrevocable, non-exclusive, royalty-free, transferable, license to use, copy, reproduce, modify, adapt, create derivative works of, publish, translate and distribute your user content in any existing or future media. You also grant to The Block the right to sub-license these rights, and the right to bring an action for infringement of these rights.
+
+By submitting suggestions, enhancement requests, recommendations or other feedback to us (“Feedback”), you hereby grant us a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable, license to use and incorporate Feedback into our products and services without restrictions of any kind.
+
+You represent and warrant to The Block that you have the right to grant such licenses to The Block.
+
+Your user content must not be illegal or unlawful, must not infringe any third party’s legal rights, and must not be capable of giving rise to legal action whether against you or The Block or a third party (in each case under any applicable law).
+
+You must not submit any user content to the website that is or has ever been the subject of any threatened or actual legal proceedings or other similar complaint.
+
+The Block reserves the right to edit or remove any material submitted to us, or stored on our servers, or hosted or published in connection with any Service.
+
+Notwithstanding The Block’s rights under these Terms of Use in relation to user content, The Block does not undertake to monitor the submission of such content to, or the publication of such content on, the Service.
+
+By making any user content available to us, you expressly grant, and you represent and warrant that you have all rights necessary to grant, to The Block a royalty-free, sub-licensable, transferable, perpetual, irrevocable, non-exclusive, worldwide license to use, reproduce, modify, publish, list information regarding, edit, translate, distribute, syndicate, publicly perform, publicly display, and make derivative works of all such user content and your name, voice, and/or likeness as contained in your user content, in whole or in part, and in any form, media or technology, whether now known or hereafter developed, for use in connection with the Service, and any other product now existing or later developed by The Block (and its successors’ and affiliates’) including without limitation for promoting and redistributing part or all of a Service (and derivative works thereof) in any media formats and through any media channels.
+
+To Other Users: You also hereby grant each user of the Service a non-exclusive royalty free license to access your user content.
+
+10
+
+## No Warranties
+
+NOTHING CONTAINED IN THE SERVICE CONSTITUTES, OR IS MEANT TO CONSTITUTE, FINANCIAL ADVICE OF ANY KIND. IF YOU REQUIRE ADVICE IN RELATION TO ANY FINANCIAL MATTER YOU SHOULD CONSULT AN APPROPRIATE PROFESSIONAL. YOU ARE AWARE OF AND AGREE THAT BLOCK BOND HOLDINGS, INC. SHALL NOT BE RESPONSIBLE FOR ANY LOSS THAT YOU SUFFER AS A RESULT OF ANY FINANCIAL TRANSACTION, REGARDLESS OF WHETHER OR NOT YOU ENTER SUCH TRANSACTION BASED IN ANY WAY UPON ANYTHING YOU LEARN FROM THE WEBSITE, NEWSLETTER AND ANY OTHER PART OF THE SERVICE. BLOCK BOND HOLDINGS, INC. IS NOT YOUR FINANCIAL ADVISOR AND WHEN IT COMES TO MAKING FINANCIAL DECISIONS, YOU ARE ON YOUR OWN.
+
+THE SERVICE IS PROVIDED ON AN “AS IS” AND “AS AVAILABLE” BASIS. USE OF THE SERVICE IS AT YOUR OWN RISK. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SERVICE IS PROVIDED WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. WITHOUT LIMITING THE FOREGOING, BLOCK BOND HOLDINGS, INC. , ITS SUBSIDIARIES, AND ITS LICENSORS DO NOT WARRANT THAT THE CONTENT IS ACCURATE, RELIABLE OR CORRECT; THAT THE SERVICE WILL MEET YOUR REQUIREMENTS; THAT THE SERVICE WILL BE AVAILABLE AT ANY PARTICULAR TIME OR LOCATION, UNINTERRUPTED OR SECURE; THAT ANY DEFECTS OR ERRORS WILL BE CORRECTED; OR THAT THE SERVICE IS FREE OF VIRUSES OR OTHER HARMFUL COMPONENTS. ANY CONTENT DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DOWNLOADED AT YOUR OWN RISK AND YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR MOBILE DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH DOWNLOAD OR YOUR USE OF THE SERVICE.
+
+BLOCK BOND HOLDINGS, INC. DOES NOT WARRANT, ENDORSE, GUARANTEE, OR ASSUME RESPONSIBILITY FOR ANY PRODUCT OR SERVICE ADVERTISED OR OFFERED BY A THIRD PARTY THROUGH BLOCK BOND HOLDINGS, INC. SERVICE OR ANY HYPERLINKED WEBSITE OR SERVICE, AND BLOCK BOND HOLDINGS, INC. WILL NOT BE A PARTY TO OR IN ANY WAY MONITOR ANY TRANSACTION BETWEEN YOU AND THIRD-PARTY PROVIDERS OF PRODUCTS OR SERVICES.
+
+11
+
+## Limitations of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL EITHER PARTY HERETO OR THEIR RESPECTIVE MANAGERS, MEMBERS, AFFILIATES, AGENTS, DIRECTORS, EMPLOYEES, SUPPLIERS OR LICENSORS BE LIABLE FOR ANY DIRECT, INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING WITHOUT LIMITATION DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA OR OTHER INTANGIBLE LOSSES, THAT RESULT FROM CONTENT OR USE OF, OR INABILITY TO USE, ANY SERVICE OR CONTENT. UNDER NO CIRCUMSTANCES WILL THE BLOCK OR ANY OF ITS AFFILIATES, OR ANY OF ITS OR THEIR OFFICERS, DIRECTORS, MANAGERS, MEMBERS, EMPLOYEES, LICENSORS, CONTRACTORS AND AGENTS (COLLECTIVELY, THE “RELATED PARTIES”) BE RESPONSIBLE FOR ANY INVESTMENT OR FINANCIAL-RELATED DECISIONS YOU MAKE AS A RESULT OF ANY THE SERVICE OR ANY CONTENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE BLOCK AND ITS RELATED PARTIES SHALL HAVE NO, AND ASSUME NO LIABILITY OR RESPONSIBILITY FOR, ANY (I) ERRORS, MISTAKES, OR INACCURACIES OF CONTENT; (II) PERSONAL INJURY OR PROPERTY DAMAGE, OF ANY NATURE WHATSOEVER, RESULTING FROM YOUR ACCESS TO OR USE OF OUR SERVICE OR ANY CONTENT; (III) ANY UNAUTHORIZED ACCESS TO OR USE OF OUR SECURE SERVERS AND/OR ANY AND ALL PERSONAL INFORMATION STORED THEREON; (IV) ANY INTERRUPTION OR CESSATION OF TRANSMISSION TO OR FROM THE SERVICE; (V) ANY BUGS, VIRUSES, TROJAN HORSES, OR THE LIKE THAT MAY BE TRANSMITTED TO OR THROUGH OUR SERVICE BY ANY THIRD PARTY; (VI) ANY ERRORS OR OMISSIONS IN ANY CONTENT; (VII) VIOLATION OF ANY PERSON’S OR ENTITY’S INTELLECTUAL PROPERTY RIGHTS WITH RESPECT TO ANY CONTENT OR GOODS; AND/OR (VIII) USER CONTENT OR THE DEFAMATORY, OFFENSIVE, OR ILLEGAL CONDUCT OF ANY THIRD PARTY. IN NO EVENT SHALL THE BLOCK OR ITS RELATED PARTIES BE LIABLE TO YOU FOR ANY CLAIMS, PROCEEDINGS, LIABILITIES, OBLIGATIONS, DAMAGES, LOSSES OR COSTS IN AN AMOUNT EXCEEDING THE AMOUNT YOU PAID TO THE BLOCK HEREUNDER.
+
+THIS LIMITATION OF LIABILITY SECTION APPLIES WHETHER THE ALLEGED LIABILITY IS BASED ON CONTRACT, TORT, NEGLIGENCE, STRICT LIABILITY, OR ANY OTHER BASIS, EVEN IF BLOCK BOND HOLDINGS, INC. HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. THE FOREGOING LIMITATION OF LIABILITY SHALL APPLY TO THE FULLEST EXTENT PERMITTED BY LAW IN THE APPLICABLE JURISDICTION.
+
+SOME STATES DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE LIMITATIONS OR EXCLUSIONS MAY NOT APPLY TO YOU. THIS AGREEMENT GIVES YOU SPECIFIC LEGAL RIGHTS, AND YOU MAY ALSO HAVE OTHER RIGHTS WHICH VARY FROM STATE TO STATE. THE DISCLAIMERS, EXCLUSIONS, AND LIMITATIONS OF LIABILITY UNDER THIS AGREEMENT WILL NOT APPLY TO THE EXTENT PROHIBITED BY APPLICABLE LAW.
+
+The Block makes no representations that any Service or Content is appropriate or available for use in locations outside the United States. Those who access or use a Service or Content from other jurisdictions do so at their own volition and are entirely responsible for compliance with all applicable United States and local laws and regulations, including but not limited to export and import regulations.
+
+12
+
+## Reasonableness
+
+By using any Service, you agree that the exclusions and limitations of liability set out above are reasonable.
+
+If you do not think they are reasonable, you must not use the Service.
+
+13
+
+## Indemnity
+
+You hereby indemnify and hold harmless The Block and its Related Parties against any losses, damages, costs, liabilities and expenses (including without limitation legal expenses and any amounts paid to a third party in settlement of a claim or dispute) incurred or suffered by The Block arising out of
+
+- any actual or alleged breach by you of any provision of these Terms of Use, or any other policy of The Block and its affiliates provided or made available to you;
+- any allegations that your user content or your use of Services or Content in violation of these Terms of Use, infringes the intellectual property rights of any person or entity;
+- judgments as to the valuation, hedging of, or purchase or sale of portfolios or any securities and other related financial instruments in which you transact; and
+- any damages or losses (including losses in value) arising from conclusions or business decisions made by you with respect to any matter, whether or not based to any extent on the Service or Content, including any data, analyses or recommendations contained therein.
+
+14
+
+## Breaches of these Terms of Use; Suspension; Termination
+
+Without prejudice to The Block’s other rights under these Terms of Use, if you breach these Terms of Use in any way, The Block may take such action as The Block deems appropriate to deal with the breach, including suspending your access to any or all of the Service or Content, prohibiting you from accessing the any or all of the Service or Content, blocking computers using your IP address from accessing the any or all of the Service or Content, contacting your internet service provider to request that they block your access to the Service and/or Content, and bringing court proceedings against you.
+
+The Block may also take such actions if it is required to do so by law (e.g., the provision of Service or Content to you is, or becomes, unlawful); the provision of the Service or Content to you by The Block is, in The Block’s opinion, no longer commercially viable; or The Block has elected to discontinue the Service or Content (or any part thereof).
+
+The Block may suspend or restrict access to the Service or Content at any time with or without notice to allow The Block or its suppliers to carry out updating, maintenance and repairs of the Service and Content.
+
+15
+
+## Payment Information; Taxes
+
+All information that you provide in connection with a purchase or transaction or other monetary transaction interaction with the Service and Content must be accurate, complete, and current. You agree to pay all charges incurred by users of your credit card, debit card, or other payment method used in connection with a purchase or transaction or other monetary transaction interaction with the Service and Content at the prices in effect when such charges are incurred. You will pay any applicable taxes, if any, relating to any such purchases, transactions or other monetary transaction interactions. There are no refunds.
+
+ACS Token Locking
+
+The Block may make available access to certain paywalled Content through the locking of the designated number of ACS tokens (fungible tokens issued and provided by the Access Foundation). You may choose to lock or unlock your ACS tokens with The Block at any time. The Block may add, remove or change the Content offered through the locking of ACS tokens, or remove the ability to lock ACS tokens with The Block, at any time in its sole and absolute discretion.
+
+If you elect to lock your ACS tokens with The Block, you acknowledge and agree that you are connecting your digital wallet to The Block through your third party digital wallet provider, and are subject to the applicable terms and conditions of that provider AND ANY TERMS AND CONDITIONS OF THE ACCESS FOUNDATION. You acknowledge and agree that The Block has no affiliation with your digital wallet provider OR THE ACCESS FOUNDATION and the acs token. You further acknowledge and agree that The Block shall have no responsibility or liability for or in connection with (a) the provision, access, use, LOCKING, security, integrity, value or legal status of your ACS tokens or your digital wallet, INCLUDING FOR ANY UNAUTHORIZED ACCESS TO OR USE OF YOUR ACS TOKENS OR DIGITAL WALLET, OR UNAUTHORIZED ACCESS TO OR USE OF ANY USER DATA PROVIDED IN CONNECTION THEREWITH, or (b) any change in the value of your ACS tokens, or any gains, rewards or losses associated with your ACS tokens. Locking your ACS tokens with The Block is at your sole risk. THE BLOCK MAKES NO, AND TO THE MAXIMUM EXTENT PERMITTED BY LAW DISCLAIMS ALL, REPRESENTATIONS AND WARRANTIES, EXPRESS OR IMPLIED, WITH RESPECT TO THE ACS TOKENS, THE ACCESS PROTOCOL AND YOUR DIGITAL WALLET, INCLUDING THAT THE PAYWALL TO LOCK YOUR ACCESS TOKENS WILL BE SECURE OR FREE OF ANY MALICIOUS OR HARMFUL CODE.
+
+16
+
+## Variation
+
+We may update these Terms of Use from time to time. We will notify you of any changes by posting the new terms and conditions on this page, updating the "effective date" at the top of these Terms of Use and taking any other steps required by applicable laws (such as letting you know via email and/or a prominent notice on our Service, prior to the change becoming effective).
+
+You are advised to review these Terms of Use periodically for any changes.
+
+17
+
+## Assignment
+
+The Block may transfer, sub-contract or otherwise deal with The Block’s rights and/or obligations under these Terms of Use without notifying you or obtaining your consent. In the event of a sale or intended sale of the The Block or any of its assets including a transfer of assets in bankruptcy, information that you provide us (including your registration information) may be transferred to a purchaser without any notice to you.
+
+You may not transfer, sub-contract or otherwise deal with your rights and/or obligations under these Terms of Use.
+
+18
+
+## Severability
+
+If a provision of these Terms of Use is determined by any court or other competent authority to be unlawful and/or unenforceable, the other provisions will continue in effect. If any unlawful and/or unenforceable provision would be lawful or enforceable if part of it were deleted, that part will be deemed to be deleted, and the rest of the provision will continue in effect.
+
+19
+
+## Third-Party Links
+
+The Service may contain links to third-party websites, advertisers, services, special offers, or other events or activities or include content provided or owned by third parties (collectively “Third-Party Materials”) that are not owned or controlled by The Block. The Block does not endorse or assume any responsibility for any such Third-Party Materials. If you access Third-Party Materials from or in the Service, you do so at your own risk, and you understand that these Terms of Use and The Block’s Privacy Policy do not apply to your use of such Third-Party Materials. You expressly relieve The Block from any and all liability arising from your use of or reliance on any Third-Party Materials. Additionally, your dealings with or participation in promotions of advertisers or other third parties found on the Service, including payment and delivery of goods, and any other terms (such as warranties) are solely between you and the applicable third party. You agree that The Block shall not be responsible for any loss or damage of any sort relating to your dealings with such third parties.
+
+All such Third-Party Materials shall remain the property of their third-party providers.
+
+20
+
+## Entire agreement
+
+These Terms of Use constitute the entire agreement between you and The Block in relation to your use of the Newsletter and Website, and supersede all previous agreements in respect of your use of the Newsletter and Website.
+
+21
+
+## Law and jurisdiction
+
+These Terms of Use will be governed by and construed in accordance with the laws of New York, without reference to its internal choice of law principles, and any disputes relating to these Terms of Use will be subject to the exclusive jurisdiction of the courts of New York.
+
+22
+
+## Arbitration; Class Action Waiver
+
+Arbitration; You and we agree that any dispute arising out of or relating to this Agreement or the Service, including, without limitation, federal and state statutory claims, common law claims, and those based in contract, tort, fraud, misrepresentation, or any other legal theory, shall be resolved through binding arbitration, on an individual basis (the “Arbitration Agreement”). Subject to applicable jurisdictional requirements, you may elect to pursue your claim in your local small claims court rather than through arbitration so long as your matter remains in small claims court and proceeds only on an individual (non-class and non-representative) basis. Arbitration shall be conducted in accordance with the American Arbitration Association's rules for arbitration of consumer-related disputes (accessible at https://www.adr.org/sites/default/files/Consumer%20Rules.pdf).
+
+This Arbitration Agreement includes, without limitation, disputes arising out of or related to the interpretation or application of the Arbitration Agreement, including the enforceability, revocability, scope, or validity of the Arbitration Agreement or any portion of the Arbitration Agreement. All such matters shall be decided by an arbitrator and not by a court or judge.
+
+CLASS ACTION WAIVER: TO THE EXTENT PERMISSIBLE BY LAW, ALL CLAIMS MUST BE BROUGHT IN A PARTY’S INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS, COLLECTIVE ACTION, OR REPRESENTATIVE PROCEEDING (COLLECTIVELY “CLASS ACTION WAIVER”). THE ARBITRATOR MAY NOT CONSOLIDATE MORE THAN ONE PERSON'S CLAIMS OR ENGAGE IN ANY CLASS ARBITRATION. YOU ACKNOWLEDGE THAT, BY AGREEING TO THESE TERMS, YOU AND THE BLOCK ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY AND THE RIGHT TO PARTICIPATE IN A CLASS ACTION.
+
+The arbitration will be conducted by a single, neutral arbitrator and shall take place in the county or parish in which you reside, or another mutually agreeable location, in the English language. The arbitrator may award any relief that a court of competent jurisdiction could award and the arbitral decision may be enforced in any court. An arbitrator’s decision and judgment thereon will not have a precedential or collateral estoppel effect. At your request, hearings may be conducted in person or by telephone and the arbitrator may provide for submitting and determining motions on briefs, without oral hearings. To the extent permitted by law, the prevailing party in any action or proceeding to enforce this Agreement, any arbitration pursuant to this Agreement, or any small claims action shall be entitled to costs and attorneys' fees. If the arbitrator or arbitration administrator would impose filing fees or other administrative costs on you, we will reimburse you, upon request, to the extent such fees or costs would exceed those that you would otherwise have to pay if you were proceeding instead in a court. We will also pay additional fees or costs if required to do so by the arbitration administrator's rules or applicable law.
+
+23
+
+## Tracking Data
+
+If you have a question or complaint about The Block, our products, or our Site, please contact us via e-mail at [email protected]. You may also contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer affairs via telephone at (800) 952-5210 or (916) 445-1254 or via mail to Department of Consumer Affairs, Consumer Information Division, 1625 North Market Blvd., Suite N 112, Sacramento, CA 95834.
+
+24
+
+## Emergence and Other Events
+
+All general Terms of Use applicable to The Block’s Websites and Services apply to The Block’s events (“Block Events”). Read our general Terms of Use and Privacy Policy carefully because, by visiting a Block Event website and/or participating in our Block Events you agree to all the terms contained therein, and are bound to them. The same applies to the additional Event Terms of Use that are described below.
+
+Be sure you have read and that you understand all of our Terms of Use, including those described below, because they will all be binding upon you as soon as you begin using a Block Event website or attending one of our Block Events. Please also be sure you have read, and understand and accept our Privacy Policy. If you have questions email [email protected].
+
+25
+
+## Code of Conduct
+
+This conference provides a platform for content and information sharing among a group of interested individuals. Education are at the core of our business, and we want the time you spend with us to be valuable. Our goal is to create a safe environment for building relationships, free from judgment, harassment and discrimination.
+
+Professional decorum is expected at all times during our events, and lack of decorum, determined at the sole discretion of The Block is a basis for participation to be terminated. At The Block’s discretion, future participation may also be curtailed. Lack of decorum includes, but is not limited to: hate speech, inflammatory statements, fraudulent or misleading conduct, foul language including racial or gender-based slurs, sexual solicitation, unlawful discriminatory conduct, overly aggressive behavior, and slanderous, libelous or defamatory statements. Thank you for understanding and cooperating with our conduct code.
+
+We appreciate you being a part of our community and we look forward to advancing the bitcoin message together at our upcoming event.
+
+26
+
+## Your Liability and Assumption of Risk
+
+You agree and acknowledge that you are participating in the Block Event and associated activities by choice and are fully aware that physical or other injury or loss might occur as a result of participation in the Block Event. You agree to assume all risk as well as full responsibility for yourself. You, and only you, are responsible for any and all injury, loss, or damage that results from participation in our events and you agree to hold harmless and waive all liability of The Block, it's associated entities, officers, contractors, employees, and agents. If you choose to participate in any activity that poses elevated risk, you may be asked to sign an additional waiver and/or for proof of age, parental permission, or other eligibility requirements. You may not participate in these activities without executing any required documentation releasing and holding harmless The Block from any and all liability, which you are choosing to assume. The Block is not responsible and you assume all risk for your personal or business property and you agree to hold The Block harmless in the event any personal or business property is damaged, stolen, or misplaced.
+
+27
+
+## Anti-Harassment Policy
+
+We are dedicated to providing a harassment-free conference experience for all attendees. We do not tolerate harassment of event attendees, participants, sponsors or organizers from fellow attendees, participants, sponsors, organizers or other parties. Language and imagery that is abusive, violent and/or sexual is not appropriate at any conference venue.
+
+Harassment includes but is not limited to offensive verbal comments about personal appearance, sexual orientation, gender, disability or religion; intimidation; following or stalking; abusive recording; disruption of conference events; inappropriate physical contact; and inappropriate attention. Participants asked to stop behavior deemed as harassment are expected to comply immediately.
+
+Those found violating this anti-harassment policy may be expelled from the conference without a refund and at the discretion of the organizers. If you feel that you are being harassed, or notice that someone else is being harassed, during the conference, please contact a staff member or organizer immediately.
+
+28
+
+## Exhibit Disclaimer
+
+Nothing contained in the exhibits represents the views or opinions of The Block. The Block does not accept liability of any kind with respect to the exhibits or any product or service referred to in the exhibits.
+
+29
+
+## Changes to Event
+
+You warrant that you fully understand that It may be necessary for reasons beyond our reasonable control (including, but not limited to, acts of God, severe weather, fire, explosion, terrorist acts or threats, any industrial action or widespread illness) to alter the advertised content, timing, schedule and/or location of the Event, or to cancel, reschedule or postpone a Block Event for any period of time at our discretion. We reserve the right to do this at any time up to and including the day of the Block Event, and we will not be liable to you for any cost, expenses, or loss of any kind incurred by you as a result (including, without limitation, registration, travel and accommodation expenses).
+
+30
+
+## Force Majeure
+
+The Block is not liable and will not issue refunds or in any way, financial or otherwise, compensate for our failure to perform under our obligations when that failure is the direct or indirect result of force majeure or any circumstances beyond our reasonable control including, but not limited to, natural or artificial disaster, fire, flood, pandemic or other health risk, Acts of God, war, government authority or regulations, terrorism, labor disputes, strikes other than those of the seller or its suppliers, civil disorder, insurrection, communication line failures, power failures, curtailment of transportation, or other similar cause or threat making it inadvisable, illegal, or impossible to perform to hold any part of the Block Event or provide the facility.
+
+31
+
+## No Financial Advice
+
+You acknowledge and understand that our Block Events are for informational and educational purposes only. Content will be disclaimed so as not to be construed as legal, tax, investment, financial, or other advice. Nothing contained in the conference presentations constitutes a solicitation, recommendation, endorsement, or offer by The Block or any of its inhouse or third party speakers, service providers and platforms, to buy or sell any securities or other financial instruments in the United States or any other jurisdiction in which such solicitation or offer would be unlawful under the securities laws of such jurisdictions.
+
+32
+
+## Limitation of Liability and Indemnification
+
+You, your successors and assigns release Block Bond Holdings, Inc. and all other affiliated entities, and our officers, employees, agents, contractors and assigns from any and all claims you may have against us arising out of, or related to the Block Event, including, but not limited to: loss, theft, damage, delay or non-delivery; any injury to you, your employees, agents, representatives or guests while on Event premises; failure to hold the Block Event as scheduled; or any indirect, incidental, consequential, special or exemplary damages. The Block’s aggregate liability to you in respect of all losses, liabilities or damage suffered by you arising out of or in connection with these Event Terms of Use or your attendance at the Block Event will not exceed the value of registration cost. You agree to indemnify and hold harmless The Block and its affiliated companies from any and all damage, loss, liability, claim or expense (including legal fees) arising out of, or in connection with: (1) the violation of any law or ordinance by you, your employees, agents, representatives, guests, or others; (2) damages to property or personal injury caused by you, your employees, agents, representatives or guests while in the show premises; and (3) your presence in and use of the show premises.
+
+33
+
+## Non-Sponsored Promotions, Contests & Giveaways
+
+All marketing and promotional activity at the Block Event requires permission of The Block. This includes but is not limited to giving away and receiving flyers and other free information, giving away and receiving physical product of any kind, contests and contest participation, and/or promotional branding. You agree not to engage in such activity and agree that The Block has full authority to remove you from the Block Event, temporarily or permanently, should you violate these terms.
+
+34
+
+## Photo and Content Use Policy
+
+The Block does not place restrictions on your photographing, filming, recording, or otherwise documenting our events. However, by participating in the Block Event, you understand and agree that you do not have a license to reproduce any event content, including but not limited to our registered trademarked and copyrighted content, speaker and sponsor content, graphics, signage, products and services and that you are strictly prohibited from doing so for any purpose other than personal use, for which you agree to provide credit to our event as source. The Block retains the rights to all other usage. Remember all personal use is subject to our code of conduct and social media policies, which we strictly enforce. Note also, that by personally recording or distributing any content from our events, you warrant that you understand and agree you may be infringing upon one or more third parties' rights in reproducing or distributing photos or other content without express written permission, release, or license. You also understand and agree that you may be recorded or photographed as a result of your attendance at this event, as is the case with any event open to the public. Your attendance is your choice and The Block is not responsible for your appearance in any third party photographs, social media posts, video, or other recorded media, nor are we responsible or liable in any way for any such content resulting from your attendance, including content which you may find offensive or harmful. You agree to hold The Block harmless and assume all risk of any appearance by or depiction of yourself by third parties that results from your voluntary attendance at our event(s).
+
+35
+
+## Refund Policy
+
+We do not offer ticket refunds. All sales are final. No refunds will be issued on account of denied travel visas. You assume all risks associated with a travel visa being declined, not received in time for the event, or all other travel or visa related issues preventing attendance.
+
+36
+
+## Auctions, Contests and Giveaways
+
+If you are participating in an auction event at one of our Block Events, you agree to read carefully and comply with the terms posted on the relevant auction’s registration page(s). If you participate in a sponsor contest or giveaway at one of our events, be advised that such contests are not the responsibility of The Block, whose role is solely as event organizer. The Block is not liable nor responsible in any way for the compliance of any contest or giveaway with applicable law, and that by participating you assume in your sole discretion all risk and liability of participation.
+
+37
+
+## Contact
+
+The Block’s address is 45 Bond Street, Fl 5, New York, NY 10012, United States. You can contact Block Bond Holdings, Inc. by email to [email protected].
+
+Policies
+
+## Related policies
+
+- Privacy PolicyHow we collect, use, and protect personal data.
+- SecurityHow we protect our platform and how to report an issue.
+- DisclosuresOur financial disclosures and holdings policy.
+- Conflicts of InterestHow we identify and manage conflicts.
+- DisclaimersOwnership and independence disclosures.
+- Indices DisclaimerImportant information about our indices.
+
+## Have a question about our policies?
+
+Reach our team through the contact page with any question about our policies or practices, and we will get back to you.
+
+Contact us 
+
+```json
+{"@context":"https://schema.org","@type":"NewsMediaOrganization","@id":"https://www.theblock.co/#organization","name":"The Block","legalName":"The Block Bond Holdings, Inc.","url":"https://www.theblock.co","masthead":"https://www.theblock.co/authors","logo":{"@type":"ImageObject","url":"https://www.tbstat.com/wp/uploads/2018/09/20200325_OG-The-Block-Home.jpg"},"foundingDate":"2018","address":{"@type":"PostalAddress","streetAddress":"769 Broadway #1198","addressLocality":"New York","addressRegion":"NY","postalCode":"10003","addressCountry":"US"},"contactPoint":{"@type":"ContactPoint","contactType":"general","email":"[email redacted]"},"knowsAbout":["cryptocurrency","bitcoin","ethereum","digital assets","crypto markets and exchanges"],"keywords":["Bitcoin News","Ethereum News","Crypto News","Bitcoin Price","BTC"],"sameAs":["https://www.crunchbase.com/organization/the-block-crypto","https://www.theblockcrypto.com/","https://www.theblock.pro/","https://www.facebook.com/theblockcrypto1/","https://x.com/TheBlockCo","https://www.linkedin.com/company/theblockcrypto","https://news.google.com/publications/CAAqBwgKMOTbiQswsPabAw?hl=en-US&gl=US&ceid=US%3Aen","https://en.wikipedia.org/wiki/The_Block_(website)","https://www.wikidata.org/wiki/Q124022589","https://www.theblock.co/campus","https://www.youtube.com/@TheBlock"]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.theblock.co"},{"@type":"ListItem","position":2,"name":"Terms of Service","item":"https://www.theblock.co/terms-service"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://www.theblock.co/#website","@type":"WebSite","name":"The Block","url":"https://www.theblock.co/","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.theblock.co/search?query={search_term_string}"},"query-input":"required name=search_term_string"}]},{"@id":"https://www.theblock.co/terms-service#webpage","@type":"WebPage","description":"The terms that govern your use of The Block's websites and services, including intellectual property rights and how disputes are resolved.","name":"Terms of Service | The Block","url":"https://www.theblock.co/terms-service","isPartOf":{"@id":"https://www.theblock.co/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://www.theblock.co/terms-service"]}]}]}
+
+```

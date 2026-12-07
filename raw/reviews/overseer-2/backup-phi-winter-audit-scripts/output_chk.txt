@@ -1,0 +1,9 @@
+BTC-USD prefix-vs-full forecast mismatches 0
+ETH-USD prefix-vs-full forecast mismatches 0
+H==50 share holdout 0.9411764705882353 train 0.95 H==5 share 0.0
+dominant period P (days) holdout trades: median 100.0 min 66.66666666666667 max 100.0
+always-long gross mean holdout 5.969759882216397 n 17 | trend-follow(50d mom) gross 2.291224189401865 | rule 3.1494272069512386
+agree with 50d momentum share 0.35294117647058826
+train always-long 22.121232254741866 rule -2.9560746800376214
+TtestResult(statistic=np.float64(0.4878177531597829), pvalue=np.float64(0.31614800315580455), df=np.int64(16))
+holdout date range 2023-11-11 00:00:00+00:00 2026-08-18 00:00:00+00:00

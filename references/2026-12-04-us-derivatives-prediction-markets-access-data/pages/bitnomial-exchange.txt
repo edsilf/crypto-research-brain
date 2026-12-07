@@ -1,0 +1,99 @@
+
+Bitnomial - Bitnomial Exchange, LLC
+Trade
+Markets
+Services
+Docs
+About
+Sign In
+Sign In
+X
+<
+>
+Designated Contact Market - December 01, 2026
+Bitnomial Exchange, LLC
+Bitnomial Exchange, LLC
+ is a registered Designated Contract Market (DCM) with the Commodity Futures Trading Commission (CFTC).
+CFTC Order
+Exchange Rulebook
+Exchange DCM Filings
+Exchange Fees
+All fees listed here are inclusive of both Exchange & Clearinghouse fees.
+$0.07 for Participants / $0.10 for Non-Participants per side for executed transactions in 
+Bitcoin Complex
+ and 
+Crypto Complex
+ products that do not specify a Minimum Contract Size.
+$0.0007 for Participants / $0.0010 for Non-Participants per side per Minimum Contract for executed transactions in 
+Bitcoin Complex
+ and 
+Crypto Complex
+ products that specify a Minimum Contract Size.
+$0.0007 for Participants / $0.0010 for Non-Participants per side per Minimum Unit for executed transactions in 
+Equity Complex
+ perpetual futures products.
+2 bps per side for executed transactions in 
+Spot Complex
+ products.
+Architect Exchange Fees
+Per side, per contract for executed transactions in Architect products, for Participants and Non-Participants alike:
+XAU: $0.01
+XAG: $0.014
+KRW: $0.005
+TWD: $0.02
+JPY: $0.04
+Proposed Rulebook Changes
+Proposed Rulebook Changes (PDF)
+Start Trading
+Leveraged spot, perpetuals, futures, options, and prediction markets, all on one CFTC-regulated exchange with crypto margin and settlement.
+    Start Trading
+  Signing up with Bitnomial, LLC requires additional verification with an FCM to trade futures. Futures accounts are offered by Bitnomial Clearing, LLC, a CFTC-registered FCM and NFA member. Trading in futures involves substantial risks. You should only trade in financial products that you are familiar with and understand the associated risks, and after carefully considering whether such trading is suitable in light of your investment experience, financial position, and investment objectives. Leverage in futures trading can work for you or against you. The risk of loss using leverage can exceed your initial investment amount. See Bitnomial 
+entity affiliation and registration disclosures
+ and 
+FCM financial and risk disclosures
+.
+© 2026 Bitnomial, LLC All rights reserved. Bitnomial®, BTNL®, Bitcoin Complex®, Crypto Complex®, Botanical™ and respective logos are registered trademarks
+Bitnomial, LLC
+About
+Blog
+News
+Help
+Privacy
+Terms
+Disclosures
+Security
+Markets
+Data
+Spot
+Perpetuals
+Futures
+Options
+Bitnomial 
+Exchange, LLC
+Exchange
+Clearinghouse
+Docs
+Rulebook
+Bitnomial 
+Clearing, LLC
+About
+Disclosures
+          © 2026 Bitnomial, LLC All rights reserved. Bitnomial®, BTNL®, Bitcoin Complex®, Crypto Complex®, Botanical™ and respective logos are registered trademarks
+Bitnomial, LLC
+, headquartered in Chicago, is a derivatives exchange company that owns and operates U.S. CFTC-regulated 
+exchange (DCM)
+, 
+clearinghouse (DCO)
+, and 
+clearing brokerage (FCM)
+ subsidiaries. Bitnomial offers 
+leveraged spot
+, 
+perpetuals
+, 
+futures
+, 
+options
+, and 
+prediction markets
+ on a single unified exchange and clearinghouse with digital asset margin and settlement capabilities.

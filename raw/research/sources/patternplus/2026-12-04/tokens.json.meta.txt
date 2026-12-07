@@ -1,0 +1,4 @@
+fetch_utc=2026-12-04T15:00:00Z
+fetch_mst=2026-12-04 08:00:00 MST (America/Denver)
+url=https://pattern.plus/api/v1/tokens.json
+545abae6f613f3a4bc9a988e873362040d3622fc8617b1ad0c3f889053aab9e8  <brain-root>/raw/research/sources/patternplus/2026-12-04/tokens.json

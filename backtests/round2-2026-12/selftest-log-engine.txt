@@ -1,0 +1,60 @@
+PASS T1 costs row=gross :: net=7.500000 expected=7.500000 notional=250.0000 cost=0.000000
+PASS T1 costs row=pf :: net=2.425000 expected=2.425000 notional=250.0000 cost=5.075000
+PASS T1 costs row=pf2x :: net=-2.650000 expected=-2.650000 notional=250.0000 cost=10.150000
+PASS T1 costs row=maker :: net=4.455000 expected=4.455000 notional=250.0000 cost=3.045000
+PASS T1 costs row=ref070 :: net=5.723750 expected=5.723750 notional=250.0000 cost=1.776250
+PASS T1 costs row=ref140 :: net=3.947500 expected=3.947500 notional=250.0000 cost=3.552500
+PASS T2 exit A_stop :: exit=98.0 reason=stop expected 98/stop
+PASS T2 exit B_target :: exit=103.0 reason=target expected 103/target
+PASS T2 exit C_gap :: exit=95.0 reason=stop_gap expected 95/stop_gap
+PASS T2 exit D_both :: exit=98.0 reason=stop expected 98/stop
+PASS T2 exit E_time :: exit=100.0 reason=time expected 100/time
+PASS T2 short stop :: 102.0 stop
+PASS T2 short target :: 97.0 target
+PASS T3 cap 5: first fills A-E (tie-break alphabetical) :: ['A', 'B', 'C', 'D', 'E']
+PASS T3 cap 5: cap_skipped counted :: skips={'cap_skipped': 3}
+PASS T3 cap 5: max concurrent <= 5 :: max concurrent=5
+PASS T3 cap 5: slot frees after exit (F signal at k=25 taken) :: fills=[('A', 1), ('B', 1), ('C', 1), ('D', 1), ('E', 1), ('F', 25)]
+PASS T4 daily stop: E flattened at next open with reason daily_stop :: E=daily_stop exit_h=3.0
+PASS T4 daily stop: same-day entry (F) blocked :: skips={'daily_stop_block': 1}
+PASS T4 daily stop: next Denver day entry (G, 2023-03-02 08:00 UTC) allowed :: G fill=20.0h
+PASS T4 daily stop: first trip at the 4th stop (equity <= 98% of 1000) :: equity after bar 3 close=979.5000
+PASS T5 risk sizing: 0.5% of equity / stop fraction :: notional=125.0
+PASS T5 1x cap: notional cut to free equity (1000) :: notional=1000.0 (uncapped would be 5000)
+PASS T5 minimum notional $10: skip :: skips={'min_notional': 1}
+PASS T5 minimum notional: $12.50 enters :: trades=0 open=1
+PASS T6 R:R 2.9/2.0=1.45 < 1.5 skipped :: skips={'rr_below_1_5': 1}
+PASS T6 R:R 3.0/2.0 = 1.5 (float-tolerant) not skipped :: 3.0/2.0 float=1.5; skips={}
+PASS T6 epsilon note: float ratio of some 3a/2a < 1.5 without epsilon :: 3*0.1/(2*0.1)=1.5000000000000002, with eps accepted: True
+PASS T10 zero trades: p=1 and mean None :: perm_p(None,..)=1.0
+PASS T7 mask: bar closing exactly at the split is in Block B (>=) :: train closes<split: 2, holdout: 4; boundary close in B=True
+PASS T7 mask: disjoint and complete on a long range :: 
+PASS T7 mask: train and holdout disjoint :: |A|=15335 |B|=6408
+PASS T7 mask: union = every bar with close <= END_EXCL (no bar lost) :: union=21743 expected=21743
+PASS T7 old common.py (hashed) loses the boundary bar at 2025-07-01 (D1 defect reproduced) :: bars lost by old mask=1
+PASS T7 split instant :: 2024-01-01T00:00:00+00:00
+PASS T7 70% instant of capped span :: 2024-01-01T09:36:00+00:00
+PASS T9 Holm m=12 known answer [0.012,0.11,0.20] :: [0.012, 0.11, 0.2]
+PASS T9 Holm m=12 (9 p-values + 3 reserved at 1), independent hand loop :: [0.32, 0.011, 1.0, 1.0, 0.006, 0.27, 1.0, 0.42, 0.1]
+PASS T9 cluster t hand-computed (x=1..6, 3 clusters) t=21/sqrt(32) :: t=3.712311 expected=3.712311 clusters=3 se=0.942809
+PASS T9 DSR n_trials=1 vs independent formula :: dsr=0.97404895 expected=0.97404895 sr0=0.000000
+PASS T9 DSR n_trials=9 vs independent formula :: dsr=0.91252643 expected=0.91252643 sr0=0.015208
+PASS T9 DSR n_trials=76 vs independent formula :: dsr=0.84238033 expected=0.84238033 sr0=0.024325
+PASS T9 DSR decreases with n_trials :: 0.974049 > 0.912526 > 0.842380
+PASS T9 SR0 hand value N=76, var=0.01 ~ 0.2431 :: SR0=0.24325
+PASS T9 PBO iid 9 series: 12,870 splits; mean over 10 seeds within 0.4-0.6 :: seed1=0.6119; 10 seeds=[0.845, 0.585, 0.213, 0.1, 0.811, 0.294, 0.939, 0.071, 0.589, 0.287] mean=0.4733
+PASS T9 PBO with one dominant series: near 0 :: {'pbo': 0.0, 'n_splits': 12870, 'K': 9, 'S': 16, 'median_logit': 2.1972245773362196}
+PASS T9 block bootstrap CI covers true mean 0.01 (10,000 resamples) :: {'ci95': (0.006697808401166778, 0.014695514626869046), 'p_le0': 9.999000099990002e-05, 'sd': 0.0020378357111790605, 'n_clusters': 257}
+PASS T9 perm_p known answer :: 0.5
+PASS T9 gates all pass on a crafted pass :: {'G1_n>=100': True, 'G2_t>3': True, 'G3_net>0_pf_and_2x': True, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': True}
+PASS T9 gates fail when the 2x row is negative :: {'G1_n>=100': True, 'G2_t>3': True, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': True, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': False}
+PASS T12 zigzag hand-checked: one confirmed leg (conf=5, A idx0=99, B idx4=110) :: [(5, 0, np.float64(99.0), 4, np.float64(110.0))]
+PASS T12 Fib levels by hand: L=103.202, stop=101.134, target=110 :: L=103.202 S=101.134 T=110.0
+PASS T12 limit fill hand-checked: fills at L on 2nd bar (o>L), exits at target next bar, net = hand value :: entry=103.202 fill_h=2.0 exit=110.0 reason=target net=16.436170 hand=16.436170
+PASS T12 limit then stop hand-checked: exit at stop 101.134 :: exit=101.134 stop
+PASS T12 limit: bar that fills AND touches target on the entry bar does not exit on the target (entry-bar rule, Amendment 2 sec 6) :: closed=0 still open at end=1
+PASS T11 phi_features+phi_flags_from == signals.phi_flags (long flags) tf=4h :: old=900 new=900 all flags old=1802
+PASS T11 phi_features+phi_flags_from == signals.phi_flags (long flags) tf=1d :: old=174 new=174 all flags old=350
+PASS T11 phi_features+phi_flags_from == signals.phi_flags (long flags) tf=1w :: old=5 new=5 all flags old=9
+PASS T16 veto flag == independent slow recomputation (400 random S1 decision times; BURST in the last 3 closed 4h bars) :: mismatches=0; vetoed in sample=12/400
+part engine done in 1s: 59/59 PASS

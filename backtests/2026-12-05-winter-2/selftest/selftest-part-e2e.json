@@ -1,0 +1,65 @@
+{
+ "part": "e2e",
+ "wall_s": 52.60820531845093,
+ "checks": [
+  {
+   "part": "e2e",
+   "name": "run_block train: 10 variants, set stats with Holm m = 10 and DSR N = 340",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "run_block holdout: 10 variants, set stats with Holm m = 10 and DSR N = 340",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "AMENDMENT 1: per-trade file written for every variant and block (entry/exit time, coin, variant, gross and net return, regime)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "final writes results.json + results.md; DSR raised to --cum-trials 345",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "verdict wording: INSUFFICIENT SAMPLE when n < 100, never a bare FAIL there",
+   "ok": true,
+   "info": [
+    "FAIL",
+    "FAIL",
+    "FAIL",
+    "FAIL",
+    "FAIL",
+    "INSUFFICIENT SAMPLE (n < 100): no verdict on edge",
+    "INSUFFICIENT SAMPLE (n < 100): no verdict on edge",
+    "FAIL",
+    "FAIL",
+    "INSUFFICIENT SAMPLE (n < 100): no verdict on edge"
+   ]
+  },
+  {
+   "part": "e2e",
+   "name": "AMENDMENT 1: regime buckets (Rising + Sideways + Falling + Unlabeled) sum to the total, all blocks and per block",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "AMENDMENT 1: regime chart written and results.md has the market-conditions block; verdicts unchanged by it",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "anchored Fib table is descriptive (no p-value)",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

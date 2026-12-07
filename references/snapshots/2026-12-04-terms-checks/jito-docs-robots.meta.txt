@@ -1,0 +1,6 @@
+url=https://docs.jito.wtf/robots.txt
+fetch_utc=2026-12-04T15:06:36Z
+fetch_mst=2026-12-04 08:06:36 MST (America/Denver)
+curl_result=200 https://docs.jito.wtf/robots.txt
+e58484537e33e26c8dfb207937ee81d5533a6d6e5384b196e3cb39f0c2956fbf  <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-docs-robots.body
+663 <brain-root>/references/snapshots/2026-12-04-terms-checks/jito-docs-robots.body

@@ -1,0 +1,2058 @@
+{
+  "created_utc": "2026-12-04T07:05:40.319882+00:00",
+  "created_denver": "2026-12-04 00:05:40 MST",
+  "root": "<brain-root>/raw/history",
+  "notes": [
+    "Keyless public endpoints only. Binance global and data.binance.vision were not used.",
+    "No backtests were run on this archive.",
+    "Gaps are listed, not forward-filled.",
+    "Kraken hourly series use the official OHLCVT archive through 2026-09-30 and the public OHLC API for the most recent ~720 hours; the window in between is a recorded gap.",
+    "Coin Metrics coverage_cap_daily is the sum of CapMrktCurUSD for this archive's selected assets plus USDT/USDC/DAI. It is not official total market cap or BTC dominance.",
+    "Crypto Fear & Greed Index data from alternative.me (https://alternative.me/crypto/fear-and-greed-index/)",
+    "QUARANTINED 2026-12-04 under Lead Brain ruling R3 (decisions/2026-12-04-1110-lead-brain-rulings.md, sha256 1aa342df920d1b328feac23fbcbcd0a299caccdcd637dcf522ab78ea6082ead5): Coin Metrics failed its terms check. The 28 coinmetrics files listed below were moved to <brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/ and are not to be used in any cost or verdict. fetch_history.py no longer includes coinmetrics in its default sources."
+  ],
+  "crosscheck_btc_daily_closes_coinbase_vs_kraken": {
+    "n_coinbase": 4155,
+    "n_kraken": 4795,
+    "n_overlap": 4155,
+    "overlap_first": "2015-07-20T00:00:00+00:00",
+    "overlap_last": "2026-12-03T00:00:00+00:00",
+    "median_abs_diff_usd": 5.040000000000873,
+    "mean_abs_diff_usd": 13.98847132370644,
+    "max_abs_diff_usd": 4122.639999999992,
+    "median_abs_diff_bps": 3.248541127719216,
+    "p95_abs_diff_bps": 77.21729164859501,
+    "largest_abs_diffs": [
+      {
+        "date": "2026-11-13",
+        "close_coinbase": 64113.26,
+        "close_kraken": 68235.9,
+        "abs_diff_usd": 4122.639999999992,
+        "abs_diff_bps": 622.9945093720265
+      },
+      {
+        "date": "2017-12-07",
+        "close_coinbase": 17390.01,
+        "close_kraken": 15899.0,
+        "abs_diff_usd": 1491.0099999999984,
+        "abs_diff_bps": 895.7971414589972
+      },
+      {
+        "date": "2017-12-12",
+        "close_coinbase": 17730.12,
+        "close_kraken": 16889.3,
+        "abs_diff_usd": 840.8199999999997,
+        "abs_diff_bps": 485.75048339920176
+      }
+    ]
+  },
+  "files": [
+    {
+      "file": "coinbase/1d/AAVE-USD.parquet",
+      "source": "coinbase",
+      "pair": "AAVE-USD",
+      "timeframe": "1d",
+      "rows": 2180,
+      "first_timestamp": "2020-12-15T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 113494,
+      "sha256": "f4bd5bf005cbddb81759a391f42127094548f2a2457de14ed01e52f92866b1a6"
+    },
+    {
+      "file": "coinbase/1d/ADA-USD.parquet",
+      "source": "coinbase",
+      "pair": "ADA-USD",
+      "timeframe": "1d",
+      "rows": 2087,
+      "first_timestamp": "2021-03-18T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 113672,
+      "sha256": "e0a0473c19c05106c1923db5cdd7c4990c4357917afa18919fa3781b389375bc"
+    },
+    {
+      "file": "coinbase/1d/APT-USD.parquet",
+      "source": "coinbase",
+      "pair": "APT-USD",
+      "timeframe": "1d",
+      "rows": 1507,
+      "first_timestamp": "2022-10-19T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 72916,
+      "sha256": "bdfaf5e3c9b6934a5f0b442e05c3b34bc7a5ed8d4dd41bd32e07320a34e4cf70"
+    },
+    {
+      "file": "coinbase/1d/ATOM-USD.parquet",
+      "source": "coinbase",
+      "pair": "ATOM-USD",
+      "timeframe": "1d",
+      "rows": 2516,
+      "first_timestamp": "2020-01-14T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 127113,
+      "sha256": "0b72366b178637c01adab747df18d03b33c0cf5bca3c2d13941a2ebdefe63480"
+    },
+    {
+      "file": "coinbase/1d/AVAX-USD.parquet",
+      "source": "coinbase",
+      "pair": "AVAX-USD",
+      "timeframe": "1d",
+      "rows": 1891,
+      "first_timestamp": "2021-09-30T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 92966,
+      "sha256": "4e8c0bc78a595e16c14ce78d2385e737dd7a3c49875053351e917da470232d30"
+    },
+    {
+      "file": "coinbase/1d/BCH-USD.parquet",
+      "source": "coinbase",
+      "pair": "BCH-USD",
+      "timeframe": "1d",
+      "rows": 3271,
+      "first_timestamp": "2017-12-20T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 168279,
+      "sha256": "c352bec58173a2453308856b4e29a888fb750358966e546607070da288f9c157"
+    },
+    {
+      "file": "coinbase/1d/BTC-USD.parquet",
+      "source": "coinbase",
+      "pair": "BTC-USD",
+      "timeframe": "1d",
+      "rows": 4155,
+      "first_timestamp": "2015-07-20T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 227214,
+      "sha256": "fd97bf1572829eb452d51ddf788caa2a3bb6ab315ea252cfe956610b5c3ffd70"
+    },
+    {
+      "file": "coinbase/1d/DOGE-USD.parquet",
+      "source": "coinbase",
+      "pair": "DOGE-USD",
+      "timeframe": "1d",
+      "rows": 2010,
+      "first_timestamp": "2021-06-03T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 119088,
+      "sha256": "6bc458eadb244271df9473970e108ec824ec8d36594ffcc9cd055ea102ffeacd"
+    },
+    {
+      "file": "coinbase/1d/DOT-USD.parquet",
+      "source": "coinbase",
+      "pair": "DOT-USD",
+      "timeframe": "1d",
+      "rows": 1997,
+      "first_timestamp": "2021-06-16T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 104135,
+      "sha256": "a62e472a2b6239136a670c94e229739d7cf4670f6488f780725407034f6676d9"
+    },
+    {
+      "file": "coinbase/1d/ETC-USD.parquet",
+      "source": "coinbase",
+      "pair": "ETC-USD",
+      "timeframe": "1d",
+      "rows": 3040,
+      "first_timestamp": "2018-08-08T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 145489,
+      "sha256": "6a56ccee8aab6165c5320ae7775951795cb3bcf4545d59f5547415afc2242a00"
+    },
+    {
+      "file": "coinbase/1d/ETH-USD.parquet",
+      "source": "coinbase",
+      "pair": "ETH-USD",
+      "timeframe": "1d",
+      "rows": 3852,
+      "first_timestamp": "2016-05-18T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 199983,
+      "sha256": "1cf34ea1aab26d39235290e14b1735b6df255a8cdfccccc830dfda54ef57fc1c"
+    },
+    {
+      "file": "coinbase/1d/FIL-USD.parquet",
+      "source": "coinbase",
+      "pair": "FIL-USD",
+      "timeframe": "1d",
+      "rows": 2186,
+      "first_timestamp": "2020-12-09T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 115126,
+      "sha256": "2d22b01803adc48a40ded72cb11c6d3cf52e2d226d0a3e7f0ad55b3485f46d00"
+    },
+    {
+      "file": "coinbase/1d/HBAR-USD.parquet",
+      "source": "coinbase",
+      "pair": "HBAR-USD",
+      "timeframe": "1d",
+      "rows": 1513,
+      "first_timestamp": "2022-10-13T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 95847,
+      "sha256": "28b166cfa6660a3817ef701fe21da6448b4e119ea783cf1125412ca566c0f192"
+    },
+    {
+      "file": "coinbase/1d/LINK-USD.parquet",
+      "source": "coinbase",
+      "pair": "LINK-USD",
+      "timeframe": "1d",
+      "rows": 2717,
+      "first_timestamp": "2019-06-27T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 153452,
+      "sha256": "29ce60be3576638552e2d17103f5465e1926c31f65087203189875da3bded401"
+    },
+    {
+      "file": "coinbase/1d/LTC-USD.parquet",
+      "source": "coinbase",
+      "pair": "LTC-USD",
+      "timeframe": "1d",
+      "rows": 3761,
+      "first_timestamp": "2016-08-17T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 183614,
+      "sha256": "ff2a59f49187faa1a148a88819e2c13f27bd344f88a2e03cb6547e953dedc429"
+    },
+    {
+      "file": "coinbase/1d/MATIC-USD.parquet",
+      "source": "coinbase",
+      "pair": "MATIC-USD",
+      "timeframe": "1d",
+      "rows": 2094,
+      "first_timestamp": "2021-03-11T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 99074,
+      "sha256": "d818db5dfc8bea632ec59d8a16110bca3ab624c66edd161d980208f49f250f5c"
+    },
+    {
+      "file": "coinbase/1d/NEAR-USD.parquet",
+      "source": "coinbase",
+      "pair": "NEAR-USD",
+      "timeframe": "1d",
+      "rows": 1555,
+      "first_timestamp": "2022-09-01T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 79392,
+      "sha256": "37bb341419a48a805c0be9377f21a980aec32a4ab773fc01dd867ac669f9eb15"
+    },
+    {
+      "file": "coinbase/1d/POL-USD.parquet",
+      "source": "coinbase",
+      "pair": "POL-USD",
+      "timeframe": "1d",
+      "rows": 821,
+      "first_timestamp": "2024-09-04T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 49773,
+      "sha256": "e58e44c270febe352dfabdb21cf344d98fc2ad3eab382530f08624014c1f59ea"
+    },
+    {
+      "file": "coinbase/1d/SHIB-USD.parquet",
+      "source": "coinbase",
+      "pair": "SHIB-USD",
+      "timeframe": "1d",
+      "rows": 1912,
+      "first_timestamp": "2021-09-09T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 104612,
+      "sha256": "cfa2a14905389f1e63e89239036fb4d4e7d7ef4374dea320ef3c4b7ddff77199"
+    },
+    {
+      "file": "coinbase/1d/SOL-USD.parquet",
+      "source": "coinbase",
+      "pair": "SOL-USD",
+      "timeframe": "1d",
+      "rows": 1996,
+      "first_timestamp": "2021-06-17T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 102765,
+      "sha256": "7c376a2344ada52196bbc60a443107bb94141ae46e508ef1d66a79967003d3d0"
+    },
+    {
+      "file": "coinbase/1d/SUI-USD.parquet",
+      "source": "coinbase",
+      "pair": "SUI-USD",
+      "timeframe": "1d",
+      "rows": 1296,
+      "first_timestamp": "2023-05-18T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 75323,
+      "sha256": "e5d913de7cb42383f0e8085c3c152630fdfc6201f5bdce1a0de735e2e2c3018f"
+    },
+    {
+      "file": "coinbase/1d/UNI-USD.parquet",
+      "source": "coinbase",
+      "pair": "UNI-USD",
+      "timeframe": "1d",
+      "rows": 2269,
+      "first_timestamp": "2020-09-17T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 129320,
+      "sha256": "de47e92dcd86a5e109c962169b29e3dc0b9a94da8f1b7e0eedd758066b6acfb4"
+    },
+    {
+      "file": "coinbase/1d/XLM-USD.parquet",
+      "source": "coinbase",
+      "pair": "XLM-USD",
+      "timeframe": "1d",
+      "rows": 2822,
+      "first_timestamp": "2019-03-14T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 181055,
+      "sha256": "6091045e5f410e647232bd225d5f999791416a9f75dafb508c46e65c64c6d597"
+    },
+    {
+      "file": "coinbase/1d/XRP-USD.parquet",
+      "source": "coinbase",
+      "pair": "XRP-USD",
+      "timeframe": "1d",
+      "rows": 2838,
+      "first_timestamp": "2019-02-26T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 126997,
+      "sha256": "8f832f80058b617035297b730aecff029d4ad5abeb13a179dcf4ee036761d6ff"
+    },
+    {
+      "file": "coinbase/1h/BTC-USD.parquet",
+      "source": "coinbase",
+      "pair": "BTC-USD",
+      "timeframe": "1h",
+      "rows": 99727,
+      "first_timestamp": "2015-07-20T00:00:00+00:00",
+      "last_timestamp": "2026-12-04T06:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 5229133,
+      "sha256": "3de525136a840091178928a66b08d2bdd5857841c1868a35facc8e49ba6149b3"
+    },
+    {
+      "file": "coinbase/1h/ETH-USD.parquet",
+      "source": "coinbase",
+      "pair": "ETH-USD",
+      "timeframe": "1h",
+      "rows": 92455,
+      "first_timestamp": "2016-05-18T00:00:00+00:00",
+      "last_timestamp": "2026-12-04T06:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 4372541,
+      "sha256": "38db4d22dd9a9ef4001e73e03d8f27791e5c5b1af830089ea8dc04ade98b65dd"
+    },
+    {
+      "file": "coinbase/1h/SOL-USD.parquet",
+      "source": "coinbase",
+      "pair": "SOL-USD",
+      "timeframe": "1h",
+      "rows": 48295,
+      "first_timestamp": "2021-06-01T00:00:00+00:00",
+      "last_timestamp": "2026-12-04T06:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 1927101,
+      "sha256": "37860dd812d58ab405e5106379597bb4a7402fc5678f13564dc7362ea7ffbabd"
+    },
+    {
+      "file": "kraken/1d/AAVEUSD.parquet",
+      "source": "kraken",
+      "pair": "AAVEUSD",
+      "timeframe": "1d",
+      "rows": 2180,
+      "first_timestamp": "2020-12-15T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 122990,
+      "sha256": "671c20e91d0b768aa1ae323000f369f103d87ca790577477032f49b8f98f257e"
+    },
+    {
+      "file": "kraken/1d/ADAUSD.parquet",
+      "source": "kraken",
+      "pair": "ADAUSD",
+      "timeframe": "1d",
+      "rows": 2989,
+      "first_timestamp": "2018-09-28T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 211163,
+      "sha256": "4a7fc2d742839c50728d65d6f9bdb3289b5cbf1b31bb326d615e146244f2b30a"
+    },
+    {
+      "file": "kraken/1d/APTUSD.parquet",
+      "source": "kraken",
+      "pair": "APTUSD",
+      "timeframe": "1d",
+      "rows": 1507,
+      "first_timestamp": "2022-10-19T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 99615,
+      "sha256": "6a01fef8a7cba261cdc8cb042f3af8796cb78b7216fc396299a298830dcec255"
+    },
+    {
+      "file": "kraken/1d/ATOMUSD.parquet",
+      "source": "kraken",
+      "pair": "ATOMUSD",
+      "timeframe": "1d",
+      "rows": 2783,
+      "first_timestamp": "2019-04-22T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 173560,
+      "sha256": "de985ca85d0a1e4a5db13531efcfb4f70a9abf5e7db200e5a71129f595c60470"
+    },
+    {
+      "file": "kraken/1d/AVAXUSD.parquet",
+      "source": "kraken",
+      "pair": "AVAXUSD",
+      "timeframe": "1d",
+      "rows": 1809,
+      "first_timestamp": "2021-12-21T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 98587,
+      "sha256": "2921b98f8651c30fbcd6935d1e40b9dc703b6410603b2683eddc33102c79a256"
+    },
+    {
+      "file": "kraken/1d/BCHUSD.parquet",
+      "source": "kraken",
+      "pair": "BCHUSD",
+      "timeframe": "1d",
+      "rows": 3412,
+      "first_timestamp": "2017-08-01T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 187783,
+      "sha256": "30ffbf69a383f7cfd37973d59539bb757264eb777da740e6559a965e733f35d9"
+    },
+    {
+      "file": "kraken/1d/DOTUSD.parquet",
+      "source": "kraken",
+      "pair": "DOTUSD",
+      "timeframe": "1d",
+      "rows": 2299,
+      "first_timestamp": "2020-08-18T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 147233,
+      "sha256": "3119e9e1ef2d897899316df8aa0848c2505166908d85b0046c8de7c83b536ad4"
+    },
+    {
+      "file": "kraken/1d/ETCUSD.parquet",
+      "source": "kraken",
+      "pair": "ETCUSD",
+      "timeframe": "1d",
+      "rows": 3781,
+      "first_timestamp": "2016-07-27T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 1,
+      "missing_bars": 1,
+      "gaps": [
+        {
+          "from_utc": "2018-01-12T00:00:00+00:00",
+          "to_utc": "2018-01-12T00:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 212766,
+      "sha256": "12bdd55b5c77e7b2dba9a5ccfd654515d374e33b96b09e31bdc1fedd7c1a603d"
+    },
+    {
+      "file": "kraken/1d/ETHUSD.parquet",
+      "source": "kraken",
+      "pair": "ETHUSD",
+      "timeframe": "1d",
+      "rows": 4131,
+      "first_timestamp": "2015-08-07T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 5,
+      "missing_bars": 6,
+      "gaps": [
+        {
+          "from_utc": "2015-08-09T00:00:00+00:00",
+          "to_utc": "2015-08-10T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2015-09-04T00:00:00+00:00",
+          "to_utc": "2015-09-04T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2015-09-21T00:00:00+00:00",
+          "to_utc": "2015-09-21T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2015-10-10T00:00:00+00:00",
+          "to_utc": "2015-10-10T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2018-01-12T00:00:00+00:00",
+          "to_utc": "2018-01-12T00:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 243900,
+      "sha256": "5c4b4ace13a4a79ed48945f86ea60319921c573d9b0ab6e377b51331daba9fd8"
+    },
+    {
+      "file": "kraken/1d/FILUSD.parquet",
+      "source": "kraken",
+      "pair": "FILUSD",
+      "timeframe": "1d",
+      "rows": 2241,
+      "first_timestamp": "2020-10-15T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 125848,
+      "sha256": "2ffb546f14d39cbec16b8fe8d8d1888f5eebc341e4a4920bffad9e5e8e476756"
+    },
+    {
+      "file": "kraken/1d/HBARUSD.parquet",
+      "source": "kraken",
+      "pair": "HBARUSD",
+      "timeframe": "1d",
+      "rows": 512,
+      "first_timestamp": "2025-07-10T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 40238,
+      "sha256": "56e88c432d98c66e00b87184661742516bc15ffd941f3b535778938862b79a05"
+    },
+    {
+      "file": "kraken/1d/LINKUSD.parquet",
+      "source": "kraken",
+      "pair": "LINKUSD",
+      "timeframe": "1d",
+      "rows": 2627,
+      "first_timestamp": "2019-09-25T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 184399,
+      "sha256": "0ede8be2f2eedc1821e96c7e707ece8c42862290ca9f7b26b2e42b2372e333f2"
+    },
+    {
+      "file": "kraken/1d/LTCUSD.parquet",
+      "source": "kraken",
+      "pair": "LTCUSD",
+      "timeframe": "1d",
+      "rows": 4602,
+      "first_timestamp": "2013-10-24T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 88,
+      "missing_bars": 187,
+      "gaps": [
+        {
+          "from_utc": "2013-10-25T00:00:00+00:00",
+          "to_utc": "2013-11-03T00:00:00+00:00",
+          "missing_bars": 10
+        },
+        {
+          "from_utc": "2013-11-05T00:00:00+00:00",
+          "to_utc": "2013-11-06T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2013-11-09T00:00:00+00:00",
+          "to_utc": "2013-11-12T00:00:00+00:00",
+          "missing_bars": 4
+        },
+        {
+          "from_utc": "2013-11-17T00:00:00+00:00",
+          "to_utc": "2013-11-17T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-03-23T00:00:00+00:00",
+          "to_utc": "2014-03-23T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-05-18T00:00:00+00:00",
+          "to_utc": "2014-05-18T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-05-24T00:00:00+00:00",
+          "to_utc": "2014-05-24T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-06-07T00:00:00+00:00",
+          "to_utc": "2014-06-07T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-06-18T00:00:00+00:00",
+          "to_utc": "2014-06-18T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-06-22T00:00:00+00:00",
+          "to_utc": "2014-06-22T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-06-24T00:00:00+00:00",
+          "to_utc": "2014-06-24T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-06-26T00:00:00+00:00",
+          "to_utc": "2014-06-26T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-06-29T00:00:00+00:00",
+          "to_utc": "2014-06-29T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-07-05T00:00:00+00:00",
+          "to_utc": "2014-07-06T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2014-07-08T00:00:00+00:00",
+          "to_utc": "2014-07-08T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-07-10T00:00:00+00:00",
+          "to_utc": "2014-07-10T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-07-12T00:00:00+00:00",
+          "to_utc": "2014-07-13T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2014-07-15T00:00:00+00:00",
+          "to_utc": "2014-07-15T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-07-17T00:00:00+00:00",
+          "to_utc": "2014-07-17T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-07-20T00:00:00+00:00",
+          "to_utc": "2014-07-23T00:00:00+00:00",
+          "missing_bars": 4
+        },
+        {
+          "from_utc": "2014-07-25T00:00:00+00:00",
+          "to_utc": "2014-07-27T00:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2014-07-31T00:00:00+00:00",
+          "to_utc": "2014-08-01T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2014-08-03T00:00:00+00:00",
+          "to_utc": "2014-08-04T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2014-08-06T00:00:00+00:00",
+          "to_utc": "2014-08-06T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-08-10T00:00:00+00:00",
+          "to_utc": "2014-08-10T00:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 257078,
+      "sha256": "c400f4d96fbb66cb47a680d269445b1260fc833784b0ed2338a28badc02cb1d3"
+    },
+    {
+      "file": "kraken/1d/MATICUSD.parquet",
+      "source": "kraken",
+      "pair": "MATICUSD",
+      "timeframe": "1d",
+      "rows": 1415,
+      "first_timestamp": "2021-05-17T00:00:00+00:00",
+      "last_timestamp": "2025-03-31T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 90376,
+      "sha256": "828f5a954960f9f709be80152833a0e4d018e36351e8a2e746afeff059345f3d"
+    },
+    {
+      "file": "kraken/1d/NEARUSD.parquet",
+      "source": "kraken",
+      "pair": "NEARUSD",
+      "timeframe": "1d",
+      "rows": 1632,
+      "first_timestamp": "2022-06-16T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 93376,
+      "sha256": "b086022186a0bf6696c44c4ab76b83c7d4104627e7252fa510186f99a26d786a"
+    },
+    {
+      "file": "kraken/1d/POLUSD.parquet",
+      "source": "kraken",
+      "pair": "POLUSD",
+      "timeframe": "1d",
+      "rows": 997,
+      "first_timestamp": "2023-12-21T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 36,
+      "missing_bars": 82,
+      "gaps": [
+        {
+          "from_utc": "2023-12-30T00:00:00+00:00",
+          "to_utc": "2023-12-31T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2024-01-10T00:00:00+00:00",
+          "to_utc": "2024-01-10T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-01-18T00:00:00+00:00",
+          "to_utc": "2024-01-18T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-01-20T00:00:00+00:00",
+          "to_utc": "2024-01-20T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-01-22T00:00:00+00:00",
+          "to_utc": "2024-01-22T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-01-24T00:00:00+00:00",
+          "to_utc": "2024-01-29T00:00:00+00:00",
+          "missing_bars": 6
+        },
+        {
+          "from_utc": "2024-01-31T00:00:00+00:00",
+          "to_utc": "2024-02-06T00:00:00+00:00",
+          "missing_bars": 7
+        },
+        {
+          "from_utc": "2024-02-26T00:00:00+00:00",
+          "to_utc": "2024-02-26T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-03-20T00:00:00+00:00",
+          "to_utc": "2024-03-20T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-03-24T00:00:00+00:00",
+          "to_utc": "2024-03-24T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-04-09T00:00:00+00:00",
+          "to_utc": "2024-04-10T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2024-04-14T00:00:00+00:00",
+          "to_utc": "2024-04-16T00:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2024-04-22T00:00:00+00:00",
+          "to_utc": "2024-04-22T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-04-28T00:00:00+00:00",
+          "to_utc": "2024-04-29T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2024-05-02T00:00:00+00:00",
+          "to_utc": "2024-05-08T00:00:00+00:00",
+          "missing_bars": 7
+        },
+        {
+          "from_utc": "2024-05-10T00:00:00+00:00",
+          "to_utc": "2024-05-12T00:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2024-05-15T00:00:00+00:00",
+          "to_utc": "2024-05-17T00:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2024-05-22T00:00:00+00:00",
+          "to_utc": "2024-05-22T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-05-24T00:00:00+00:00",
+          "to_utc": "2024-05-25T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2024-05-27T00:00:00+00:00",
+          "to_utc": "2024-05-27T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-06-04T00:00:00+00:00",
+          "to_utc": "2024-06-04T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-06-12T00:00:00+00:00",
+          "to_utc": "2024-06-13T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2024-06-17T00:00:00+00:00",
+          "to_utc": "2024-06-17T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-06-19T00:00:00+00:00",
+          "to_utc": "2024-06-19T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-06-21T00:00:00+00:00",
+          "to_utc": "2024-06-21T00:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 70660,
+      "sha256": "a32d936618fa4d98b7d5c527f6feb5e49cc9f224e04edea31180482992f8808d"
+    },
+    {
+      "file": "kraken/1d/SHIBUSD.parquet",
+      "source": "kraken",
+      "pair": "SHIBUSD",
+      "timeframe": "1d",
+      "rows": 1830,
+      "first_timestamp": "2021-11-30T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 111058,
+      "sha256": "cc68f44a950ce63f228f69736a59357be77a38a6440f1494e0811ca5e5240bce"
+    },
+    {
+      "file": "kraken/1d/SOLUSD.parquet",
+      "source": "kraken",
+      "pair": "SOLUSD",
+      "timeframe": "1d",
+      "rows": 1996,
+      "first_timestamp": "2021-06-17T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 113546,
+      "sha256": "1f556d9e484c2d86d594d4a61a9a86d642cb02640f4dcff42a4a2b2fd6e9b7ad"
+    },
+    {
+      "file": "kraken/1d/SUIUSD.parquet",
+      "source": "kraken",
+      "pair": "SUIUSD",
+      "timeframe": "1d",
+      "rows": 1311,
+      "first_timestamp": "2023-05-03T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 85699,
+      "sha256": "977218de91d8854c0d12ffe61948a2d70bb10277767760a4a650350d70a87a36"
+    },
+    {
+      "file": "kraken/1d/UNIUSD.parquet",
+      "source": "kraken",
+      "pair": "UNIUSD",
+      "timeframe": "1d",
+      "rows": 2241,
+      "first_timestamp": "2020-10-15T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 128430,
+      "sha256": "6a7b173f3d0650adf176eaf070d981a3de680f78a12f97d8abed6393d1e374cb"
+    },
+    {
+      "file": "kraken/1d/XBTUSD.parquet",
+      "source": "kraken",
+      "pair": "XBTUSD",
+      "timeframe": "1d",
+      "rows": 4795,
+      "first_timestamp": "2013-10-06T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 11,
+      "missing_bars": 12,
+      "gaps": [
+        {
+          "from_utc": "2013-10-11T00:00:00+00:00",
+          "to_utc": "2013-10-11T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2013-10-28T00:00:00+00:00",
+          "to_utc": "2013-10-28T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-05-19T00:00:00+00:00",
+          "to_utc": "2014-05-19T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-08-06T00:00:00+00:00",
+          "to_utc": "2014-08-06T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-08-26T00:00:00+00:00",
+          "to_utc": "2014-08-26T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-09-03T00:00:00+00:00",
+          "to_utc": "2014-09-03T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-09-05T00:00:00+00:00",
+          "to_utc": "2014-09-05T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-09-12T00:00:00+00:00",
+          "to_utc": "2014-09-12T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-09-26T00:00:00+00:00",
+          "to_utc": "2014-09-27T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2014-10-19T00:00:00+00:00",
+          "to_utc": "2014-10-19T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2014-12-25T00:00:00+00:00",
+          "to_utc": "2014-12-25T00:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 287669,
+      "sha256": "807d546fee7bf2c621b63614aa42b6b698b06302ecd994e763c48a28fde2716a"
+    },
+    {
+      "file": "kraken/1d/XDGUSD.parquet",
+      "source": "kraken",
+      "pair": "XDGUSD",
+      "timeframe": "1d",
+      "rows": 2542,
+      "first_timestamp": "2019-12-19T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 180691,
+      "sha256": "93f2dfeb18eeac86cf9e42801164474034eee74fbfd7937a48f7f270eebf4f18"
+    },
+    {
+      "file": "kraken/1d/XLMUSD.parquet",
+      "source": "kraken",
+      "pair": "XLMUSD",
+      "timeframe": "1d",
+      "rows": 3427,
+      "first_timestamp": "2017-01-17T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 4,
+      "missing_bars": 181,
+      "gaps": [
+        {
+          "from_utc": "2017-01-18T00:00:00+00:00",
+          "to_utc": "2017-01-19T00:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2017-02-04T00:00:00+00:00",
+          "to_utc": "2017-02-04T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2017-02-13T00:00:00+00:00",
+          "to_utc": "2017-02-13T00:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2017-08-23T00:00:00+00:00",
+          "to_utc": "2018-02-15T00:00:00+00:00",
+          "missing_bars": 177
+        }
+      ],
+      "bytes": 237842,
+      "sha256": "f26b8af2f1fc84f269107c0836411e83a93d7b1d12002c47039d78bdbd21a752"
+    },
+    {
+      "file": "kraken/1d/XRPUSD.parquet",
+      "source": "kraken",
+      "pair": "XRPUSD",
+      "timeframe": "1d",
+      "rows": 3486,
+      "first_timestamp": "2017-05-18T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 1,
+      "missing_bars": 1,
+      "gaps": [
+        {
+          "from_utc": "2018-01-12T00:00:00+00:00",
+          "to_utc": "2018-01-12T00:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 231374,
+      "sha256": "a803b78b14f0b8d04a1bcc58da1f8ea880227693a6996c909558ea178f06d0a8"
+    },
+    {
+      "file": "kraken/1h/ETHUSD.parquet",
+      "source": "kraken",
+      "pair": "ETHUSD",
+      "timeframe": "1h",
+      "rows": 94964,
+      "first_timestamp": "2015-08-07T14:00:00+00:00",
+      "last_timestamp": "2026-12-04T06:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 849,
+      "missing_bars": 4317,
+      "gaps": [
+        {
+          "from_utc": "2015-08-07T15:00:00+00:00",
+          "to_utc": "2015-08-07T16:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2015-08-07T18:00:00+00:00",
+          "to_utc": "2015-08-08T05:00:00+00:00",
+          "missing_bars": 12
+        },
+        {
+          "from_utc": "2015-08-08T07:00:00+00:00",
+          "to_utc": "2015-08-08T08:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2015-08-08T10:00:00+00:00",
+          "to_utc": "2015-08-08T15:00:00+00:00",
+          "missing_bars": 6
+        },
+        {
+          "from_utc": "2015-08-08T18:00:00+00:00",
+          "to_utc": "2015-08-08T20:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2015-08-08T22:00:00+00:00",
+          "to_utc": "2015-08-11T00:00:00+00:00",
+          "missing_bars": 51
+        },
+        {
+          "from_utc": "2015-08-11T02:00:00+00:00",
+          "to_utc": "2015-08-11T04:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2015-08-11T06:00:00+00:00",
+          "to_utc": "2015-08-11T06:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2015-08-11T17:00:00+00:00",
+          "to_utc": "2015-08-11T17:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2015-08-11T23:00:00+00:00",
+          "to_utc": "2015-08-12T02:00:00+00:00",
+          "missing_bars": 4
+        },
+        {
+          "from_utc": "2015-08-12T04:00:00+00:00",
+          "to_utc": "2015-08-12T06:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2015-08-12T08:00:00+00:00",
+          "to_utc": "2015-08-12T09:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2015-08-12T13:00:00+00:00",
+          "to_utc": "2015-08-12T16:00:00+00:00",
+          "missing_bars": 4
+        },
+        {
+          "from_utc": "2015-08-12T18:00:00+00:00",
+          "to_utc": "2015-08-12T19:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2015-08-12T22:00:00+00:00",
+          "to_utc": "2015-08-13T10:00:00+00:00",
+          "missing_bars": 13
+        },
+        {
+          "from_utc": "2015-08-13T13:00:00+00:00",
+          "to_utc": "2015-08-13T13:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2015-08-13T19:00:00+00:00",
+          "to_utc": "2015-08-13T20:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2015-08-13T22:00:00+00:00",
+          "to_utc": "2015-08-13T23:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2015-08-14T04:00:00+00:00",
+          "to_utc": "2015-08-14T06:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2015-08-14T08:00:00+00:00",
+          "to_utc": "2015-08-14T09:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2015-08-14T11:00:00+00:00",
+          "to_utc": "2015-08-14T13:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2015-08-14T15:00:00+00:00",
+          "to_utc": "2015-08-14T15:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2015-08-15T03:00:00+00:00",
+          "to_utc": "2015-08-15T08:00:00+00:00",
+          "missing_bars": 6
+        },
+        {
+          "from_utc": "2015-08-15T11:00:00+00:00",
+          "to_utc": "2015-08-15T11:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2015-08-15T16:00:00+00:00",
+          "to_utc": "2015-08-15T16:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 4844981,
+      "sha256": "d89c7b8ec3ce69a413d424868f48ab4a13b936c9f723d04c3c96cdce586b0f31"
+    },
+    {
+      "file": "kraken/1h/SOLUSD.parquet",
+      "source": "kraken",
+      "pair": "SOLUSD",
+      "timeframe": "1h",
+      "rows": 47041,
+      "first_timestamp": "2021-06-17T15:00:00+00:00",
+      "last_timestamp": "2026-12-04T06:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 14,
+      "missing_bars": 855,
+      "gaps": [
+        {
+          "from_utc": "2021-06-20T06:00:00+00:00",
+          "to_utc": "2021-06-20T06:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2021-06-21T03:00:00+00:00",
+          "to_utc": "2021-06-21T03:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2021-06-26T03:00:00+00:00",
+          "to_utc": "2021-06-26T03:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2021-06-28T02:00:00+00:00",
+          "to_utc": "2021-06-28T02:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2021-07-22T22:00:00+00:00",
+          "to_utc": "2021-07-23T01:00:00+00:00",
+          "missing_bars": 4
+        },
+        {
+          "from_utc": "2021-07-23T13:00:00+00:00",
+          "to_utc": "2021-07-23T13:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2023-05-07T20:00:00+00:00",
+          "to_utc": "2023-05-07T20:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2024-01-08T08:00:00+00:00",
+          "to_utc": "2024-01-08T10:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2024-01-20T16:00:00+00:00",
+          "to_utc": "2024-01-20T20:00:00+00:00",
+          "missing_bars": 5
+        },
+        {
+          "from_utc": "2024-04-14T04:00:00+00:00",
+          "to_utc": "2024-04-14T08:00:00+00:00",
+          "missing_bars": 5
+        },
+        {
+          "from_utc": "2025-01-25T15:00:00+00:00",
+          "to_utc": "2025-01-25T17:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2025-08-28T09:00:00+00:00",
+          "to_utc": "2025-08-28T09:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2025-11-01T16:00:00+00:00",
+          "to_utc": "2025-11-01T20:00:00+00:00",
+          "missing_bars": 5
+        },
+        {
+          "from_utc": "2026-10-01T00:00:00+00:00",
+          "to_utc": "2026-11-04T06:00:00+00:00",
+          "missing_bars": 823
+        }
+      ],
+      "bytes": 1951839,
+      "sha256": "ae2a9b8c03c23dbaf06cab7a2527130868ef95c8bbab515a8e6ed4241042cd09"
+    },
+    {
+      "file": "kraken/1h/XBTUSD.parquet",
+      "source": "kraken",
+      "pair": "XBTUSD",
+      "timeframe": "1h",
+      "rows": 103656,
+      "first_timestamp": "2013-10-06T21:00:00+00:00",
+      "last_timestamp": "2026-12-04T06:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 3261,
+      "missing_bars": 11698,
+      "gaps": [
+        {
+          "from_utc": "2013-10-06T22:00:00+00:00",
+          "to_utc": "2013-10-07T19:00:00+00:00",
+          "missing_bars": 22
+        },
+        {
+          "from_utc": "2013-10-07T21:00:00+00:00",
+          "to_utc": "2013-10-08T01:00:00+00:00",
+          "missing_bars": 5
+        },
+        {
+          "from_utc": "2013-10-08T03:00:00+00:00",
+          "to_utc": "2013-10-08T04:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2013-10-08T06:00:00+00:00",
+          "to_utc": "2013-10-09T08:00:00+00:00",
+          "missing_bars": 27
+        },
+        {
+          "from_utc": "2013-10-09T10:00:00+00:00",
+          "to_utc": "2013-10-10T18:00:00+00:00",
+          "missing_bars": 33
+        },
+        {
+          "from_utc": "2013-10-10T20:00:00+00:00",
+          "to_utc": "2013-10-12T08:00:00+00:00",
+          "missing_bars": 37
+        },
+        {
+          "from_utc": "2013-10-12T10:00:00+00:00",
+          "to_utc": "2013-10-13T17:00:00+00:00",
+          "missing_bars": 32
+        },
+        {
+          "from_utc": "2013-10-13T19:00:00+00:00",
+          "to_utc": "2013-10-14T01:00:00+00:00",
+          "missing_bars": 7
+        },
+        {
+          "from_utc": "2013-10-14T03:00:00+00:00",
+          "to_utc": "2013-10-14T03:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2013-10-14T05:00:00+00:00",
+          "to_utc": "2013-10-14T15:00:00+00:00",
+          "missing_bars": 11
+        },
+        {
+          "from_utc": "2013-10-14T17:00:00+00:00",
+          "to_utc": "2013-10-15T02:00:00+00:00",
+          "missing_bars": 10
+        },
+        {
+          "from_utc": "2013-10-15T04:00:00+00:00",
+          "to_utc": "2013-10-15T16:00:00+00:00",
+          "missing_bars": 13
+        },
+        {
+          "from_utc": "2013-10-15T18:00:00+00:00",
+          "to_utc": "2013-10-15T23:00:00+00:00",
+          "missing_bars": 6
+        },
+        {
+          "from_utc": "2013-10-16T01:00:00+00:00",
+          "to_utc": "2013-10-16T07:00:00+00:00",
+          "missing_bars": 7
+        },
+        {
+          "from_utc": "2013-10-16T09:00:00+00:00",
+          "to_utc": "2013-10-16T10:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2013-10-16T12:00:00+00:00",
+          "to_utc": "2013-10-16T14:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2013-10-16T17:00:00+00:00",
+          "to_utc": "2013-10-16T21:00:00+00:00",
+          "missing_bars": 5
+        },
+        {
+          "from_utc": "2013-10-17T01:00:00+00:00",
+          "to_utc": "2013-10-17T08:00:00+00:00",
+          "missing_bars": 8
+        },
+        {
+          "from_utc": "2013-10-17T11:00:00+00:00",
+          "to_utc": "2013-10-17T16:00:00+00:00",
+          "missing_bars": 6
+        },
+        {
+          "from_utc": "2013-10-17T18:00:00+00:00",
+          "to_utc": "2013-10-18T09:00:00+00:00",
+          "missing_bars": 16
+        },
+        {
+          "from_utc": "2013-10-18T15:00:00+00:00",
+          "to_utc": "2013-10-18T16:00:00+00:00",
+          "missing_bars": 2
+        },
+        {
+          "from_utc": "2013-10-18T18:00:00+00:00",
+          "to_utc": "2013-10-19T04:00:00+00:00",
+          "missing_bars": 11
+        },
+        {
+          "from_utc": "2013-10-19T06:00:00+00:00",
+          "to_utc": "2013-10-19T06:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2013-10-19T08:00:00+00:00",
+          "to_utc": "2013-10-19T08:00:00+00:00",
+          "missing_bars": 1
+        },
+        {
+          "from_utc": "2013-10-19T12:00:00+00:00",
+          "to_utc": "2013-10-19T12:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 5477299,
+      "sha256": "45aac10b90597edd05b6092971d385560498f5b3c78c110c1f1bf1b241f44307"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/coverage_cap_daily.parquet",
+      "source": "coinmetrics",
+      "pair": "coverage_cap_daily",
+      "timeframe": "1d",
+      "rows": 5983,
+      "first_timestamp": "2010-07-18",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 200939,
+      "sha256": "e86bd2ee2a427d766d026c6eb5876d17a7e63ec55ccea5c1000fde6e2e4a6118",
+      "original_file": "coinmetrics/coverage_cap_daily.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/aave.parquet",
+      "source": "coinmetrics",
+      "pair": "aave",
+      "timeframe": "1d",
+      "rows": 2246,
+      "first_timestamp": "2020-10-10",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 78153,
+      "sha256": "bb7aba7b671233ea1ac8f3afd4b4d2d1bd970481deeae8d0859be473eebd18b5",
+      "original_file": "coinmetrics/daily/aave.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/ada.parquet",
+      "source": "coinmetrics",
+      "pair": "ada",
+      "timeframe": "1d",
+      "rows": 3290,
+      "first_timestamp": "2017-12-01",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 112698,
+      "sha256": "b76681e504e125691a1c0b7b3160abc462d886a1dd8e42a6f8154402a8fcc95c",
+      "original_file": "coinmetrics/daily/ada.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/apt.parquet",
+      "source": "coinmetrics",
+      "pair": "apt",
+      "timeframe": "1d",
+      "rows": 1513,
+      "first_timestamp": "2022-10-13",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 38876,
+      "sha256": "3316b6784c2b95c3d8f7829ca85cac9784093a02e3531cc47cf8d4bda4c95c75",
+      "original_file": "coinmetrics/daily/apt.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/atom.parquet",
+      "source": "coinmetrics",
+      "pair": "atom",
+      "timeframe": "1d",
+      "rows": 2782,
+      "first_timestamp": "2019-04-23",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 69334,
+      "sha256": "dbbb9698aaeada5d9d1ee06d2e692d8a871067ccd44e79bb2df70a0dd9ec11ea",
+      "original_file": "coinmetrics/daily/atom.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/avax.parquet",
+      "source": "coinmetrics",
+      "pair": "avax",
+      "timeframe": "1d",
+      "rows": 2263,
+      "first_timestamp": "2020-09-23",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 57107,
+      "sha256": "ce3b8e811ae89d00719071a7b8c7ab30e24c4495fdd2455a48e29e0e240c87c7",
+      "original_file": "coinmetrics/daily/avax.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/bch.parquet",
+      "source": "coinmetrics",
+      "pair": "bch",
+      "timeframe": "1d",
+      "rows": 3412,
+      "first_timestamp": "2017-08-01",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 116711,
+      "sha256": "5cce68594f0678825823025ed0dc63c6e8b40998eabd9ac6a27f7e7b655bba74",
+      "original_file": "coinmetrics/daily/bch.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/btc.parquet",
+      "source": "coinmetrics",
+      "pair": "btc",
+      "timeframe": "1d",
+      "rows": 5983,
+      "first_timestamp": "2010-07-18",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 204720,
+      "sha256": "7570f2b08cecce431b574850970b9966c32722c142c1821d2a31f637d5e800f5",
+      "original_file": "coinmetrics/daily/btc.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/dai.parquet",
+      "source": "coinmetrics",
+      "pair": "dai",
+      "timeframe": "1d",
+      "rows": 2571,
+      "first_timestamp": "2019-11-20",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 88930,
+      "sha256": "ff920aa296dd82007aeaf4580f51990e4a4dbfcca3e14b0df415a383554e3502",
+      "original_file": "coinmetrics/daily/dai.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/doge.parquet",
+      "source": "coinmetrics",
+      "pair": "doge",
+      "timeframe": "1d",
+      "rows": 4698,
+      "first_timestamp": "2014-01-23",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 161602,
+      "sha256": "cfce0819952997989ec9795a721e3f04ce940d7952da2bc35441657d2b3471ec",
+      "original_file": "coinmetrics/daily/doge.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/dot.parquet",
+      "source": "coinmetrics",
+      "pair": "dot",
+      "timeframe": "1d",
+      "rows": 2297,
+      "first_timestamp": "2020-08-20",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 64080,
+      "sha256": "214bc6b6ac879cd76f844042793e9ff4d6ef6384e5ffad57f02b7ade40b25638",
+      "original_file": "coinmetrics/daily/dot.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/etc.parquet",
+      "source": "coinmetrics",
+      "pair": "etc",
+      "timeframe": "1d",
+      "rows": 3784,
+      "first_timestamp": "2016-07-25",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 128984,
+      "sha256": "e2298cc3f21c995d0e6137c56cf03c46e979e469875a285a94752a5a33dcfacc",
+      "original_file": "coinmetrics/daily/etc.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/eth.parquet",
+      "source": "coinmetrics",
+      "pair": "eth",
+      "timeframe": "1d",
+      "rows": 4136,
+      "first_timestamp": "2015-08-08",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 142442,
+      "sha256": "a0c469f4504107985666adf047aea66ee70ec9c61cf07d26a1e55b1d516d3a24",
+      "original_file": "coinmetrics/daily/eth.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/fil.parquet",
+      "source": "coinmetrics",
+      "pair": "fil",
+      "timeframe": "1d",
+      "rows": 2240,
+      "first_timestamp": "2020-10-16",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 56555,
+      "sha256": "09c0830539802a7c5ac6055098a44929aeb7e81421979d209a43624ec9a633a6",
+      "original_file": "coinmetrics/daily/fil.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/hbar.parquet",
+      "source": "coinmetrics",
+      "pair": "hbar",
+      "timeframe": "1d",
+      "rows": 2634,
+      "first_timestamp": "2019-09-18",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 65855,
+      "sha256": "a51cd9c8c7fec33dbc00e1fa4b27d27b2752f16045f23108fd9bf4f6f24487c4",
+      "original_file": "coinmetrics/daily/hbar.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/link.parquet",
+      "source": "coinmetrics",
+      "pair": "link",
+      "timeframe": "1d",
+      "rows": 3353,
+      "first_timestamp": "2017-09-29",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 114769,
+      "sha256": "275dca69e66a730eba93ffbf8387395675c3ecd3a0100fc956f82b141b4e0853",
+      "original_file": "coinmetrics/daily/link.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/ltc.parquet",
+      "source": "coinmetrics",
+      "pair": "ltc",
+      "timeframe": "1d",
+      "rows": 4995,
+      "first_timestamp": "2013-04-01",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 171702,
+      "sha256": "2b5c8a099ef4aadee90c4ec4d74fd2c617e762805ff71b968bdb1ed96273690a",
+      "original_file": "coinmetrics/daily/ltc.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/matic.parquet",
+      "source": "coinmetrics",
+      "pair": "matic",
+      "timeframe": "1d",
+      "rows": 2315,
+      "first_timestamp": "2019-06-22",
+      "last_timestamp": "2025-10-22",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 58287,
+      "sha256": "f9ef0a253dc7b7bddf4e7ca1b0077019468fc012f699c038b836e0ec5ec57440",
+      "original_file": "coinmetrics/daily/matic.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/near.parquet",
+      "source": "coinmetrics",
+      "pair": "near",
+      "timeframe": "1d",
+      "rows": 2241,
+      "first_timestamp": "2020-10-15",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 56615,
+      "sha256": "c288cdda9418409380f6dd6b853c633da8c0fcb1df798fefe88c307186dc20b0",
+      "original_file": "coinmetrics/daily/near.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/pol.parquet",
+      "source": "coinmetrics",
+      "pair": "pol",
+      "timeframe": "1d",
+      "rows": 1136,
+      "first_timestamp": "2023-10-25",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 30149,
+      "sha256": "626e558b33b49269811c649404cf9b10943dff38ee6841f6c61746413827bc78",
+      "original_file": "coinmetrics/daily/pol.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/shib.parquet",
+      "source": "coinmetrics",
+      "pair": "shib",
+      "timeframe": "1d",
+      "rows": 2033,
+      "first_timestamp": "2021-05-11",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 50962,
+      "sha256": "22c4ea86412ec2685fc874366015125ec357ab1e777179015f79eaf68001dd69",
+      "original_file": "coinmetrics/daily/shib.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/sol.parquet",
+      "source": "coinmetrics",
+      "pair": "sol",
+      "timeframe": "1d",
+      "rows": 2429,
+      "first_timestamp": "2020-04-10",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 61014,
+      "sha256": "7db3db9378d9858937cf4f62778ea2d6103bfd0a4db55e5464afd94a7807bc93",
+      "original_file": "coinmetrics/daily/sol.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/sui.parquet",
+      "source": "coinmetrics",
+      "pair": "sui",
+      "timeframe": "1d",
+      "rows": 1205,
+      "first_timestamp": "2023-08-17",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 31752,
+      "sha256": "2097974d4f2ddb53eab120e3bd81f3b31d123034607dbdc0b65328359d44a3e0",
+      "original_file": "coinmetrics/daily/sui.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/uni.parquet",
+      "source": "coinmetrics",
+      "pair": "uni",
+      "timeframe": "1d",
+      "rows": 2268,
+      "first_timestamp": "2020-09-18",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 78889,
+      "sha256": "258774f337302617ee248bbbe3e22302af399534af7ce96282819549ff80361d",
+      "original_file": "coinmetrics/daily/uni.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/usdc.parquet",
+      "source": "coinmetrics",
+      "pair": "usdc",
+      "timeframe": "1d",
+      "rows": 2989,
+      "first_timestamp": "2018-09-28",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 102705,
+      "sha256": "a984151d8d4f34bd4c0ccdccf767bf5be57025fb739c3da052501fd755239b02",
+      "original_file": "coinmetrics/daily/usdc.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/usdt.parquet",
+      "source": "coinmetrics",
+      "pair": "usdt",
+      "timeframe": "1d",
+      "rows": 4442,
+      "first_timestamp": "2014-10-06",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 152992,
+      "sha256": "0cdfbb475930509ab30a01418387315d6aa4178aa5010c5fac9d118b45282f48",
+      "original_file": "coinmetrics/daily/usdt.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/xlm.parquet",
+      "source": "coinmetrics",
+      "pair": "xlm",
+      "timeframe": "1d",
+      "rows": 4083,
+      "first_timestamp": "2015-09-30",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 138886,
+      "sha256": "7e520d7d9aa69ae37bd45c3e17e55ea98510cfba9212b1026c6dd452edb18b3c",
+      "original_file": "coinmetrics/daily/xlm.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "<brain-root>/quarantine/2026-12-04-coinmetrics/raw/history/coinmetrics/daily/xrp.parquet",
+      "source": "coinmetrics",
+      "pair": "xrp",
+      "timeframe": "1d",
+      "rows": 4494,
+      "first_timestamp": "2014-08-15",
+      "last_timestamp": "2026-12-03",
+      "duplicate_timestamps": 0,
+      "gap_count": 0,
+      "missing_bars": 0,
+      "gaps": [],
+      "bytes": 154716,
+      "sha256": "94726133f26acbb8cb71c56fb8efbaf3bffca1715519f00fd91dd61feab06544",
+      "original_file": "coinmetrics/daily/xrp.parquet",
+      "quarantined": "R3 2026-12-04"
+    },
+    {
+      "file": "alternative_me/fear_greed_daily.parquet",
+      "source": "alternative_me",
+      "pair": "fear_greed_daily",
+      "timeframe": "1d",
+      "rows": 3224,
+      "first_timestamp": "2018-02-01T00:00:00+00:00",
+      "last_timestamp": "2026-12-03T00:00:00+00:00",
+      "duplicate_timestamps": 0,
+      "gap_count": 2,
+      "missing_bars": 4,
+      "gaps": [
+        {
+          "from_utc": "2018-04-14T00:00:00+00:00",
+          "to_utc": "2018-04-16T00:00:00+00:00",
+          "missing_bars": 3
+        },
+        {
+          "from_utc": "2024-10-26T00:00:00+00:00",
+          "to_utc": "2024-10-26T00:00:00+00:00",
+          "missing_bars": 1
+        }
+      ],
+      "bytes": 77713,
+      "sha256": "358a75f3c4acb52e0d799cdc8ccc00ed2e342a325e731a1230359279c04652db"
+    }
+  ],
+  "totals": {
+    "files": 83,
+    "rows": 694008,
+    "bytes": 33387611
+  }
+}

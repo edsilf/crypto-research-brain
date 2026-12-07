@@ -1,0 +1,235 @@
+family,strategy,era,trades,gross_mean,net_mean,bus_mean,zero_fee_mean,win_rate,gross_win,total_gross,total_net,total_bus,fee_share,fees_total,note
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,2017 bull,1.0,15.88,14.125,15.78,15.88,100.0,100.0,1.588,1.413,1.578,11.051,0.175,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,2018 bear,3.0,-5.0,-6.585,-5.1,-5.0,0.0,0.0,-1.5,-1.975,-1.53,,0.475,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,2019-20 chop,3.0,-0.271,-1.911,-0.371,-0.271,33.333,33.333,-0.081,-0.573,-0.111,,0.492,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,2020-21 bull,8.0,4.651,2.964,4.551,4.651,50.0,50.0,3.72,2.371,3.64,36.275,1.35,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,2022 bear,6.0,4.087,2.397,3.987,4.087,50.0,50.0,2.452,1.438,2.392,41.364,1.014,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,2023-24 recovery,7.0,-2.463,-4.084,-2.563,-2.463,28.571,28.571,-1.724,-2.859,-1.794,,1.134,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-AMP-HALF,2025-26,16.0,-4.005,-5.612,-4.105,-4.005,6.25,12.5,-6.408,-8.98,-6.568,,2.572,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PHI-FULL,2020-21 bull,48.0,1.931,0.261,1.831,1.931,39.583,43.75,9.271,1.252,8.791,86.49,8.019,
+D. Winter cycle rules (interim),WC-1d-200-PHI-FULL,2022 bear,11.0,1.117,-0.52,1.017,1.117,36.364,36.364,1.229,-0.572,1.119,146.571,1.801,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PHI-FULL,2023-24 recovery,10.0,9.835,8.115,9.735,9.835,30.0,30.0,9.835,8.115,9.735,17.484,1.72,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PHI-FULL,2025-26,44.0,-3.21,-4.814,-3.31,-3.21,9.091,13.636,-14.124,-21.181,-14.564,,7.057,
+D. Winter cycle rules (interim),WC-1d-200-PHI-HALF,2020-21 bull,44.0,2.387,0.713,2.287,2.387,43.182,50.0,10.505,3.138,10.065,70.13,7.367,
+D. Winter cycle rules (interim),WC-1d-200-PHI-HALF,2022 bear,12.0,0.526,-1.103,0.426,0.526,25.0,33.333,0.631,-1.323,0.511,309.838,1.954,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PHI-HALF,2023-24 recovery,8.0,1.054,-0.604,0.954,1.054,25.0,37.5,0.843,-0.483,0.763,157.253,1.326,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PHI-HALF,2025-26,39.0,-2.808,-4.413,-2.908,-2.808,7.692,10.256,-10.951,-17.212,-11.341,,6.26,
+D. Winter cycle rules (interim),WC-1d-200-PV-HALF,2020-21 bull,3.0,-3.065,-4.737,-3.165,-3.065,0.0,33.333,-0.919,-1.421,-0.949,,0.502,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PV-HALF,2023-24 recovery,3.0,9.358,7.605,9.258,9.358,66.667,66.667,2.807,2.282,2.777,18.73,0.526,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-PV-HALF,2025-26,3.0,-4.084,-5.66,-4.184,-4.084,0.0,0.0,-1.225,-1.698,-1.255,,0.473,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,2017 bull,21.0,1.281,-0.362,1.181,1.281,38.095,42.857,2.691,-0.76,2.481,128.266,3.451,too few to judge
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,2018 bear,36.0,-0.291,-1.925,-0.391,-0.291,25.0,33.333,-1.047,-6.929,-1.407,,5.882,
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,2019-20 chop,55.0,3.055,1.394,2.955,3.055,27.273,34.545,16.804,7.669,16.254,54.361,9.135,
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,2020-21 bull,161.0,3.647,1.978,3.547,3.647,34.783,39.752,58.723,31.846,57.113,45.769,26.877,
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,2022 bear,142.0,0.16,-1.478,0.06,0.16,30.282,36.62,2.278,-20.989,0.858,1021.295,23.267,
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,2023-24 recovery,254.0,-0.305,-1.949,-0.405,-0.305,23.228,32.677,-7.746,-49.508,-10.286,,41.762,
+D. Winter cycle rules (interim),WC-1d-200-STRONG-HALF,2025-26,411.0,-1.157,-2.808,-1.257,-1.157,20.195,25.061,-47.546,-115.398,-51.656,,67.852,
+D. Winter cycle rules (interim),WC-1d-MULTI-HALF,2023-24 recovery,1.0,-0.643,-2.32,-0.743,-0.643,0.0,0.0,-0.064,-0.232,-0.074,,0.168,too few to judge
+Dec 3 screens,15-min reversal,2023-24 recovery,69719.0,0.001,-1.624,-0.099,0.001,0.261,51.201,98.878,-113223.42,-6873.022,114608.008,113322.298,
+Dec 3 screens,15-min reversal,2025-26,68396.0,0.002,-1.623,-0.098,0.002,0.222,51.294,133.932,-111021.784,-6705.668,82994.31,111155.716,
+Dec 3 screens,Coinbase premium,2018 bear,5.0,-2.191,-3.841,-2.291,-2.191,40.0,40.0,-10.955,-19.203,-11.455,,8.248,too few to judge
+Dec 3 screens,Coinbase premium,2019-20 chop,36.0,18.731,17.082,18.631,18.731,38.889,38.889,674.324,614.94,670.724,8.806,59.384,
+Dec 3 screens,Coinbase premium,2020-21 bull,25.0,-1.396,-3.045,-1.496,-1.396,12.0,12.0,-34.898,-76.137,-37.398,,41.239,too few to judge
+Dec 3 screens,Coinbase premium,2022 bear,14.0,-10.915,-12.565,-11.015,-10.915,0.0,7.143,-152.814,-175.907,-154.214,,23.094,too few to judge
+Dec 3 screens,Coinbase premium,2023-24 recovery,41.0,7.076,5.426,6.976,7.076,36.585,46.341,290.107,222.475,286.007,23.313,67.632,
+Dec 3 screens,Coinbase premium,2025-26,36.0,-3.258,-4.907,-3.358,-3.258,25.0,25.0,-117.28,-176.664,-120.88,,59.384,
+Dec 3 screens,Cross-section momentum (weekly),2019-20 chop,50.0,1.371,0.509,1.271,1.371,46.0,50.0,68.537,25.452,63.537,62.863,43.085,
+Dec 3 screens,Cross-section momentum (weekly),2020-21 bull,116.0,5.459,4.539,5.359,5.459,54.31,60.345,633.195,526.497,621.595,16.851,106.698,
+Dec 3 screens,Cross-section momentum (weekly),2022 bear,108.0,-3.458,-4.425,-3.558,-3.458,33.333,37.963,-373.448,-477.849,-384.248,,104.401,
+Dec 3 screens,Cross-section momentum (weekly),2023-24 recovery,220.0,2.137,1.192,2.037,2.137,48.636,53.182,470.065,262.345,448.065,44.19,207.72,
+Dec 3 screens,Cross-section momentum (weekly),2025-26,198.0,-0.798,-1.725,-0.898,-0.798,40.404,42.929,-157.932,-341.58,-177.732,,183.647,
+Dec 3 screens,Fear & Greed extreme fear,2018 bear,28.0,-11.131,-12.768,-11.231,-11.131,32.143,35.714,-311.654,-357.512,-314.454,,45.857,too few to judge
+Dec 3 screens,Fear & Greed extreme fear,2019-20 chop,36.0,-1.199,-2.837,-1.299,-1.199,44.444,52.778,-43.155,-102.114,-46.755,,58.959,
+Dec 3 screens,Fear & Greed extreme fear,2020-21 bull,15.0,1.816,0.186,1.716,1.816,40.0,46.667,27.237,2.784,25.737,89.779,24.453,too few to judge
+Dec 3 screens,Fear & Greed extreme fear,2022 bear,48.0,-11.631,-13.256,-11.731,-11.631,25.0,31.25,-558.287,-636.295,-563.087,,78.008,
+Dec 3 screens,Fear & Greed extreme fear,2023-24 recovery,15.0,7.298,5.672,7.198,7.298,66.667,80.0,109.464,85.086,107.964,22.27,24.378,too few to judge
+Dec 3 screens,Fear & Greed extreme fear,2025-26,48.0,-4.374,-5.999,-4.474,-4.374,31.25,37.5,-209.941,-287.95,-214.741,,78.008,
+Dec 3 screens,Hash ribbons,2019-20 chop,3.0,15.29,13.641,15.19,15.29,66.667,66.667,45.871,40.922,45.571,10.788,4.949,too few to judge
+Dec 3 screens,Hash ribbons,2020-21 bull,3.0,58.351,56.702,58.251,58.351,66.667,66.667,175.053,170.105,174.753,2.827,4.949,too few to judge
+Dec 3 screens,Hash ribbons,2022 bear,1.0,-0.961,-2.61,-1.061,-0.961,0.0,0.0,-0.961,-2.61,-1.061,,1.65,too few to judge
+Dec 3 screens,Hash ribbons,2023-24 recovery,4.0,18.801,17.151,18.701,18.801,50.0,50.0,75.204,68.606,74.804,8.774,6.598,too few to judge
+Dec 3 screens,Hash ribbons,2025-26,5.0,-13.418,-15.067,-13.518,-13.418,20.0,20.0,-67.089,-75.337,-67.589,,8.248,too few to judge
+Dec 3 screens,Liquidation proxy,2018 bear,55.0,-1.168,-2.806,-1.268,-1.168,38.182,50.909,-64.241,-154.33,-69.741,,90.089,
+Dec 3 screens,Liquidation proxy,2019-20 chop,167.0,-0.472,-2.11,-0.572,-0.472,30.539,50.898,-78.763,-352.399,-95.463,,273.636,
+Dec 3 screens,Liquidation proxy,2020-21 bull,82.0,1.477,-0.161,1.377,1.477,41.463,65.854,121.079,-13.21,112.879,110.911,134.289,
+Dec 3 screens,Liquidation proxy,2022 bear,110.0,-1.279,-2.906,-1.379,-1.279,32.727,43.636,-140.647,-319.668,-151.647,,179.021,
+Dec 3 screens,Liquidation proxy,2023-24 recovery,278.0,0.389,-1.239,0.289,0.389,30.576,53.957,108.228,-344.325,80.428,418.148,452.553,
+Dec 3 screens,Liquidation proxy,2025-26,261.0,-0.301,-1.927,-0.401,-0.301,22.605,45.211,-78.687,-502.917,-104.787,,424.23,
+Dec 3 screens,MSTR purchase filing,2020-21 bull,9.0,2.473,0.824,2.373,2.473,55.556,88.889,22.261,7.415,21.361,66.69,14.846,too few to judge
+Dec 3 screens,MSTR purchase filing,2022 bear,3.0,-0.046,-1.695,-0.146,-0.046,33.333,33.333,-0.138,-5.086,-0.438,,4.949,too few to judge
+Dec 3 screens,MSTR purchase filing,2023-24 recovery,33.0,1.808,0.159,1.708,1.808,30.303,66.667,59.676,5.24,56.376,91.219,54.436,
+Dec 3 screens,MSTR purchase filing,2025-26,228.0,-0.099,-1.749,-0.199,-0.099,16.667,49.123,-22.674,-398.775,-45.474,,376.101,
+Dec 3 screens,SOL DEX volume,2022 bear,10.0,-6.784,-8.384,-6.884,-6.784,40.0,40.0,-67.839,-83.839,-68.839,,16.0,too few to judge
+Dec 3 screens,SOL DEX volume,2023-24 recovery,45.0,7.139,5.539,7.039,7.139,55.556,62.222,321.237,249.237,316.737,22.413,72.0,
+Dec 3 screens,SOL DEX volume,2025-26,41.0,0.074,-1.526,-0.026,0.074,36.585,43.902,3.053,-62.547,-1.047,2148.75,65.6,
+Dec 3 screens,Stablecoin supply growth,2018 bear,4.0,13.591,11.953,13.491,13.591,100.0,100.0,54.363,47.812,53.963,12.051,6.551,too few to judge
+Dec 3 screens,Stablecoin supply growth,2019-20 chop,146.0,4.153,2.515,4.053,4.153,51.37,63.014,606.369,367.256,591.769,39.434,239.113,
+Dec 3 screens,Stablecoin supply growth,2020-21 bull,105.0,7.644,6.008,7.544,7.644,60.0,64.762,802.634,630.857,792.134,21.402,171.776,
+Dec 3 screens,Stablecoin supply growth,2022 bear,48.0,-6.597,-8.222,-6.697,-6.597,27.083,37.5,-316.659,-394.667,-321.459,,78.008,
+Dec 3 screens,Stablecoin supply growth,2023-24 recovery,375.0,3.336,1.711,3.236,3.336,44.8,53.067,1251.148,641.708,1213.648,48.71,609.44,
+Dec 3 screens,Stablecoin supply growth,2025-26,204.0,0.026,-1.599,-0.074,0.026,28.431,45.588,5.328,-326.208,-15.072,6222.505,331.536,
+Four-mood (regime switching),Four-mood calm leg,2017 bull,55.0,1.64,-0.017,1.54,1.64,41.818,56.364,25.716,0.231,24.18,99.103,25.485,
+Four-mood (regime switching),Four-mood calm leg,2018 bear,25.0,0.39,-1.253,0.29,0.39,20.0,36.0,0.863,-9.914,0.207,1248.227,10.778,too few to judge
+Four-mood (regime switching),Four-mood calm leg,2019-20 chop,48.0,1.016,-0.636,0.916,1.016,27.083,37.5,15.853,-7.388,14.448,146.605,23.241,
+Four-mood (regime switching),Four-mood calm leg,2020-21 bull,53.0,0.148,-1.494,0.048,0.148,22.642,39.623,3.292,-17.215,2.045,622.992,20.507,
+Four-mood (regime switching),Four-mood calm leg,2022 bear,30.0,-0.537,-2.167,-0.637,-0.537,16.667,36.667,-2.712,-14.504,-3.434,,11.792,
+Four-mood (regime switching),Four-mood calm leg,2023-24 recovery,73.0,0.277,-1.364,0.177,0.277,23.288,39.726,5.271,-30.585,3.088,680.221,35.856,
+Four-mood (regime switching),Four-mood calm leg,2025-26,59.0,-0.414,-2.05,-0.514,-0.414,5.085,27.119,-7.061,-37.018,-8.891,,29.957,
+Four-mood (regime switching),Four-mood full switcher,2017 bull,80.0,1.029,-0.623,0.929,1.029,37.5,47.5,22.118,-11.101,20.109,150.191,33.219,
+Four-mood (regime switching),Four-mood full switcher,2018 bear,61.0,0.377,-1.264,0.277,0.377,21.311,32.787,4.676,-24.542,2.896,624.845,29.217,
+Four-mood (regime switching),Four-mood full switcher,2019-20 chop,107.0,0.047,-1.596,-0.053,0.047,18.692,28.972,8.371,-42.21,5.298,604.23,50.581,
+Four-mood (regime switching),Four-mood full switcher,2020-21 bull,90.0,-0.156,-1.797,-0.256,-0.156,24.444,35.556,2.039,-35.954,-0.27,1863.288,37.993,
+Four-mood (regime switching),Four-mood full switcher,2022 bear,86.0,-0.65,-2.282,-0.75,-0.65,13.953,24.419,-12.714,-52.211,-15.131,,39.496,
+Four-mood (regime switching),Four-mood full switcher,2023-24 recovery,145.0,-0.253,-1.887,-0.353,-0.253,15.862,26.897,-5.493,-77.99,-9.924,,72.497,
+Four-mood (regime switching),Four-mood full switcher,2025-26,173.0,-0.154,-1.79,-0.254,-0.154,13.295,26.59,-9.274,-97.159,-14.647,,87.885,
+Four-mood (regime switching),Four-mood nervous leg,2017 bull,19.0,0.395,-1.25,0.295,0.395,36.842,42.105,0.774,-2.803,0.557,462.167,3.578,too few to judge
+Four-mood (regime switching),Four-mood nervous leg,2018 bear,2.0,-2.384,-3.991,-2.484,-2.384,0.0,50.0,-0.434,-0.719,-0.451,,0.286,too few to judge
+Four-mood (regime switching),Four-mood nervous leg,2019-20 chop,15.0,-0.671,-2.308,-0.771,-0.671,33.333,40.0,-0.585,-3.751,-0.778,,3.166,too few to judge
+Four-mood (regime switching),Four-mood nervous leg,2020-21 bull,9.0,-0.072,-1.715,-0.172,-0.072,33.333,33.333,0.929,-0.636,0.834,168.486,1.565,too few to judge
+Four-mood (regime switching),Four-mood nervous leg,2022 bear,4.0,-2.683,-4.303,-2.783,-2.683,0.0,0.0,-1.636,-2.632,-1.697,,0.996,too few to judge
+Four-mood (regime switching),Four-mood nervous leg,2023-24 recovery,25.0,0.414,-1.23,0.314,0.414,36.0,40.0,3.427,-2.003,3.099,158.435,5.43,too few to judge
+Four-mood (regime switching),Four-mood nervous leg,2025-26,17.0,-0.353,-1.99,-0.453,-0.353,23.529,29.412,-0.922,-5.018,-1.172,,4.096,too few to judge
+Four-mood (regime switching),Four-mood range leg,2017 bull,15.0,-0.405,-2.038,-0.505,-0.405,20.0,20.0,-1.304,-8.825,-1.764,,7.521,too few to judge
+Four-mood (regime switching),Four-mood range leg,2018 bear,38.0,-0.026,-1.664,-0.126,-0.026,18.421,23.684,-0.419,-20.246,-1.629,,19.827,
+Four-mood (regime switching),Four-mood range leg,2019-20 chop,49.0,-0.308,-1.947,-0.408,-0.308,12.245,20.408,-4.388,-30.681,-5.991,,26.293,
+Four-mood (regime switching),Four-mood range leg,2020-21 bull,47.0,0.16,-1.485,0.06,0.16,29.787,38.298,3.105,-21.137,1.632,780.781,24.241,
+Four-mood (regime switching),Four-mood range leg,2022 bear,62.0,-0.259,-1.897,-0.359,-0.259,16.129,24.194,-4.9,-36.918,-6.854,,32.018,
+Four-mood (regime switching),Four-mood range leg,2023-24 recovery,101.0,-0.399,-2.033,-0.499,-0.399,9.901,19.802,-12.295,-66.191,-15.592,,53.896,
+Four-mood (regime switching),Four-mood range leg,2025-26,107.0,-0.269,-1.903,-0.369,-0.269,11.215,20.561,-9.725,-67.55,-13.264,,57.826,
+Four-mood (regime switching),S1 + range filter,2017 bull,232.0,0.335,-1.311,0.235,0.335,44.828,50.431,30.919,-56.04,25.641,281.245,86.959,
+Four-mood (regime switching),S1 + range filter,2018 bear,233.0,0.704,-0.932,0.604,0.704,48.927,53.219,35.117,-57.661,29.457,264.195,92.779,
+Four-mood (regime switching),S1 + range filter,2019-20 chop,322.0,0.302,-1.34,0.202,0.302,38.82,47.826,26.783,-127.409,17.408,575.712,154.192,
+Four-mood (regime switching),S1 + range filter,2020-21 bull,185.0,0.267,-1.38,0.167,0.267,42.703,45.405,11.155,-67.47,6.387,704.867,78.625,
+Four-mood (regime switching),S1 + range filter,2022 bear,86.0,-0.099,-1.743,-0.199,-0.099,34.884,39.535,-0.547,-49.277,-3.508,,48.73,
+Four-mood (regime switching),S1 + range filter,2023-24 recovery,368.0,0.034,-1.604,-0.066,0.034,30.435,41.304,3.406,-193.497,-8.596,5780.495,196.903,
+Four-mood (regime switching),S1 + range filter,2025-26,450.0,0.106,-1.533,0.006,0.106,30.0,43.111,13.233,-252.91,-2.97,2011.278,266.143,
+Four-mood (regime switching),S2 + range filter,2022 bear,41.0,-0.782,-2.424,-0.882,-0.782,39.024,46.341,-3.117,-5.538,-3.265,,2.421,
+Four-mood (regime switching),S2 + range filter,2023-24 recovery,120.0,1.895,0.237,1.795,1.895,40.0,45.0,5.767,-3.035,5.234,152.623,8.801,
+Four-mood (regime switching),S2 + range filter,2025-26,94.0,-0.352,-1.997,-0.452,-0.352,31.915,38.298,3.403,-3.748,2.971,210.137,7.152,
+Golden-ratio (phi) designs,PHI-CONF-4h,2017 bull,5.0,4.896,3.211,4.796,4.896,80.0,80.0,1.566,0.787,1.519,49.713,0.778,too few to judge
+Golden-ratio (phi) designs,PHI-CONF-4h,2018 bear,7.0,-1.191,-2.82,-1.291,-1.191,28.571,28.571,-1.0,-2.362,-1.083,,1.362,too few to judge
+Golden-ratio (phi) designs,PHI-CONF-4h,2019-20 chop,14.0,-0.697,-2.331,-0.797,-0.697,35.714,35.714,-0.743,-2.89,-0.874,,2.147,too few to judge
+Golden-ratio (phi) designs,PHI-CONF-4h,2020-21 bull,11.0,3.883,2.192,3.783,3.883,63.636,63.636,3.663,2.242,3.579,38.791,1.421,too few to judge
+Golden-ratio (phi) designs,PHI-CONF-4h,2022 bear,14.0,-3.67,-5.298,-3.77,-3.67,28.571,28.571,-2.0,-3.824,-2.111,,1.824,too few to judge
+Golden-ratio (phi) designs,PHI-CONF-4h,2023-24 recovery,45.0,-0.571,-2.21,-0.671,-0.571,31.111,42.222,-1.448,-9.617,-1.947,,8.169,
+Golden-ratio (phi) designs,PHI-CONF-4h,2025-26,41.0,0.382,-1.268,0.282,0.382,51.22,56.098,4.043,-3.174,3.606,178.507,7.216,
+Golden-ratio (phi) designs,PHI-NEST-4h,2017 bull,6.0,0.11,-1.548,0.01,0.11,33.333,33.333,-0.5,-2.054,-0.594,,1.554,too few to judge
+Golden-ratio (phi) designs,PHI-NEST-4h,2019-20 chop,10.0,2.328,0.678,2.228,2.328,50.0,80.0,2.506,0.311,2.373,87.587,2.195,too few to judge
+Golden-ratio (phi) designs,PHI-NEST-4h,2020-21 bull,13.0,8.242,6.528,8.142,8.242,76.923,76.923,5.334,3.729,5.239,30.078,1.604,too few to judge
+Golden-ratio (phi) designs,PHI-NEST-4h,2022 bear,11.0,-1.663,-3.282,-1.763,-1.663,18.182,27.273,-2.013,-3.583,-2.11,,1.57,too few to judge
+Golden-ratio (phi) designs,PHI-NEST-4h,2023-24 recovery,44.0,0.118,-1.535,0.018,0.118,36.364,40.909,0.085,-9.46,-0.494,11220.949,9.545,
+Golden-ratio (phi) designs,PHI-NEST-4h,2025-26,41.0,-1.369,-3.014,-1.469,-1.369,24.39,31.707,-6.0,-13.667,-6.466,,7.667,
+Golden-ratio (phi) designs,PHI-SWING-4h-S,2017 bull,8.0,0.967,-0.678,0.867,0.967,50.0,50.0,0.455,-0.945,0.369,307.941,1.4,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-S,2018 bear,15.0,-2.122,-3.739,-2.222,-2.122,26.667,26.667,-4.574,-8.35,-4.806,,3.776,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-S,2019-20 chop,56.0,0.131,-1.505,0.031,0.131,44.643,44.643,2.794,-9.496,2.044,439.879,12.29,
+Golden-ratio (phi) designs,PHI-SWING-4h-S,2020-21 bull,55.0,0.071,-1.569,-0.029,0.071,41.818,43.636,3.204,-4.223,2.753,231.791,7.427,
+Golden-ratio (phi) designs,PHI-SWING-4h-S,2022 bear,37.0,-0.284,-1.923,-0.384,-0.284,29.73,37.838,-3.184,-9.092,-3.546,,5.908,
+Golden-ratio (phi) designs,PHI-SWING-4h-S,2023-24 recovery,164.0,-0.268,-1.91,-0.368,-0.268,33.537,39.634,-6.815,-42.068,-8.962,,35.254,
+Golden-ratio (phi) designs,PHI-SWING-4h-S,2025-26,169.0,-0.833,-2.475,-0.933,-0.833,31.953,33.136,-14.009,-44.648,-15.876,,30.639,
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,2017 bull,2.0,4.275,2.599,4.175,4.275,50.0,50.0,0.545,0.217,0.526,60.277,0.329,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,2018 bear,2.0,-4.499,-6.103,-4.599,-4.499,0.0,0.0,-1.0,-1.785,-1.048,,0.785,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,2019-20 chop,5.0,1.885,0.239,1.785,1.885,60.0,60.0,0.675,-0.549,0.601,181.326,1.224,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,2020-21 bull,7.0,-3.215,-4.83,-3.315,-3.215,14.286,14.286,-1.866,-2.894,-1.93,,1.027,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,2022 bear,6.0,-1.532,-3.184,-1.632,-1.532,16.667,16.667,-1.75,-2.923,-1.821,,1.173,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,2023-24 recovery,23.0,-0.964,-2.599,-1.064,-0.964,26.087,30.435,-2.983,-8.032,-3.292,,5.048,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-ST,2025-26,24.0,0.346,-1.308,0.246,0.346,41.667,41.667,1.03,-3.279,0.769,418.28,4.309,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-T,2017 bull,18.0,2.759,1.102,2.659,2.759,50.0,55.556,2.719,0.195,2.565,92.84,2.524,too few to judge
+Golden-ratio (phi) designs,PHI-SWING-4h-T,2018 bear,32.0,-2.093,-3.722,-2.193,-2.093,31.25,34.375,-3.244,-8.428,-3.56,,5.185,
+Golden-ratio (phi) designs,PHI-SWING-4h-T,2019-20 chop,108.0,0.828,-0.811,0.728,0.828,45.37,47.222,10.45,-11.655,9.103,211.536,22.105,
+Golden-ratio (phi) designs,PHI-SWING-4h-T,2020-21 bull,95.0,-1.071,-2.703,-1.171,-1.071,38.947,38.947,-2.536,-14.842,-3.286,,12.307,
+Golden-ratio (phi) designs,PHI-SWING-4h-T,2022 bear,118.0,-1.557,-3.192,-1.657,-1.557,29.661,32.203,-13.35,-29.838,-14.357,,16.488,
+Golden-ratio (phi) designs,PHI-SWING-4h-T,2023-24 recovery,291.0,0.802,-0.85,0.702,0.802,44.674,48.11,24.603,-34.193,21.038,238.979,58.796,
+Golden-ratio (phi) designs,PHI-SWING-4h-T,2025-26,352.0,-0.194,-1.849,-0.294,-0.194,35.795,39.205,-4.778,-71.848,-8.842,,67.069,
+Golden-ratio (phi) designs,PHI-TIME-1d,2017 bull,7.0,9.713,8.005,9.613,9.713,57.143,57.143,1.5,1.23,1.484,18.005,0.27,too few to judge
+Golden-ratio (phi) designs,PHI-TIME-1d,2018 bear,19.0,-14.211,-15.738,-14.311,-14.211,15.789,15.789,-6.712,-7.567,-6.768,,0.855,too few to judge
+Golden-ratio (phi) designs,PHI-TIME-1d,2019-20 chop,33.0,-5.485,-7.073,-5.585,-5.485,30.303,36.364,-3.901,-5.788,-4.019,,1.887,
+Golden-ratio (phi) designs,PHI-TIME-1d,2020-21 bull,35.0,8.987,7.282,8.887,8.987,60.0,60.0,8.394,7.039,8.315,16.142,1.355,
+Golden-ratio (phi) designs,PHI-TIME-1d,2022 bear,63.0,-5.97,-7.568,-6.07,-5.97,22.222,22.222,-11.105,-13.975,-11.285,,2.87,
+Golden-ratio (phi) designs,PHI-TIME-1d,2023-24 recovery,124.0,0.269,-1.388,0.169,0.269,38.71,40.323,0.405,-7.578,-0.078,1973.128,7.982,
+Golden-ratio (phi) designs,PHI-TIME-1d,2025-26,144.0,-3.816,-5.436,-3.916,-3.816,29.861,31.25,-14.613,-23.383,-15.153,,8.77,
+Golden-ratio (phi) designs,PHI-TIME-4h,2017 bull,54.0,1.491,-0.153,1.391,1.491,42.593,48.148,3.339,-3.391,2.929,201.561,6.73,
+Golden-ratio (phi) designs,PHI-TIME-4h,2018 bear,97.0,-0.172,-1.814,-0.272,-0.172,34.021,36.082,-7.246,-24.863,-8.322,,17.617,
+Golden-ratio (phi) designs,PHI-TIME-4h,2019-20 chop,222.0,0.795,-0.848,0.695,0.795,40.991,48.649,11.588,-28.536,9.143,346.265,40.124,
+Golden-ratio (phi) designs,PHI-TIME-4h,2020-21 bull,231.0,0.738,-0.914,0.638,0.738,44.156,46.753,11.545,-15.354,9.916,232.994,26.899,
+Golden-ratio (phi) designs,PHI-TIME-4h,2022 bear,295.0,-0.465,-2.11,-0.565,-0.465,32.542,38.983,-14.767,-54.984,-17.213,,40.216,
+Golden-ratio (phi) designs,PHI-TIME-4h,2023-24 recovery,697.0,0.243,-1.405,0.143,0.243,36.298,41.033,2.763,-129.604,-5.288,4790.704,132.367,
+Golden-ratio (phi) designs,PHI-TIME-4h,2025-26,789.0,-0.013,-1.665,-0.113,-0.013,34.601,40.431,0.392,-140.647,-8.156,35949.684,141.039,
+Pulse / volume ideas,PULSE-DV-1d,2017 bull,1.0,34.05,32.111,33.95,34.05,100.0,100.0,0.75,0.707,0.748,5.694,0.043,too few to judge
+Pulse / volume ideas,PULSE-DV-1d,2018 bear,15.0,12.173,10.424,12.073,12.173,60.0,66.667,3.476,2.755,3.434,20.741,0.721,too few to judge
+Pulse / volume ideas,PULSE-DV-1d,2019-20 chop,22.0,-5.25,-6.843,-5.35,-5.25,27.273,36.364,-2.774,-3.864,-2.842,,1.09,too few to judge
+Pulse / volume ideas,PULSE-DV-1d,2020-21 bull,8.0,13.408,11.666,13.308,13.408,75.0,75.0,2.609,2.227,2.587,14.658,0.382,too few to judge
+Pulse / volume ideas,PULSE-DV-1d,2022 bear,54.0,-3.845,-5.463,-3.945,-3.845,27.778,29.63,-7.408,-10.024,-7.571,,2.616,
+Pulse / volume ideas,PULSE-DV-1d,2023-24 recovery,86.0,-1.417,-3.05,-1.517,-1.417,36.047,40.698,-6.003,-11.601,-6.347,,5.598,
+Pulse / volume ideas,PULSE-DV-1d,2025-26,109.0,-2.221,-3.862,-2.321,-2.221,32.11,33.945,-7.787,-14.333,-8.187,,6.547,
+Pulse / volume ideas,PULSE-DV-4h,2017 bull,8.0,3.029,1.367,2.929,3.029,62.5,62.5,1.413,0.221,1.341,84.366,1.192,too few to judge
+Pulse / volume ideas,PULSE-DV-4h,2018 bear,26.0,1.584,-0.079,1.484,1.584,46.154,50.0,0.52,-4.887,0.193,1039.177,5.407,too few to judge
+Pulse / volume ideas,PULSE-DV-4h,2019-20 chop,54.0,1.652,0.006,1.552,1.652,48.148,48.148,4.123,-5.699,3.523,238.238,9.821,
+Pulse / volume ideas,PULSE-DV-4h,2020-21 bull,76.0,1.087,-0.559,0.987,1.087,43.421,43.421,5.44,-4.666,4.824,185.776,10.106,
+Pulse / volume ideas,PULSE-DV-4h,2022 bear,158.0,-0.944,-2.579,-1.044,-0.944,31.013,32.911,-16.626,-38.682,-17.977,,22.057,
+Pulse / volume ideas,PULSE-DV-4h,2023-24 recovery,341.0,0.234,-1.413,0.134,0.234,37.537,43.695,6.352,-56.769,2.511,993.712,63.122,
+Pulse / volume ideas,PULSE-DV-4h,2025-26,481.0,-0.939,-2.585,-1.039,-0.939,28.69,32.017,-42.329,-129.743,-47.65,,87.414,
+Pulse / volume ideas,PULSE-QL-1d,2019-20 chop,4.0,10.244,8.517,10.144,10.244,75.0,75.0,1.75,1.473,1.734,15.844,0.277,too few to judge
+Pulse / volume ideas,PULSE-QL-1d,2020-21 bull,2.0,-21.395,-22.854,-21.495,-21.395,0.0,0.0,-1.0,-1.074,-1.005,,0.074,too few to judge
+Pulse / volume ideas,PULSE-QL-1d,2022 bear,2.0,2.382,0.747,2.282,2.382,50.0,50.0,0.25,0.131,0.243,47.473,0.119,too few to judge
+Pulse / volume ideas,PULSE-QL-1d,2023-24 recovery,5.0,-6.424,-8.03,-6.524,-6.424,20.0,20.0,-1.25,-1.646,-1.275,,0.396,too few to judge
+Pulse / volume ideas,PULSE-QL-1d,2025-26,7.0,8.761,7.036,8.661,8.761,71.429,71.429,2.75,2.239,2.72,18.595,0.511,too few to judge
+Pulse / volume ideas,PULSE-QL-4h,2017 bull,6.0,-0.695,-2.32,-0.795,-0.695,50.0,50.0,0.45,-0.432,0.396,195.966,0.882,too few to judge
+Pulse / volume ideas,PULSE-QL-4h,2018 bear,9.0,-0.675,-2.301,-0.775,-0.675,33.333,33.333,-1.013,-2.294,-1.092,,1.281,too few to judge
+Pulse / volume ideas,PULSE-QL-4h,2019-20 chop,31.0,-0.694,-2.328,-0.794,-0.694,35.484,35.484,-1.75,-7.492,-2.101,,5.742,
+Pulse / volume ideas,PULSE-QL-4h,2020-21 bull,13.0,2.722,1.067,2.622,2.722,61.538,69.231,3.406,1.749,3.307,48.645,1.657,too few to judge
+Pulse / volume ideas,PULSE-QL-4h,2022 bear,12.0,3.058,1.415,2.958,3.058,66.667,66.667,3.552,1.8,3.446,49.319,1.752,too few to judge
+Pulse / volume ideas,PULSE-QL-4h,2023-24 recovery,57.0,0.662,-0.981,0.562,0.662,49.123,50.877,6.03,-5.739,5.314,195.175,11.769,
+Pulse / volume ideas,PULSE-QL-4h,2025-26,64.0,-1.61,-3.26,-1.71,-1.61,25.0,26.562,-9.899,-23.141,-10.703,,13.242,
+Pulse / volume ideas,PULSE-VS-1d,2017 bull,4.0,12.305,10.58,12.205,12.305,50.0,50.0,0.858,0.636,0.845,25.848,0.222,too few to judge
+Pulse / volume ideas,PULSE-VS-1d,2018 bear,6.0,-7.319,-8.896,-7.419,-7.319,33.333,33.333,-1.164,-1.499,-1.185,,0.336,too few to judge
+Pulse / volume ideas,PULSE-VS-1d,2019-20 chop,14.0,9.667,7.95,9.567,9.667,64.286,64.286,4.573,3.804,4.528,16.808,0.769,too few to judge
+Pulse / volume ideas,PULSE-VS-1d,2020-21 bull,10.0,18.631,16.852,18.531,18.631,70.0,70.0,3.557,3.139,3.533,11.745,0.418,too few to judge
+Pulse / volume ideas,PULSE-VS-1d,2022 bear,10.0,1.705,0.05,1.605,1.705,50.0,50.0,1.144,0.792,1.123,30.785,0.352,too few to judge
+Pulse / volume ideas,PULSE-VS-1d,2023-24 recovery,46.0,9.449,7.741,9.349,9.449,69.565,69.565,15.543,12.613,15.371,18.849,2.93,
+Pulse / volume ideas,PULSE-VS-1d,2025-26,51.0,-1.709,-3.36,-1.809,-1.709,35.294,35.294,-2.22,-5.166,-2.399,,2.946,
+Pulse / volume ideas,PULSE-VS-4h,2017 bull,30.0,3.558,1.901,3.458,3.558,53.333,56.667,5.834,1.559,5.574,73.273,4.275,
+Pulse / volume ideas,PULSE-VS-4h,2018 bear,29.0,-3.06,-4.67,-3.16,-3.06,27.586,27.586,-4.735,-8.076,-4.943,,3.34,too few to judge
+Pulse / volume ideas,PULSE-VS-4h,2019-20 chop,104.0,0.509,-1.126,0.409,0.509,47.115,50.962,9.386,-3.925,8.574,141.812,13.311,
+Pulse / volume ideas,PULSE-VS-4h,2020-21 bull,83.0,0.82,-0.82,0.72,0.82,48.193,49.398,5.288,-2.418,4.819,145.715,7.706,
+Pulse / volume ideas,PULSE-VS-4h,2022 bear,72.0,-1.527,-3.149,-1.627,-1.527,30.556,33.333,-7.023,-15.073,-7.519,,8.051,
+Pulse / volume ideas,PULSE-VS-4h,2023-24 recovery,389.0,0.613,-1.027,0.513,0.613,41.645,46.015,16.892,-53.771,12.574,418.33,70.663,
+Pulse / volume ideas,PULSE-VS-4h,2025-26,355.0,-0.173,-1.825,-0.273,-0.173,39.155,42.535,6.215,-51.55,2.713,929.472,57.765,
+S1/S2 lookback (ten-year),S1 trend+momentum,2017 bull,833.0,0.28,-1.362,0.18,0.28,43.577,49.22,92.395,-220.915,73.332,339.098,313.309,
+S1/S2 lookback (ten-year),S1 trend+momentum,2018 bear,526.0,0.466,-1.176,0.366,0.466,45.247,50.0,66.118,-167.675,51.897,353.599,233.793,
+S1/S2 lookback (ten-year),S1 trend+momentum,2019-20 chop,30.0,0.3,-1.353,0.2,0.3,0.0,56.667,6.405,-28.809,4.275,549.772,35.215,
+S1/S2 lookback (ten-year),S1 trend+momentum,2020-21 bull,4.0,0.16,-1.499,0.06,0.16,0.0,50.0,0.5,-4.242,0.214,948.365,4.742,too few to judge
+S1/S2 lookback (ten-year),S1 trend+momentum,2022 bear,2.0,0.132,-1.526,0.032,0.132,0.0,50.0,0.25,-2.295,0.097,1017.877,2.545,too few to judge
+S1/S2 lookback (ten-year),S1 trend+momentum,2023-24 recovery,19.0,-0.142,-1.798,-0.242,-0.142,0.0,31.579,-2.138,-31.739,-3.925,,29.601,too few to judge
+S1/S2 lookback (ten-year),S2 weekly momentum,2022 bear,125.0,-1.019,-2.655,-1.119,-1.019,34.4,40.0,-5.755,-12.605,-6.174,,6.851,
+S1/S2 lookback (ten-year),S2 weekly momentum,2023-24 recovery,335.0,2.296,0.635,2.196,2.296,36.716,42.09,28.115,3.425,26.626,87.816,24.69,
+S1/S2 lookback (ten-year),S2 weekly momentum,2025-26,308.0,-0.86,-2.506,-0.96,-0.86,31.494,37.338,-3.134,-24.965,-4.458,,21.831,
+S1/S2 lookback (ten-year),V1 S1 short-only,2017 bull,287.0,-0.509,-2.149,-0.609,-0.509,39.024,40.767,3.74,-86.231,-1.762,2405.869,89.971,
+S1/S2 lookback (ten-year),V1 S1 short-only,2018 bear,624.0,0.451,-1.188,0.351,0.451,46.955,49.84,72.3,-130.181,59.934,280.058,202.481,
+S1/S2 lookback (ten-year),V1 S1 short-only,2019-20 chop,320.0,0.056,-1.578,-0.044,0.056,35.938,42.812,9.463,-155.411,-0.623,1742.344,164.874,
+S1/S2 lookback (ten-year),V1 S1 short-only,2020-21 bull,2.0,-1.064,-2.707,-1.164,-1.064,0.0,0.0,-1.0,-2.551,-1.094,,1.551,too few to judge
+S1/S2 lookback (ten-year),V1 S1 short-only,2022 bear,7.0,-0.316,-1.968,-0.416,-0.316,0.0,28.571,-0.97,-7.13,-1.343,,6.16,too few to judge
+S1/S2 lookback (ten-year),V1 S1 short-only,2023-24 recovery,40.0,0.082,-1.573,-0.018,0.082,0.0,45.0,2.241,-46.495,-0.704,2175.027,48.736,
+S1/S2 lookback (ten-year),V1 S1 short-only,2025-26,8.0,0.155,-1.492,0.055,0.155,0.0,50.0,1.027,-10.545,0.325,1126.424,11.573,too few to judge
+S1/S2 lookback (ten-year),V2 S1 skip small targets,2017 bull,323.0,-0.083,-1.724,-0.183,-0.083,41.176,41.486,5.015,-49.569,1.685,1088.427,54.584,
+S1/S2 lookback (ten-year),V2 S1 skip small targets,2018 bear,415.0,-0.471,-2.113,-0.571,-0.471,38.795,38.795,-7.998,-86.473,-12.782,,78.474,
+S1/S2 lookback (ten-year),V2 S1 skip small targets,2019-20 chop,598.0,-0.21,-1.848,-0.31,-0.21,37.458,39.298,-10.045,-131.43,-17.468,,121.385,
+S1/S2 lookback (ten-year),V2 S1 skip small targets,2020-21 bull,21.0,0.62,-0.989,0.52,0.62,47.619,47.619,2.0,-3.227,1.675,261.373,5.227,too few to judge
+S1/S2 lookback (ten-year),V3 S1 wide/slow,2017 bull,611.0,0.938,-0.708,0.838,0.938,37.643,37.971,177.457,-45.424,163.907,125.597,222.881,
+S1/S2 lookback (ten-year),V3 S1 wide/slow,2018 bear,741.0,0.43,-1.209,0.33,0.43,33.468,34.548,112.848,-142.298,97.284,226.097,255.145,
+S1/S2 lookback (ten-year),V3 S1 wide/slow,2019-20 chop,511.0,0.398,-1.239,0.298,0.398,32.094,33.464,68.202,-187.819,52.575,375.386,256.021,
+S1/S2 lookback (ten-year),V3 S1 wide/slow,2020-21 bull,4.0,0.802,-0.862,0.702,0.802,50.0,50.0,2.0,-2.208,1.747,210.384,4.208,too few to judge
+S1/S2 lookback (ten-year),V3 S1 wide/slow,2022 bear,7.0,0.18,-1.485,0.08,0.18,28.571,28.571,0.5,-6.749,0.064,1449.854,7.249,too few to judge
+S1/S2 lookback (ten-year),V3 S1 wide/slow,2023-24 recovery,35.0,-0.103,-1.755,-0.203,-0.103,14.286,20.0,-2.982,-51.829,-5.937,,48.847,
+S1/S2 lookback (ten-year),V3 S1 wide/slow,2025-26,2.0,-0.433,-2.087,-0.533,-0.433,0.0,0.0,-0.865,-4.163,-1.064,,3.299,too few to judge
+S1/S2 lookback (ten-year),V4 S1 fee cap,2017 bull,871.0,0.319,-1.324,0.219,0.319,43.743,49.139,18.915,-67.542,13.65,457.073,86.457,
+S1/S2 lookback (ten-year),V4 S1 fee cap,2018 bear,1109.0,0.241,-1.4,0.141,0.241,44.004,47.25,21.517,-88.562,14.807,511.599,110.079,
+S1/S2 lookback (ten-year),V4 S1 fee cap,2019-20 chop,262.0,0.035,-1.599,-0.065,0.035,37.405,41.603,0.454,-25.735,-1.148,5762.795,26.19,
+S1/S2 lookback (ten-year),V5 S2 biweekly,2022 bear,65.0,-2.555,-4.179,-2.655,-2.555,32.308,35.385,-5.96,-9.538,-6.181,,3.578,
+S1/S2 lookback (ten-year),V5 S2 biweekly,2023-24 recovery,191.0,3.804,2.131,3.704,3.804,37.173,42.408,32.796,18.247,31.927,44.363,14.55,
+S1/S2 lookback (ten-year),V5 S2 biweekly,2025-26,162.0,-2.547,-4.177,-2.647,-2.547,31.481,33.333,-9.516,-20.876,-10.209,,11.36,
+S1/S2 lookback (ten-year),V6 short-only + skip small,2017 bull,145.0,-1.452,-3.099,-1.552,-1.452,33.103,33.103,-11.715,-35.891,-13.188,,24.176,
+S1/S2 lookback (ten-year),V6 short-only + skip small,2018 bear,286.0,-0.23,-1.876,-0.33,-0.23,42.308,42.308,6.5,-45.801,3.313,804.663,52.3,
+S1/S2 lookback (ten-year),V6 short-only + skip small,2019-20 chop,400.0,-0.604,-2.247,-0.704,-0.604,35.5,38.0,-13.193,-87.586,-17.733,,74.393,
+S1/S2 lookback (ten-year),V6 short-only + skip small,2020-21 bull,433.0,-0.147,-1.792,-0.247,-0.147,37.182,39.954,-6.113,-93.269,-11.412,,87.156,
+S1/S2 lookback (ten-year),V6 short-only + skip small,2022 bear,24.0,-0.058,-1.68,-0.158,-0.058,33.333,41.667,-0.281,-6.163,-0.644,,5.882,too few to judge
+S1/S2 lookback (ten-year),V6 short-only + skip small,2023-24 recovery,1.0,-3.201,-4.826,-3.301,-3.201,0.0,0.0,-0.5,-0.754,-0.516,,0.254,too few to judge

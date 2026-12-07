@@ -1,0 +1,125 @@
+{
+ "part": "amend4",
+ "written": "2026-12-05T11:19:16-07:00",
+ "elapsed_s": 0.5,
+ "n_checks": 15,
+ "n_pass": 15,
+ "checks": [
+  {
+   "name": "A4_1_K_DAILY_binding_2pct_and_3pct_sensitivity_only",
+   "pass_": true,
+   "k_daily": 0.02,
+   "sens": 0.03
+  },
+  {
+   "name": "A4_1_engine_K2_no_flatten_at_1p9pct_flatten_at_2p1pct",
+   "pass_": true,
+   "events_1p9": 0,
+   "events_2p1": 1
+  },
+  {
+   "name": "A4_2_risk_sizing_notional_equals_min_formula_cap_not_binding",
+   "pass_": true,
+   "notional": 992.063492063492,
+   "expected": 992.063492063492,
+   "stop_fraction": 0.00040000000000020466,
+   "risk_frac": 0.00039682539682559984,
+   "cut": false,
+   "below_unit": false
+  },
+  {
+   "name": "A4_2_risk_sizing_notional_equals_min_formula_cap_binding",
+   "pass_": true,
+   "notional": 49.99999999997442,
+   "expected": 49.99999999997442,
+   "stop_fraction": 0.10000000000005116,
+   "risk_frac": 0.005,
+   "cut": true,
+   "below_unit": true
+  },
+  {
+   "name": "A4_2_nervous_half_size_still_caps",
+   "pass_": true,
+   "notional": 500.0,
+   "risk_frac": 1.0000000003174136e-07
+  },
+  {
+   "name": "A4_2_synthetic_book_every_entry_risk_le_0p5pct_and_never_above_unit",
+   "pass_": true,
+   "trades": 61,
+   "n": 61,
+   "median_risk_pct": 0.5,
+   "max_risk_pct": 0.5000000000000001,
+   "share_cut_by_risk_cap": 0.6885245901639344,
+   "share_below_1_unit": 0.6885245901639344
+  },
+  {
+   "name": "A4_3_ranging_skip_unless_rr_ge_1p5_at_fill",
+   "pass_": true,
+   "cases": "{'rr2p0_enter': (1, 0), 'rr1p5_exact_enter': (1, 0), 'rr_just_below_skip': (0, 1), 'rr1p2_skip': (0, 1)}",
+   "E": 100.0,
+   "stop": 95.0
+  },
+  {
+   "name": "A4_SAW_source_as_written_book_3pct_full_equity_no_rr_check",
+   "pass_": true,
+   "rr1p2_team_trades": 0,
+   "rr1p2_saw_trades": 1,
+   "saw_notional": 992.063492063492,
+   "full_unit": 992.063492063492,
+   "saw_k2_at_2p5pct": 0,
+   "saw_k2_at_3p1pct": 1
+  },
+  {
+   "name": "A4_5_family_25_m25_rfhold_noncompliant_label",
+   "pass_": true,
+   "n": 25
+  },
+  {
+   "name": "A4_5_rfhold_worst_p01_segment_and_maxdd",
+   "pass_": true,
+   "n_segments": 4,
+   "worst_segment_ret": -0.2,
+   "p01_segment_ret": -0.1943,
+   "max_dd_pct": -20.0
+  },
+  {
+   "name": "A4_6_s1_side_split_and_label_rule",
+   "pass_": true,
+   "split": "{'long': {'n': 2, 'mean_net_ret': -0.005, 'total_net_usd': -1.0}, 'short': {'n': 1, 'mean_net_ret': 0.05, 'total_net_usd': 5.0}}"
+  },
+  {
+   "name": "A4_7_holdout_G3_needs_t_gt_3",
+   "pass_": true,
+   "t2p5_G3": false,
+   "t3p5_G3": true
+  },
+  {
+   "name": "A4_8_DSR_gate_at_m25_and_cumulative_raise_only_floor_314",
+   "pass_": true,
+   "cli100": 314,
+   "cli400": 400,
+   "effective_all45": 1414,
+   "dsr_m25": 0.9917550761549564,
+   "dsr_cum": 0.9303780403847643,
+   "G9": false
+  },
+  {
+   "name": "A4_9_loss_days_ge_2pct_and_screen_pass_wording",
+   "pass_": true,
+   "loss_days": 2
+  },
+  {
+   "name": "A4_4_R_multiples_exit_shares_cost_in_R_hand_values",
+   "pass_": true,
+   "n": 3,
+   "mean_win_R": 2.25,
+   "mean_loss_R": -1.0,
+   "payoff_ratio": 2.25,
+   "exit_share": "{'stop': 0.3333333333333333, 'time': 0.3333333333333333, 'trail': 0.3333333333333333}",
+   "median_cost_in_R": 0.8
+  }
+ ],
+ "extra": {},
+ "synthetic_only": true
+}

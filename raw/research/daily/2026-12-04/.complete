@@ -1,0 +1,65 @@
+{
+  "day_america_denver": "2026-12-04",
+  "completed_at_utc": "2026-12-04T07:06:43.930918+00:00",
+  "completed_at_america_denver": "2026-12-04T00:06:43.930940-07:00",
+  "ok": 8,
+  "total": 8,
+  "sources": [
+    {
+      "source": "alternative.me Fear & Greed",
+      "status": "OK",
+      "sha256": "732b28a968ca363aac3d33789e532245194f96279d1596beea325153e0cf8482",
+      "file": "alternative-me-fng.json",
+      "error": ""
+    },
+    {
+      "source": "DefiLlama total stablecoin supply",
+      "status": "OK",
+      "sha256": "0a45073b27d4338cfe3ef98a6657bd591461bd96c934bc14360a6e337df29cdc",
+      "file": "defillama-stablecoins.json",
+      "error": ""
+    },
+    {
+      "source": "Coin Metrics community API",
+      "status": "OK",
+      "sha256": "e6d85e53a0d450c43cfb5e39fea35028534685c07ec28adf9f7f83e43e211457",
+      "file": "coinmetrics-btc-eth.json",
+      "error": ""
+    },
+    {
+      "source": "Coinbase Exchange public candles",
+      "status": "OK",
+      "sha256": "ded66ce9088c706150ced0833f7843f7816cbc6c7cb5c94ceb01e874f5d0691b",
+      "file": "coinbase-candles.json",
+      "error": ""
+    },
+    {
+      "source": "Kraken public OHLC daily",
+      "status": "OK",
+      "sha256": "6734e22de597175902ed183286f020273605915bd383d89531bb34d2cda68e15",
+      "file": "kraken-ohlc.json",
+      "error": ""
+    },
+    {
+      "source": "Binance.US public klines daily",
+      "status": "OK",
+      "sha256": "f2338bc2bc17d2dde547099abe4343fdc6eecd75544301d9bf762efdd58dccdb",
+      "file": "binanceus-klines.json",
+      "error": ""
+    },
+    {
+      "source": "mempool.space hashrate and difficulty",
+      "status": "OK",
+      "sha256": "8d7b804e98b64728fdd991f26d84b7083efb4c71dd8cf13a202cb92e40eceaff",
+      "file": "mempool-hashrate-difficulty.json",
+      "error": ""
+    },
+    {
+      "source": "Farside BTC ETF flow table",
+      "status": "OK",
+      "sha256": "814d1d0d52f6eaf00a4d6c63c75fefc8e00d0a2ca7d8fbf8917e1f67b1cd11c7",
+      "file": "farside-btc-etf.json",
+      "error": ""
+    }
+  ]
+}

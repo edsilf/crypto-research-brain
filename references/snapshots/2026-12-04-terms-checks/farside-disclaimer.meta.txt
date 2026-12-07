@@ -1,0 +1,6 @@
+url=https://farside.co.uk/disclaimer/
+fetch_utc=2026-12-04T15:07:30Z
+fetch_mst=2026-12-04 08:07:30 MST (America/Denver)
+curl_result=404 https://farside.co.uk/disclaimer/
+33f14fd3fb7c15e8b81f7a7154b2f01ff716b12a8664b8b810eba61a0210cbc7  <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-disclaimer.body
+65227 <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-disclaimer.body

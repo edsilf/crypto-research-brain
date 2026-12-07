@@ -1,0 +1,515 @@
+{
+ "method": "pulse_fade",
+ "version": "v1",
+ "category": "experimental",
+ "status": "paper",
+ "segment": "cex",
+ "stub": false,
+ "description": "trend_momentum entries; LONGS skipped and open longs exited when buy-to-buy gaps are lengthening (Overseer 2 'fading' definition, clause 1). Skip/exit only, never an entry.",
+ "venue": "Kraken Pro (primary venue, amendment 2026-12-03 23:26): fills/marks/costs from Kraken public Depth+Ticker (Coinbase book only as logged fallback); candles for signals and stop scans from Coinbase Exchange (Kraken fallback); pass/fail fee = Kraken Pro T1 taker 0.80%/side; sensitivity rows Kraken maker, Binance.US Advanced, OKX/Bitstamp references",
+ "cost_model": "PASS/FAIL = max(2 x Kraken Pro entry-tier taker 0.80%/side + full touch spread + size-aware slippage measured by walking the live Kraken PUBLIC Depth book for the paper size at each fill, 0.70% RT floor) = 1.60%+ RT; must also pass at 2x (backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md, amends COST-RULE-2026-12-03-2220.md CEX line). Sensitivity only: Kraken maker-maker 0.80% RT, Binance.US Advanced 0.14%/0.18% RT (+2x), OKX US ~70 bps / Bitstamp ~80 bps references (fee-based, Kraken spread as proxy), Kraken mixed, Coinbase Adv Intro, Buy/Convert (null); legacy_2220 = superseded reference.",
+ "cost_rule": {
+  "file": "backtests/COST-RULE-2026-12-03-2220.md",
+  "sha256": "924edd281658997dfa71ba6cddf911a2bc60c8eca1f45a55177cc95d19c64b6b",
+  "cex_line_amended_by": {
+   "file": "backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md",
+   "sha256": "1660d5a2a9a94fa62d2ab6465585a15d01d022302c034193e00dd91d3295650c",
+   "effective": "2026-12-04T06:40:49Z"
+  }
+ },
+ "curve_rule_changes": [
+  {
+   "ts": "2026-12-04T06:40:49Z",
+   "amendment": "kraken_primary_2326",
+   "note": "from this point 'strategy'/'baseline'/'random' (and *_2x) use the Kraken-primary pass/fail cost; the previous history of those curves was accounted under COST-RULE-2220 and is kept unchanged (copied to sens_legacy_2220*)"
+  }
+ ],
+ "test_window": {
+  "start": "2026-12-04T05:27:08Z",
+  "end": "2026-12-04T06:40:49Z"
+ },
+ "trade_count": 0,
+ "open_trades": 1,
+ "win_rate": null,
+ "total_return_pct": -0.11474255568029168,
+ "total_return_pct_2x": -0.22948511136056116,
+ "gross_return_pct": null,
+ "max_drawdown_pct": -0.11473999999999096,
+ "sharpe": null,
+ "t_stat": null,
+ "baseline_return_pct": 0.26055795367465606,
+ "random_control_return_pct": -0.12372494420483937,
+ "random_control_trade_count": 0,
+ "random_control_open": 1,
+ "holdout_pass": null,
+ "dsr": null,
+ "dsr_note": "needs 30+ closed trades",
+ "pbo": null,
+ "pbo_note": "fleet-level CSCV (S=8) across CEX methods' per-run pass/fail returns; null until >=2 methods have 30+ closed trades and >=64 aligned runs",
+ "n_trials": 11,
+ "cost_passfail": {
+  "rule": "PASS/FAIL (Kraken Pro primary, amendment 2026-12-03 23:26): max(2 x 0.80% taker + measured Kraken spread + size slippage, 0.70% RT)",
+  "total_return_pct": -0.11474255568029168,
+  "baseline_return_pct": 0.26055795367465606,
+  "random_control_return_pct": -0.12372494420483937,
+  "closed_trade_pnl_usd": null,
+  "at_2x": {
+   "rule": "2x HURDLE: 2 x the Kraken pass/fail cost",
+   "total_return_pct": -0.22948511136056116,
+   "baseline_return_pct": -0.5688757865062066,
+   "random_control_return_pct": -0.24744988840968984,
+   "closed_trade_pnl_usd": null
+  }
+ },
+ "cost_sensitivity": {
+  "legacy_2220": {
+   "label": "SUPERSEDED reference (COST-RULE-2220 CEX line): max(Binance.US 0.04% RT + measured + slippage, 0.70% RT); not pass/fail any more",
+   "total_return_pct": -0.04976058192484034,
+   "baseline_return_pct": 0.739991693855413,
+   "random_control_return_pct": -0.04976058192484034,
+   "closed_trade_pnl_usd": null
+  },
+  "legacy_2220_2x": {
+   "label": "SUPERSEDED reference: 2 x legacy_2220",
+   "total_return_pct": -0.09952116384966958,
+   "baseline_return_pct": 0.38999169385554033,
+   "random_control_return_pct": -0.09952116384966958,
+   "closed_trade_pnl_usd": null
+  },
+  "kraken_t1_maker": {
+   "label": "SENSITIVITY: Kraken Pro maker-maker 0.40%/side (0.80% RT) + measured spread/slippage (maker fills not demonstrated)",
+   "total_return_pct": -0.05787331919475669,
+   "baseline_return_pct": 0.6502066754977776,
+   "random_control_return_pct": -0.06685570771932658,
+   "closed_trade_pnl_usd": null
+  },
+  "kraken_t1_mixed": {
+   "label": "SENSITIVITY: Kraken Pro maker-in/taker-out 1.20% RT + measured",
+   "total_return_pct": -0.08630793743752418,
+   "baseline_return_pct": 0.45020667549775517,
+   "random_control_return_pct": -0.09529032596208298,
+   "closed_trade_pnl_usd": null
+  },
+  "binanceus_advanced": {
+   "label": "SENSITIVITY: Binance.US Advanced: max(0.14% RT BTC/ETH | 0.18% RT SOL, 0.04% fees + measured); other pairs 0.04% + measured pair walk",
+   "total_return_pct": -0.00384754453350844,
+   "baseline_return_pct": 1.0219695999561518,
+   "random_control_return_pct": -0.012829933058067233,
+   "closed_trade_pnl_usd": null
+  },
+  "binanceus_advanced_2x": {
+   "label": "SENSITIVITY: 2 x binanceus_advanced",
+   "total_return_pct": -0.00769508906701688,
+   "baseline_return_pct": 0.9539475060567737,
+   "random_control_return_pct": -0.025659866116134467,
+   "closed_trade_pnl_usd": null
+  },
+  "okx_us_ref": {
+   "label": "SENSITIVITY (Lead Brain venue reference, draft): OKX US ~70 bps RT (0.35% taker x2) + measured Kraken spread/slippage as proxy",
+   "total_return_pct": -0.05076466463407314,
+   "baseline_return_pct": 0.7105579536746509,
+   "random_control_return_pct": -0.059747053158631935,
+   "closed_trade_pnl_usd": null
+  },
+  "bitstamp_ref": {
+   "label": "SENSITIVITY (Lead Brain venue reference, draft): Bitstamp ~80 bps RT (0.40% taker x2) + measured Kraken spread/slippage as proxy",
+   "total_return_pct": -0.05787331919475669,
+   "baseline_return_pct": 0.6605579536746564,
+   "random_control_return_pct": -0.06685570771932658,
+   "closed_trade_pnl_usd": null
+  },
+  "binanceus_buy_convert": {
+   "label": "SENSITIVITY: Binance.US simple Buy/Convert: NULL until Overseer 2's spread-measurement spec lands",
+   "total_return_pct": null,
+   "baseline_return_pct": null,
+   "random_control_return_pct": null,
+   "closed_trade_pnl_usd": null
+  },
+  "coinbase_adv_intro": {
+   "label": "SENSITIVITY: Coinbase Advanced US Intro 0.90% taker per side, 1.80% RT + measured",
+   "total_return_pct": -0.12895986480165877,
+   "baseline_return_pct": 0.1502066754977882,
+   "random_control_return_pct": -0.13794225332622867,
+   "closed_trade_pnl_usd": null
+  }
+ },
+ "equity_curve": {
+  "strategy": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    998.8526
+   ]
+  ],
+  "baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    996.5
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1002.6056
+   ]
+  ],
+  "random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    998.7628
+   ]
+  ],
+  "sens_binanceus_advanced": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.9615
+   ]
+  ],
+  "sens_binanceus_advanced_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    999.3198
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1010.2197
+   ]
+  ],
+  "sens_binanceus_advanced_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.8717
+   ]
+  ],
+  "sens_binanceus_advanced_2x": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.923
+   ]
+  ],
+  "sens_binanceus_advanced_2x_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    998.6396
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1009.5395
+   ]
+  ],
+  "sens_binanceus_advanced_2x_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.7434
+   ]
+  ],
+  "sens_binanceus_buy_convert": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    null
+   ]
+  ],
+  "sens_binanceus_buy_convert_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    null
+   ]
+  ],
+  "sens_binanceus_buy_convert_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    null
+   ]
+  ],
+  "sens_kraken_t1_taker": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_kraken_t1_taker_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    991.6021
+   ]
+  ],
+  "sens_kraken_t1_taker_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_kraken_t1_mixed": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.1369
+   ]
+  ],
+  "sens_kraken_t1_mixed_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    993.6021
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1004.5021
+   ]
+  ],
+  "sens_kraken_t1_mixed_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.0471
+   ]
+  ],
+  "sens_kraken_t1_maker": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.4213
+   ]
+  ],
+  "sens_kraken_t1_maker_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    995.6021
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1006.5021
+   ]
+  ],
+  "sens_kraken_t1_maker_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.3314
+   ]
+  ],
+  "sens_coinbase_adv_intro": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    998.7104
+   ]
+  ],
+  "sens_coinbase_adv_intro_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    990.6021
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1001.5021
+   ]
+  ],
+  "sens_coinbase_adv_intro_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    998.6206
+   ]
+  ],
+  "sens_legacy_2220": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.5024
+   ]
+  ],
+  "sens_legacy_2220_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    996.5
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1007.3999
+   ]
+  ],
+  "sens_legacy_2220_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.5024
+   ]
+  ],
+  "sens_legacy_2220_2x": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.0048
+   ]
+  ],
+  "sens_legacy_2220_2x_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    993.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    1003.8999
+   ]
+  ],
+  "sens_legacy_2220_2x_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ],
+   [
+    "2026-12-04T06:40:49Z",
+    999.0048
+   ]
+  ],
+  "passfail_2x": [
+   [
+    "2026-12-04T06:40:49Z",
+    997.7051
+   ]
+  ],
+  "passfail_2x_baseline": [
+   [
+    "2026-12-04T06:40:49Z",
+    994.3112
+   ]
+  ],
+  "passfail_2x_random": [
+   [
+    "2026-12-04T06:40:49Z",
+    997.5255
+   ]
+  ],
+  "sens_okx_us_ref": [
+   [
+    "2026-12-04T06:40:49Z",
+    999.4924
+   ]
+  ],
+  "sens_okx_us_ref_baseline": [
+   [
+    "2026-12-04T06:40:49Z",
+    1007.1056
+   ]
+  ],
+  "sens_okx_us_ref_random": [
+   [
+    "2026-12-04T06:40:49Z",
+    999.4025
+   ]
+  ],
+  "sens_bitstamp_ref": [
+   [
+    "2026-12-04T06:40:49Z",
+    999.4213
+   ]
+  ],
+  "sens_bitstamp_ref_baseline": [
+   [
+    "2026-12-04T06:40:49Z",
+    1006.6056
+   ]
+  ],
+  "sens_bitstamp_ref_random": [
+   [
+    "2026-12-04T06:40:49Z",
+    999.3314
+   ]
+  ]
+ },
+ "equity_curve_label": "strategy/baseline/random = PASS/FAIL cost; *_2x = 2x pass/fail; sens_<profile> = sensitivity rows",
+ "definitions": {
+  "total_return_pct": "marked equity under the PASS/FAIL cost vs $1,000 (null when not measurable, e.g. DEX)",
+  "max_drawdown_pct": "largest peak-to-trough fall of the strategy curve, negative %, null until 2 points",
+  "sharpe": "per-trade Sharpe (mean/stdev of closed-trade pass/fail P&L / equity at entry), NOT annualized; null until 10 closed trades",
+  "t_stat": "mean/(stdev/sqrt(n)) of the same per-trade returns; null until 10 closed trades",
+  "dsr": "Deflated Sharpe Ratio on per-trade pass/fail returns, null until 30 closed trades; n_trials = registered non-stub method versions in the fleet"
+ },
+ "not_measured": [
+  "fading clause 2 (EWMA vs peak since first trade)"
+ ],
+ "cost_caveats": [],
+ "dex_cost_model": null,
+ "preregistration": "preregistration/pulse_fade.md",
+ "rules_sha256": "b7b0c704e627c995ba7d4327fc1374fb7f0733e82e6edd0634cb30700b0c3d98",
+ "prereg_file_sha256": "3608913ff6240b457587094650c2ebb29def0b5e7b62218c6362af1b42375d90",
+ "amendments": [
+  {
+   "fleet_amendment": true,
+   "id": "kraken_primary_2326",
+   "path": "<brain-root>/backtests/COST-RULE-2026-12-03-2326-KRAKEN-PRIMARY-AMENDMENT.md",
+   "sha": "1660d5a2a9a94fa62d2ab6465585a15d01d022302c034193e00dd91d3295650c",
+   "new_rules_sha256": "6f18e034b7cc6d2c2b6d86451d0a39b69c08d8d3868d7eb49331ae8ed68da5c0",
+   "accepted_ts": 1796366449.6555395,
+   "accepted_iso": "2026-12-04T06:40:49Z",
+   "prior_rules_sha256": "b7b0c704e627c995ba7d4327fc1374fb7f0733e82e6edd0634cb30700b0c3d98"
+  }
+ ],
+ "last_run": "2026-12-04T06:40:49Z",
+ "data_notes": [],
+ "approval": "none - paper results are never self-approved; Overseers and the Owner decide",
+ "paper_only": true,
+ "verdict": "pending",
+ "blocked_reasons": [],
+ "days_of_paper": 0.051
+}

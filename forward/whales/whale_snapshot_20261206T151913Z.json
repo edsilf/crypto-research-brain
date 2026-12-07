@@ -1,0 +1,342 @@
+{
+ "snapshot_utc": "2026-12-06T15:19:13+00:00",
+ "snapshot_mst": "2026-12-06 08:19:13 MST",
+ "price": {
+  "source": "kraken_public_ticker",
+  "fetched_utc": "2026-12-06T15:19:13+00:00",
+  "BTC": {
+   "price": 46173.7,
+   "bid": 46173.7,
+   "ask": 46173.8
+  },
+  "ETH": {
+   "price": 1431.17,
+   "bid": 1431.16,
+   "ask": 1431.17
+  }
+ },
+ "signals": {
+  "signal1_cex_netflow": {
+   "BTC": {
+    "state": "BEARISH_INFLOW",
+    "net_balance_change_units_last_completed_utc_day": 2077.6382399999984,
+    "p10": -1608.7500900000273,
+    "p90": 1841.5691299999462,
+    "covered_utc_day": "2026-12-05",
+    "live_partial_delta_descriptive": -2243.225590000002,
+    "per_cex": {
+     "okx": {
+      "bal_prev_day": 185097.35021,
+      "bal_day": 184083.46021,
+      "delta": -1013.890000000014,
+      "live_since_day_start": -318.57253999999375
+     },
+     "Bybit": {
+      "bal_prev_day": 73436.06233,
+      "bal_day": 74827.62346,
+      "delta": 1391.5611300000019,
+      "live_since_day_start": -257.5659400000004
+     },
+     "bitfinex": {
+      "bal_prev_day": 164704.15467,
+      "bal_day": 167788.11946,
+      "delta": 3083.964789999998,
+      "live_since_day_start": 455.49191000001156
+     },
+     "robinhood": {
+      "bal_prev_day": 140853.21687,
+      "bal_day": 140853.25362,
+      "delta": 0.03674999999930151,
+      "live_since_day_start": 0.010719999991124496
+     },
+     "bitget": {
+      "bal_prev_day": 32838.77232,
+      "bal_day": 28686.33628,
+      "delta": -4152.436039999997,
+      "live_since_day_start": -2421.404019999998
+     },
+     "Gate": {
+      "bal_prev_day": 23018.62905,
+      "bal_day": 23743.57331,
+      "delta": 724.9442600000002,
+      "live_since_day_start": 127.89089999999851
+     },
+     "gemini": {
+      "bal_prev_day": 54703.43874,
+      "bal_day": 54652.28908,
+      "delta": -51.14965999999549,
+      "live_since_day_start": -24.165720000004512
+     },
+     "htx": {
+      "bal_prev_day": 7977.61548,
+      "bal_day": 7973.3274,
+      "delta": -4.288080000000264,
+      "live_since_day_start": 6.300409999999829
+     },
+     "bitstamp": {
+      "bal_prev_day": 36537.64354,
+      "bal_day": 38636.53863,
+      "delta": 2098.8950900000054,
+      "live_since_day_start": 188.78868999999395
+     }
+    }
+   },
+   "ETH": {
+    "state": "BEARISH_INFLOW",
+    "net_balance_change_units_last_completed_utc_day": 14186.483489999995,
+    "p10": -3874.741130000004,
+    "p90": 4866.147019999994,
+    "covered_utc_day": "2026-12-05",
+    "live_partial_delta_descriptive": 17330.54597000002,
+    "per_cex": {
+     "okx": {
+      "bal_prev_day": 4136.16156,
+      "bal_day": 4319.9046,
+      "delta": 183.7430400000003,
+      "live_since_day_start": 16712.73083
+     },
+     "Bybit": {
+      "bal_prev_day": 67240.8596,
+      "bal_day": 70089.99551,
+      "delta": 2849.1359099999972,
+      "live_since_day_start": 921.1144200000126
+     },
+     "bitget": {
+      "bal_prev_day": 75759.60501,
+      "bal_day": 78048.61571,
+      "delta": 2289.010699999999,
+      "live_since_day_start": -197.83990999999514
+     },
+     "Gate": {
+      "bal_prev_day": 13693.10856,
+      "bal_day": 22557.7024,
+      "delta": 8864.593839999998,
+      "live_since_day_start": -105.45936999999685
+     },
+     "htx": {
+      "bal_prev_day": 1.7293,
+      "bal_day": 1.7293,
+      "delta": 0.0,
+      "live_since_day_start": 0.0
+     }
+    }
+   }
+  },
+  "signal2_frozen_wallets": {
+   "BTC": {
+    "state": "PAUSED",
+    "reason": "PAUSED 2026-12-04: BLOCKED \u2014 fewer than 5 wallets qualified on the frozen selection"
+   },
+   "ETH": {
+    "state": "PAUSED",
+    "reason": "PAUSED 2026-12-04: BLOCKED \u2014 fewer than 5 wallets qualified on the frozen selection"
+   }
+  },
+  "signal3_hl_top_traders": {
+   "BTC": {
+    "state": "PAUSED",
+    "reason": "PAUSED 2026-12-04: pending Overseer 3 review window (HL ruling filed; un-pause only by later amendment if O3 does not object)"
+   },
+   "ETH": {
+    "state": "PAUSED",
+    "reason": "PAUSED 2026-12-04: pending Overseer 3 review window (HL ruling filed; un-pause only by later amendment if O3 does not object)"
+   },
+   "cohort": []
+  },
+  "signal4_whale_alert": {
+   "BTC": {
+    "state": "NONE",
+    "inflow_usd": 0,
+    "outflow_usd": 0,
+    "net_usd": 0,
+    "threshold_usd": 100000000,
+    "n_inflow": 0,
+    "n_outflow": 0
+   },
+   "ETH": {
+    "state": "BEARISH_NET_INFLOW",
+    "inflow_usd": 226268185.0,
+    "outflow_usd": 0,
+    "net_usd": 226268185.0,
+    "threshold_usd": 50000000,
+    "n_inflow": 3,
+    "n_outflow": 0
+   },
+   "parsed_posts": [
+    {
+     "id": "2129587919543321057",
+     "created_at": "2026-12-06T14:45:00.000Z",
+     "coin": "ETH",
+     "amount": 136000.0,
+     "usd": 195279216.0,
+     "from": "unknown wallet",
+     "to": "#Binance",
+     "kind": "other"
+    },
+    {
+     "id": "2129573328599859462",
+     "created_at": "2026-12-06T13:47:01.000Z",
+     "coin": "BTC",
+     "amount": 37926.0,
+     "usd": 1745082495.0,
+     "from": "#Binance",
+     "to": "unknown wallet",
+     "kind": "other"
+    },
+    {
+     "id": "2129367314487267635",
+     "created_at": "2026-12-06T00:08:24.000Z",
+     "coin": "BTC",
+     "amount": 5129.0,
+     "usd": 221813830.0,
+     "from": "unknown wallet",
+     "to": "unknown wallet",
+     "kind": "other"
+    },
+    {
+     "id": "2129347986287136952",
+     "created_at": "2026-12-05T22:51:35.000Z",
+     "coin": "BTC",
+     "amount": 3440.0,
+     "usd": 149416381.0,
+     "from": "unknown wallet",
+     "to": "unknown wallet",
+     "kind": "other"
+    },
+    {
+     "id": "2129336380392149138",
+     "created_at": "2026-12-05T22:05:28.000Z",
+     "coin": "BTC",
+     "amount": 1616.0,
+     "usd": 70819367.0,
+     "from": "unknown wallet",
+     "to": "#FalconX",
+     "kind": "other"
+    },
+    {
+     "id": "2129335176228385219",
+     "created_at": "2026-12-05T22:00:41.000Z",
+     "coin": "BTC",
+     "amount": 1616.0,
+     "usd": 70832458.0,
+     "from": "unknown wallet",
+     "to": "#FalconX",
+     "kind": "other"
+    },
+    {
+     "id": "2129334654423400674",
+     "created_at": "2026-12-05T21:58:37.000Z",
+     "coin": "BTC",
+     "amount": 1616.0,
+     "usd": 70829195.0,
+     "from": "unknown wallet",
+     "to": "#FalconX",
+     "kind": "other"
+    },
+    {
+     "id": "2129334358460805333",
+     "created_at": "2026-12-05T21:57:26.000Z",
+     "coin": "BTC",
+     "amount": 1616.0,
+     "usd": 70824157.0,
+     "from": "unknown wallet",
+     "to": "#FalconX",
+     "kind": "other"
+    },
+    {
+     "id": "2129307093383381293",
+     "created_at": "2026-12-05T20:09:06.000Z",
+     "coin": "BTC",
+     "amount": 2095.0,
+     "usd": 90867478.0,
+     "from": "unknown wallet",
+     "to": "#Deribit",
+     "kind": "other"
+    },
+    {
+     "id": "2129284042977632608",
+     "created_at": "2026-12-05T18:37:30.000Z",
+     "coin": "ETH",
+     "amount": 65244.0,
+     "usd": 86212274.0,
+     "from": "unknown wallet",
+     "to": "#Coinbase",
+     "kind": "inflow"
+    },
+    {
+     "id": "2129284040041619776",
+     "created_at": "2026-12-05T18:37:29.000Z",
+     "coin": "ETH",
+     "amount": 56055.0,
+     "usd": 74070574.0,
+     "from": "unknown wallet",
+     "to": "#Coinbase",
+     "kind": "inflow"
+    },
+    {
+     "id": "2129283243321008417",
+     "created_at": "2026-12-05T18:34:20.000Z",
+     "coin": "ETH",
+     "amount": 49643.0,
+     "usd": 65985337.0,
+     "from": "unknown wallet",
+     "to": "#Coinbase",
+     "kind": "inflow"
+    },
+    {
+     "id": "2129266798973378879",
+     "created_at": "2026-12-05T17:28:59.000Z",
+     "coin": "BTC",
+     "amount": 5130.0,
+     "usd": 227633734.0,
+     "from": "unknown wallet",
+     "to": "unknown wallet",
+     "kind": "other"
+    },
+    {
+     "id": "2129250653520212331",
+     "created_at": "2026-12-05T16:24:50.000Z",
+     "coin": "BTC",
+     "amount": 2451.0,
+     "usd": 104333174.0,
+     "from": "unknown wallet",
+     "to": "unknown wallet",
+     "kind": "other"
+    },
+    {
+     "id": "2129236638555389970",
+     "created_at": "2026-12-05T15:29:08.000Z",
+     "coin": "BTC",
+     "amount": 20000.0,
+     "usd": 856213628.0,
+     "from": "#River",
+     "to": "unknown wallet",
+     "kind": "other"
+    },
+    {
+     "id": "2129236626379321716",
+     "created_at": "2026-12-05T15:29:05.000Z",
+     "coin": "BTC",
+     "amount": 2800.0,
+     "usd": 119869908.0,
+     "from": "#Bitvavo",
+     "to": "unknown wallet",
+     "kind": "other"
+    }
+   ],
+   "n_posts_in_window": 120,
+   "n_ignored_unparsed_or_other_coin": 20,
+   "n_dormant_alerts_descriptive_only": 84
+  }
+ },
+ "source_status": {
+  "kraken_ticker": "worked",
+  "defillama_cex": "worked",
+  "whale_alert_x": "worked"
+ },
+ "failures": [],
+ "config_file_sha256": "e50763c332ea923137f3af79f2522c79568f5b1f093d727771376daaf2f7f4ab",
+ "script_sha256": "f90c32c77f55c5f12b314cf226e894371da2e5cf30272615cf09f508b68b0344",
+ "prereg": "backtests/preregs/whale-forward-paper-prereg-20261204.md",
+ "mode": "REAL"
+}

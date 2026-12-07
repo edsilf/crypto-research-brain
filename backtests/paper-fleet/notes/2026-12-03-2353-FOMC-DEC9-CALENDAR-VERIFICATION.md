@@ -1,0 +1,11 @@
+# Note: FOMC 2026-12-09 14:00 ET row, checked against the official Federal Reserve calendar
+- Written 2026-12-04T06:54:00Z UTC (2026-12-03 23:54 MST); chmod 444; sha256 logged in backtests/PREREG-LOG.md.
+- This note covers two files, which are NOT edited (times unchanged):
+  - `backtests/paper-fleet/macro_calendar.csv` row "FOMC statement Dec 2026", 2026-12-09T19:00:00Z / 2026-12-09 14:00 ET, source already pointing at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (meeting Dec 8-9), flagged "date yes / time usual" and "14:00 ET statement time is the usual time per research note, not re-verified".
+  - `backtests/2026-12-03-macro-fomc-cpi-nfp/data/events.csv` row FOMC,2026-12-09,14:00, source https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm, note "statement time 14:00 ET (2:00 p.m. ET) verified 2026-12-03 (Overseer 3: Fed calendar JSON; press conference 2:30 p.m. ET); no press release yet (future meeting)".
+- Official page fetched 2026-12-03 23:51 MST (UTC 2026-12-04T06:51:54Z): `https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm` HTTP 200, Last-Modified Wed, 18 Nov 2026 19:00:32 GMT.
+  - Snapshot: `references/snapshots/2026-12-03-2351MST-federalreserve-fomccalendars.htm` sha256 71777e53ed5b1681a8ab231baeb2f91cfff4bc48f4ca266b3fc960e9bb3da885 (166359 bytes).
+  - Meta (Set-Cookie omitted): `references/snapshots/2026-12-03-2351MST-federalreserve-fomccalendars.meta.txt`.
+- What the page shows: "2026 FOMC Meetings" includes **December 8-9*** (asterisk = meeting associated with a Summary of Economic Projections). The December 2026 row does not yet list Statement PDF/HTML or Minutes links (future meeting).
+- What the page does not show: it does not print "14:00", "2:00 p.m.", or any other clock time for the December 2026 statement (or for any 2026 meeting on this HTML page).
+- Therefore the date in both CSVs (statement dated 2026-12-09, the last day of the published Dec 8-9 meeting) matches the official calendar, and the 14:00 ET / 19:00Z time is left unchanged: it remains the usual time, and it is still not stated on this official page. This note is the re-verification of the date; it is not a new source for the clock time.

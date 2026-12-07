@@ -1,0 +1,29 @@
+asset,row,kind,RT bps,segment,n,net bps,net t
+BTC,BUS2x,2x hurdle,140.00,fit,45,-123.0,-3.02
+BTC,BUS2x,2x hurdle,140.00,holdout,7,-133.6,-4.65
+BTC,KT12x,2x hurdle,329.91,fit,45,-312.9,-7.68
+BTC,KT12x,2x hurdle,329.91,holdout,7,-323.5,-11.25
+BTC,S_BA14,sensitivity only,14.00,fit,45,3.0,0.07
+BTC,S_BA14,sensitivity only,14.00,holdout,7,-7.6,-0.26
+BTC,S_KT1_maker,sensitivity only,84.96,fit,45,-67.9,-1.67
+BTC,S_KT1_maker,sensitivity only,84.96,holdout,7,-78.5,-2.73
+BTC,S_KT1_mixed,sensitivity only,124.96,fit,45,-107.9,-2.65
+BTC,S_KT1_mixed,sensitivity only,124.96,holdout,7,-118.5,-4.12
+BTC,S_CBA_intro,sensitivity only,181.52,fit,45,-164.5,-4.04
+BTC,S_CBA_intro,sensitivity only,181.52,holdout,7,-175.1,-6.09
+BTC,S_BCONV,sensitivity only,null (not measured),fit,45,not measured,not measured
+BTC,S_BCONV,sensitivity only,null (not measured),holdout,7,not measured,not measured
+ETH,BUS2x,2x hurdle,140.00,fit,45,-126.2,-2.27
+ETH,BUS2x,2x hurdle,140.00,holdout,7,-135.8,-4.71
+ETH,KT12x,2x hurdle,325.19,fit,45,-311.4,-5.61
+ETH,KT12x,2x hurdle,325.19,holdout,7,-321.0,-11.12
+ETH,S_BA14,sensitivity only,14.00,fit,45,-0.2,-0.00
+ETH,S_BA14,sensitivity only,14.00,holdout,7,-9.8,-0.34
+ETH,S_KT1_maker,sensitivity only,82.60,fit,45,-68.8,-1.24
+ETH,S_KT1_maker,sensitivity only,82.60,holdout,7,-78.4,-2.72
+ETH,S_KT1_mixed,sensitivity only,122.60,fit,45,-108.8,-1.96
+ETH,S_KT1_mixed,sensitivity only,122.60,holdout,7,-118.4,-4.10
+ETH,S_CBA_intro,sensitivity only,183.02,fit,45,-169.2,-3.05
+ETH,S_CBA_intro,sensitivity only,183.02,holdout,7,-178.9,-6.20
+ETH,S_BCONV,sensitivity only,null (not measured),fit,45,not measured,not measured
+ETH,S_BCONV,sensitivity only,null (not measured),holdout,7,not measured,not measured

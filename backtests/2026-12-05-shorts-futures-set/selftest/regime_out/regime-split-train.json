@@ -1,0 +1,86 @@
+{
+ "study": "FC",
+ "stage": "train",
+ "label_sources": {
+  "coinbase-snapshot": 80,
+  "binance-spot-1h": 40
+ },
+ "tables": {
+  "FC-SIGN|BTC-BN": {
+   "total_n": 40,
+   "cells": {
+    "Rising": {
+     "n": 4,
+     "judge": "too few to judge",
+     "n_costed": 4,
+     "mean_net": -0.0005,
+     "win_rate_net": 0.25,
+     "total_net_compounded": -0.0019999980010001472,
+     "n_gross": 4,
+     "mean_gross": 0.0023625,
+     "mean_bus_like": 0.0013625,
+     "total_gross_compounded": 0.009483515154386613
+    },
+    "Sideways": {
+     "n": 36,
+     "judge": "ok",
+     "n_costed": 36,
+     "mean_net": 5.555555555555556e-05,
+     "win_rate_net": 0.5277777777777778,
+     "total_net_compounded": 0.0019839661192693203,
+     "n_gross": 36,
+     "mean_gross": 0.0030430555555555554,
+     "mean_bus_like": 0.0020430555555555553,
+     "total_gross_compounded": 0.11558383402639882
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  },
+  "FC-SIGN|TOP25-BN": {
+   "total_n": 80,
+   "cells": {
+    "Rising": {
+     "n": 8,
+     "judge": "too few to judge",
+     "n_costed": 8,
+     "mean_net": -0.00025,
+     "win_rate_net": 0.375,
+     "total_net_compounded": -0.002001994000006335,
+     "n_gross": 8,
+     "mean_gross": 0.00296875,
+     "mean_bus_like": 0.00196875,
+     "total_gross_compounded": 0.02399607790263314
+    },
+    "Sideways": {
+     "n": 72,
+     "judge": "ok",
+     "n_costed": 72,
+     "mean_net": 2.777777777777778e-05,
+     "win_rate_net": 0.5138888888888888,
+     "total_net_compounded": 0.001965930561180329,
+     "n_gross": 72,
+     "mean_gross": 0.0029756944444444444,
+     "mean_bus_like": 0.0019756944444444444,
+     "total_gross_compounded": 0.23852447687835476
+    },
+    "Falling": {
+     "n": 0,
+     "judge": "too few to judge"
+    },
+    "Unlabeled": {
+     "n": 0,
+     "judge": "too few to judge"
+    }
+   },
+   "buckets_sum_to_total": true
+  }
+ }
+}

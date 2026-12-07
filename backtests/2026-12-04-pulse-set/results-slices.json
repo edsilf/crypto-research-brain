@@ -1,0 +1,269 @@
+{
+ "VS-4h": {
+  "full_ten_years": {
+   "n": 1061,
+   "win_rate": 0.40999057492931196,
+   "net_usd": -744.4075439168124,
+   "net_pct": -74.44075439168124,
+   "max_drawdown_pct": -75.43104250481151,
+   "sharpe_daily": -0.08575411789344398,
+   "sharpe_ann_sqrt365": -1.6383301219608277,
+   "open_at_end": 2
+  },
+  "2022_2027": {
+   "n": 814,
+   "win_rate": 0.3955773955773956,
+   "net_usd": -707.8818025995997,
+   "net_pct": -70.78818025995997,
+   "max_drawdown_pct": -71.39580199247206,
+   "sharpe_daily": -0.12148176743962642,
+   "sharpe_ann_sqrt365": -2.3209059081301096,
+   "open_at_end": 2
+  },
+  "2026_only": {
+   "n": 187,
+   "win_rate": 0.35294117647058826,
+   "net_usd": -312.5044666755937,
+   "net_pct": -31.250446667559373,
+   "max_drawdown_pct": -33.64171948956903,
+   "sharpe_daily": -0.16252751936026963,
+   "sharpe_ann_sqrt365": -3.105083897502937,
+   "open_at_end": 2
+  }
+ },
+ "VS-1d": {
+  "full_ten_years": {
+   "n": 141,
+   "win_rate": 0.5319148936170213,
+   "net_usd": 149.91602582975884,
+   "net_pct": 14.991602582975894,
+   "max_drawdown_pct": -5.783482163529462,
+   "sharpe_daily": 0.027643842501608326,
+   "sharpe_ann_sqrt365": 0.5281348694345132,
+   "open_at_end": 0
+  },
+  "2022_2027": {
+   "n": 107,
+   "win_rate": 0.514018691588785,
+   "net_usd": 85.13192184251898,
+   "net_pct": 8.513192184251906,
+   "max_drawdown_pct": -5.783482163529473,
+   "sharpe_daily": 0.025312044610034615,
+   "sharpe_ann_sqrt365": 0.48358593326754196,
+   "open_at_end": 0
+  },
+  "2026_only": {
+   "n": 31,
+   "win_rate": 0.3548387096774194,
+   "net_usd": -31.87536835800097,
+   "net_pct": -3.1875368358000977,
+   "max_drawdown_pct": -4.589048915054791,
+   "sharpe_daily": -0.03856875102412413,
+   "sharpe_ann_sqrt365": -0.7368549536915117,
+   "open_at_end": 0
+  }
+ },
+ "QL-4h": {
+  "full_ten_years": {
+   "n": 192,
+   "win_rate": 0.4010416666666667,
+   "net_usd": -303.3404606286042,
+   "net_pct": -30.33404606286042,
+   "max_drawdown_pct": -30.56181292254906,
+   "sharpe_daily": -0.056349964288460695,
+   "sharpe_ann_sqrt365": -1.0765645561174864,
+   "open_at_end": 0
+  },
+  "2022_2027": {
+   "n": 132,
+   "win_rate": 0.3939393939393939,
+   "net_usd": -235.8852653675383,
+   "net_pct": -23.58852653675383,
+   "max_drawdown_pct": -25.967451467551566,
+   "sharpe_daily": -0.07430345645873894,
+   "sharpe_ann_sqrt365": -1.4195655424200164,
+   "open_at_end": 0
+  },
+  "2026_only": {
+   "n": 26,
+   "win_rate": 0.2692307692307692,
+   "net_usd": -87.76187520049109,
+   "net_pct": -8.776187520049106,
+   "max_drawdown_pct": -9.87153362961063,
+   "sharpe_daily": -0.1295070404953993,
+   "sharpe_ann_sqrt365": -2.4742285345790314,
+   "open_at_end": 0
+  }
+ },
+ "QL-1d": {
+  "full_ten_years": {
+   "n": 20,
+   "win_rate": 0.5,
+   "net_usd": 10.760996574489468,
+   "net_pct": 1.0760996574489479,
+   "max_drawdown_pct": -3.820426976123116,
+   "sharpe_daily": 0.006610739146051464,
+   "sharpe_ann_sqrt365": 0.12629799404921319,
+   "open_at_end": 0
+  },
+  "2022_2027": {
+   "n": 14,
+   "win_rate": 0.5,
+   "net_usd": 6.854601403992319,
+   "net_pct": 0.68546014039923,
+   "max_drawdown_pct": -3.004625907403429,
+   "sharpe_daily": 0.006885493469173525,
+   "sharpe_ann_sqrt365": 0.13154716802204983,
+   "open_at_end": 0
+  },
+  "2026_only": {
+   "n": 2,
+   "win_rate": 0.5,
+   "net_usd": 0.7888877328510944,
+   "net_pct": 0.0788887732851018,
+   "max_drawdown_pct": -1.1181601917919175,
+   "sharpe_daily": 0.004007265503723369,
+   "sharpe_ann_sqrt365": 0.0765586999519057,
+   "open_at_end": 0
+  }
+ },
+ "DV-4h": {
+  "full_ten_years": {
+   "n": 1108,
+   "win_rate": 0.3447653429602888,
+   "net_usd": -905.2305927516669,
+   "net_pct": -90.52305927516669,
+   "max_drawdown_pct": -90.88784785873287,
+   "sharpe_daily": -0.12098332937032052,
+   "sharpe_ann_sqrt365": -2.3113832621868498,
+   "open_at_end": 0
+  },
+  "2022_2027": {
+   "n": 949,
+   "win_rate": 0.3203371970495258,
+   "net_usd": -895.3040720933902,
+   "net_pct": -89.53040720933902,
+   "max_drawdown_pct": -89.54999475768062,
+   "sharpe_daily": -0.17478628891574025,
+   "sharpe_ann_sqrt365": -3.339287361013105,
+   "open_at_end": 0
+  },
+  "2026_only": {
+   "n": 251,
+   "win_rate": 0.3107569721115538,
+   "net_usd": -502.43141273516176,
+   "net_pct": -50.243141273516166,
+   "max_drawdown_pct": -52.20217285330718,
+   "sharpe_daily": -0.24595805596742065,
+   "sharpe_ann_sqrt365": -4.699022061320268,
+   "open_at_end": 0
+  }
+ },
+ "DV-1d": {
+  "full_ten_years": {
+   "n": 295,
+   "win_rate": 0.34915254237288135,
+   "net_usd": -303.4045537628872,
+   "net_pct": -30.340455376288723,
+   "max_drawdown_pct": -33.36550831297347,
+   "sharpe_daily": -0.04052051030312281,
+   "sharpe_ann_sqrt365": -0.7741432623599463,
+   "open_at_end": 3
+  },
+  "2022_2027": {
+   "n": 239,
+   "win_rate": 0.3263598326359833,
+   "net_usd": -300.22896421516054,
+   "net_pct": -30.022896421516055,
+   "max_drawdown_pct": -30.543078013287627,
+   "sharpe_daily": -0.061423328423379005,
+   "sharpe_ann_sqrt365": -1.1734910418197881,
+   "open_at_end": 3
+  },
+  "2026_only": {
+   "n": 53,
+   "win_rate": 0.32075471698113206,
+   "net_usd": -85.79816284038782,
+   "net_pct": -8.579816284038777,
+   "max_drawdown_pct": -9.482362358861792,
+   "sharpe_daily": -0.0783840798504718,
+   "sharpe_ann_sqrt365": -1.4975257428544844,
+   "open_at_end": 3
+  }
+ },
+ "TK-4h": "NOT MEASURED",
+ "TK-1d": "NOT MEASURED",
+ "baselines": {
+  "full_ten_years": {
+   "BTC": 51.08445912054381,
+   "ETH": 179.54573473125294,
+   "SOL": null,
+   "basket_eq_weight": 79.48981606236363,
+   "basket_coins": [
+    "BTC",
+    "ETH",
+    "LTC"
+   ]
+  },
+  "2022_2027": {
+   "BTC": 0.07471792656147924,
+   "ETH": -0.5883339444668264,
+   "SOL": -0.6142100557243939,
+   "basket_eq_weight": -0.7160463220666508,
+   "basket_coins": [
+    "AAVE",
+    "ADA",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "LINK",
+    "LTC",
+    "SHIB",
+    "SOL",
+    "UNI",
+    "XLM"
+   ]
+  },
+  "2026_only": {
+   "BTC": -0.4228792774262704,
+   "ETH": -0.48589650194498213,
+   "SOL": -0.4664909994225217,
+   "basket_eq_weight": -0.4516227779613355,
+   "basket_coins": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BONK",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "PEPE",
+    "POL",
+    "SHIB",
+    "SOL",
+    "SUI",
+    "TRUMP",
+    "UNI",
+    "WIF",
+    "XLM",
+    "XRP"
+   ]
+  }
+ }
+}

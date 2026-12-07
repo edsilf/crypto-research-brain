@@ -1,0 +1,750 @@
+{
+ "W-Mon": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 366,
+     "fillable": 366,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-02T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 366,
+     "fillable": 366,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-02T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 133,
+     "fillable": 133,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-21T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 865,
+  "pooled_blockA_scheduled": 865,
+  "pooled_blockB_scheduled": 456,
+  "flag": "OK-BY-COUNT"
+ },
+ "W-Tue": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 365,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-03T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 364,
+     "skipped": 1,
+     "first_buy_utc": "2017-01-03T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 132,
+     "fillable": 132,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-22T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 861,
+  "pooled_blockA_scheduled": 862,
+  "pooled_blockB_scheduled": 459,
+  "flag": "OK-BY-COUNT"
+ },
+ "W-Wed": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 365,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-04T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 365,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-04T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 132,
+     "fillable": 132,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-23T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 862,
+  "pooled_blockA_scheduled": 862,
+  "pooled_blockB_scheduled": 459,
+  "flag": "OK-BY-COUNT"
+ },
+ "W-Thu": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 365,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-05T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 365,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-05T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 133,
+     "fillable": 132,
+     "skipped": 1,
+     "first_buy_utc": "2021-06-17T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 153,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 862,
+  "pooled_blockA_scheduled": 863,
+  "pooled_blockB_scheduled": 459,
+  "flag": "OK-BY-COUNT"
+ },
+ "W-Fri": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 364,
+     "skipped": 1,
+     "first_buy_utc": "2017-01-06T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 365,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-06T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 133,
+     "fillable": 133,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-18T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 862,
+  "pooled_blockA_scheduled": 863,
+  "pooled_blockB_scheduled": 456,
+  "flag": "OK-BY-COUNT"
+ },
+ "W-Sat": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 365,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-07T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 365,
+     "fillable": 365,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-07T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 133,
+     "fillable": 133,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-19T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 863,
+  "pooled_blockA_scheduled": 863,
+  "pooled_blockB_scheduled": 456,
+  "flag": "OK-BY-COUNT"
+ },
+ "W-Sun": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 366,
+     "fillable": 366,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-01T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 366,
+     "fillable": 366,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-01T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 133,
+     "fillable": 133,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-20T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 152,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 865,
+  "pooled_blockA_scheduled": 865,
+  "pooled_blockB_scheduled": 456,
+  "flag": "OK-BY-COUNT"
+ },
+ "B-Mon": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-02T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-02T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 67,
+     "fillable": 67,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-21T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 433,
+  "pooled_blockA_scheduled": 433,
+  "pooled_blockB_scheduled": 228,
+  "flag": "OK-BY-COUNT"
+ },
+ "B-Tue": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-03T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-03T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 66,
+     "fillable": 66,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-22T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 432,
+  "pooled_blockA_scheduled": 432,
+  "pooled_blockB_scheduled": 231,
+  "flag": "OK-BY-COUNT"
+ },
+ "B-Wed": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-04T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-04T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 66,
+     "fillable": 66,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-23T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 432,
+  "pooled_blockA_scheduled": 432,
+  "pooled_blockB_scheduled": 231,
+  "flag": "OK-BY-COUNT"
+ },
+ "B-Thu": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-05T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-05T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 67,
+     "fillable": 66,
+     "skipped": 1,
+     "first_buy_utc": "2021-06-17T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 77,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 432,
+  "pooled_blockA_scheduled": 433,
+  "pooled_blockB_scheduled": 231,
+  "flag": "OK-BY-COUNT"
+ },
+ "B-Fri": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-06T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-06T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 67,
+     "fillable": 67,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-18T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 433,
+  "pooled_blockA_scheduled": 433,
+  "pooled_blockB_scheduled": 228,
+  "flag": "OK-BY-COUNT"
+ },
+ "B-Sat": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-07T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-07T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 67,
+     "fillable": 67,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-19T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 433,
+  "pooled_blockA_scheduled": 433,
+  "pooled_blockB_scheduled": 228,
+  "flag": "OK-BY-COUNT"
+ },
+ "B-Sun": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-01T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-01T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 67,
+     "fillable": 67,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-20T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 433,
+  "pooled_blockA_scheduled": 433,
+  "pooled_blockB_scheduled": 228,
+  "flag": "OK-BY-COUNT"
+ },
+ "M1": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 85,
+     "fillable": 85,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-01T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 35,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 85,
+     "fillable": 85,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-01T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 35,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 31,
+     "fillable": 31,
+     "skipped": 0,
+     "first_buy_utc": "2021-07-01T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 35,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 201,
+  "pooled_blockA_scheduled": 201,
+  "pooled_blockB_scheduled": 105,
+  "flag": "OK-BY-COUNT"
+ },
+ "M2": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 169,
+     "fillable": 169,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-01T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 70,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 169,
+     "fillable": 169,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-01T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 70,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 61,
+     "fillable": 61,
+     "skipped": 0,
+     "first_buy_utc": "2021-07-01T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 70,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 399,
+  "pooled_blockA_scheduled": 399,
+  "pooled_blockB_scheduled": 210,
+  "flag": "OK-BY-COUNT"
+ },
+ "B1": {
+  "by_coin": {
+   "BTC": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-06T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "ETH": {
+    "block_A": {
+     "scheduled": 183,
+     "fillable": 183,
+     "skipped": 0,
+     "first_buy_utc": "2017-01-06T08:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   },
+   "SOL": {
+    "block_A": {
+     "scheduled": 67,
+     "fillable": 67,
+     "skipped": 0,
+     "first_buy_utc": "2021-06-18T07:00:00"
+    },
+    "block_B": {
+     "scheduled": 76,
+     "note": "calendar only, no price or bar read"
+    }
+   }
+  },
+  "pooled_blockA_fillable": 433,
+  "pooled_blockA_scheduled": 433,
+  "pooled_blockB_scheduled": 228,
+  "flag": "OK-BY-COUNT"
+ }
+}

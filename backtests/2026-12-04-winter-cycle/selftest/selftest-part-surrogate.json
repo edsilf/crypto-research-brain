@@ -1,0 +1,30 @@
+{
+ "part": "surrogate",
+ "wall_s": 70.97932171821594,
+ "checks": [
+  {
+   "check": "data-level surrogate keeps a linear planted cycle tradeable (surrogate mean > 0, p > 0.05): it is a nonlinearity diagnostic, not a cycle test",
+   "passed": true,
+   "obs": 0.08979762567049056,
+   "n_obs": 3585,
+   "B": 100,
+   "p": 0.9603960396039604,
+   "surr_mean": 0.10293859372816466,
+   "label": "diagnostic, not a gate"
+  },
+  {
+   "check": "data-level random-phase surrogate: pure noise not significant (p > 0.05)",
+   "passed": true,
+   "obs": -0.014535549009295334,
+   "n_obs": 266,
+   "B": 100,
+   "p": 0.3564356435643564,
+   "surr_mean": -0.01694441485747099,
+   "label": "diagnostic, not a gate"
+  },
+  {
+   "check": "surrogate keeps the return amplitude spectrum and mean",
+   "passed": true
+  }
+ ]
+}

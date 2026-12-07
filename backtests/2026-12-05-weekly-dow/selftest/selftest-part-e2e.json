@@ -1,0 +1,60 @@
+{
+ "part": "e2e",
+ "wall_s": 5.8656325340271,
+ "checks": [
+  {
+   "part": "e2e",
+   "name": "train step covers Block A + pre2022_unseen only and holdout step Block B + ten_year only (the ten-year window is never touched before the holdout)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "per-buy file written per block with entry/exit time, coin, gross, net, regime for all 7 weekly + 7 biweekly + M1 + M2 + B1",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "final writes results.json + results.md with verdicts, picks, coverage table, books, deltas, cost rows, regime block, not-measured list",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "DSR raised to --cum-trials 365 in the set statistics",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "regime chart written (own file) and its bucket sums equal the totals; verdicts are independent of it",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "every verdict is INSUFFICIENT SAMPLE (n < 100), FAIL or CANDIDATE (SCREEN); no 'confirmed'",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "pooled n = sum of coin n, Block A weekly pooled filled >= 100 on synthetic",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "Appendix A counts run on a synthetic market with prices never read (ts-only loader) and flag the 7 weekly variants",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "e2e",
+   "name": "count_wd.py never touches a price column (no .o/.c/['o']/['c'] use) and uses the ts-only loader",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

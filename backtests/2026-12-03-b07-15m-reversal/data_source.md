@@ -1,0 +1,3 @@
+# Data sources (item 6)
+- Arm U: Coinbase 15m candles BTC-USD, ETH-USD, SOL-USD 2023-01-01..2026-12-03 23:45 UTC. Coinbase Exchange public candles via ../2026-12-03-b07-_batch/fetch_prices.py (raw CSVs in ../2026-12-03-b07-_batch/data/), fetched 2026-12-03 23:10-23:19 MST; bars at/after 2026-12-04 00:00 UTC dropped. No Binance data.
+- Arm T: Kraken public trades GET https://api.kraken.com/0/public/Trades (pairs XBTUSD, ETHUSD, SOLUSD; columns time, price, volume, side b/s) from 2026-11-02 00:00 UTC, fetched from 23:10 MST by ../2026-12-03-b07-_batch/fetch_kraken_trades.py; actual end per pair recorded in results.json arm_T_windows.

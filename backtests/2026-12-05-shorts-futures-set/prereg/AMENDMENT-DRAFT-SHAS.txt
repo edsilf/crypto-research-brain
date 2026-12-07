@@ -1,0 +1,18 @@
+# frozen amendment drafts (before any FC-W count); only sec 0b may differ at lock. Re-frozen once at 01:10 MST to correct two written-at times (no count existed).
+frozen 2026-12-05 01:09:49 MST
+fcce7423e0cfd335afc64ae93ad38e1df06187535dc3f00bcd795c7314bd288b  drafts/AMENDMENT-FC-1-2026-12-05-BINANCE-DATA.md
+6404701999bc3af275bd795e10977219d2d3f5c1b40264a6cbf44e7b3b008df9  drafts/AMENDMENT-FC-2-2026-12-05-WIDEN.md
+
+# re-frozen 2026-12-05 01:27:13 MST. Reason: attribution wording only; no design change; no statistic was computed between freezes. "Yes, use it as data only" is the card option the Owner selected at 00:58 MST, not words he typed. "this widens the data, not the design" is Lead Brain's framing and is paraphrased, not quoted as the Owner's. The Owner's verified typed words added: t310u "More history and more coins it is, then." (00:57:37 MST) and t312u "Yeah, go ahead and use Binance for data whenever you need to." (00:58:22 MST).
+# previous freeze 2026-12-05 01:09:49 MST:
+#   fcce7423e0cfd335afc64ae93ad38e1df06187535dc3f00bcd795c7314bd288b  drafts/AMENDMENT-FC-1-2026-12-05-BINANCE-DATA.md
+#   6404701999bc3af275bd795e10977219d2d3f5c1b40264a6cbf44e7b3b008df9  drafts/AMENDMENT-FC-2-2026-12-05-WIDEN.md
+frozen 2026-12-05 01:27:13 MST
+f45daf73236142d9caf04bbae171e34e6eb9ee8e3b859f9baf40965d167d6c2a  drafts/AMENDMENT-FC-1-2026-12-05-BINANCE-DATA.md
+57571412eb810c5036b76a3b3429c0cc6a43d6d02ff0eaf329515fd1856a8ceb  drafts/AMENDMENT-FC-2-2026-12-05-WIDEN.md
+
+# FC-3 draft added 2026-12-05 13:41:26 MST: per-trade output + market-conditions split (the Owner's 12:54 MST rule) + DSR log-max at lock. FC-1 and FC-2 drafts unchanged (same shas as the 01:27:13 freeze); only their sec 0b was updated for the SOURCES.md drift. No statistic computed.
+frozen 2026-12-05 13:41:26 MST
+f45daf73236142d9caf04bbae171e34e6eb9ee8e3b859f9baf40965d167d6c2a  drafts/AMENDMENT-FC-1-2026-12-05-BINANCE-DATA.md
+57571412eb810c5036b76a3b3429c0cc6a43d6d02ff0eaf329515fd1856a8ceb  drafts/AMENDMENT-FC-2-2026-12-05-WIDEN.md
+cd9ed33adb0caec79416843f97c4bde31ec84b7ab85bf791575b63cf50a60b64  drafts/AMENDMENT-FC-3-2026-12-05-REGIME-SPLIT.md

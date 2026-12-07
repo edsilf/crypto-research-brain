@@ -1,0 +1,75 @@
+{
+  "block": "train",
+  "block_tag": "A",
+  "var_sr_source": "results-train.json",
+  "var_sr": 0.0014987297656515186,
+  "n_trials_floor": 209,
+  "n_trials_coded_in_results": 209,
+  "n_trials_nstar": 330,
+  "stats_py_sha": "8b8c6efe1fa9a31b7a2c6d30df517733043e1eedbfe293e74af0aa0a1bb41031",
+  "per": {
+    "PHI-TIME-4h": {
+      "T": 2557,
+      "sr": -0.12803387473700809,
+      "dsr_floor": 2.761905885592959e-36,
+      "sr0_floor": 0.1076187399712246,
+      "dsr_nstar": 6.078712392827897e-38,
+      "sr0_nstar": 0.11325008947011832,
+      "csv": "results/PHI-TIME-4h/equity_daily_returns-train.csv"
+    },
+    "PHI-TIME-1d": {
+      "T": 2557,
+      "sr": -0.04224697717228764,
+      "dsr_floor": 3.4219714296926113e-15,
+      "sr0_floor": 0.1076187399712246,
+      "dsr_nstar": 3.2397297757168983e-16,
+      "sr0_nstar": 0.11325008947011832,
+      "csv": "results/PHI-TIME-1d/equity_daily_returns-train.csv"
+    },
+    "PHI-SWING-4h-ST": {
+      "T": 2557,
+      "sr": -0.06773308169174151,
+      "dsr_floor": 5.2204499003244726e-23,
+      "sr0_floor": 0.1076187399712246,
+      "dsr_nstar": 2.1934726125759124e-24,
+      "sr0_nstar": 0.11325008947011832,
+      "csv": "results/PHI-SWING-4h-ST/equity_daily_returns-train.csv"
+    },
+    "PHI-SWING-4h-S": {
+      "T": 2557,
+      "sr": -0.09862824291899774,
+      "dsr_floor": 6.55549013536436e-29,
+      "sr0_floor": 0.1076187399712246,
+      "dsr_nstar": 2.114343602606597e-30,
+      "sr0_nstar": 0.11325008947011832,
+      "csv": "results/PHI-SWING-4h-S/equity_daily_returns-train.csv"
+    },
+    "PHI-SWING-4h-T": {
+      "T": 2557,
+      "sr": -0.10392732462436842,
+      "dsr_floor": 1.0736748486668066e-27,
+      "sr0_floor": 0.1076187399712246,
+      "dsr_nstar": 4.388034860669963e-29,
+      "sr0_nstar": 0.11325008947011832,
+      "csv": "results/PHI-SWING-4h-T/equity_daily_returns-train.csv"
+    },
+    "PHI-CONF-4h": {
+      "T": 2557,
+      "sr": -0.04644166655829909,
+      "dsr_floor": 9.775004022792394e-18,
+      "sr0_floor": 0.1076187399712246,
+      "dsr_nstar": 6.426672947984094e-19,
+      "sr0_nstar": 0.11325008947011832,
+      "csv": "results/PHI-CONF-4h/equity_daily_returns-train.csv"
+    },
+    "PHI-NEST-4h": {
+      "T": 2557,
+      "sr": -0.02130337238045579,
+      "dsr_floor": 3.822091183656664e-11,
+      "sr0_floor": 0.1076187399712246,
+      "dsr_nstar": 5.541471451009215e-12,
+      "sr0_nstar": 0.11325008947011832,
+      "csv": "results/PHI-NEST-4h/equity_daily_returns-train.csv"
+    }
+  }
+}

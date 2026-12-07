@@ -1,0 +1,1 @@
+| 2026-12-03 | pulse-jittered-bot-sim (spec 4) | 2026-12-03-pulse-jittered-bot-sim | synthetic (seed 20261203) | 500 runs/cell, 42 cells | min bot flag 0.10; Poisson FP 0.000; Hawkes FP 0.000 | n/a | FAIL vs spec-4 bar (pending Overseer) |

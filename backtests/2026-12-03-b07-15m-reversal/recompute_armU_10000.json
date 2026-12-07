@@ -1,0 +1,70 @@
+{
+ "kind": "second_computation",
+ "computed_at": "2026-12-03T23:49:30.546433-07:00",
+ "note": "Arm U random-entry p recomputed at N=10,000 (plan / COMMON). The original run used 1,000 draws because n>5,000. Primaries not re-selected; trade lists and net statistics unchanged.",
+ "n_draw": 10000,
+ "seed": 20261203,
+ "previous_n_draw": 1000,
+ "variants": {
+  "U_BTC": {
+   "fit": {
+    "n": 32257,
+    "obs_mean_gross_bps": 0.18025574189247698,
+    "rand_p": 0.6398360163983602,
+    "rand_mean_gross_bps": 0.23201644480827843,
+    "n_draw": 10000,
+    "previous_rand_p": 0.6363636363636364,
+    "previous_draws": 1000
+   },
+   "holdout": {
+    "n": 13916,
+    "obs_mean_gross_bps": -0.1279595569778242,
+    "rand_p": 0.44245575442455753,
+    "rand_mean_gross_bps": -0.15741123289419404,
+    "n_draw": 10000,
+    "previous_rand_p": 0.4755244755244755,
+    "previous_draws": 1000
+   }
+  },
+  "U_ETH": {
+   "fit": {
+    "n": 32093,
+    "obs_mean_gross_bps": -0.07945572838461723,
+    "rand_p": 0.9239076092390761,
+    "rand_mean_gross_bps": 0.18091328843824953,
+    "n_draw": 10000,
+    "previous_rand_p": 0.9240759240759241,
+    "previous_draws": 1000
+   },
+   "holdout": {
+    "n": 13969,
+    "obs_mean_gross_bps": 0.12872132445706355,
+    "rand_p": 0.13488651134886512,
+    "rand_mean_gross_bps": -0.17740352047171393,
+    "n_draw": 10000,
+    "previous_rand_p": 0.13486513486513488,
+    "previous_draws": 1000
+   }
+  },
+  "U_SOL": {
+   "fit": {
+    "n": 31489,
+    "obs_mean_gross_bps": 0.5314155322302843,
+    "rand_p": 0.37646235376462356,
+    "rand_mean_gross_bps": 0.4397711401597222,
+    "n_draw": 10000,
+    "previous_rand_p": 0.36863136863136864,
+    "previous_draws": 1000
+   },
+   "holdout": {
+    "n": 13724,
+    "obs_mean_gross_bps": 0.16385844702910649,
+    "rand_p": 0.1250874912508749,
+    "rand_mean_gross_bps": -0.2009281932386161,
+    "n_draw": 10000,
+    "previous_rand_p": 0.15384615384615385,
+    "previous_draws": 1000
+   }
+  }
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "method": "pulse_fade",
+ "version": "v1",
+ "category": "experimental",
+ "status": "paper",
+ "segment": "cex",
+ "stub": false,
+ "description": "trend_momentum entries; LONGS skipped and open longs exited when buy-to-buy gaps are lengthening (Overseer 2 'fading' definition, clause 1). Skip/exit only, never an entry.",
+ "venue": "priced on Coinbase Exchange public book/candles (Kraken fallback); pass/fail cost uses Binance.US taker fee legs (venue basis vs Binance.US not measured); sensitivity rows Binance.US Advanced/Buy-Convert, Kraken T1, Coinbase Adv Intro",
+ "cost_model": "PASS/FAIL = max(Binance.US taker fee both legs 0.04% + full bid-ask spread + size-aware slippage measured by walking the live Coinbase Exchange L2 book (Kraken Depth fallback) for the paper size at each fill, 0.70% RT); must also pass at 2x. Sensitivity rows (never pass/fail): binanceus_advanced (0.14%/0.18% RT defaults or measured if larger, + 2x), binanceus_buy_convert (null), kraken_t1 taker/mixed/maker, coinbase_adv_intro. Venue basis vs Binance.US not measured (no Binance data used).",
+ "cost_rule": {
+  "file": "backtests/COST-RULE-2026-12-03-2220.md",
+  "sha256": "924edd281658997dfa71ba6cddf911a2bc60c8eca1f45a55177cc95d19c64b6b"
+ },
+ "test_window": {
+  "start": "2026-12-04T05:27:08Z",
+  "end": "2026-12-04T05:27:08Z"
+ },
+ "trade_count": 0,
+ "open_trades": 0,
+ "win_rate": null,
+ "total_return_pct": 0.0,
+ "total_return_pct_2x": 0.0,
+ "gross_return_pct": null,
+ "max_drawdown_pct": null,
+ "sharpe": null,
+ "t_stat": null,
+ "baseline_return_pct": -0.3500000000000947,
+ "random_control_return_pct": 0.0,
+ "random_control_trade_count": 0,
+ "random_control_open": 0,
+ "holdout_pass": null,
+ "dsr": null,
+ "dsr_note": "needs 30+ closed trades",
+ "pbo": null,
+ "pbo_note": "fleet-level CSCV (S=8) across CEX methods' per-run pass/fail returns; null until >=2 methods have 30+ closed trades and >=64 aligned runs",
+ "n_trials": 11,
+ "cost_passfail": {
+  "rule": "max(Binance.US taker both legs 0.04% + measured spread + size slippage, 0.70% RT)",
+  "total_return_pct": 0.0,
+  "baseline_return_pct": -0.3500000000000947,
+  "random_control_return_pct": 0.0,
+  "closed_trade_pnl_usd": null,
+  "at_2x": {
+   "rule": "2 x pass/fail cost (Overseer 2 hurdle)",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -0.6999999999999673,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  }
+ },
+ "cost_sensitivity": {
+  "binanceus_advanced": {
+   "label": "SENSITIVITY: Binance.US Advanced: max(0.14% RT BTC/ETH | 0.18% RT SOL, 0.04% fees + measured); other pairs 0.04% + measured pair walk",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -0.06802209389935587,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  },
+  "binanceus_advanced_2x": {
+   "label": "SENSITIVITY: 2 x binanceus_advanced",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -0.13604418779872285,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  },
+  "binanceus_buy_convert": {
+   "label": "SENSITIVITY: Binance.US simple Buy/Convert: NULL until Overseer 2's spread-measurement spec lands",
+   "total_return_pct": null,
+   "baseline_return_pct": null,
+   "random_control_return_pct": null,
+   "closed_trade_pnl_usd": null
+  },
+  "kraken_t1_taker": {
+   "label": "SENSITIVITY: Kraken Pro T1 taker-taker 1.60% RT + measured spread/slippage",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -0.8397850183577082,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  },
+  "kraken_t1_mixed": {
+   "label": "SENSITIVITY: Kraken Pro T1 maker-in/taker-out 1.20% RT + measured (maker fills not demonstrated)",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -0.6397850183577525,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  },
+  "kraken_t1_maker": {
+   "label": "SENSITIVITY: Kraken Pro T1 maker-maker 0.80% RT + measured (maker fills not demonstrated)",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -0.4397850183577301,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  },
+  "coinbase_adv_intro": {
+   "label": "SENSITIVITY: Coinbase Advanced US Intro 0.50% maker / 0.90% taker per side, taker-taker 1.80% RT + measured",
+   "total_return_pct": 0.0,
+   "baseline_return_pct": -0.9397850183577194,
+   "random_control_return_pct": 0.0,
+   "closed_trade_pnl_usd": null
+  }
+ },
+ "equity_curve": {
+  "strategy": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    996.5
+   ]
+  ],
+  "random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "passfail_2x": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "passfail_2x_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    993.0
+   ]
+  ],
+  "passfail_2x_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_binanceus_advanced": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_binanceus_advanced_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    999.3198
+   ]
+  ],
+  "sens_binanceus_advanced_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_binanceus_advanced_2x": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_binanceus_advanced_2x_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    998.6396
+   ]
+  ],
+  "sens_binanceus_advanced_2x_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_binanceus_buy_convert": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "sens_binanceus_buy_convert_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "sens_binanceus_buy_convert_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    null
+   ]
+  ],
+  "sens_kraken_t1_taker": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_kraken_t1_taker_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    991.6021
+   ]
+  ],
+  "sens_kraken_t1_taker_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_kraken_t1_mixed": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_kraken_t1_mixed_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    993.6021
+   ]
+  ],
+  "sens_kraken_t1_mixed_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_kraken_t1_maker": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_kraken_t1_maker_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    995.6021
+   ]
+  ],
+  "sens_kraken_t1_maker_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_coinbase_adv_intro": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ],
+  "sens_coinbase_adv_intro_baseline": [
+   [
+    "2026-12-04T05:27:08Z",
+    990.6021
+   ]
+  ],
+  "sens_coinbase_adv_intro_random": [
+   [
+    "2026-12-04T05:27:08Z",
+    1000.0
+   ]
+  ]
+ },
+ "equity_curve_label": "strategy/baseline/random = PASS/FAIL cost; *_2x = 2x pass/fail; sens_<profile> = sensitivity rows",
+ "definitions": {
+  "total_return_pct": "marked equity under the PASS/FAIL cost vs $1,000 (null when not measurable, e.g. DEX)",
+  "max_drawdown_pct": "largest peak-to-trough fall of the strategy curve, negative %, null until 2 points",
+  "sharpe": "per-trade Sharpe (mean/stdev of closed-trade pass/fail P&L / equity at entry), NOT annualized; null until 10 closed trades",
+  "t_stat": "mean/(stdev/sqrt(n)) of the same per-trade returns; null until 10 closed trades",
+  "dsr": "Deflated Sharpe Ratio on per-trade pass/fail returns, null until 30 closed trades; n_trials = registered non-stub method versions in the fleet"
+ },
+ "not_measured": [
+  "fading clause 2 (EWMA vs peak since first trade)"
+ ],
+ "preregistration": "preregistration/pulse_fade.md",
+ "rules_sha256": "b7b0c704e627c995ba7d4327fc1374fb7f0733e82e6edd0634cb30700b0c3d98",
+ "prereg_file_sha256": "3608913ff6240b457587094650c2ebb29def0b5e7b62218c6362af1b42375d90",
+ "amendments": [],
+ "last_run": "2026-12-04T05:27:08Z",
+ "data_notes": [
+  "data failures this run: ANSEM"
+ ],
+ "approval": "none - paper results are never self-approved; Overseers and the Owner decide",
+ "paper_only": true,
+ "verdict": "pending",
+ "blocked_reasons": [],
+ "days_of_paper": 0.0
+}

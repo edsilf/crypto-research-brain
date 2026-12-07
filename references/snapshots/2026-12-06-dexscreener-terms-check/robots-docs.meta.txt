@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/robots.txt
+fetch_utc=2026-12-07T00:42:45Z
+fetch_mst=2026-12-06 17:42:45 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/robots.txt
+size_download=197
+bytes=197
+sha256=c948fdfc013d4c2807aa683253321230ee463831686cee2fd0e1e3b7704262e3

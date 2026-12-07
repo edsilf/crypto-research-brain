@@ -1,0 +1,61 @@
+{
+ "kind": "second_computation",
+ "computed_at": "2026-12-03T23:46:24.721693-07:00",
+ "note": "Random-quintile p-values and PBO recomputed at the plan counts (N=10,000, CSCV S=16) on the existing item-3 outputs. Primaries were not re-selected. Holdout trades and net statistics are unchanged. This is a second look at significance only (Overseer 1).",
+ "n_draw": 10000,
+ "seed": 20261203,
+ "pbo_S": 16,
+ "previous": {
+  "n_draw": 200,
+  "pbo_S": 8
+ },
+ "J1K1": {
+  "obs_gross_excess_fit": 0.00429428433475056,
+  "obs_gross_excess_holdout": 0.005626567965186735,
+  "rand_p_fit": 0.097990200979902,
+  "rand_p_holdout": 0.11898810118988101,
+  "n_draw": 10000,
+  "sim_fit_mean": -5.092316021015177e-05,
+  "sim_holdout_mean": 9.335918905791707e-05,
+  "previous_rand_p_fit": 0.09950248756218906,
+  "previous_rand_p_holdout": 0.12437810945273632
+ },
+ "J2K2": {
+  "obs_gross_excess_fit": 0.0019834978757140723,
+  "obs_gross_excess_holdout": -0.002740484272986108,
+  "rand_p_fit": 0.2156784321567843,
+  "rand_p_holdout": 0.8306169383061693,
+  "n_draw": 10000,
+  "sim_fit_mean": 0.00013284354548792073,
+  "sim_holdout_mean": 0.00013043505519810852,
+  "previous_rand_p_fit": 0.19900497512437812,
+  "previous_rand_p_holdout": 0.8208955223880597
+ },
+ "pbo": {
+  "S16": 0.046775446775446775,
+  "S16_reason": null,
+  "S8_recomputed_check": 0.02857142857142857,
+  "S8_reason": null,
+  "previous_reported_S8": 0.02857142857142857,
+  "variants": [
+   "J1K1",
+   "J2K2",
+   "J1K1_phase0",
+   "J1K1_phase1",
+   "J1K1_phase2",
+   "J1K1_phase3",
+   "J1K1_phase4",
+   "J1K1_phase5",
+   "J2K2_phase0",
+   "J2K2_phase1",
+   "J2K2_phase2",
+   "J2K2_phase3",
+   "J2K2_phase4",
+   "J2K2_phase5",
+   "REV_J1K1",
+   "REV_J2K2"
+  ],
+  "n_variants": 16,
+  "fit_rows": 1695
+ }
+}

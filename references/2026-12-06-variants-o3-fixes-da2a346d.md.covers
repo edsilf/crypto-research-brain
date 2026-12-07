@@ -1,0 +1,41 @@
+covers: M-0011, M-0012, M-0013, M-0015, M-0017, M-0020, M-0024, M-0025, M-0035, M-0036, M-0039, M-0040, M-0041, M-0044, M-0045, M-0078, M-0082, M-0120, M-0084, M-0085, M-0089, M-0092, M-0095, M-0096, M-0098, M-0099, M-0125, M-0131, M-0136, DMA-D, RSI-D, MACD-D, DON-W, WY-D
+review: da2a346daed7846e
+errata: 2026-12-06-variants-o3-fixes-da2a346d.md
+Backtester-ready T-labels (26, one default cell per idea):
+T-label M-0011-T1: 1h bars → daily bars; 48 h time stop → no time stop (Turtle System 1, 20/10). O3's lead cell for this idea.
+T-label M-0012-T4: 1-week formation window → 3-week formation window, weekly rebalance (top-30 study; train/test Sharpe stated).
+T-label M-0013-T1: 1h bars → daily bars, short 20-day breakdown, cover above the 10-day high (no funding gate).
+T-label M-0015-T1: 1h bars → daily bars; 48 h time stop → no time stop (exit on the opposite channel).
+T-label M-0017-T1: rebalance every other Sunday → rebalance every week.
+T-label M-0020-T1: window of 128 daily closes, 10-bar forecast → window of 90 daily closes, 14-day forecast (only MEASURED survivor for this method).
+T-label M-0024-T1: 4h bars, 3×D / 30-bar time stop → 15-minute entry chart, 24 h hold (only MEASURED survivor). Needs 15-minute bars; ten-year 15-minute coverage in `raw/history10y/` is not measured here.
+T-label M-0025-T1: 4h entry → hourly entry with a daily trend filter; exit at the first negative hourly candle (only MEASURED survivor).
+T-label M-0035-T1: expiry 3×D bars, time stop 30 bars → time exit after 15 days (90 4h bars).
+T-label M-0036-T1: time stop 20 bars, expiry 3×D → time exit after 15 days (daily bars).
+T-label M-0039-T1: 1h bars, bounce window 24 hours → daily bars, bounce = close returns to the same side.
+T-label M-0040-T2: max hold 30 bars → hold cap of 8 candles (same 4h timeframe).
+T-label M-0041-T3: exit at 2 ATR / 3 ATR or 20-bar max hold → exit on a close below the 10-bar low (daily).
+T-label M-0044-T1: quiet window of 6 4h or 5 daily bars, ATR stop/target → NR7 on daily bars, hold 10 days.
+T-label M-0045-T3: ATR stop/target, max hold 30 or 20 → daily bars, exit when the close crosses below SMA(50) (fees included in the source).
+T-label M-0078-T3: underlying rule timeframe → daily bars (20-day breakdown, cover above the 10-day high).
+T-label M-0082-T1: label changes after 3 bars agree → minimum holding 168 bars of 15 minutes, 3-bar persistence, one-bar position lag (only MEASURED survivor). Needs 15-minute bars.
+T-label M-0120-T2: 200-day window, exit at t + half cycle (5 to 50 days) → 90-day window with a 14-day projection (only MEASURED survivor).
+T-label M-0084-T3: hold 21:00–23:00 UTC → hold 21:00–24:00 UTC.
+T-label M-0085-T2: enter at the Sunday 17:00 Chicago reopen, exit when the gap or the mirror is hit first → enter at the Sunday 18:00 New York reopen, time exit at next Friday 17:00 New York (source trade with costs).
+T-label M-0089-T2: fade the first 5-minute move over the team's event windows → compare the +5-minute direction with the +1-hour direction (exit at +1 hour).
+T-label M-0092-T7: next-open entry → close entry (fill timing only, 4h parent unchanged).
+T-label M-0095-T1: rank on the prior 1 or 2 weeks (J1K1 / J2K2) → rank on the last 3 weeks.
+T-label M-0096-T2: buy at the next 00:00 UTC, sell 30 days later → buy at the close of the print day, hold 30 days (the source also states 7, 90 and 180 days; this cell uses 30 days only, one default).
+T-label M-0098-T2: Monday 09:00 ET to Tuesday 09:00 ET → announcement-day return.
+T-label M-0099-T1: weekly Sunday check → daily check (against the 50-day average).
+Backtester-ready TA paper cells (4):
+TA-cell DMA-D paper cell: B1, daily EMA 9/21. Stop 2 ATR14 (S34). Exit on the first of: the stop; a close with EMA9 below EMA21, filled at the next open (S34 opposite-cross); or a +3 ATR14 take-profit (team default, not from a source; R:R 1.5). Re-entry only after a fresh cross (S34).
+TA-cell RSI-D paper cell: B2, daily RSI14. Stop 2 ATR14 (S36). Exit on the first of: the stop; a close with RSI above 70, filled at the next open (S40); or a +3 ATR14 take-profit (team default, not from a source; R:R 1.5).
+TA-cell MACD-D paper cell: B3, daily MACD 12/26/9. No source in the TA file states a stop or a profit target. Stop 2 ATR14 and take-profit 3 ATR14 are team defaults, not from a source (R:R 1.5). Exit on the first of: the stop, the 3 ATR target, or a close with MACD below the signal line, filled at the next open (S2, S41).
+TA-cell DON-W paper cell: B4, weekly 20/10. Stop 2 ATR14 on weekly bars, taken from the Turtle 2N stop (B1#36, TR-TURTLE1) and S20's 2 ATR Donchian stop, applied to weekly bars (no weekly-specific stop is stated in the TA file; the file's 'second report' 3 ATR weekly stop is not used here). Take-profit 3 ATR14 weekly is a team default, not from a source (R:R 1.5). Exit on the first of: the stop, the 3 ATR target, or the 10-week low exit.
+Dropped duplicate: M-0084-T6
+Dropped CLAIM/SIM (22): M-0084-T1, M-0084-T2, M-0086-T2, M-0092-T4, M-0019-T1, M-0019-T2, M-0019-T3, M-0020-T2, M-0020-T3, M-0020-T4, M-0024-T2, M-0025-T2, M-0026-T1, M-0026-T2, M-0026-T3, M-0035-T3, M-0065-T3, M-0065-T5, M-0082-T2, M-0082-T3, M-0082-T4, M-0120-T1
+Dropped data-lack (36): M-0086-T1, M-0086-T3, M-0086-T4, M-0086-T5, M-0086-T6, M-0078-T1, M-0013-T3, M-0094-T1, M-0094-T2, M-0094-T3, M-0094-T4, M-0093-T1, M-0093-T2, M-0093-T3, M-0093-T4, M-0093-T5, M-0097-T1, M-0097-T2, M-0097-T3, M-0100-T1, M-0100-T2, M-0100-T3, M-0100-T4, M-0100-T5, M-0101-T1, M-0101-T2, M-0101-T3, M-0101-T4, M-0051-T1, M-0051-T2, M-0051-T3, M-0065-T1, M-0065-T2, M-0065-T4, M-0074-T1, M-0074-T2
+Counts: before 156 T-labels; dropped 59; hard-trim survivors 97; ready T-label cells 26; ready TA paper cells 4; ready total 30.
+Timing variants not made: recurring-buy schedule (team day/hour grid showed ~$160 ten-year spread).
+Not queued among survivors: M-0090-T1–T6 (no listing-announcement history in the ten-year set); M-0075-T1–T4 (team scalping set already failed; intraday costs).

@@ -1,0 +1,42 @@
+{
+ "part": "structural",
+ "wall_s": 12.49023723602295,
+ "checks": [
+  {
+   "check": "structural counts written (synthetic noise only)",
+   "passed": true,
+   "by_seed": {
+    "81": {
+     "WC-1d-200-PHI-HALF": 1,
+     "WC-1d-200-PHI-FULL": 1,
+     "WC-1d-200-STRONG-HALF": 152,
+     "WC-1d-200-PV-HALF": 0,
+     "WC-1d-200-AMP-HALF": 1,
+     "WC-1d-MULTI-HALF": 0,
+     "CX-PHI-TIME-4h": 891,
+     "CX-PHI-TIME-1d": 152,
+     "CX-PHI-SWING-4h-ST": 21,
+     "CX-PHI-SWING-4h-S": 101,
+     "CX-PHI-SWING-4h-T": 238,
+     "CX-PHI-CONF-4h": 39,
+     "CX-PHI-NEST-4h": 34
+    },
+    "82": {
+     "WC-1d-200-PHI-HALF": 0,
+     "WC-1d-200-PHI-FULL": 0,
+     "WC-1d-200-STRONG-HALF": 133,
+     "WC-1d-200-PV-HALF": 0,
+     "WC-1d-200-AMP-HALF": 3,
+     "WC-1d-MULTI-HALF": 3,
+     "CX-PHI-TIME-4h": 855,
+     "CX-PHI-TIME-1d": 151,
+     "CX-PHI-SWING-4h-ST": 19,
+     "CX-PHI-SWING-4h-S": 112,
+     "CX-PHI-SWING-4h-T": 221,
+     "CX-PHI-CONF-4h": 31,
+     "CX-PHI-NEST-4h": 32
+    }
+   }
+  }
+ ]
+}

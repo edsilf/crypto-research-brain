@@ -1,0 +1,215 @@
+
+Somewhat, in our test, but with big limits. On 10 Binance perps, daily breakouts that came with high volume were followed by an average 10-day move of +9.15% across 844 cases. Breakouts on normal volume averaged +5.26% across 567 cases. The middle (median) moves were much smaller, +2.47% and +1.06%.
+We did not measure whether high-volume breakouts fail less often. For the same breakouts without the volume split, see 
+do breakouts work in crypto?
+For how often breakouts fell back and how they did over the years, see 
+Do breakouts work in crypto?
+.
+What is a breakout, and what is high volume?
+A 
+breakout
+ is when price closes above the highest price of the last 20 bars. A 
+bar
+ is a price record for a fixed span of time, here one day or four hours. We also looked at breakdowns, where price closes below the lowest price of the last 20 bars.
+Volume
+ is how much of a coin was traded in a bar. We call a breakout bar 
+high volume
+ when its volume is above 1.5 times the median volume of the previous 20 bars. The 
+median
+ is the middle value when you sort a list from lowest to highest. Volume is counted in the coin's own units, so we only compare a coin with itself.
+We used Binance 
+perps
+, which are futures contracts that never expire. The ten coins were BTC, ETH, SOL, XRP, DOGE, ADA, AVAX, LINK, BNB and TRX, from September 8, 2019 (or when each coin started) to October 19, 2026.
+Breakout on high volume vs normal volume: average move 10 days later
+Illustration with made-up candles. Two daily candle charts each show a horizontal line at the 20-bar high and a breakout bar that closes above it, with volume bars below. The first breakout has a tall volume bar above the 1.5 times median line; the second has a short one. Measured on 10 Binance perps, daily breakouts on high volume averaged +9.15% over the next 10 days (844 cases) versus +5.26% on normal volume (567 cases). Past cases, not a forecast.
+ILLUSTRATION / BREAKOUT AND VOLUME
++9.15% vs +5.26%
+Average move 10 days after a daily
+breakout, by volume (10 Binance perps).
+844 vs 567 cases. A few huge runs
+lift the averages.
+High volume: avg +9.15%, 844 cases
+20-bar high
+breakout
+1.5x median volume
+high volume
+Normal volume: avg +5.26%, 567 cases
+20-bar high
+breakout
+1.5x median volume
+normal volume
+Illustration: candles and volumes are made up.
+The averages above are measured.
+Source: Binance USDT perp daily bars,
+Comparand archive. Sept 2019 to Oct 2026.
+comparand.xyz
+Breakout on high volume vs normal volume: average move 10 days later
+How often did daily breakouts fail fast?
+We call a breakout a 
+false break
+ when price closes back across the old level within the next 3 bars.
+How often did daily breakouts fail fast?
+Bar size
+Direction
+Breakouts
+False breaks
+Daily
+Up
+1,411
+39.83%
+Daily
+Down
+784
+48.60%
+4-hour
+Up
+7,462
+43.81%
+4-hour
+Down
+5,391
+47.88%
+Roughly four of every ten daily up breakouts gave back the old high within three days. Down breakouts failed even more often.
+Did high volume help after a breakout?
+For daily up breakouts, the answer in our sample is yes on average, and weaker in the middle. We looked at the price move over the next 10 daily bars, counted from the breakout close.
+Did high volume help after a breakout?
+Daily up breakouts, all 10 coins
+Breakouts
+Average 10-day move
+Median 10-day move
+High volume
+844
++9.15%
++2.47%
+Normal volume
+567
++5.26%
++1.06%
+Both groups overlap in time: one strong trend can give many breakouts in a row. So we repeated the test with breakouts spaced out, skipping new breakouts while an earlier 10-day window was still open. The gap stayed:
+High volume, spaced out: 337 breakouts, average +8.31%.
+Normal volume, spaced out: 257 breakouts, average +3.58%.
+The averages sit far above the medians. A few huge runs pull an average up. That is why we show both.
+Does the result hold for every coin?
+Not for every coin. Here are the daily up breakouts for each coin, 10 bars later.
+Does the result hold for every coin?
+Coin
+High volume: cases, average, median
+Normal volume: cases, average, median
+BTC
+75, +4.38%, +2.48%
+88, +2.38%, +1.64%
+ETH
+84, +8.15%, +6.03%
+91, +3.60%, +1.41%
+SOL
+74, +8.72%, +3.94%
+74, +10.18%, +3.33%
+XRP
+85, +14.75%, +2.99%
+22, +10.32%, +2.33%
+DOGE
+76, +15.51%, +0.73%
+10, +3.38%, −1.35%
+ADA
+97, +9.38%, +4.92%
+32, +3.02%, −2.40%
+AVAX
+70, +18.45%, +6.21%
+50, +13.85%, −4.04%
+LINK
+90, +3.67%, +2.21%
+65, −0.10%, −3.56%
+BNB
+100, +9.91%, +1.80%
+60, +7.83%, +5.01%
+TRX
+93, +1.12%, +0.29%
+75, +2.40%, +1.57%
+High volume had the higher average in 8 of 10 coins and the higher median in 8 of 10. SOL and TRX went the other way on the average. BNB and TRX went the other way on the median. Some cells are small: DOGE had only 10 normal-volume cases.
+How often was price simply higher 10 days later? For BTC, 69.33% of high-volume breakouts were higher, against 53.41% of normal-volume ones and 54.11% of all days. But for BNB, TRX and XRP, the normal-volume group was higher more often.
+Volume was also not equally rare. High volume made up 46.01% of BTC's daily breakouts but 88.37% of DOGE's. When almost every breakout counts as "high volume", the label tells you very little.
+What about 4-hour breakouts?
+The 4-hour result is weaker. Across the spaced-out 4-hour up breakouts (3,407 of them), the average move 10 bars later was +0.77%. But the median was −0.19%, and only 47.67% of those cases were higher. We do not read this as 4-hour breakouts usually continuing.
+By coin, high-volume 4-hour breakouts had the higher average in 9 of 10 coins, but the higher median in only 6 of 10. Any effect is small next to the noise. Our guide to 
+1-hour, 4-hour and daily charts
+ shows why shorter bars are noisier.
+Did the pattern last through the years?
+It faded. For daily up breakouts, spaced out, with no volume split:
+Did the pattern last through the years?
+Period
+Breakouts
+Average 10-day move after
+Average 10-day move, all days
+2019 to 2022
+250
++10.67%
++3.93%
+2023 to 2026
+344
++3.06%
++1.40%
+The breakout average was above the all-days average in both periods, but the gap shrank a lot. The early years also include big trend phases, such as DOGE in early 2021.
+As a hypothetical, take a plain follow rule: a long entered at the breakout close and closed after 10 bars, with a 0.05% fee on each side. Over the 594 spaced-out daily up breakouts, it averaged +6.16% after fees. The same idea on down breakouts, a short, lost −1.13% on average after fees. The up-side result has a catch: the median was +1.53%, and without DOGE the average fell to +5.43%. Funding payments between perp traders are not included. This describes past cases only.
+For more on why a good-looking past rule can fail, see our test of 
+1,000 random trading rules
+.
+What does this data not show?
+Failure by volume.
+ We counted false breaks overall, not split into high and normal volume. We cannot say whether high volume made a breakout less likely to fail.
+Cause.
+ High volume and bigger moves can both come from news or a strong trend. We did not test why.
+Independent cases.
+ Coins often break out together. The 594 spaced-out daily breakouts fell on only 383 different days, so there are fewer separate tests than the counts suggest. See 
+our 1,000 random rules test
+.
+The future.
+ Strong trend years help breakout-style rules in this sample.
+Try this in Comparand
+With Comparand connected to your AI app, you can rebuild the idea on any coin:
+"Get daily bars for Binance DOGEUSDT from January 1 to May 31, 2021, with volume. List each day that closed above the 20-day high and compare its volume with the median of the 20 days before." The tool is 
+venue_bars
+. It returns open, high, low, close and volume for completed bars, and it is free on every key.
+"Pull the trades for Binance DOGEUSDT for the 24 hours around one breakout day, and tell me how many trades there were." The tool is 
+venue_trades
+. It returns trades for up to 24 hours on exchanges that publish them, and it is free. Not every exchange has trades, so your agent may need to check first.
+Your agent does the math on the bars. The tools do not return a breakout report. You can also 
+try it free
+, read the 
+tool docs
+, or see 
+pricing
+.
+The short version
+On 10 Binance perps, daily breakouts on high volume averaged +9.15% over the next 10 days (844 cases) versus +5.26% (567) on normal volume.
+The medians were only +2.47% and +1.06%, and the gap held in 8 of 10 coins.
+39.83% of daily up breakouts closed back below the old high within 3 days; we did not split that by volume.
+The averages were much smaller after 2022 (+3.06% versus +10.67%), and 4-hour breakouts showed little.
+Past cases, not a forecast, and not a trading rule.
+Questions people ask
+Does high volume confirm a crypto breakout?
+Somewhat, in our test. Daily breakouts on high volume had an average 10-day move of +9.15% (844 cases) versus +5.26% (567 cases) on normal volume, on 10 Binance perps. The middle moves were +2.47% and +1.06%, so a few huge runs lifted the averages. It is a past result, not a forecast.
+How often does a crypto breakout fail?
+In our test a daily breakout closed back below the old high within 3 days 39.83% of the time (1,411 breakouts). On 4-hour bars it was 43.81% (7,462 breakouts). We did not split these failure rates by volume.
+What counts as high volume in this test?
+The breakout bar's volume had to be above 1.5 times the middle volume of the previous 20 bars, measured in the coin's own units and compared only within that coin.
+Do these results give a trading rule that works?
+No. The cases overlap, a few huge runs (early 2021 DOGE, for example) lift the averages, and the gains were much smaller after 2022. These are past cases, not a forecast.
+Read next
+Patterns
+Do breakouts work in crypto? 20-day highs tested
+Patterns
+Best timeframe for crypto? 1-hour vs 4-hour vs daily data
+Patterns
+Overfitting in trading backtests: we tested 1,000 random rules
+How we got these numbers
+We used daily and 4-hour bars for ten Binance USDT perps, with 24,171 daily bars and 145,002 four-hour bars. We built 4-hour bars from hourly bars and used one only when all four hours were present. An up breakout is a close above the highest high of the previous 20 bars, and the 21-bar span had to be unbroken. We measured price moves 5, 10 and 20 bars after the breakout close and compared them with all bars of the same coin and bar size. The high-volume split uses raw, overlapping events; we also repeated it with spaced-out events. Fee examples use 0.05% per side. Perp funding, order books and slippage are not included.
+Past cases by coin
+BTC
+ETH
+SOL
+XRP
+DOGE
+HYPE
+BNB
+LINK
+All coins

@@ -1,0 +1,6 @@
+# Note: why COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md is named 2340 though it was written at 23:33
+- Written 2026-12-04T06:54:00Z UTC (2026-12-03 23:54 MST); chmod 444; sha256 logged in backtests/PREREG-LOG.md. This note does not edit or rename the amendment file (that file stays immutable).
+- The file is `backtests/COST-RULE-2026-12-03-2340-DEX-MEASURED-COMPONENTS-AMENDMENT.md` (sha256 d8f115a3bbe94fe7dc3b8ef4936b04af70be8d536f0c0ddb679af1d298b5e10c).
+- Its body and the PREREG-LOG.md row (authoritative) say it was written 2026-12-03 23:33 MST (logged UTC 2026-12-04T06:33:23Z). The "2340" in the file name is not a second event and not a 23:40 MST document.
+- Cause: a labelling error by the paper-fleet Backtester. The slug "2340" was chosen as a rough late-evening tag after the 23:26 MST Kraken-primary amendment, before the file was actually written. The write landed at 23:33 MST on the box clock, and that is the time that was logged. The suffix was not corrected, because hashed files are not renamed.
+- Use the sha256 and the PREREG-LOG timestamp, not the "2340" suffix, to identify the document. The Crypto Researcher's COMMON amendment (20261203-2348) asked for this explanation (Overseer 1 C16 hygiene).

@@ -1,0 +1,2 @@
+book,strategy,row,block,coin,side,entry_t,exit_t,entry_utc,exit_utc,entry_px,exit_px,notional,eq_entry,gross_usd,cost_usd,net_usd,gross_ret,net_ret,gross_ret_on_eq,net_ret_on_eq,reason,scored,asset,entry_mst
+C3,C3,GROSS,B,SOL,long,1704128400,1796367600,2024-01-01 17:00 UTC,2026-12-04 07:00 UTC,106.67,67.62,1000.0,1000.0,-366.0823099278148,0.0,-366.0823099278148,-0.36608230992781476,-0.36608230992781476,-0.36608230992781476,-0.36608230992781476,end_sale,True,SOL,2024-01-01 10:00 MST

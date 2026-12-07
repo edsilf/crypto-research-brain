@@ -1,0 +1,7 @@
+fetched_at: 2026-12-04 12:25:53 MST (America/Denver)
+requested_url: https://www.kraken.com/pro/fees
+http: 200
+bytes: 2619819
+sha256: 5efa6d1d377df3018863322addc42438ea1d85987fdc3af1327cae47d3c11bf3
+tool: curl, keyless GET, no sign-in
+note: Official Kraken Pro fee schedule page. Used for the fee-sensitivity quote in the buy-and-hold / fee note pass. JSON-LD on the page includes: "Spot fees, Tier 1","value":"0.40% maker, 0.80% taker"

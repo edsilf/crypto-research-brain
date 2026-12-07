@@ -1,0 +1,67 @@
+[
+ {
+  "name": "V1 window start 2017-01-01 00:00 MST = 07:00 UTC",
+  "ok": true,
+  "detail": "2017-01-01T07:00:00+00:00"
+ },
+ {
+  "name": "V1 70% of capped span = 2024-01-01 16:36 UTC; nearest hour = SPLIT 2024-01-01 17:00 UTC (10:00 MST)",
+  "ok": true,
+  "detail": "70%=2024-01-01 16:36:00+00:00 split=2024-01-01 17:00:00+00:00"
+ },
+ {
+  "name": "V1 END_EXCL 2026-12-04 07:00 UTC (end of Denver day 2026-12-03); block_bounds",
+  "ok": true,
+  "detail": "(1704128400, 1796367600)"
+ },
+ {
+  "name": "V1 mask at 17:00 UTC split, 1h bars: close<split -> A, close>=split -> B, none lost",
+  "ok": true,
+  "detail": "last A close=2024-01-01 16:00:00+00:00 first B close=2024-01-01 17:00:00+00:00"
+ },
+ {
+  "name": "V1 mask at 17:00 UTC split, 4h bars: close<split -> A, close>=split -> B, none lost",
+  "ok": true,
+  "detail": "last A close=2024-01-01 16:00:00+00:00 first B close=2024-01-01 20:00:00+00:00"
+ },
+ {
+  "name": "V1 mask at 17:00 UTC split, 1d bars: close<split -> A, close>=split -> B, none lost",
+  "ok": true,
+  "detail": "last A close=2024-01-01 00:00:00+00:00 first B close=2024-01-02 00:00:00+00:00"
+ },
+ {
+  "name": "V1 full-range 1h mask disjoint and complete",
+  "ok": true,
+  "detail": "|A|=61353 h (2556.38 d) |B|=25623 h (1067.62 d)"
+ },
+ {
+  "name": "V2 W placebo: 100,000 draws, none in [phi*0.97/1.03, phi*1.03/0.97]; none flags ratio 1.60",
+  "ok": true,
+  "detail": "band=[1.52378,1.71812] in band=0 min=1.3000 max=2.0000"
+ },
+ {
+  "name": "V3 F per-segment zigzag == locked f_setups on gap-free data (4h, 1d, 2 coins)",
+  "ok": true,
+  "detail": "identical leg lists"
+ },
+ {
+  "name": "V3 F legs never span a 400-day gap (4h); locked version spans it 1 time(s)",
+  "ok": true,
+  "detail": "legs=372 spanning=0; locked spanning=1"
+ },
+ {
+  "name": "V3 F legs never span a 400-day gap (1d); locked version spans it 1 time(s)",
+  "ok": true,
+  "detail": "legs=432 spanning=0; locked spanning=1"
+ },
+ {
+  "name": "V3b crafted gap: locked zigzag joins pre-gap low to post-gap high; Amendment-4 per-segment zigzag does not",
+  "ok": true,
+  "detail": "locked legs=1 spanning=1 (A=[np.float64(49.86)]); v4 legs=0 spanning=0"
+ },
+ {
+  "name": "V4 slices: 2022-01-01 00:00 MST and 2026-01-01 00:00 MST boundaries (>=)",
+  "ok": true,
+  "detail": "{'full': {'n': 5, 'mean': 0.3}, '2022_2027': {'n': 4, 'mean': 0.35}, '2026_only': {'n': 2, 'mean': 0.45}}"
+ }
+]

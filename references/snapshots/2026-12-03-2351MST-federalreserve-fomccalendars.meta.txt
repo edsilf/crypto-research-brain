@@ -1,0 +1,22 @@
+fetched_at: 2026-12-03 23:51 MST (America/Denver)
+requested_url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+http_code: 200
+bytes: 166359
+sha256: 71777e53ed5b1681a8ab231baeb2f91cfff4bc48f4ca266b3fc960e9bb3da885
+last-modified_header: Wed, 18 Nov 2026 19:00:32 GMT
+user_agent: paper-fleet/1.0 (research, read-only)
+purpose: verify Dec 9 2026 FOMC statement time for paper-fleet/macro_calendar.csv and 2026-12-03-macro-fomc-cpi-nfp/data/events.csv
+note: Set-Cookie headers omitted from this meta file.
+
+HTTP/2 200 
+date: Fri, 04 Dec 2026 06:51:54 GMT
+content-type: text/html
+cf-ray: a648e2a469363943-IAD
+cf-cache-status: HIT
+accept-ranges: bytes
+age: 1
+last-modified: Wed, 18 Nov 2026 19:00:32 GMT
+server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+

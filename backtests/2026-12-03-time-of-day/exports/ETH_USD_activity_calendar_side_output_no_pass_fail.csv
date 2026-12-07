@@ -1,0 +1,6 @@
+sample,bars,peak volume hour (NY),peak volume hour (UTC),peak/trough volume
+all,69456,10:00 ET,14:00 UTC,2.54
+winter(Dec-Feb),16656,11:00 ET,16:00 UTC,2.59
+summer(Jun-Aug),17664,10:00 ET,14:00 UTC,2.45
+pre 2024-01-11,44064,10:00 ET,16:00 UTC,2.27
+post 2024-01-11,25392,10:00 ET,14:00 UTC,3.41

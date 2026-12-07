@@ -1,0 +1,18 @@
+# byte-identical copies (source path -> copy), sha256 must match the source at copy time 2026-12-05 MST
+9c84afd90f7d3d0604039911f1010c357426b541cf6464b1e8d3c9b2dc60bf7c  r2/common_v2.py  <- round2-2026-12/code/common_v2.py  src 9c84afd90f7d3d0604039911f1010c357426b541cf6464b1e8d3c9b2dc60bf7c
+55b024dda508c91eb4c26699d9269bf3050e3567c7eb58db414780b79aac252e  r2/controls.py  <- round2-2026-12/code/controls.py  src 55b024dda508c91eb4c26699d9269bf3050e3567c7eb58db414780b79aac252e
+e87ba33f27ba5962aefe21dfacda653c4e293cca27b06892aadb166e2f03914e  r2/engine.py  <- round2-2026-12/code/engine.py  src e87ba33f27ba5962aefe21dfacda653c4e293cca27b06892aadb166e2f03914e
+3810597e9766392d48e9b5f3095ec352a30716749836e571b5af874af3297215  r2/pipeline.py  <- round2-2026-12/code/pipeline.py  src 3810597e9766392d48e9b5f3095ec352a30716749836e571b5af874af3297215
+2f538c7c24e76220f4ad2cc2d845b096641241ec7cc67fa7329666666566baa0  r2/round2_v4.py  <- round2-2026-12/code/round2_v4.py  src 2f538c7c24e76220f4ad2cc2d845b096641241ec7cc67fa7329666666566baa0
+0fce18b7e27b3b75e76f442daa95b710ebdf91e9029a74077cebbd400c631dba  r2/signals.py  <- round2-2026-12/code/signals.py  src 0fce18b7e27b3b75e76f442daa95b710ebdf91e9029a74077cebbd400c631dba
+8b8c6efe1fa9a31b7a2c6d30df517733043e1eedbfe293e74af0aa0a1bb41031  r2/stats.py  <- round2-2026-12/code/stats.py  src 8b8c6efe1fa9a31b7a2c6d30df517733043e1eedbfe293e74af0aa0a1bb41031
+db83675e2241981c3e66634fc62dcb72b989bcde86a4008b789aec5ce773a02c  r2/synthetic.py  <- round2-2026-12/code/synthetic.py  src db83675e2241981c3e66634fc62dcb72b989bcde86a4008b789aec5ce773a02c
+929ae98065ba43b9aa399bdcc0f0db590ec40953d42a4c358e887f4e9be66825  r2/variants.py  <- round2-2026-12/code/variants.py  src 929ae98065ba43b9aa399bdcc0f0db590ec40953d42a4c358e887f4e9be66825
+8c0fe87667ff99015fbf2181ba09e8f5b0dc5f0ce3d89f86d3456eb9948c2620  fm/fm_engine.py  <- 2026-12-04-four-mood/code/fm_engine.py  src 8c0fe87667ff99015fbf2181ba09e8f5b0dc5f0ce3d89f86d3456eb9948c2620
+d25eee8781d07547740b2ce739d79a55dcb8c5f56bbc3202aed5cac028a2d37f  fm/fm_params.py  <- 2026-12-04-four-mood/code/fm_params.py  src d25eee8781d07547740b2ce739d79a55dcb8c5f56bbc3202aed5cac028a2d37f
+35363e0e1c2ed59b99f460ca54d614f90f04e004e8fb622d6927ca1bb05bc508  fm/fm_regime.py  <- 2026-12-04-four-mood/code/fm_regime.py  src 35363e0e1c2ed59b99f460ca54d614f90f04e004e8fb622d6927ca1bb05bc508
+26bdd8e086b6a46d5344e2ebaa667713900fc5a293eac21b119c858a02bdb7e6  fm/fm_s1s2.py  <- 2026-12-04-four-mood/code/fm_s1s2.py  src 26bdd8e086b6a46d5344e2ebaa667713900fc5a293eac21b119c858a02bdb7e6
+e638c1e0b666dc791b9a8605a40d10850e650aa221954ffe502eb30276e19f7f  fm/killswitch.py  <- 2026-12-04-four-mood/code/killswitch.py  src e638c1e0b666dc791b9a8605a40d10850e650aa221954ffe502eb30276e19f7f
+355ae3fb7b4768316464be4804f3974a8d436e7ce3c7f728afbffa69d0661657  lb/lookback.py  <- lookback-2026/lookback.py
+253f6f8480b5c78d02e94819edd9ad9cce7256e3faf666fbbc7407c8e426a43e  lb/run_fa.py  <- lookback-2026/fee-aware/run_fa.py
+7ac89c5f7e009dfb54007100be0724ea27f72b13ee058834726cc4c4d9f740be  lb/fetch_data.py  <- lookback-2026/fetch_data.py

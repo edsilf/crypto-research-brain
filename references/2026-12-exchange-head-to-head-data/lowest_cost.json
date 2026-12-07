@@ -1,0 +1,1666 @@
+{
+ "BTC|one-time|25": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.106",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.106",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.424",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8208",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9104",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "BTC|one-time|100": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.424",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.424",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.424",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8207",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9102",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "BTC|one-time|500": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "2.12",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "2.12",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.424",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8207",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9102",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "BTC|one-time|1000": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "4.24",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "4.24",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.424",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8207",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9102",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "BTC|one-time|5000": {
+  "overall": [
+   "Cash App market buy",
+   "0.0",
+   "0.0",
+   "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "21.2",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Cash App market buy",
+    "0.0",
+    "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+   ],
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.424",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8207",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9102",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ]
+  ],
+  "lower_bounds_below_lowest": [],
+  "cheapest_manual_monthly": null
+ },
+ "BTC|one-time|10000": {
+  "overall": [
+   "Cash App market buy",
+   "0.0",
+   "0.0",
+   "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "42.4",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Cash App market buy",
+    "0.0",
+    "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+   ],
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.424",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8207",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9102",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ]
+  ],
+  "lower_bounds_below_lowest": [],
+  "cheapest_manual_monthly": null
+ },
+ "BTC|recurring|25": {
+  "overall": [
+   "Cash App Auto Buy",
+   "0.0",
+   "0.0",
+   "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+  ],
+  "jurisdiction_official_evidence": [
+   "Strike buy / recurring",
+   "0.0525",
+   "0.21",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Cash App Auto Buy",
+    "0.0",
+    "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+   ],
+   [
+    "Strike buy / recurring",
+    "0.21",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "BTC|recurring|100": {
+  "overall": [
+   "Cash App Auto Buy",
+   "0.0",
+   "0.0",
+   "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+  ],
+  "jurisdiction_official_evidence": [
+   "Strike buy / recurring",
+   "0.21",
+   "0.21",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Cash App Auto Buy",
+    "0.0",
+    "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+   ],
+   [
+    "Strike buy / recurring",
+    "0.21",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "BTC|recurring|500": {
+  "overall": [
+   "Cash App Auto Buy",
+   "0.0",
+   "0.0",
+   "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+  ],
+  "jurisdiction_official_evidence": [
+   "Strike buy / recurring",
+   "1.05",
+   "0.21",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Cash App Auto Buy",
+    "0.0",
+    "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+   ],
+   [
+    "Strike buy / recurring",
+    "0.21",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Coinbase Coinbase One Basic ($4.99/mo) recurring",
+    "1.498",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ]
+  ],
+  "lower_bounds_below_lowest": [],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "BTC|recurring|1000": {
+  "overall": [
+   "Cash App Auto Buy",
+   "0.0",
+   "0.0",
+   "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+  ],
+  "jurisdiction_official_evidence": [
+   "Strike buy / recurring",
+   "2.1",
+   "0.21",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Cash App Auto Buy",
+    "0.0",
+    "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+   ],
+   [
+    "Strike buy / recurring",
+    "0.21",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.6",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.969",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "BTC|recurring|5000": {
+  "overall": [
+   "Cash App Auto Buy",
+   "0.0",
+   "0.0",
+   "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+  ],
+  "jurisdiction_official_evidence": [
+   "Strike buy / recurring",
+   "10.5",
+   "0.21",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Cash App Auto Buy",
+    "0.0",
+    "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+   ],
+   [
+    "Strike buy / recurring",
+    "0.21",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.35",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.5698",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.424",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "BTC|recurring|10000": {
+  "overall": [
+   "Cash App Auto Buy",
+   "0.0",
+   "0.0",
+   "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+  ],
+  "jurisdiction_official_evidence": [
+   "Strike buy / recurring",
+   "21.0",
+   "0.21",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Cash App Auto Buy",
+    "0.0",
+    "TERMS-ANY-US-RESIDENT; NO-STATE-LIST"
+   ],
+   [
+    "Strike buy / recurring",
+    "0.21",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.5199",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [],
+  "cheapest_manual_monthly": [
+   "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+   "0.4007",
+   "CATALOG-REUSED (fees study)"
+  ]
+ },
+ "ETH|one-time|25": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.1028",
+   "0.4112",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.1028",
+   "0.4112",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.4112",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8196",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9112",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "ETH|one-time|100": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.411",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.411",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.411",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8197",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9114",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "ETH|one-time|500": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "2.055",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "2.055",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.411",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8197",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9114",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "ETH|one-time|1000": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "4.11",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "4.11",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.411",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8197",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9114",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "ETH|one-time|5000": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "20.55",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "20.55",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.411",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8197",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9114",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "ETH|one-time|10000": {
+  "overall": [
+   "Bitstamp Bitstamp USA (taker)",
+   "41.1",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Bitstamp Bitstamp USA (taker)",
+   "41.1",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Bitstamp Bitstamp USA (taker)",
+    "0.411",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+    "0.8197",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase Advanced (taker, Intro one-time; steady tier recurring)",
+    "0.9114",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "ETH|recurring|25": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "0.24",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "0.24",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "6.46",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Coinbase Coinbase One Basic ($4.99/mo) recurring",
+    "20.46",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.4112",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "ETH|recurring|100": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "0.96",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "0.96",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "3.49",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Coinbase Coinbase One Basic ($4.99/mo) recurring",
+    "5.49",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "ETH|recurring|500": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "4.8",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "4.8",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Coinbase Coinbase One Basic ($4.99/mo) recurring",
+    "1.498",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "2.468",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "ETH|recurring|1000": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "9.6",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "9.6",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.6",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.969",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "ETH|recurring|5000": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "48.0",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "48.0",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.35",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.5698",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": [
+   "Bitstamp Bitstamp USA (taker)",
+   "0.411",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ]
+ },
+ "ETH|recurring|10000": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "96.0",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "96.0",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.5199",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": [
+   "Kraken Pro (taker, T1 one-time; steady tier recurring)",
+   "0.3997",
+   "CATALOG-REUSED (fees study)"
+  ]
+ },
+ "SOL|one-time|25": {
+  "overall": [
+   "Schwab Schwab Crypto",
+   "0.1875",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Schwab Schwab Crypto",
+   "0.1875",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Webull buy (spread)",
+    "1.0",
+    "MIXED-OFFICIAL-SIGNALS"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|one-time|100": {
+  "overall": [
+   "Schwab Schwab Crypto",
+   "0.75",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Schwab Schwab Crypto",
+   "0.75",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Webull buy (spread)",
+    "1.0",
+    "MIXED-OFFICIAL-SIGNALS"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|one-time|500": {
+  "overall": [
+   "Schwab Schwab Crypto",
+   "3.75",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Schwab Schwab Crypto",
+   "3.75",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Webull buy (spread)",
+    "1.0",
+    "MIXED-OFFICIAL-SIGNALS"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|one-time|1000": {
+  "overall": [
+   "Schwab Schwab Crypto",
+   "7.5",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Schwab Schwab Crypto",
+   "7.5",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Webull buy (spread)",
+    "1.0",
+    "MIXED-OFFICIAL-SIGNALS"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|one-time|5000": {
+  "overall": [
+   "Schwab Schwab Crypto",
+   "37.5",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Schwab Schwab Crypto",
+   "37.5",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Webull buy (spread)",
+    "1.0",
+    "MIXED-OFFICIAL-SIGNALS"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|one-time|10000": {
+  "overall": [
+   "Schwab Schwab Crypto",
+   "75.0",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "jurisdiction_official_evidence": [
+   "Schwab Schwab Crypto",
+   "75.0",
+   "0.75",
+   "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+  ],
+  "top5": [
+   [
+    "Schwab Schwab Crypto",
+    "0.75",
+    "OFFICIAL-EXCLUSION-LIST-OMITS-jurisdiction"
+   ],
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Webull buy (spread)",
+    "1.0",
+    "MIXED-OFFICIAL-SIGNALS"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|recurring|25": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "0.24",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "0.24",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "6.46",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Coinbase Coinbase One Basic ($4.99/mo) recurring",
+    "20.46",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)",
+   "Kraken Pro (taker, T1 one-time; steady tier recurring) 0.80% (lower bound)",
+   "Coinbase Advanced (taker, Intro one-time; steady tier recurring) 0.90% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|recurring|100": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "0.96",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "0.96",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "3.49",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Coinbase Coinbase One Basic ($4.99/mo) recurring",
+    "5.49",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)",
+   "Kraken Pro (taker, T1 one-time; steady tier recurring) 0.80% (lower bound)",
+   "Coinbase Advanced (taker, Intro one-time; steady tier recurring) 0.90% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|recurring|500": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "4.8",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "4.8",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Coinbase Coinbase One Basic ($4.99/mo) recurring",
+    "1.498",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "SoFi buy / recurring",
+    "2.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "2.468",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)",
+   "Kraken Pro (taker, T1 one-time; steady tier recurring) 0.80% (lower bound)",
+   "Coinbase Advanced (taker, Intro one-time; steady tier recurring) 0.90% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|recurring|1000": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "9.6",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "9.6",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.6",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.969",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)",
+   "Kraken Pro (taker, T1 one-time; steady tier recurring) 0.80% (lower bound)",
+   "Coinbase Advanced (taker, Intro one-time; steady tier recurring) 0.90% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|recurring|5000": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "48.0",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "48.0",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.35",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.5698",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)",
+   "Kraken Pro (taker, T1 one-time; steady tier recurring) 0.60% (lower bound)",
+   "Coinbase Advanced (taker, Intro one-time; steady tier recurring) 0.90% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ },
+ "SOL|recurring|10000": {
+  "overall": [
+   "Robinhood app (spread only)",
+   "96.0",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "jurisdiction_official_evidence": [
+   "Robinhood app (spread only)",
+   "96.0",
+   "0.96",
+   "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+  ],
+  "top5": [
+   [
+    "Robinhood app (spread only)",
+    "0.96",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "SoFi buy / recurring",
+    "1.0",
+    "OFFICIAL-NAMES-jurisdiction-OR-ALL-STATES"
+   ],
+   [
+    "Kraken Kraken+ ($4.99/mo) recurring",
+    "1.5199",
+    "CATALOG-REUSED (fees study)"
+   ],
+   [
+    "Coinbase simple buy / recurring (claims)",
+    "1.99",
+    "NO-OFFICIAL-STATE-LIST; ACCOUNT-STATUS-PER-OWNER"
+   ],
+   [
+    "Kraken app Instant Buy / Recurring",
+    "2.47",
+    "CATALOG-REUSED (fees study)"
+   ]
+  ],
+  "lower_bounds_below_lowest": [
+   "OKX US spot (taker) 0.35% (lower bound)",
+   "Kraken Pro (taker, T1 one-time; steady tier recurring) 0.38% (lower bound)",
+   "Coinbase Advanced (taker, Intro one-time; steady tier recurring) 0.75% (lower bound)"
+  ],
+  "cheapest_manual_monthly": null
+ }
+}

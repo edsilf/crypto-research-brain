@@ -1,0 +1,77 @@
+Crypto Markets | Kalshi Help Center
+Skip to main content
+API Docs
+Search
+⌘
+K
+Getting Started
+Perpetual Futures
+Account & Security
+Deposits & Withdrawals
+Trading
+Markets
+Portfolio & Tools
+Taxes & Documents
+Programs & Promotions
+API & Developers
+Support
+Kalshi Social
+All Collections
+Markets
+Popular Markets
+Crypto Markets
+Crypto Markets
+October 9, 2026
+Copy for LLM
+How do crypto markets work?
+Kalshi offers a variety of crypto markets, including contracts based on the price of cryptocurrencies such as Bitcoin and Ethereum: whether the price will be above or below a level, which range it will land in, how it will move over 15 minutes, how high or low it will go over a period, and more. Most crypto price markets settle on a CF Benchmarks index. Some crypto markets, such as those on blockchain events or token launches, settle on other sources named in their rules.
+What is CF Benchmarks?
+CF Benchmarks is a digital asset index provider authorized and regulated by the UK Financial Conduct Authority (FCA) as a benchmark administrator. Its indices are used in regulated financial products, including cryptocurrency futures listed by CME Group and several U.S.-listed spot bitcoin and ether exchange-traded funds. You can learn more about CF Benchmarks 
+here
+.
+What are CF Benchmarks indexes?
+CF Benchmarks publishes real-time indexes of cryptocurrency spot prices in U.S. dollars, each calculated from data from multiple exchanges. The rules for each of these markets name the specific index it settles on, for example the CF Bitcoin Real-Time Index (BRTI).
+Why does Kalshi use CF Benchmarks indexes?
+Kalshi uses CF Benchmarks indexes because they combine data from multiple exchanges rather than relying on a single exchange's price. A market that settles on an average over a full minute is also generally less affected by a brief spike or dip than one settled on a price at a single moment.
+How is the expiration value determined for crypto contracts?
+Not all crypto price data is the same, so a price on a single exchange or chart app can differ from the value a market settles on. For most crypto price markets, the expiration value is based on a simple average of the CF Benchmarks index over the 60 seconds before the time named in the market's rules.
+Other market types work differently. For example, a 15-minute market compares the average from the minute before it closes with the average from the minute before it opened, and a market on how high or low a price will go over a period is based on averages taken throughout that period rather than a single price.
+Each market's rules and the full contract terms linked from the market page govern how that market settles. If anything in this article differs from them, the market's rules and contract terms control.
+​
+Example of a Bitcoin hourly market page. Prices and the current value update in real time; markets like this one settle on the price method indicated in their rules, not the value shown at any single moment.
+Accessing CF Benchmarks data
+CF Benchmarks index data is available through Kalshi's API as a direct pass-through: requests are forwarded to CF Benchmarks, and the index values are returned unchanged. Values retrieved after a market expires may reflect later revisions by CF Benchmarks, and the market's contract terms address how revisions are treated. To access the data or learn more, see 
+the CF Benchmarks section of our API documentation
+.
+Did this answer your question?
+Disappointed Reaction
+Neutral Reaction
+Smiley Reaction
+Related Articles
+Weather Markets
+What are Perpetual Futures?
+BTC Perpetual Futures — Contract Specifications
+How Funding Works
+Protected Player Markets
+On this page
+How do crypto markets work?
+What is CF Benchmarks?
+What are CF Benchmarks indexes?
+Why does Kalshi use CF Benchmarks indexes?
+How is the expiration value determined for crypto contracts?
+Accessing CF Benchmarks data
+Trade what's next.
+Company
+Markets
+About
+Blog
+Careers
+Legal and trust
+Fee schedule
+Regulatory
+Policy Center
+Privacy Policy
+Trust Center
+© 2026 Kalshi Inc. · All rights reserved
+​
+​​​​​Trading on Kalshi involves risk and may not be appropriate for all. Members risk losing their cost to enter any transaction, including fees. You should carefully consider whether trading on Kalshi is appropriate for you in light of your investment experience and financial resources. Any trading decisions you make are solely your responsibility and at your own risk. Information is provided for convenience only on an "AS IS" basis. Past performance is not necessarily indicative of future results. Kalshi is subject to U.S. regulatory oversight by the CFTC.

@@ -1,0 +1,11 @@
+lookback.py sha256 original: 355ae3fb7b4768316464be4804f3974a8d436e7ce3c7f728afbffa69d0661657  snapshot copy: 355ae3fb7b4768316464be4804f3974a8d436e7ce3c7f728afbffa69d0661657 identical: True
+S1 signal parity: round-2 variants.s1_entry_list vs lookback.s1_signals() on <brain-root>/backtests/round2-2026-12/data-snapshot-10y
+coins compared: 27; reference signals: 69831; round-2 signals: 69831; matched on (coin, time): 69831; max relative ATR difference on matched: 5.367e-16
+DIFFERENCES (every one listed, none hidden): 0
+window old five-year train 2022-01-01..2025-06-30: reference=34412 round2=34412 differences=0
+window old holdout 2025-07-01..2026-12-03: reference=18474 round2=18474 differences=0
+window Amendment-3 Block A (before 2024-01-01), within this snapshot: reference=32768 round2=32768 differences=0
+window Amendment-3 Block B (from 2024-01-01): reference=37063 round2=37063 differences=0
+window whole snapshot: reference=69831 round2=69831 differences=0
+earlier five-year S1 executed trades (S1_combined_pf_trades.csv): 1288; found in round-2 signal set with same side: 1288; NOT found: 0
+RESULT: PARITY EXACT on entry timestamps and sides

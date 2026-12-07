@@ -1,0 +1,297 @@
+{
+ "passed": 40,
+ "failed": 0,
+ "checks": [
+  {
+   "name": "S2a stop fills at F0 x (1 + s) when the bar trades through it",
+   "ok": true,
+   "info": {
+    "Fx": 102.0,
+    "exit_h": 40.0
+   }
+  },
+  {
+   "name": "S2b stop gap fills at the open",
+   "ok": true,
+   "info": {
+    "Fx": 104.0
+   }
+  },
+  {
+   "name": "S3 no-gap stop: price move + trading costs = 0.5% of equity x (1 + RT s / (2 (s + RT))) = 0.5013%; margin fees reported separately (REPORTED, not hidden)",
+   "ok": true,
+   "info": {
+    "trade_loss": 0.005012962962962964,
+    "analytic": 0.005012962962962964,
+    "total_loss_incl_margin_fee": 0.005124074074074067,
+    "margin_fees": 0.11067019400352734
+   }
+  },
+  {
+   "name": "S4 target fills at F0 x (1 - 1.5 s) = 97",
+   "ok": true,
+   "info": {
+    "Fx": 97.0
+   }
+  },
+  {
+   "name": "S5 liquidation fires at the bar high, charges 2% of notional and no taker fee",
+   "ok": true,
+   "info": {
+    "liq_fee": 0.3487200861380292,
+    "trade_cost": 0.03814125942134695
+   }
+  },
+  {
+   "name": "S5b liquidation threshold: not at 142.0, yes at 143.0 (zero-fee 1x: F0 x 2 / 1.4 = 142.857)",
+   "ok": true,
+   "info": {
+    "at142": "regime",
+    "at143": "liquidation"
+   }
+  },
+  {
+   "name": "S5c conversion fees apply when a deficiency remains",
+   "ok": true,
+   "info": {
+    "events": 1.0,
+    "fee": 0.28978947368421054
+   }
+  },
+  {
+   "name": "S14a HV4: highest-fee-first (SOL 5%) and lowest-fee-first (BTC 2.5%) give different conversion fees and the stated fee ratio",
+   "ok": true,
+   "info": {
+    "fee_A": 0.28978947368421054,
+    "fee_B": 0.1411794871794872
+   }
+  },
+  {
+   "name": "S14b conversion fee ratio equals (0.05/0.95)/(0.025/0.975)",
+   "ok": true,
+   "info": {
+    "ratio": 2.052631578947368,
+    "expected": 2.0526315789473686
+   }
+  },
+  {
+   "name": "S14c the two orders leave different final books (units differ)",
+   "ok": true,
+   "info": {
+    "A": 984.2042105263158,
+    "B": 984.3528205128205
+   }
+  },
+  {
+   "name": "S14d G8 is judged on the worse of the two orders (worse < 0 fails, both > 0 meets)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S1 spot + all open hedge notionals <= 1.0 x equity at every hedge open (25 random 3-coin paths)",
+   "ok": true,
+   "info": {
+    "max_ratio": 0.7495290447377907
+   }
+  },
+  {
+   "name": "S6 re-entry only after the regime left the set AND >= 24 h passed (stop at h40, regime gap 121-122, re-entry not before h123 and not inside window 1)",
+   "ok": true,
+   "info": {
+    "entries": [
+     30.0,
+     123.0
+    ]
+   }
+  },
+  {
+   "name": "S7 2% daily book stop: BTC hedge closes with reason daily_stop; ETH entry later the same UTC day is blocked; next day entries are allowed",
+   "ok": true,
+   "info": {
+    "segs": [
+     [
+      "BTC",
+      27.0,
+      "daily_stop"
+     ],
+     [
+      "ETH",
+      81.0,
+      "regime"
+     ]
+    ],
+    "skip_day_block": 9.0
+   }
+  },
+  {
+   "name": "S9 funding slots: entry-hour slot excluded, 3 later slots counted (exit open included)",
+   "ok": true,
+   "info": {
+    "got": 0.003
+   }
+  },
+  {
+   "name": "S13a HV1 PAID_ONLY: positive funding credits nothing, negative funding is charged",
+   "ok": true,
+   "info": {
+    "pos": 0.0,
+    "neg": -0.003
+   }
+  },
+  {
+   "name": "S13b funding NONE is zero both ways, TWO_WAY credits",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S13c the paid-only charge is identical in PF, 2x and GROSS rows (funding is not a fee)",
+   "ok": true,
+   "info": {
+    "pf": -0.5533509700176368
+   }
+  },
+  {
+   "name": "S15 GROSS row: zero trading, margin, liquidation and conversion fees; funding paid kept",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S5d margin opening once and rollover every 4 h (BTC 0.02% / 0.02%)",
+   "ok": true,
+   "info": {
+    "got": 0.6640211640211643,
+    "exp": 0.6640211640211642
+   }
+  },
+  {
+   "name": "S8a signal at the close of hour g-1 acts at hour g (mask true only at 51)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S8b ATR at hours of day D uses closed days only: the day-40 spike is invisible during day 40 and visible from day 41 00:00",
+   "ok": true,
+   "info": {
+    "atr": [
+     2.0,
+     9.0,
+     9.0
+    ]
+   }
+  },
+  {
+   "name": "S10 random control keeps window count and durations; shift keeps the mask content",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S12 per-trade record carries every field the report needs",
+   "ok": true,
+   "info": {
+    "missing": []
+   }
+  },
+  {
+   "name": "S19 DSR N: floor 3474, raise-only, '>= n' requirements and 'DSR N = max' ignored",
+   "ok": true,
+   "info": {
+    "n1": 3500,
+    "n2": 3474,
+    "n3": 5000
+   }
+  },
+  {
+   "name": "S11a guard refuses with no CODE LOCK row",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S11b guard refuses when keys exist but come BEFORE the CODE LOCK row",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S11c guard refuses with one key only",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S11d guard refuses when both keys are the same row",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S11e guard refuses a NOT CLEARED row",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S11f guard accepts two distinct keys after the CODE LOCK row",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S11g guard refuses a key missing the R2 prefix",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S11h guard on a copy of the real log refuses (no matching CODE LOCK row exists)",
+   "ok": true,
+   "info": {
+    "why": "no 'HEDGE-V2 PREREG R1' row quoting the full sha"
+   }
+  },
+  {
+   "name": "S18 compiled kernel equals the pure-python kernel on 40 random 3-coin cases (equity max abs diff, identical segments)",
+   "ok": true,
+   "info": {
+    "max_abs_diff": 0.0,
+    "segments": 199
+   }
+  },
+  {
+   "name": "S16 venue repricing: unhedged_v + sum(segment net of the same log) equals a full re-run at that spot fee",
+   "ok": true,
+   "info": {
+    "repriced": 995.3879002244947,
+    "rerun": 995.3879002244947
+   }
+  },
+  {
+   "name": "S17 what-if: 5y and 10y NOT APPLICABLE; 1y and 2.5y run from the stated dates",
+   "ok": true,
+   "info": {
+    "s1": "ok",
+    "s5": "NOT APPLICABLE (no history before 2022-01-17), not back-filled"
+   }
+  },
+  {
+   "name": "S20 report writer runs on the synthetic results and prints every required label",
+   "ok": true,
+   "info": {
+    "rc": 0,
+    "missing": [],
+    "err": ""
+   }
+  },
+  {
+   "name": "S20b the venue table puts Binance.US in the ranked jurisdiction-usable columns with its label, ahead of the unconfirmed venues",
+   "ok": true,
+   "info": {
+    "head": "| variant | book | #1 Binance.US Advanced (0.020%) [status per owner] | #2 Kraken Pro (0.800%) | #3 Coinbase Advanced (0.900%) | #4 Fidelity Crypto (1.000%) | #5 Gemini ActiveTrader (1.200%) | OKX US (0.350%) [the Owner's jurisdiction not confirmed, unranked] | Bitstamp USA (0.400%) [the Owner's jurisdiction not confirme"
+   }
+  },
+  {
+   "name": "S20c no gate, Holm, DSR, PBO or selection input references Binance.US (gates keyed on the Kraken PF row only)",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "S12b results JSON has before-fee and after-fee rows, venue rows and what-if for every variant",
+   "ok": true,
+   "info": {}
+  }
+ ],
+ "seconds": 17.6
+}

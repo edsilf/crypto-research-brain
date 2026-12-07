@@ -1,0 +1,81 @@
+What Are Fibonacci Retracement Levels?
+Fibonacci retracement levels are based on ratios used to identify potential reversal points on a price chart. These ratios are found in the Fibonacci sequence. The most popular Fibonacci retracements are 61.8% and 38.2%. Note that 38.2% is often rounded to 38%, and 61.8 is rounded to 62%. After an advance, chartists apply Fibonacci ratios to define retracement levels and forecast the extent of a correction or pullback. Fibonacci retracement levels can also be applied after a decline to forecast the length of a counter-trend bounce. These retracements can be combined with other indicators and 
+price patterns
+ to create an overall strategy.
+Fibonacci Sequence and Ratios in Simple Words
+Fortunately, you don't have to delve too deep into the mathematical properties behind the Fibonacci sequence and Golden Ratio. There are plenty of other sources that go into it in detail. A few basics, however, will provide the necessary background for the most popular numbers. Leonardo Pisano Bogollo (1170-1250), an Italian mathematician from Pisa, is credited with introducing the Fibonacci sequence to the West. It is as follows:
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610……
+The sequence extends to infinity and contains many unique mathematical properties.
+After 0 and 1, each number is the sum of the two prior numbers (1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21, etc.…).
+A number divided by the previous number approximates 1.618 (21/13=1.6153, 34/21=1.6190, 55/34=1.6176, 89/55=1.6181). The approximation nears 1.6180 as the numbers increase.
+A number divided by the next highest number approximates 0.6180 (13/21=0.6190, 21/34=0.6176, 34/55=0.6181, 55/89=0.6179 etc….). The approximation nears 0.6180 as the numbers increase. This is the basis for the 61.8% retracement.
+A number divided by another two places higher approximates 0.3820 (13/34=0.382, 21/55=0.3818, 34/89=0.3820, 55/144=0.3819 etc….). The approximation nears 0.3820 as the numbers increase. This is the basis for the 38.2% retracement. Also, note that 1 - 0.618 = 0.382
+A number divided by another three places higher approximates 0.2360 (13/55=0.2363, 21/89=0.2359, 34/144=0.2361, 55/233=0.2361 etc….). The approximation nears 0.2360 as the numbers increase. This is the basis for the 23.6% retracement.
+1.618 refers to the Golden Ratio or Golden Mean, also called Phi. The inverse of 1.618 is .618. These ratios can be found throughout nature, architecture, art, and biology. In his book, 
+Elliott Wave Principle
+, Robert Prechter quotes William Hoffer from the December 1975 issue of Smithsonian Magazine:
+….the proportion of 0.618034 to 1 is the mathematical basis for the shape of playing cards and the Parthenon, sunflowers and snail shells, Greek vases and the spiral galaxies of outer space. The Greeks based much of their art and architecture upon this proportion. They called it the golden mean.
+Fibonacci Retracements as Alert Zones
+Retracement levels alert traders or investors of a potential trend reversal, resistance area, or support area. Retracements are based on the prior move. A bounce is expected to retrace a portion of the prior decline, while a correction is expected to retrace a portion of the prior advance. Once a pullback starts, chartists can identify specific Fibonacci retracement levels for monitoring. As the correction approaches these retracements, chartists should become more alert for a potential bullish reversal.
+The chart below shows Home Depot retracing around 50% of its prior advance.
+Example of a stock retracing around 50% of its previous advance.
+The inverse applies to a bounce or corrective advance after a decline. Once a bounce begins, you can identify specific Fibonacci retracement levels to monitor. As the correction approaches these retracements, you should become more alert for a potential bearish reversal. 
+The chart below shows 3M (MMM) retracing around 50% of its prior decline.
+Example of a stock retracing around 50% of its previous decline.
+These retracement levels are not hard reversal points. Instead, they serve as alert zones for a potential reversal. At this point, traders should employ other aspects of technical analysis to identify or confirm a reversal. These may include candlesticks, price patterns, momentum oscillators, or moving averages.
+What Are the Common Retracement Levels?
+The Fibonacci Retracements Tool at StockCharts shows four common retracements: 23.6%, 38.2%, 50%, and 61.8%. From the Fibonacci section above, it is clear that 23.6%, 38.2%, and 61.8% stem from ratios found within the Fibonacci sequence. The 50% retracement is not based on a Fibonacci number. Instead, this number stems from Dow Theory's assertion that the Averages often retrace half their prior move.
+Based on depth, you can consider a 23.6% retracement to be relatively shallow. Such retracements would be appropriate 
+for flags
+ or short pullbacks. Retracements in the 38.2%-50% range would be considered moderate. Even though deeper, the 61.8% retracement can be called golden retracement. It is, after all, based on the Golden Ratio.
+Shallow retracements occur, but catching these requires a closer watch and a quicker trigger finger. The examples below use daily charts covering 3-9 months. The focus will be on moderate retracements (38.2-50%) and golden retracements (61.8%). In addition, these examples will show how to combine retracements with other indicators to confirm a reversal.
+Moderate Retracements
+The chart below shows Target (TGT) with a correction that retraced 38% of the prior advance. This decline also formed a falling wedge, typical for corrective moves. The combination raised the reversal alert. 
+Chaikin Money Flow
+ turned positive as the stock surged in late June, but this first reversal attempt failed. Yes, there will be failures. The second reversal in mid-July was successful. Notice that TGT gapped up, broke the wedge trend line, and Chaikin Money Flow turned positive (green line).
+A 38% Fibonacci retracement and a falling wedge marked a correction of a prior advance
+The chart below of Petsmart (PETM) shows a moderate 38% retracement and other signals coming together. After declining in September–October, the stock bounced back to around $28 in November. In addition to the 38% retracement, notice that broken support turned into resistance in this area. The combination served as an alert for a potential reversal. The 
+Williams %R
+ was trading above -20% and overbought. Subsequent signals affirmed the reversal. First, Williams %R moved back below -20%. Second, PETM formed a rising flag and broke flag support with a sharp decline in the second week of December.
+A moderate 38% Fibonacci retracement combined with other technical signals confirmed the price reversal.
+Golden Retracements
+The chart below shows Pfizer (PFE) bottoming near the 62% retracement level. Before this successful bounce, there was a failed bounce near the 50% retracement. The successful reversal occurred with a hammer on high volume and followed through with a breakout a few days later.
+A bottoming close to the 62% Fibonacci retracement level with a hammer on high volume confirmed the reversal.
+The chart below shows JP Morgan (JPM) topping near the 62% retracement level. The surge to the 62% retracement was quite strong, but resistance suddenly appeared with a reversal confirmation from the 
+MACD
+ (5,35,5). The red candlestick and gap down affirmed resistance near the 62% retracement. There was a two-day bounce back above $44.50, but it quickly failed as MACD moved below its signal line (red dotted line).
+The stock price topped close to the 62% Fibonacci retracement level, which ended up being a resistance level confirmed by the MACD and red candlestick with a gap down.
+The Bottom Line
+Fibonacci retracement levels are often used to identify the end of a correction or a counter-trend bounce. Corrections and counter-trend bounces often retrace a portion of the prior move. While short 23.6% retracements occur, the 38.2-61.8% zone covers the most possibilities (with 50% in the middle). This zone may seem big, but it's just a reversal alert zone. Other technical signals are needed to confirm a reversal. Reversals can be confirmed with candlesticks, 
+momentum indicators
+, volume, or chart patterns. 
+The more confirming factors, the more robust the signal.
+Using with SharpCharts
+You can use our 
+ChartNotes annotation tool
+ to add Fibonacci Retracement Lines to your charts. Below is an example of a chart annotated with Fibonacci Retracement Lines.
+Add Fibonacci Retracement lines to SharpCharts with the annotation tool.
+To learn more about how to add this annotation to your charts, check out our Support Center article on 
+ChartNotes' Line Study Tools
+.
+Fibonacci Retracement Level FAQs
+How can Fibonacci retracements be used in trading?
+Fibonacci retracements are used to anticipate and respond to potential price reversals in the market. When the price approaches these retracement levels, traders should be alert for a potential bullish or bearish reversal.
+Which are the most popular Fibonacci Retracement levels?
+The most popular (or commonly watched) Fibonacci Retracements are 61.8% and 38.2%. Sometimes these percentages are rounded to 62% and 38%, respectively. The other two ‘common’ retracements include 23.6% and 50% (though 50% is not part of the Fibonacci sequence).
+What is the significance of 1.618 in the Fibonacci sequence?
+The number 1.618 refers to the Golden Ratio and is referred to as the 'Golden' retracement. This level is often considered a significant retracement to watch for potential reversals.
+What are the "alert zones" in Fibonacci retracements?
+Alert zones in Fibonacci retracements refer to the areas where a potential trend reversal, resistance, or support may occur. They help traders identify specific retracement levels to monitor for potential reversals.
+How can Fibonacci retracements be combined with other indicators?
+Fibonacci retracements can be combined with other indicators such as candlesticks, price patterns, momentum oscillators, or moving averages to create a robust trading strategy and confirm potential reversals.
+Further Study
+Elliott Wave Principle
+Robert Prechter
+Previous
+Stock Market Cycles
+Next
+Fibonacci Arcs
+Last updated 
+2 years ago
+Was this helpful?

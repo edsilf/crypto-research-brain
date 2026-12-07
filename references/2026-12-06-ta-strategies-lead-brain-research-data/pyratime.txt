@@ -1,0 +1,359 @@
+The question
+A moving-average filter (long above it, cash below) is the one idea in the prior work that survived a fair test, on walk-forward Sharpe and drawdown. Does it survive a null that keeps its exposure and only breaks its timing?
+Method
+Long/cash, 10 bps a flip. Each filter's Sharpe and maximum drawdown compared with buy-and-hold and with its own null.
+An addendum tests the prediction written in advance in the original finding: the filter works on BTC/ETH/BNB and hurts on XRP/ADA.
+Data
+^GSPC, ^DJI, SPY, GC=F and BTCUSDT daily; then ETHUSDT, BNBUSDT, XRPUSDT and ADAUSDT. Nine years of history on each crypto series.
+What chance looks like
+Buy-and-hold over the same bars ("hold"), and the rotated positions' average Sharpe ("rot") and drawdown ("rotDD").
+The null
+The filter's own position series 
+rotated
+ to a random calendar offset, 200 rotations. Rotation keeps the exposure and every run length and destroys only the alignment to the market, so a filter that beats it knows 
+when
+ to be out. Also 40 block-bootstrap surrogates.
+The result
+On equities and gold, the filter loses to simply holding.
+ ^GSPC ma150: Sharpe 0.47 against buy-and-hold's 0.57. ^DJI ma150: 0.22 against 0.55. The quadrant is negative on all three equity series. ^GSPC ma150 cuts the drawdown from −56.8% to −41.9%, but its rotations average −55.2%, so p = 0.104.
+On BTC, two numbers clear 0.05.
+ ma150 cuts the drawdown from −76.6% to −52.2% where its rotations average −70.8%, p = 0.015. ma50 earns Sharpe 1.05 against buy-and-hold's 0.69, rotations 0.47, p = 0.020.
+Nothing survives correction.
+ Fifteen model/instrument pairs on two metrics is 30 p-values: 2 at p ≤ 0.05 (noise expectation 1.5) and 6 at p ≤ 0.10 (3.0). Benjamini-Hochberg across all 30: 0 survive at q = 0.05, 0.10 or 0.20.
+Both readings are defensible and they disagree.
+ Read as a scan, the table contains nothing. Read as a test of a hypothesis written down in advance, BTC ma150's drawdown at p = 0.015 stands on its own terms.
+The prediction, tested: 4 of 5.
+ BTC, ETH and BNB work, clearing 0.05 against rotation. XRP hurts, as predicted. ADA was predicted to hurt and works (quadrant Sharpe 0.84 against hold 0.45, p = 0.015). But the parameter written down was mostly not the one that works: ma50 clears 0.05 almost everywhere on crypto, while ma150 clears it only on BTC's drawdown.
+symbol
+model
+expo
+flips
+sharpe
+hold
+rot
+p_rot
+maxDD
+holdDD
+rotDD
+p_DD
+^GSPC
+ma150
+74%
+337
+0.47
+0.57
+0.43
+0.289
+-41.9%
+-56.8%
+-55.2%
+0.104
+^GSPC
+ma50
+68%
+663
+0.25
+0.57
+0.35
+0.821
+-48.5%
+-56.8%
+-55.3%
+0.259
+^GSPC
+quadrant
+15%
+266
+-0.12
+0.56
+0.13
+0.950
+-38.8%
+-56.8%
+-34.9%
+0.662
+^DJI
+ma150
+73%
+389
+0.22
+0.55
+0.39
+0.985
+-50.2%
+-53.8%
+-50.1%
+0.438
+^DJI
+ma50
+67%
+596
+0.27
+0.55
+0.33
+0.711
+-47.4%
+-53.8%
+-50.5%
+0.413
+^DJI
+quadrant
+14%
+246
+-0.15
+0.55
+0.10
+0.975
+-35.8%
+-53.8%
+-32.9%
+0.617
+SPY
+ma150
+74%
+325
+0.41
+0.55
+0.42
+0.468
+-41.4%
+-56.5%
+-54.3%
+0.095
+SPY
+ma50
+67%
+611
+0.23
+0.55
+0.34
+0.891
+-54.6%
+-56.5%
+-54.3%
+0.552
+SPY
+quadrant
+15%
+266
+-0.24
+0.55
+0.12
+1.000
+-45.7%
+-56.5%
+-35.2%
+0.811
+GC=F
+ma150
+70%
+244
+0.51
+0.71
+0.52
+0.572
+-35.4%
+-44.4%
+-40.7%
+0.229
+GC=F
+ma50
+59%
+467
+0.25
+0.70
+0.42
+0.920
+-55.4%
+-44.4%
+-40.4%
+0.955
+GC=F
+quadrant
+19%
+214
+0.25
+0.70
+0.20
+0.323
+-19.2%
+-44.4%
+-30.4%
+0.075
+BTCUSDT
+ma150
+52%
+75
+0.73
+0.54
+0.38
+0.060
+-52.2%
+-76.6%
+-70.8%
+0.015
+BTCUSDT
+ma50
+53%
+171
+1.05
+0.69
+0.47
+0.020
+-66.6%
+-83.2%
+-74.3%
+0.174
+BTCUSDT
+quadrant
+28%
+179
+0.66
+0.66
+0.29
+0.070
+-63.3%
+-83.2%
+-64.9%
+0.418
+Long/cash, 10 bps a flip, 40 surrogates, 200 rotations
+. Copied from the verdict.
+symbol
+model
+expo
+flips
+sharpe
+hold
+rot
+p_rot
+maxDD
+holdDD
+rotDD
+p_DD
+ETHUSDT
+ma150
+51%
+71
+0.58
+0.44
+0.30
+0.070
+-71.4%
+-93.4%
+-83.2%
+0.104
+ETHUSDT
+ma50
+52%
+171
+0.89
+0.60
+0.41
+0.015
+-64.4%
+-94.0%
+-84.9%
+0.025
+BNBUSDT
+ma150
+55%
+103
+0.81
+0.83
+0.58
+0.149
+-82.2%
+-76.1%
+-73.3%
+0.836
+BNBUSDT
+ma50
+54%
+199
+1.00
+0.83
+0.58
+0.015
+-71.4%
+-80.0%
+-76.3%
+0.244
+XRPUSDT
+ma150
+43%
+105
+0.31
+0.50
+0.30
+0.463
+-87.4%
+-83.2%
+-78.5%
+0.811
+XRPUSDT
+ma50
+44%
+221
+0.41
+0.51
+0.26
+0.224
+-83.1%
+-83.2%
+-82.9%
+0.488
+XRPUSDT
+quadrant
+18%
+151
+0.41
+0.52
+0.15
+0.139
+-70.3%
+-83.2%
+-69.7%
+0.502
+ADAUSDT
+ma50
+41%
+167
+0.69
+0.42
+0.23
+0.035
+-72.4%
+-95.2%
+-84.8%
+0.129
+ADAUSDT
+quadrant
+22%
+137
+0.84
+0.45
+0.17
+0.015
+-50.2%
+-95.2%
+-76.1%
+0.035
+The pre-registered prediction: works on BTC/ETH/BNB, hurts on XRP/ADA
+. Copied from the verdict.
+What this does not say
+The crypto history is short: nine years, one dominant bull-bear cycle. The equity results have thirty years and show nothing.
+The winning lookback on crypto is 50, not the 150 that was written down, which reopens the parameter-search question. The way to settle it is a genuine out-of-sample test on data that does not yet exist.
+It is risk management, not a forecast: a filter can cut drawdown without its labels separating forward returns (
+regime filters
+).
+Where the code is
+The engine is PyraTime's test harness. This verdict is 
+docs/verdicts/2026-09-24-strategy.md
+, and the code it ran is:
+engine/scripts/strategy_verdict.py
+python -m scripts.strategy_verdict
+The tools this covers
+Each of these pages says what the tool does and quotes this test:
+Moving average
+Regime bands
+Educational only, not financial advice. A test asks one narrow question on the data and settings named above.

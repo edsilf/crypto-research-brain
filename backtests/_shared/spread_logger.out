@@ -1,0 +1,5 @@
+2026-12-03T23:52:38.898050-07:00 pid=609045 event=start gap_seconds=91 last_row_utc=2026-12-04 06:51:08
+python3: can't open file '<brain-root>/backtests/_shared/_shared/spread_logger.py': [Errno 2] No such file or directory
+2026-12-04T08:12:22.604891-07:00 pid=642707 event=start gap_seconds=205 last_row_utc=2026-12-04 15:08:58
+2026-12-06T17:46:56.042256-07:00 pid=1438734 event=start gap_seconds=153208 last_row_utc=2026-12-05 06:13:28
+2026-12-06T17:55:22.154989-07:00 pid=1446731 event=start gap_seconds=206 last_row_utc=2026-12-07 00:51:56

@@ -1,0 +1,122 @@
+{
+ "rotation_id": "2026-12-04",
+ "created": "2026-12-04T05:19:45Z",
+ "rule": {
+  "rotation": "first run of each UTC day (or when state/universe.json is missing)",
+  "established_tier": {
+   "source": "CoinGecko public /coins/markets?category=solana-meme-coins&order=volume_desc (top 40)",
+   "mint_map": "CoinGecko /coins/list?include_platform=true -> platforms.solana",
+   "exclude": "symbols already in the Coinbase/Kraken universe (those are priced from CEX)",
+   "pool": "DexScreener /tokens/v1/solana: highest-liquidity pair quoted in SOL or USDC",
+   "min_liquidity_usd": 250000,
+   "min_vol24_usd": 500000,
+   "min_pool_age_days": 7,
+   "take": 6
+  },
+  "fresh_tier": {
+   "source": "GeckoTerminal /networks/solana/dexes/pumpswap/pools?sort=h24_volume_usd_desc pages 1-3",
+   "filter": "base mint not in established tier, one pool per base token, quote SOL or USDC",
+   "min_liquidity_usd": 50000,
+   "min_vol24_usd": 250000,
+   "min_pool_age_hours": 48,
+   "take": 4,
+   "liquidity_source": "DexScreener liquidity.usd (GeckoTerminal reserve_in_usd is unreliable on pumpswap)"
+  },
+  "ohlcv": "GeckoTerminal /networks/solana/pools/{pool}/ohlcv/hour (USD, 300 bars)",
+  "price_now": "DexScreener priceUsd of the selected pair",
+  "carry": "coins with open positions stay tracked after rotating out until closed"
+ },
+ "coins": [
+  {
+   "key": "DEX:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "sym": "PENGU",
+   "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "pool": "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
+   "dex": "orca",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 2111412.5,
+   "vol24_usd": 517942.66,
+   "pool_age_days": 716.7,
+   "coingecko_id": "pudgy-penguins"
+  },
+  {
+   "key": "DEX:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "sym": "USELESS",
+   "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "dex": "raydium",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 2379629.99,
+   "vol24_usd": 1962575.83,
+   "pool_age_days": 572.6,
+   "coingecko_id": "useless-3"
+  },
+  {
+   "key": "DEX:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "sym": "FARTCOIN",
+   "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+   "dex": "raydium",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 4458602.22,
+   "vol24_usd": 624541.6,
+   "pool_age_days": 777.0,
+   "coingecko_id": "fartcoin"
+  },
+  {
+   "key": "DEX:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+   "sym": "BOME",
+   "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+   "pool": "DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt",
+   "dex": "raydium",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 9415243.06,
+   "vol24_usd": 1291196.93,
+   "pool_age_days": 994.9,
+   "coingecko_id": "book-of-meme"
+  },
+  {
+   "key": "DEX:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "sym": "BIRB",
+   "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "pool": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+   "dex": "raydium",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 1464193.11,
+   "vol24_usd": 3296746.51,
+   "pool_age_days": 309.8,
+   "coingecko_id": "moonbirds"
+  },
+  {
+   "key": "DEX:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "sym": "ANSEM",
+   "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "pool": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+   "dex": "pumpswap",
+   "tier": "meme",
+   "meme_tier": "established",
+   "liquidity_usd": 706103.87,
+   "vol24_usd": 1263943.63,
+   "pool_age_days": 170.3,
+   "coingecko_id": "the-black-bull"
+  },
+  {
+   "key": "DEX:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "sym": "PUMP",
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "pool": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+   "dex": "pumpswap",
+   "tier": "meme",
+   "meme_tier": "fresh",
+   "liquidity_usd": 18225820.25,
+   "vol24_usd": 7784754.76,
+   "pool_age_days": 217.22
+  }
+ ],
+ "notes": []
+}

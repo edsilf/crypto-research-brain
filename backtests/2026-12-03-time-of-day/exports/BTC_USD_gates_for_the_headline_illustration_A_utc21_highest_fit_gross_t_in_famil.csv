@@ -1,0 +1,6 @@
+gate,BUS,KT1,detail
+"G1 in-sample permutation (max gross t, within-day label shuffle, 2,000; cost-independent, cost enters via G2 and G4)",True,True,"observed max t 3.63, p 0.0185"
+"G2 walk-forward chained net mean > 0 (2021-2026, yearly re-selection)",False,False,"2163 trades, gross 3.13 bps/trade; net BUS -66.87, KT1 -161.83"
+"G3 walk-forward permutation (500; chained gross mean, cost-independent)",True,True,p 0.0120
+"G4 holdout bar (n>=100, t>3, net>0, placebo p<0.05, Bonferroni<0.05, same sign 2023-07..2025)",False,False,"holdout n 337, net t BUS -31.19, KT1 -74.05, Bonferroni p BUS 0.000, placebo p 0.310"
+G5 2x hurdle (G4 bar at 2 x pass/fail cost),False,False,"2x cost: BUS 140.0 bps, KT1 329.9 bps"

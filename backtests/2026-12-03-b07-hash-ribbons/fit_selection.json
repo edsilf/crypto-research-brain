@@ -1,0 +1,8 @@
+{
+ "selected_at": "2026-12-03T23:24:21.335483-07:00",
+ "rule": "highest fit GROSS t (COMMON plan)",
+ "fit_gross_t": {
+  "ribbon_H90": 1.7534015259043054
+ },
+ "primary": "ribbon_H90"
+}

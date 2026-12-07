@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "written": "2026-12-05 00:51 MST",
+  "block": "A",
+  "POWER_N": 67,
+  "rule": "count < 67 UNDERPOWERED-BY-COUNT; 67-100 AT-RISK; >= 101 OK-BY-COUNT",
+  "counts_only": true
+ },
+ "SA": {
+  "SA-S1": {
+   "long_signals": 8026,
+   "short_signals_okx_covered": 7252,
+   "note": "raw S1 signals before book limits and V filters",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-V2": {
+   "long_signals": 8026,
+   "short_signals_okx_covered": 7252,
+   "note": "raw S1 signals before book limits and V filters",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-V3": {
+   "long_signals": 8026,
+   "short_signals_okx_covered": 7252,
+   "note": "raw S1 signals before book limits and V filters",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-V4": {
+   "long_signals": 8026,
+   "short_signals_okx_covered": 7252,
+   "note": "raw S1 signals before book limits and V filters",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-V1": {
+   "short_signals_okx_covered": 7252,
+   "note": "raw S1 short signals before book limits and V filters",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-V6": {
+   "short_signals_okx_covered": 7252,
+   "note": "raw S1 short signals before book limits and V filters",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-S2-LS": {
+   "long_picks": 375,
+   "short_picks_okx_covered": 375,
+   "note": "weekly picks (J1K1); V5 biweekly takes about half",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-V5-LS": {
+   "long_picks_weekly": 375,
+   "short_picks_weekly": 375,
+   "note": "biweekly rebalance uses every second rank date",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-W-4h": {
+   "long_signals": 175,
+   "short_signals_okx_covered": 205,
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-W-1d": {
+   "long_signals": 24,
+   "short_signals_okx_covered": 24,
+   "short_flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "SA-W-1w": {
+   "long_signals": 23,
+   "short_signals_okx_covered": 19,
+   "short_flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "SA-F-4h": {
+   "long_signals": 951,
+   "short_signals_okx_covered": 1028,
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-F-1d": {
+   "long_signals": 132,
+   "short_signals_okx_covered": 185,
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-F-1w": {
+   "long_signals": 6,
+   "short_signals_okx_covered": 15,
+   "short_flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "SA-P-4h": {
+   "long_signals": 1394,
+   "short_signals_okx_covered": 1440,
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-P-1d": {
+   "long_signals": 223,
+   "short_signals_okx_covered": 173,
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-FM-FULL|BTC": {
+   "long_intent_runs": 126,
+   "short_intent_runs": 109,
+   "note": "runs of intent bars; FREE FALL opens nothing",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-FM-FULL|ETH": {
+   "long_intent_runs": 136,
+   "short_intent_runs": 99,
+   "note": "runs of intent bars; FREE FALL opens nothing",
+   "short_flag": "AT-RISK"
+  },
+  "SA-FM-FULL|SOL": {
+   "long_intent_runs": 112,
+   "short_intent_runs": 126,
+   "note": "runs of intent bars; FREE FALL opens nothing",
+   "short_flag": "OK-BY-COUNT"
+  },
+  "SA-FM-FULL|BASKET": {
+   "long_intent_runs": 374,
+   "short_intent_runs": 334,
+   "note": "runs of intent bars; FREE FALL opens nothing",
+   "short_flag": "OK-BY-COUNT"
+  }
+ },
+ "FC": {
+  "FC-SIGN|BTC": {
+   "entries": 21,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-SIGN|ETH": {
+   "entries": 20,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-SIGN|SOL": {
+   "entries": 23,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-SIGN|MAJORS3": {
+   "entries": 64,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-BE30|BTC": {
+   "entries": 1,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-BE30|ETH": {
+   "entries": 1,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-BE30|SOL": {
+   "entries": 1,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-BE30|MAJORS3": {
+   "entries": 3,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-BE15|BTC": {
+   "entries": 0,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-BE15|ETH": {
+   "entries": 0,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-BE15|SOL": {
+   "entries": 1,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "FC-BE15|MAJORS3": {
+   "entries": 1,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  }
+ },
+ "HG": {
+  "HG-NF|BTC": {
+   "hedge_segments": 130,
+   "flag": "OK-BY-COUNT"
+  },
+  "HG-NF|ETH": {
+   "hedge_segments": 106,
+   "flag": "OK-BY-COUNT"
+  },
+  "HG-NF|SOL": {
+   "hedge_segments": 106,
+   "flag": "OK-BY-COUNT"
+  },
+  "HG-NF|BASKET": {
+   "hedge_segments": 342,
+   "flag": "OK-BY-COUNT"
+  },
+  "HG-FF|BTC": {
+   "hedge_segments": 23,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "HG-FF|ETH": {
+   "hedge_segments": 25,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "HG-FF|SOL": {
+   "hedge_segments": 39,
+   "flag": "UNDERPOWERED-BY-COUNT"
+  },
+  "HG-FF|BASKET": {
+   "hedge_segments": 87,
+   "flag": "AT-RISK"
+  }
+ }
+}

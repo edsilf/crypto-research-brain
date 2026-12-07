@@ -1,0 +1,287 @@
+{
+ "n_checks": 44,
+ "n_pass": 44,
+ "failed": [],
+ "controls_run": true,
+ "controls": {
+  "R3": {
+   "passes": 1,
+   "trials": 200,
+   "rate": 0.005,
+   "wilson95": [
+    0.0008831459893662051,
+    0.02777439986977148
+   ],
+   "stopped_at": {
+    "G2": 96,
+    "G1": 97,
+    "None": 3,
+    "G3": 4
+   },
+   "seconds": 31
+  },
+  "R3b": {
+   "passes": 0,
+   "trials": 200,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.018846005918320894
+   ],
+   "stopped_at": {
+    "G1": 121,
+    "G2": 70,
+    "None": 2,
+    "G3": 7
+   },
+   "seconds": 38
+  },
+  "R4": {
+   "passes": 170,
+   "trials": 200,
+   "rate": 0.85,
+   "wilson95": [
+    0.7939430617334484,
+    0.892864734123727
+   ],
+   "stopped_at": {
+    "None": 185,
+    "G2": 10,
+    "G1": 5
+   },
+   "seconds": 128
+  }
+ },
+ "controls_cfg": {
+  "N": 2556,
+  "B2": 1000,
+  "B4": 200,
+  "W": 1461,
+  "trials": 200,
+  "seeds": "1..200",
+  "S_MU": 0.011
+ },
+ "seconds": 199,
+ "checks": [
+  {
+   "name": "U1 r2_stats_copy is byte-identical to round2 stats.py (sha 8b8c6efe...)",
+   "passed": true,
+   "detail": "8b8c6efe1fa9a31b7a2c6d30df517733043e1eedbfe293e74af0aa0a1bb41031"
+  },
+  {
+   "name": "U2 cost rule: fee-only 1.60% RT; with 4.248 bps measured 1.64248% RT",
+   "passed": true,
+   "detail": "0.0164248"
+  },
+  {
+   "name": "U3 cost rule floor 0.70% never below",
+   "passed": true,
+   "detail": "0.007"
+  },
+  {
+   "name": "U4 bar_net per-bar arithmetic",
+   "passed": true,
+   "detail": "[0.0, 0.09000000000000001, 0.2, -0.01]"
+  },
+  {
+   "name": "U5 trade net = exact compounding with entry and exit cost",
+   "passed": true,
+   "detail": "[0.2937319999999999]"
+  },
+  {
+   "name": "U6 trade gross",
+   "passed": true,
+   "detail": "[0.32000000000000006]"
+  },
+  {
+   "name": "U7 flip: exit leg to the old trade, entry leg to the new one",
+   "passed": true,
+   "detail": "[0.0781099999999999, 0.024204499999999962]"
+  },
+  {
+   "name": "U8 open trade at block end flagged right-censored",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U9 same-sign resize cost stays in the open trade",
+   "passed": true,
+   "detail": "([0.23032985853680032], 0.23032985853680032)"
+  },
+  {
+   "name": "U10 permute_bars keeps first bar, final close and the multisets of gaps / intra-bar moves",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U11 permute_bars actually changes the path",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U12 permute_bars(start=800) leaves bars <= 800 untouched, changes later ones",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U13 grid sizes EMA 50, DON 14, TSMOM 10 (74 trials)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U14 Holm m=3",
+   "passed": true,
+   "detail": "[0.03, 0.2, 0.08]"
+  },
+  {
+   "name": "U15 DSR falls when n_trials rises",
+   "passed": true,
+   "detail": "(0.9284813945640846, 0.06060781759519139)"
+  },
+  {
+   "name": "U18 RANDSIGN grid on a prefix equals the prefix of the full-length result and is finite",
+   "passed": true,
+   "detail": "0.09850552534841062"
+  },
+  {
+   "name": "L1 lookahead: hold[k] unchanged by truncation and by perturbing closes with index >= k (all families, both sides)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "L2 flat during warm-up (EMA slow 100, DON 120, TSMOM 365)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "U16 TSMOM size within [0,1] long/flat",
+   "passed": true,
+   "detail": "(np.float64(0.0), np.float64(1.0))"
+  },
+  {
+   "name": "U17 circ_shift_p returns a valid p",
+   "passed": true,
+   "detail": "0.9801980198019802"
+  },
+  {
+   "name": "G1 both keys after lock pass",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G2 missing Lead Brain key refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G3 missing Overseer 3 key refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G4 keys before the lock refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G5 one row naming both refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G6 8-hex review prefix refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G7 wrong PREREG prefix refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G8 NOT CLEARED refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G9 lock row must quote current CODE-HASHES",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G10 another job's keys refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G11 key rows before a later amendment row refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G12 a key row that says 'amendment' is not treated as an amendment",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G13 no review prefix refused",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "G14 real PREREG-LOG.md: no cb5 keys -> refused",
+   "passed": true,
+   "detail": "[\"no 'cb5 CODE LOCK' row in PREREG-LOG.md\"]"
+  },
+  {
+   "name": "E1 e2e: family_block_a returns pick, permutation p, DSR, PBO, trades",
+   "passed": true,
+   "detail": "('EMA10/40-LS', 0.024390243902439025, 0.9299759998271199, 0.27024087024087023, 68)"
+  },
+  {
+   "name": "E2 e2e: planted coins give a small pooled permutation p at B=40 (<= 0.1)",
+   "passed": true,
+   "detail": "0.024390243902439025"
+  },
+  {
+   "name": "E3 e2e: team_gates evaluates (T1..T6 keys present)",
+   "passed": true,
+   "detail": "['T1_n>=100', 'T2_t>3', 'T3_net>0_pf_and_2x', 'T4_holm<0.05', 'T5_dsr>=0.95', 'T6_pbo<=0.5', 'passed']"
+  },
+  {
+   "name": "E4 team bar: n=99 fails T1, t=2.9 fails T2",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 pooled timing control and buy-and-hold baseline run",
+   "passed": true,
+   "detail": "({'p': 0.0967741935483871, 'actual_sharpe': 2.4178727653212513, 'n': 30}, {'sharpe': 1.5260802545300851, 'total_return': 0.7028806644369567, 'max_dd': -0.22135874272496855, 'days': 470})"
+  },
+  {
+   "name": "E7 a coin with no Block A bars is skipped in Block A",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "E5 Block A and Block B pooled days do not overlap in listed-coin bars",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "C1 R3 random-sign grid passes all four gates in <= 5% of 200 trials",
+   "passed": true,
+   "detail": "{'passes': 1, 'trials': 200, 'rate': 0.005, 'wilson95': [0.0008831459893662051, 0.02777439986977148], 'stopped_at': {'G2': 96, 'G1': 97, 'None': 3, 'G3': 4}, 'seconds': 31}"
+  },
+  {
+   "name": "C2 R3b EMA grid on null series passes all four gates in <= 5% of 200 trials",
+   "passed": true,
+   "detail": "{'passes': 0, 'trials': 200, 'rate': 0.0, 'wilson95': [0.0, 0.018846005918320894], 'stopped_at': {'G1': 121, 'G2': 70, 'None': 2, 'G3': 7}, 'seconds': 38}"
+  },
+  {
+   "name": "C3 R4 planted drift passes all four gates in >= 80% of 200 trials",
+   "passed": true,
+   "detail": "{'passes': 170, 'trials': 200, 'rate': 0.85, 'wilson95': [0.7939430617334484, 0.892864734123727], 'stopped_at': {'None': 185, 'G2': 10, 'G1': 5}, 'seconds': 128}"
+  }
+ ]
+}

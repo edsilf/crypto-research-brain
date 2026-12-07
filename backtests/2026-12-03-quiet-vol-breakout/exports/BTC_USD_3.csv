@@ -1,0 +1,15 @@
+row,kind,RT bps,segment,n,net bps,net t
+BUS2x,2x hurdle,140.00,development,33,7.3,0.08
+BUS2x,2x hurdle,140.00,holdout,18,-198.0,-3.23
+KT12x,2x hurdle,329.91,development,33,-182.6,-2.04
+KT12x,2x hurdle,329.91,holdout,18,-387.9,-6.32
+S_BA14,sensitivity only,14.00,development,33,133.3,1.49
+S_BA14,sensitivity only,14.00,holdout,18,-72.0,-1.17
+S_KT1_maker,sensitivity only,84.96,development,33,62.3,0.70
+S_KT1_maker,sensitivity only,84.96,holdout,18,-143.0,-2.33
+S_KT1_mixed,sensitivity only,124.96,development,33,22.3,0.25
+S_KT1_mixed,sensitivity only,124.96,holdout,18,-183.0,-2.98
+S_CBA_intro,sensitivity only,181.52,development,33,-34.2,-0.38
+S_CBA_intro,sensitivity only,181.52,holdout,18,-239.5,-3.90
+S_BCONV,sensitivity only,null (not measured),development,33,not measured,not measured
+S_BCONV,sensitivity only,null (not measured),holdout,18,not measured,not measured

@@ -1,0 +1,5 @@
+MAILTO=""
+CRON_TZ=America/Denver
+
+0 6 * * * TZ=America/Denver <brain-root>/scripts/daily-pulls/run-daily-pull.sh >> <brain-root>/scripts/daily-pulls/logs/cron.log 2>&1
+*/2 * * * * <brain-root>/ops/box-watchdog/watchdog.sh >> <brain-root>/ops/box-watchdog/state/cron.err 2>&1 # box-watchdog (Technician 2026-12-04)

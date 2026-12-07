@@ -1,0 +1,16 @@
+{
+ "counts": {
+  "devs_traced": 565,
+  "F1_known": 543,
+  "F2_chain_evaluable": 137,
+  "unknown_for_F1": 22,
+  "F1_flagged": 147,
+  "F2_at_launch_flagged": 9,
+  "VETO_flagged": 152,
+  "F2_HIND_descriptive": 1,
+  "helius_traced_devs": 85
+ },
+ "labels_read": false,
+ "trace_sha256": "3dde3ea4a76b20b5fa4385e6f1aa118168ff473a0588259ec36d90c6c213be33",
+ "note": "label-blind; produced by run_throwaway_v2.py counts"
+}

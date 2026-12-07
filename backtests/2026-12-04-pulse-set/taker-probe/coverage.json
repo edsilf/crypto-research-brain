@@ -1,0 +1,255 @@
+{
+ "measured_at": "2026-12-04 21:36:14 MST",
+ "rows": [
+  {
+   "coin": "AAVE",
+   "product": "AAVE-USD",
+   "newest_id": 69219029,
+   "newest_time": "2026-12-05T04:34:55.879183Z",
+   "oldest_id": 1,
+   "oldest_time": "2020-12-15T17:13:24.353Z",
+   "side_field": true
+  },
+  {
+   "coin": "ADA",
+   "product": "ADA-USD",
+   "newest_id": 172762910,
+   "newest_time": "2026-12-05T04:35:47.335565Z",
+   "oldest_id": 1,
+   "oldest_time": "2021-03-18T16:05:21.925Z",
+   "side_field": true
+  },
+  {
+   "coin": "APT",
+   "product": "APT-USD",
+   "newest_id": 16320336,
+   "newest_time": "2026-12-05T04:35:47.183951Z",
+   "oldest_id": 1,
+   "oldest_time": "2022-10-19T01:42:27.503150Z",
+   "side_field": true
+  },
+  {
+   "coin": "ATOM",
+   "product": "ATOM-USD",
+   "newest_id": 63392594,
+   "newest_time": "2026-12-05T04:35:37.775129Z",
+   "oldest_id": 1,
+   "oldest_time": "2020-01-14T18:16:28.973Z",
+   "side_field": true
+  },
+  {
+   "coin": "AVAX",
+   "product": "AVAX-USD",
+   "newest_id": 73660771,
+   "newest_time": "2026-12-05T04:35:47.106015Z",
+   "oldest_id": 1,
+   "oldest_time": "2021-09-30T19:03:02.275999Z",
+   "side_field": true
+  },
+  {
+   "coin": "BCH",
+   "product": "BCH-USD",
+   "newest_id": 82994571,
+   "newest_time": "2026-12-05T04:35:27.780103Z",
+   "oldest_id": 1,
+   "oldest_time": "2017-12-20T01:20:13.826Z",
+   "side_field": true
+  },
+  {
+   "coin": "BONK",
+   "product": "BONK-USD",
+   "newest_id": 51978823,
+   "newest_time": "2026-12-05T04:35:14.988179Z",
+   "oldest_id": 1,
+   "oldest_time": "2023-12-14T17:11:57.587580Z",
+   "side_field": true
+  },
+  {
+   "coin": "BTC",
+   "product": "BTC-USD",
+   "newest_id": 1166000845,
+   "newest_time": "2026-12-05T04:35:52.930888Z",
+   "oldest_id": 1,
+   "oldest_time": "2014-12-01T05:33:56.761199Z",
+   "side_field": true
+  },
+  {
+   "coin": "DOGE",
+   "product": "DOGE-USD",
+   "newest_id": 176480485,
+   "newest_time": "2026-12-05T04:35:52.219923Z",
+   "oldest_id": 1,
+   "oldest_time": "2021-06-03T16:10:15.060Z",
+   "side_field": true
+  },
+  {
+   "coin": "DOT",
+   "product": "DOT-USD",
+   "newest_id": 57601965,
+   "newest_time": "2026-12-05T04:35:54.032653Z",
+   "oldest_id": 1,
+   "oldest_time": "2021-06-16T16:13:47.683Z",
+   "side_field": true
+  },
+  {
+   "coin": "ETC",
+   "product": "ETC-USD",
+   "newest_id": 42000049,
+   "newest_time": "2026-12-05T04:27:52.535798Z",
+   "oldest_id": 1,
+   "oldest_time": "2018-08-08T18:44:32.357Z",
+   "side_field": true
+  },
+  {
+   "coin": "ETH",
+   "product": "ETH-USD",
+   "newest_id": 860877813,
+   "newest_time": "2026-12-05T04:35:57.812545Z",
+   "oldest_id": 1,
+   "oldest_time": "2016-05-18T00:14:03.601680Z",
+   "side_field": true
+  },
+  {
+   "coin": "FIL",
+   "product": "FIL-USD",
+   "newest_id": 37285765,
+   "newest_time": "2026-12-05T04:35:57.606338Z",
+   "oldest_id": 1,
+   "oldest_time": "2020-12-09T17:08:36.572Z",
+   "side_field": true
+  },
+  {
+   "coin": "HBAR",
+   "product": "HBAR-USD",
+   "newest_id": 78912769,
+   "newest_time": "2026-12-05T04:35:56.844198Z",
+   "oldest_id": 1,
+   "oldest_time": "2022-10-13T16:13:56.951309Z",
+   "side_field": true
+  },
+  {
+   "coin": "LINK",
+   "product": "LINK-USD",
+   "newest_id": 146093657,
+   "newest_time": "2026-12-05T04:35:57.649773Z",
+   "oldest_id": 1,
+   "oldest_time": "2019-06-27T16:32:19.406Z",
+   "side_field": true
+  },
+  {
+   "coin": "LTC",
+   "product": "LTC-USD",
+   "newest_id": 202905250,
+   "newest_time": "2026-12-05T04:35:43.442416Z",
+   "oldest_id": 1,
+   "oldest_time": "2016-08-17T04:24:01.642Z",
+   "side_field": true
+  },
+  {
+   "coin": "NEAR",
+   "product": "NEAR-USD",
+   "newest_id": 37751777,
+   "newest_time": "2026-12-05T04:35:56.320790Z",
+   "oldest_id": 1,
+   "oldest_time": "2022-09-01T16:45:20.985175Z",
+   "side_field": true
+  },
+  {
+   "coin": "PEPE",
+   "product": "PEPE-USD",
+   "newest_id": 21081557,
+   "newest_time": "2026-12-05T04:34:02.688952Z",
+   "oldest_id": 1,
+   "oldest_time": "2024-11-13T16:41:17.510367Z",
+   "side_field": true
+  },
+  {
+   "coin": "POL",
+   "product": "POL-USD",
+   "newest_id": 5917965,
+   "newest_time": "2026-12-05T04:33:48.835699Z",
+   "oldest_id": 1,
+   "oldest_time": "2024-09-04T22:27:17.245469Z",
+   "side_field": true
+  },
+  {
+   "coin": "SHIB",
+   "product": "SHIB-USD",
+   "newest_id": 144637465,
+   "newest_time": "2026-12-05T04:35:15.721572Z",
+   "oldest_id": 1,
+   "oldest_time": "2021-09-09T16:12:34.003664Z",
+   "side_field": true
+  },
+  {
+   "coin": "SOL",
+   "product": "SOL-USD",
+   "newest_id": 364808214,
+   "newest_time": "2026-12-05T04:36:02.169043Z",
+   "oldest_id": 1,
+   "oldest_time": "2021-06-17T16:08:02.835Z",
+   "side_field": true
+  },
+  {
+   "coin": "SUI",
+   "product": "SUI-USD",
+   "newest_id": 85376287,
+   "newest_time": "2026-12-05T04:35:59.768752Z",
+   "oldest_id": 1,
+   "oldest_time": "2023-05-18T16:13:01.701569Z",
+   "side_field": true
+  },
+  {
+   "coin": "TRUMP",
+   "product": "TRUMP-USD",
+   "newest_id": 11702900,
+   "newest_time": "2026-12-05T04:35:56.558463Z",
+   "oldest_id": 1,
+   "oldest_time": "2025-01-21T18:13:44.415101Z",
+   "side_field": true
+  },
+  {
+   "coin": "UNI",
+   "product": "UNI-USD",
+   "newest_id": 81300184,
+   "newest_time": "2026-12-05T04:36:03.575661Z",
+   "oldest_id": 1,
+   "oldest_time": "2020-09-17T19:10:07.395Z",
+   "side_field": true
+  },
+  {
+   "coin": "WIF",
+   "product": "WIF-USD",
+   "newest_id": 8236134,
+   "newest_time": "2026-12-05T04:35:48.211960Z",
+   "oldest_id": 1,
+   "oldest_time": "2024-11-13T20:44:08.092936Z",
+   "side_field": true
+  },
+  {
+   "coin": "XLM",
+   "product": "XLM-USD",
+   "newest_id": 171195516,
+   "newest_time": "2026-12-05T04:35:57.319223Z",
+   "oldest_id": 1,
+   "oldest_time": "2019-03-14T16:15:56.517Z",
+   "side_field": true
+  },
+  {
+   "coin": "XRP",
+   "product": "XRP-USD",
+   "newest_id": 260859621,
+   "newest_time": "2026-12-05T04:36:05.306767Z",
+   "oldest_id": 1,
+   "oldest_time": "2019-02-26T17:04:13.409Z",
+   "side_field": true
+  }
+ ],
+ "throughput": {
+  "pages": 40,
+  "ok": 40,
+  "seconds": 8.51384711265564,
+  "req_per_s": 4.6982285999170585
+ },
+ "requests": 94
+}

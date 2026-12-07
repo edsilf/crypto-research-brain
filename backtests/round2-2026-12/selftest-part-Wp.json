@@ -1,0 +1,7 @@
+[
+ {
+  "name": "T8 W-4h PLANTED (moderate) edge detected on the pass/fail row (net>0, t>3, all controls p<=0.05, Holm12<0.05, DSR76>=0.95) AND G3 (2x row) correctly FAILS because 2x costs exceed this edge (draws=1000)",
+  "ok": false,
+  "detail": "{'f': {'variant': 'W-4h', 'block': 'train', 'n': 3165, 'mean_pf': 0.0018870685852716207, 't_pf': np.float64(10.244261329543587), 'clusters': 362, 'mean_gross': 0.004333109721626327, 'mean_2x': -0.00046350190334023275, 'mean_maker': 0.0028146354077787116, 'ctrl_ps': {'primary_placebo': 0.022977022977022976, 'random_entry': 0.000999000999000999, 'shuffle': 0.000999000999000999}, 'skips': {'cap_skipped': 582, 'cooldown': 28, 'coin_open': 41}, 'btc_eth_sol': {'n': 1844, 'mean': 0.002026772066867796, 't': np.float64(10.560038429578611), 'n_clusters': 362, 'trade_t': 15.98826336514108, 'win': 0.7407809110629068}, 'ex_lb8': {'n': 2477, 'mean': 0.0018617291996009314, 't': np.float64(9.644396361290728), 'n_clusters': 362, 'trade_t': 17.47710997029899, 'win': 0.7081146548243843}, 'boot': {'ci95': (0.0015252695413471695, 0.002244095570650958), 'p_le0': 9.999000099990002e-05, 'sd': 0.0001838968827031478, 'n_clusters': 362}}, 'holm12': 0.2757242757242757, 'dsr76': 0.9999999999999999, 'gates': {'G1_n>=100': True, 'G2_t>3': np.True_, 'G3_net>0_pf_and_2x': False, 'G4_holm12<0.05': False, 'G5_controls<=0.05': True, 'G6_dsr76>=0.95': True, 'passed': False}, 'banner': 'SYNTHETIC DATA ONLY - no real price was read'}"
+ }
+]

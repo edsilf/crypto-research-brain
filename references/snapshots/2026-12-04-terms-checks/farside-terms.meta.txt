@@ -1,0 +1,6 @@
+url=https://farside.co.uk/terms/
+fetch_utc=2026-12-04T15:07:26Z
+fetch_mst=2026-12-04 08:07:26 MST (America/Denver)
+curl_result=404 https://farside.co.uk/terms/
+4c1f561f0e9569136dbcaaf9c47c14d6e6eab383b59b58ad3ac2697e67f0b34c  <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-terms.body
+65227 <brain-root>/references/snapshots/2026-12-04-terms-checks/farside-terms.body

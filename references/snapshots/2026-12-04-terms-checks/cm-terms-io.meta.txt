@@ -1,0 +1,6 @@
+url=https://coinmetrics.io/terms-of-use/
+fetch_utc=2026-12-04T15:09:17Z
+fetch_mst=2026-12-04 08:09:17 MST (America/Denver)
+curl_result=200 https://www.talos.com/our-solutions/data/overview
+c598c46725ce8fcaef19d58b5232df0cc03e505cb022a4808524eca4476f869b  <brain-root>/references/snapshots/2026-12-04-terms-checks/cm-terms-io.body
+179736 <brain-root>/references/snapshots/2026-12-04-terms-checks/cm-terms-io.body

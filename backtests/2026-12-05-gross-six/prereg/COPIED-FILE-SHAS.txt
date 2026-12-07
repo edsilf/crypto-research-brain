@@ -1,0 +1,15 @@
+c65791ad422375680c893b78d42ba538b32e9e57559f0245fc21db06ac40f6e2  wc_common.py  <- backtests/2026-12-04-winter-cycle/code/wc_common.py
+9b291cee09414792155fa08500aae1c5f500540ea824ab016f726ecb71efd183  wc_spectral.py  <- backtests/2026-12-04-winter-cycle/code/wc_spectral.py
+ec8b86a56aef9acf3fb4dff544774d6dbf960984fcd1c0dbb0966ee011a02c7a  wc_signals.py  <- backtests/2026-12-04-winter-cycle/code/wc_signals.py
+cc450c956eaceb21938b138475f3760c3afe860b178b6ac838c6f64b00635ddc  phi_common.py  <- backtests/2026-12-04-winter-cycle/code/phi_common.py
+d3219df64f39d430971240ea08f06dbc19d170fc9e17023e6fe651b2b1c86fb6  phi_signals.py  <- backtests/2026-12-04-winter-cycle/code/phi_signals.py
+79c6926fa46e233c2acd2297f3b0f474837f926d08e454562c900e1b327bea4d  null_tables.json  <- backtests/2026-12-04-winter-cycle/code/null_tables.json
+5f45d7ee1a66ae07293eb2c6eb375a65160b7044859d4d4367b19eae61d92ab6  wc_synthetic.py  <- backtests/2026-12-04-winter-cycle/code/wc_synthetic.py
+d94359398e31472bc04a5f4aa6956f0a748963e7a95e7019b1146c2b0a6e33c0  fm_engine.py  <- backtests/2026-12-04-four-mood/code/fm_engine.py
+b3cd137502ed40734c7d8ee4cad02daca24896b8d5008157b2c0ba7c43b06458  fm_params.py  <- backtests/2026-12-04-four-mood/code/fm_params.py
+35363e0e1c2ed59b99f460ca54d614f90f04e004e8fb622d6927ca1bb05bc508  fm_regime.py  <- backtests/2026-12-04-four-mood/code/fm_regime.py
+a7069c13a7132283796970eff84fc987cae750ded490c05a06c951d91412d6d9  fm_pipeline.py  <- backtests/2026-12-04-four-mood/code/fm_pipeline.py
+1d77b3875819b40402549a30f78099e2b0bbf59846b37b04ab4e9a909a5f26ed  fm_stats.py  <- backtests/2026-12-04-four-mood/code/fm_stats.py
+8b8c6efe1fa9a31b7a2c6d30df517733043e1eedbfe293e74af0aa0a1bb41031  r2_stats_copy.py  <- backtests/2026-12-04-four-mood/code/r2_stats_copy.py
+e638c1e0b666dc791b9a8605a40d10850e650aa221954ffe502eb30276e19f7f  killswitch.py  <- backtests/2026-12-04-four-mood/code/killswitch.py
+75be7af8eaa79e6bc34248ee1b6c8de6b90d48602afd6b7e9f362467cd0159b8  fm_synthetic.py  <- backtests/2026-12-04-four-mood/code/synthetic.py (renamed copy, self-test only)

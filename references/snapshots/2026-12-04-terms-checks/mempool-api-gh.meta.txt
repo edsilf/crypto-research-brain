@@ -1,0 +1,5 @@
+url=https://raw.githubusercontent.com/mempool/mempool/master/frontend/src/app/docs/api/rest.md
+fetch_utc=2026-12-04T15:10:17Z
+fetch_mst=2026-12-04 08:10:17 MST (America/Denver)
+curl_result=404 https://raw.githubusercontent.com/mempool/mempool/master/frontend/src/app/docs/api/rest.md
+d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed  <brain-root>/references/snapshots/2026-12-04-terms-checks/mempool-api-gh.body

@@ -1,0 +1,1803 @@
+{
+ "block": "train",
+ "taker_measured": false,
+ "family": {
+  "block": "train",
+  "holm_m": 8,
+  "var_sharpe_across_8": 0.0015977766330536939,
+  "pbo": {
+   "pbo": 0.03923853923853924,
+   "n_splits": 12870,
+   "K": 8,
+   "S": 16,
+   "median_logit": 2.0794415416798353
+  },
+  "n_trials": [
+   8,
+   219
+  ],
+  "not_measured_series": [
+   "TK-4h",
+   "TK-1d"
+  ]
+ },
+ "variants": {
+  "VS-4h": {
+   "variant": "VS-4h",
+   "block": "train",
+   "label": "SCREEN (best possible: candidate, viewed window, forward confirmation required)",
+   "tag": "SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results)",
+   "note": "Block A mixed: 2022-23 seen, pre-2022 not verified",
+   "coins_in_universe": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BONK",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "PEPE",
+    "POL",
+    "SHIB",
+    "SOL",
+    "SUI",
+    "TRUMP",
+    "UNI",
+    "WIF",
+    "XLM",
+    "XRP"
+   ],
+   "rows": {
+    "gross": {
+     "n": 546,
+     "mean": 0.00024858754881691616,
+     "t": 0.8621383895100041,
+     "n_clusters": 206,
+     "trade_t": 1.037583960951121,
+     "win": 0.45054945054945056
+    },
+    "pf": {
+     "n": 545,
+     "mean": -0.001249917148664388,
+     "t": -4.443104916996354,
+     "n_clusters": 205,
+     "trade_t": -5.218718306324166,
+     "win": 0.41100917431192663
+    },
+    "pf2x": {
+     "n": 545,
+     "mean": -0.0027357651894295435,
+     "t": -9.229329391747939,
+     "n_clusters": 205,
+     "trade_t": -11.240566412822181,
+     "win": 0.3706422018348624
+    },
+    "maker": {
+     "n": 546,
+     "mean": -0.000575379000477964,
+     "t": -2.0181577711263485,
+     "n_clusters": 205,
+     "trade_t": -2.40820374069172,
+     "win": 0.43223443223443225
+    },
+    "ref070": {
+     "n": 545,
+     "mean": -0.00042443477276878853,
+     "t": -1.4798509762317316,
+     "n_clusters": 205,
+     "trade_t": -1.7738128372587343,
+     "win": 0.43486238532110094
+    },
+    "ref140": {
+     "n": 545,
+     "mean": -0.001088135004230367,
+     "t": -3.8378773428345476,
+     "n_clusters": 205,
+     "trade_t": -4.538369547413278,
+     "win": 0.41651376146788993
+    },
+    "bus_tt": {
+     "n": 545,
+     "mean": 0.00016091557368548621,
+     "t": 0.5556560012767333,
+     "n_clusters": 205,
+     "trade_t": 0.6720966179561173,
+     "win": 0.44587155963302755
+    },
+    "bus_tt_2x": {
+     "n": 545,
+     "mean": 9.579089927338497e-05,
+     "t": 0.3310246329953069,
+     "n_clusters": 205,
+     "trade_t": 0.4001892410830599,
+     "win": 0.44403669724770645
+    }
+   },
+   "book_pf": {
+    "n": 545,
+    "win_rate": 0.41100917431192663,
+    "net_usd": -501.74341772249176,
+    "net_pct": -50.17434177224918,
+    "max_drawdown_pct": -52.309502313034606,
+    "sharpe_daily": -0.07547698264365658,
+    "sharpe_ann_sqrt365": -1.4419857287024915,
+    "open_at_end": 1
+   },
+   "book_2x": {
+    "n": 545,
+    "win_rate": 0.3706422018348624,
+    "net_usd": -779.191042883146,
+    "net_pct": -77.9191042883146,
+    "max_drawdown_pct": -78.3668067116843,
+    "sharpe_daily": -0.1513294449303917,
+    "sharpe_ann_sqrt365": -2.891144985913585,
+    "open_at_end": 1
+   },
+   "skips": {
+    "coin_open": 25,
+    "cooldown": 52,
+    "cap_skipped": 13,
+    "daily_stop_block": 5
+   },
+   "raw_signals_in_block": 641,
+   "per_coin": {
+    "AAVE": {
+     "n": 19,
+     "win": 0.3684210526315789,
+     "net_usd": -24.191393589366193
+    },
+    "ADA": {
+     "n": 10,
+     "win": 0.4,
+     "net_usd": -7.936001890651264
+    },
+    "APT": {
+     "n": 29,
+     "win": 0.4482758620689655,
+     "net_usd": -21.33640383189749
+    },
+    "ATOM": {
+     "n": 25,
+     "win": 0.48,
+     "net_usd": -10.21570848689383
+    },
+    "AVAX": {
+     "n": 19,
+     "win": 0.47368421052631576,
+     "net_usd": -10.920832722308687
+    },
+    "BCH": {
+     "n": 37,
+     "win": 0.40540540540540543,
+     "net_usd": -22.974333438035984
+    },
+    "BTC": {
+     "n": 22,
+     "win": 0.36363636363636365,
+     "net_usd": -46.03841269205955
+    },
+    "DOGE": {
+     "n": 22,
+     "win": 0.22727272727272727,
+     "net_usd": -48.952293804574985
+    },
+    "DOT": {
+     "n": 5,
+     "win": 0.2,
+     "net_usd": -13.750299966973321
+    },
+    "ETC": {
+     "n": 71,
+     "win": 0.49295774647887325,
+     "net_usd": -21.904582687547595
+    },
+    "ETH": {
+     "n": 40,
+     "win": 0.4,
+     "net_usd": -54.37218550561542
+    },
+    "FIL": {
+     "n": 27,
+     "win": 0.2962962962962963,
+     "net_usd": -45.26901836481928
+    },
+    "HBAR": {
+     "n": 7,
+     "win": 0.2857142857142857,
+     "net_usd": -14.778832251243134
+    },
+    "LINK": {
+     "n": 20,
+     "win": 0.45,
+     "net_usd": -10.040010045847835
+    },
+    "LTC": {
+     "n": 56,
+     "win": 0.44642857142857145,
+     "net_usd": -33.8217648820891
+    },
+    "NEAR": {
+     "n": 35,
+     "win": 0.37142857142857144,
+     "net_usd": -51.57395850295456
+    },
+    "SHIB": {
+     "n": 18,
+     "win": 0.4444444444444444,
+     "net_usd": -1.6939204549301055
+    },
+    "SOL": {
+     "n": 13,
+     "win": 0.23076923076923078,
+     "net_usd": -32.86727427536749
+    },
+    "SUI": {
+     "n": 16,
+     "win": 0.5,
+     "net_usd": -7.03548885472617
+    },
+    "UNI": {
+     "n": 25,
+     "win": 0.36,
+     "net_usd": -21.14183225809659
+    },
+    "XLM": {
+     "n": 20,
+     "win": 0.5,
+     "net_usd": 3.6925174005722265
+    },
+    "XRP": {
+     "n": 9,
+     "win": 0.4444444444444444,
+     "net_usd": -3.911098817218634
+    }
+   },
+   "BTC_ETH_SOL": {
+    "n": 76,
+    "mean": -0.002316375146113278,
+    "t": -3.5933796809911005,
+    "n_clusters": 59,
+    "trade_t": -3.7411146896820675,
+    "win": 0.3684210526315789
+   },
+   "ex_lowerbound8": {
+    "n": 343,
+    "mean": -0.0012756084800383263,
+    "t": -3.558500536439539,
+    "n_clusters": 165,
+    "trade_t": -4.211551008929198,
+    "win": 0.40816326530612246
+   },
+   "ctrl_ps": {
+    "C1": 0.08391608391608392,
+    "C2": 0.03296703296703297,
+    "C3": 0.03896103896103896
+   },
+   "p_primary": 0.08391608391608392,
+   "ctrl_mean_of_means": {
+    "C1": -0.001559489293684575,
+    "C2": -0.0016761746201223637,
+    "C3": -0.0016619708795045853
+   },
+   "draws": 1000,
+   "bootstrap": {
+    "ci95": [
+     -0.0017940507827215251,
+     -0.0006908549083919359
+    ],
+    "p_le0": 1.0,
+    "sd": 0.000282514696209677,
+    "n_clusters": 205
+   },
+   "holm8": 0.5034965034965035,
+   "dsr8": 2.9949701067088746e-13,
+   "dsr219": 3.568460792991481e-24,
+   "gates": {
+    "G1_n>=100": true,
+    "G2_cluster_t>3": "False",
+    "G3_net>0_pf_and_2x": false,
+    "G4_holm8<0.05": false,
+    "G5_C1_C2_C3_all<=0.05": false,
+    "G6_dsr219>=0.95": false,
+    "G7_set_pbo<0.5": true,
+    "passed": false
+   },
+   "verdict_line": "VS-4h [SCREEN (best possible: candidate, viewed window, forward confirmation required)] FAIL: G2_cluster_t>3, G3_net>0_pf_and_2x, G4_holm8<0.05, G5_C1_C2_C3_all<=0.05, G6_dsr219>=0.95 (net <= 0 at pass/fail cost; not robust to cost doubling). n 545, mean net/trade -0.001249917148664388, cluster t -4.443104916996354 (205 clusters), Holm8 0.5034965034965035, DSR219 3.568460792991481e-24; BTC/ETH/SOL: n 76, mean -0.002316375146113278, t -3.5933796809911005 (59 clusters); SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results); Block A mixed: 2022-23 seen, pre-2022 not verified"
+  },
+  "VS-1d": {
+   "variant": "VS-1d",
+   "block": "train",
+   "label": "SCREEN (best possible: candidate, viewed window, forward confirmation required)",
+   "tag": "SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results)",
+   "note": "Block A mixed: 2022-23 seen, pre-2022 not verified",
+   "coins_in_universe": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BONK",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "PEPE",
+    "POL",
+    "SHIB",
+    "SOL",
+    "SUI",
+    "TRUMP",
+    "UNI",
+    "WIF",
+    "XLM",
+    "XRP"
+   ],
+   "rows": {
+    "gross": {
+     "n": 67,
+     "mean": 0.00245773564472119,
+     "t": 3.3867585893669188,
+     "n_clusters": 40,
+     "trade_t": 3.6619325255619652,
+     "win": 0.6119402985074627
+    },
+    "pf": {
+     "n": 67,
+     "mean": 0.0018899551212545333,
+     "t": 2.6683873681546717,
+     "n_clusters": 40,
+     "trade_t": 2.8493067580994165,
+     "win": 0.6119402985074627
+    },
+    "pf2x": {
+     "n": 67,
+     "mean": 0.001322174597787877,
+     "t": 1.9065456026731926,
+     "n_clusters": 40,
+     "trade_t": 2.013264442798966,
+     "win": 0.582089552238806
+    },
+    "maker": {
+     "n": 67,
+     "mean": 0.002169027019938559,
+     "t": 3.0263091648837843,
+     "n_clusters": 40,
+     "trade_t": 3.2518523534385597,
+     "win": 0.6119402985074627
+    },
+    "ref070": {
+     "n": 67,
+     "mean": 0.002213547733372667,
+     "t": 3.0841849673981745,
+     "n_clusters": 40,
+     "trade_t": 3.3155789010838377,
+     "win": 0.6119402985074627
+    },
+    "ref140": {
+     "n": 67,
+     "mean": 0.001969359822024145,
+     "t": 2.7729271347523112,
+     "n_clusters": 40,
+     "trade_t": 2.964480917159625,
+     "win": 0.6119402985074627
+    },
+    "bus_tt": {
+     "n": 67,
+     "mean": 0.0024341453236883847,
+     "t": 3.3558976240669365,
+     "n_clusters": 40,
+     "trade_t": 3.628595261799178,
+     "win": 0.6119402985074627
+    },
+    "bus_tt_2x": {
+     "n": 67,
+     "mean": 0.002410555002655578,
+     "t": 3.324988518337092,
+     "n_clusters": 40,
+     "trade_t": 3.5952039766280777,
+     "win": 0.6119402985074627
+    }
+   },
+   "book_pf": {
+    "n": 67,
+    "win_rate": 0.6119402985074627,
+    "net_usd": 133.25399180350973,
+    "net_pct": 13.325399180350983,
+    "max_drawdown_pct": -2.7532501672406307,
+    "sharpe_daily": 0.04504416742025088,
+    "sharpe_ann_sqrt365": 0.8605676102335078,
+    "open_at_end": 0
+   },
+   "book_2x": {
+    "n": 67,
+    "win_rate": 0.582089552238806,
+    "net_usd": 91.17067323264837,
+    "net_pct": 9.117067323264827,
+    "max_drawdown_pct": -3.0439951578521716,
+    "sharpe_daily": 0.03164814603461845,
+    "sharpe_ann_sqrt365": 0.6046369810153985,
+    "open_at_end": 0
+   },
+   "skips": {
+    "cooldown": 7,
+    "cap_skipped": 2,
+    "coin_open": 1
+   },
+   "raw_signals_in_block": 77,
+   "per_coin": {
+    "AAVE": {
+     "n": 1,
+     "win": 0.0,
+     "net_usd": -4.495347856500421
+    },
+    "APT": {
+     "n": 3,
+     "win": 1.0,
+     "net_usd": 17.213272845727268
+    },
+    "AVAX": {
+     "n": 1,
+     "win": 0.0,
+     "net_usd": -2.3957924960174184
+    },
+    "BCH": {
+     "n": 6,
+     "win": 0.6666666666666666,
+     "net_usd": 19.273871815634994
+    },
+    "BTC": {
+     "n": 2,
+     "win": 0.5,
+     "net_usd": -0.7544619788751827
+    },
+    "DOGE": {
+     "n": 4,
+     "win": 0.75,
+     "net_usd": 21.084555947799338
+    },
+    "DOT": {
+     "n": 1,
+     "win": 1.0,
+     "net_usd": 1.0099883986854554
+    },
+    "ETC": {
+     "n": 13,
+     "win": 0.6153846153846154,
+     "net_usd": 26.118366548980738
+    },
+    "ETH": {
+     "n": 4,
+     "win": 0.5,
+     "net_usd": -3.536948342388335
+    },
+    "FIL": {
+     "n": 4,
+     "win": 0.25,
+     "net_usd": -11.254401234112983
+    },
+    "LINK": {
+     "n": 3,
+     "win": 1.0,
+     "net_usd": 14.694299784674536
+    },
+    "LTC": {
+     "n": 5,
+     "win": 0.4,
+     "net_usd": 4.775592792207768
+    },
+    "NEAR": {
+     "n": 1,
+     "win": 1.0,
+     "net_usd": 7.7481780832799245
+    },
+    "SHIB": {
+     "n": 3,
+     "win": 1.0,
+     "net_usd": 22.180574258140254
+    },
+    "SOL": {
+     "n": 3,
+     "win": 1.0,
+     "net_usd": 22.24299063974668
+    },
+    "SUI": {
+     "n": 2,
+     "win": 0.5,
+     "net_usd": -4.0921966746835805
+    },
+    "UNI": {
+     "n": 4,
+     "win": 0.75,
+     "net_usd": 15.96519276407642
+    },
+    "XLM": {
+     "n": 5,
+     "win": 0.2,
+     "net_usd": -11.862920060148792
+    },
+    "XRP": {
+     "n": 2,
+     "win": 0.5,
+     "net_usd": -0.6608234327163798
+    }
+   },
+   "BTC_ETH_SOL": {
+    "n": 9,
+    "mean": 0.0018614677063270634,
+    "t": 0.8368900243264245,
+    "n_clusters": 8,
+    "trade_t": 0.9358224389609887,
+    "win": 0.6666666666666666
+   },
+   "ex_lowerbound8": {
+    "n": 42,
+    "mean": 0.0016467963355990178,
+    "t": 1.9620406930601417,
+    "n_clusters": 32,
+    "trade_t": 2.049346547128964,
+    "win": 0.5952380952380952
+   },
+   "ctrl_ps": {
+    "C1": 0.000999000999000999,
+    "C2": 0.000999000999000999,
+    "C3": 0.000999000999000999
+   },
+   "p_primary": 0.000999000999000999,
+   "ctrl_mean_of_means": {
+    "C1": -0.00034211081429933577,
+    "C2": -0.00028128566650401993,
+    "C3": -0.00031341246645247837
+   },
+   "draws": 1000,
+   "bootstrap": {
+    "ci95": [
+     0.0005337407494791262,
+     0.003364176915788533
+    ],
+    "p_le0": 0.0035996400359964,
+    "sd": 0.000716649175330438,
+    "n_clusters": 40
+   },
+   "holm8": 0.007992007992007992,
+   "dsr8": 0.24679190027304526,
+   "dsr219": 0.00029232583230890465,
+   "gates": {
+    "G1_n>=100": false,
+    "G2_cluster_t>3": "False",
+    "G3_net>0_pf_and_2x": true,
+    "G4_holm8<0.05": true,
+    "G5_C1_C2_C3_all<=0.05": true,
+    "G6_dsr219>=0.95": false,
+    "G7_set_pbo<0.5": true,
+    "passed": false
+   },
+   "verdict_line": "VS-1d [SCREEN (best possible: candidate, viewed window, forward confirmation required)] FAIL: G1_n>=100, G2_cluster_t>3, G6_dsr219>=0.95. n 67, mean net/trade 0.0018899551212545333, cluster t 2.6683873681546717 (40 clusters), Holm8 0.007992007992007992, DSR219 0.00029232583230890465; BTC/ETH/SOL: n 9, mean 0.0018614677063270634, t 0.8368900243264245 (8 clusters); SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results); Block A mixed: 2022-23 seen, pre-2022 not verified"
+  },
+  "QL-4h": {
+   "variant": "QL-4h",
+   "block": "train",
+   "label": "SCREEN (best possible: candidate, viewed window, forward confirmation required)",
+   "tag": "SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results)",
+   "note": "Block A mixed: 2022-23 seen, pre-2022 not verified",
+   "coins_in_universe": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BONK",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "PEPE",
+    "POL",
+    "SHIB",
+    "SOL",
+    "SUI",
+    "TRUMP",
+    "UNI",
+    "WIF",
+    "XLM",
+    "XRP"
+   ],
+   "rows": {
+    "gross": {
+     "n": 102,
+     "mean": 0.0008966103250927711,
+     "t": 1.2599675214152695,
+     "n_clusters": 79,
+     "trade_t": 1.475507399195855,
+     "win": 0.49019607843137253
+    },
+    "pf": {
+     "n": 102,
+     "mean": -0.0008915708962378302,
+     "t": -1.2637310270719844,
+     "n_clusters": 79,
+     "trade_t": -1.4757197808782219,
+     "win": 0.4803921568627451
+    },
+    "pf2x": {
+     "n": 102,
+     "mean": -0.0026370015410782433,
+     "t": -3.7482363374755048,
+     "n_clusters": 79,
+     "trade_t": -4.336352594746222,
+     "win": 0.46078431372549017
+    },
+    "maker": {
+     "n": 102,
+     "mean": -1.622101289044393e-05,
+     "t": -0.02293723859457307,
+     "n_clusters": 79,
+     "trade_t": -0.02681935190687669,
+     "win": 0.4803921568627451
+    },
+    "ref070": {
+     "n": 102,
+     "mean": 0.000130679177163808,
+     "t": 0.1847182467702827,
+     "n_clusters": 79,
+     "trade_t": 0.21610209482276888,
+     "win": 0.4803921568627451
+    },
+    "ref140": {
+     "n": 102,
+     "mean": -0.0006352519707651544,
+     "t": -0.9006118735565989,
+     "n_clusters": 79,
+     "trade_t": -1.0524407556671245,
+     "win": 0.4803921568627451
+    },
+    "bus_tt": {
+     "n": 102,
+     "mean": 0.0008153613762895731,
+     "t": 1.14630114954206,
+     "n_clusters": 79,
+     "trade_t": 1.341748781229812,
+     "win": 0.49019607843137253
+    },
+    "bus_tt_2x": {
+     "n": 102,
+     "mean": 0.0007341124274863751,
+     "t": 1.032455403558419,
+     "n_clusters": 79,
+     "trade_t": 1.207897014636974,
+     "win": 0.49019607843137253
+    }
+   },
+   "book_pf": {
+    "n": 102,
+    "win_rate": 0.4803921568627451,
+    "net_usd": -89.49812711104278,
+    "net_pct": -8.949812711104277,
+    "max_drawdown_pct": -11.644097098093614,
+    "sharpe_daily": -0.02311889897899161,
+    "sharpe_ann_sqrt365": -0.4416859448185996,
+    "open_at_end": 0
+   },
+   "book_2x": {
+    "n": 102,
+    "win_rate": 0.46078431372549017,
+    "net_usd": -238.49284367122664,
+    "net_pct": -23.849284367122657,
+    "max_drawdown_pct": -25.06636347869652,
+    "sharpe_daily": -0.06400852903351338,
+    "sharpe_ann_sqrt365": -1.2228812301272172,
+    "open_at_end": 0
+   },
+   "skips": {
+    "cooldown": 1
+   },
+   "raw_signals_in_block": 103,
+   "per_coin": {
+    "AAVE": {
+     "n": 2,
+     "win": 0.5,
+     "net_usd": -2.570565945298511
+    },
+    "APT": {
+     "n": 4,
+     "win": 0.5,
+     "net_usd": -1.8631770162851229
+    },
+    "ATOM": {
+     "n": 4,
+     "win": 1.0,
+     "net_usd": 20.26214342863728
+    },
+    "AVAX": {
+     "n": 1,
+     "win": 1.0,
+     "net_usd": 4.9201718733547875
+    },
+    "BCH": {
+     "n": 13,
+     "win": 0.3076923076923077,
+     "net_usd": -37.60145236089655
+    },
+    "BTC": {
+     "n": 7,
+     "win": 0.14285714285714285,
+     "net_usd": -39.47775039630625
+    },
+    "DOGE": {
+     "n": 1,
+     "win": 0.0,
+     "net_usd": -5.611912935122219
+    },
+    "ETC": {
+     "n": 14,
+     "win": 0.5714285714285714,
+     "net_usd": 1.6919998278704185
+    },
+    "ETH": {
+     "n": 8,
+     "win": 0.5,
+     "net_usd": -8.421741404121416
+    },
+    "FIL": {
+     "n": 6,
+     "win": 0.5,
+     "net_usd": -0.5476191749007215
+    },
+    "LINK": {
+     "n": 6,
+     "win": 0.8333333333333334,
+     "net_usd": 18.97239513580739
+    },
+    "LTC": {
+     "n": 17,
+     "win": 0.4117647058823529,
+     "net_usd": -25.40409559058187
+    },
+    "NEAR": {
+     "n": 2,
+     "win": 1.0,
+     "net_usd": 10.191980209309111
+    },
+    "SHIB": {
+     "n": 6,
+     "win": 0.16666666666666666,
+     "net_usd": -17.1676192076755
+    },
+    "SOL": {
+     "n": 3,
+     "win": 0.0,
+     "net_usd": -17.84103057456432
+    },
+    "UNI": {
+     "n": 4,
+     "win": 0.75,
+     "net_usd": 5.6131681507404165
+    },
+    "XLM": {
+     "n": 1,
+     "win": 1.0,
+     "net_usd": 1.32636575689248
+    },
+    "XRP": {
+     "n": 3,
+     "win": 0.6666666666666666,
+     "net_usd": 4.0306131120978685
+    }
+   },
+   "BTC_ETH_SOL": {
+    "n": 18,
+    "mean": -0.003939232961654386,
+    "t": -2.8606543415421,
+    "n_clusters": 17,
+    "trade_t": -2.8666467419247392,
+    "win": 0.2777777777777778
+   },
+   "ex_lowerbound8": {
+    "n": 66,
+    "mean": -0.0016199710141343582,
+    "t": -1.9541950166255324,
+    "n_clusters": 53,
+    "trade_t": -2.1707226777931146,
+    "win": 0.4393939393939394
+   },
+   "ctrl_ps": {
+    "C1": 0.059940059940059943,
+    "C2": 0.0989010989010989,
+    "C3": 0.08791208791208792
+   },
+   "p_primary": 0.059940059940059943,
+   "ctrl_mean_of_means": {
+    "C1": -0.0017819364847479798,
+    "C2": -0.0016451135647908392,
+    "C3": -0.0016444716118182807
+   },
+   "draws": 1000,
+   "bootstrap": {
+    "ci95": [
+     -0.0022208247087216844,
+     0.0005175430017129218
+    ],
+    "p_le0": 0.889011098890111,
+    "sd": 0.0007044248152769833,
+    "n_clusters": 79
+   },
+   "holm8": 0.4195804195804196,
+   "dsr8": 5.315016657625577e-06,
+   "dsr219": 1.5282095008066017e-13,
+   "gates": {
+    "G1_n>=100": true,
+    "G2_cluster_t>3": "False",
+    "G3_net>0_pf_and_2x": false,
+    "G4_holm8<0.05": false,
+    "G5_C1_C2_C3_all<=0.05": false,
+    "G6_dsr219>=0.95": false,
+    "G7_set_pbo<0.5": true,
+    "passed": false
+   },
+   "verdict_line": "QL-4h [SCREEN (best possible: candidate, viewed window, forward confirmation required)] FAIL: G2_cluster_t>3, G3_net>0_pf_and_2x, G4_holm8<0.05, G5_C1_C2_C3_all<=0.05, G6_dsr219>=0.95 (net <= 0 at pass/fail cost; not robust to cost doubling). n 102, mean net/trade -0.0008915708962378302, cluster t -1.2637310270719844 (79 clusters), Holm8 0.4195804195804196, DSR219 1.5282095008066017e-13; BTC/ETH/SOL: n 18, mean -0.003939232961654386, t -2.8606543415421 (17 clusters); SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results); Block A mixed: 2022-23 seen, pre-2022 not verified"
+  },
+  "QL-1d": {
+   "variant": "QL-1d",
+   "block": "train",
+   "label": "SCREEN (best possible: candidate, viewed window, forward confirmation required)",
+   "tag": "SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results)",
+   "note": "Block A mixed: 2022-23 seen, pre-2022 not verified",
+   "coins_in_universe": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BONK",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "PEPE",
+    "POL",
+    "SHIB",
+    "SOL",
+    "SUI",
+    "TRUMP",
+    "UNI",
+    "WIF",
+    "XLM",
+    "XRP"
+   ],
+   "rows": {
+    "gross": {
+     "n": 11,
+     "mean": -0.00045454545454545465,
+     "t": -0.2507132682112036,
+     "n_clusters": 11,
+     "trade_t": -0.23904572186687878,
+     "win": 0.36363636363636365
+    },
+    "pf": {
+     "n": 11,
+     "mean": -0.0010901282170787117,
+     "t": -0.6081326519106812,
+     "n_clusters": 11,
+     "trade_t": -0.5798317328955466,
+     "win": 0.36363636363636365
+    },
+    "pf2x": {
+     "n": 11,
+     "mean": -0.0017257109796119689,
+     "t": -0.9729873213938819,
+     "n_clusters": 11,
+     "trade_t": -0.9277070107593438,
+     "win": 0.36363636363636365
+    },
+    "maker": {
+     "n": 11,
+     "mean": -0.0007797938548857817,
+     "t": -0.4324794140669457,
+     "n_clusters": 11,
+     "trade_t": -0.4123529419316867,
+     "win": 0.36363636363636365
+    },
+    "ref070": {
+     "n": 11,
+     "mean": -0.0007260880214642679,
+     "t": -0.40260054683895174,
+     "n_clusters": 11,
+     "trade_t": -0.3838645598207583,
+     "win": 0.36363636363636365
+    },
+    "ref140": {
+     "n": 11,
+     "mean": -0.0009976305883830823,
+     "t": -0.5560184794490136,
+     "n_clusters": 11,
+     "trade_t": -0.5301428190838537,
+     "win": 0.36363636363636365
+    },
+    "bus_tt": {
+     "n": 11,
+     "mean": -0.0004849762108024977,
+     "t": -0.26744591848687926,
+     "n_clusters": 11,
+     "trade_t": -0.25499967792366557,
+     "win": 0.36363636363636365
+    },
+    "bus_tt_2x": {
+     "n": 11,
+     "mean": -0.0005154069670595414,
+     "t": -0.2841703168497291,
+     "n_clusters": 11,
+     "trade_t": -0.2709457660902831,
+     "win": 0.36363636363636365
+    }
+   },
+   "book_pf": {
+    "n": 11,
+    "win_rate": 0.36363636363636365,
+    "net_usd": -12.118325638731562,
+    "net_pct": -1.2118325638731609,
+    "max_drawdown_pct": -3.186643792931374,
+    "sharpe_daily": -0.014825803116471381,
+    "sharpe_ann_sqrt365": -0.2832465708312388,
+    "open_at_end": 0
+   },
+   "book_2x": {
+    "n": 11,
+    "win_rate": 0.36363636363636365,
+    "net_usd": -19.006826866062283,
+    "net_pct": -1.9006826866062254,
+    "max_drawdown_pct": -3.6475903398956193,
+    "sharpe_daily": -0.023693509559389443,
+    "sharpe_ann_sqrt365": -0.4526638645429087,
+    "open_at_end": 0
+   },
+   "skips": {},
+   "raw_signals_in_block": 11,
+   "per_coin": {
+    "APT": {
+     "n": 1,
+     "win": 0.0,
+     "net_usd": -5.759518861967157
+    },
+    "BCH": {
+     "n": 2,
+     "win": 0.5,
+     "net_usd": 1.2739508573865796
+    },
+    "DOGE": {
+     "n": 1,
+     "win": 0.0,
+     "net_usd": -5.571609340774374
+    },
+    "ETC": {
+     "n": 3,
+     "win": 0.6666666666666666,
+     "net_usd": 8.46179142447793
+    },
+    "LINK": {
+     "n": 2,
+     "win": 0.0,
+     "net_usd": -11.574740704573564
+    },
+    "LTC": {
+     "n": 1,
+     "win": 1.0,
+     "net_usd": 6.61940556891925
+    },
+    "UNI": {
+     "n": 1,
+     "win": 0.0,
+     "net_usd": -5.5676045822004
+    }
+   },
+   "BTC_ETH_SOL": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "n_clusters": 0,
+    "trade_t": null
+   },
+   "ex_lowerbound8": {
+    "n": 7,
+    "mean": -0.002088436686057585,
+    "t": -0.9915318200000951,
+    "n_clusters": 7,
+    "trade_t": -0.9179800885201476,
+    "win": 0.2857142857142857
+   },
+   "ctrl_ps": {
+    "C1": 0.6013986013986014,
+    "C2": 0.7182817182817183,
+    "C3": 0.6963036963036963
+   },
+   "p_primary": 0.6013986013986014,
+   "ctrl_mean_of_means": {
+    "C1": -0.0006753739360333099,
+    "C2": -0.0002024646217146624,
+    "C3": -0.00020813423637909678
+   },
+   "draws": 1000,
+   "bootstrap": {
+    "ci95": [
+     -0.004470215215782934,
+     0.0023219100297088326
+    ],
+    "p_le0": 0.6875312468753124,
+    "sd": 0.00180266075778041,
+    "n_clusters": 11
+   },
+   "holm8": 1.0,
+   "dsr8": 0.00017461677025834866,
+   "dsr219": 3.0769701188423544e-10,
+   "gates": {
+    "G1_n>=100": false,
+    "G2_cluster_t>3": "False",
+    "G3_net>0_pf_and_2x": false,
+    "G4_holm8<0.05": false,
+    "G5_C1_C2_C3_all<=0.05": false,
+    "G6_dsr219>=0.95": false,
+    "G7_set_pbo<0.5": true,
+    "passed": false
+   },
+   "verdict_line": "QL-1d [SCREEN (best possible: candidate, viewed window, forward confirmation required)] FAIL: G1_n>=100, G2_cluster_t>3, G3_net>0_pf_and_2x, G4_holm8<0.05, G5_C1_C2_C3_all<=0.05, G6_dsr219>=0.95 (net <= 0 at pass/fail cost; not robust to cost doubling). n 11, mean net/trade -0.0010901282170787117, cluster t -0.6081326519106812 (11 clusters), Holm8 1.0, DSR219 3.0769701188423544e-10; BTC/ETH/SOL: n 0, mean None, t None (0 clusters); SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results); Block A mixed: 2022-23 seen, pre-2022 not verified"
+  },
+  "DV-4h": {
+   "variant": "DV-4h",
+   "block": "train",
+   "label": "SCREEN (best possible: candidate, viewed window, forward confirmation required)",
+   "tag": "SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results)",
+   "note": "Block A mixed: 2022-23 seen, pre-2022 not verified",
+   "coins_in_universe": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BONK",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "PEPE",
+    "POL",
+    "SHIB",
+    "SOL",
+    "SUI",
+    "TRUMP",
+    "UNI",
+    "WIF",
+    "XLM",
+    "XRP"
+   ],
+   "proxy_label": "DV sell volume = total candle volume of the new-low bar (LABELLED CANDLE PROXY)",
+   "rows": {
+    "gross": {
+     "n": 484,
+     "mean": 8.534760390931072e-05,
+     "t": 0.22876886522515016,
+     "n_clusters": 164,
+     "trade_t": 0.3401139751602431,
+     "win": 0.4297520661157025
+    },
+    "pf": {
+     "n": 484,
+     "mean": -0.0015665404400639776,
+     "t": -4.213865972011293,
+     "n_clusters": 165,
+     "trade_t": -6.1802399221480515,
+     "win": 0.39669421487603307
+    },
+    "pf2x": {
+     "n": 482,
+     "mean": -0.003260121463076574,
+     "t": -8.409885340151925,
+     "n_clusters": 164,
+     "trade_t": -12.502314876823899,
+     "win": 0.3360995850622407
+    },
+    "maker": {
+     "n": 483,
+     "mean": -0.000792801318779933,
+     "t": -2.130300084144317,
+     "n_clusters": 164,
+     "trade_t": -3.140676991459569,
+     "win": 0.4140786749482402
+    },
+    "ref070": {
+     "n": 483,
+     "mean": -0.0006509409156377011,
+     "t": -1.7384373520547602,
+     "n_clusters": 164,
+     "trade_t": -2.5821824176312274,
+     "win": 0.4140786749482402
+    },
+    "ref140": {
+     "n": 483,
+     "mean": -0.001316597226817047,
+     "t": -3.5649651910711486,
+     "n_clusters": 164,
+     "trade_t": -5.209728679564275,
+     "win": 0.40165631469979296
+    },
+    "bus_tt": {
+     "n": 483,
+     "mean": -1.1855988193692017e-05,
+     "t": -0.03165109337390704,
+     "n_clusters": 164,
+     "trade_t": -0.047219051122695664,
+     "win": 0.4244306418219462
+    },
+    "bus_tt_2x": {
+     "n": 483,
+     "mean": -9.370833309981964e-05,
+     "t": -0.25041893379176194,
+     "n_clusters": 164,
+     "trade_t": -0.3730265877651085,
+     "win": 0.4244306418219462
+    }
+   },
+   "book_pf": {
+    "n": 484,
+    "win_rate": 0.39669421487603307,
+    "net_usd": -538.9189237775827,
+    "net_pct": -53.89189237775827,
+    "max_drawdown_pct": -59.153822418703726,
+    "sharpe_daily": -0.07384713208368493,
+    "sharpe_ann_sqrt365": -1.4108474774757194,
+    "open_at_end": 2
+   },
+   "book_2x": {
+    "n": 482,
+    "win_rate": 0.3360995850622407,
+    "net_usd": -796.8146886706706,
+    "net_pct": -79.68146886706707,
+    "max_drawdown_pct": -80.6787098673275,
+    "sharpe_daily": -0.13500386470175768,
+    "sharpe_ann_sqrt365": -2.579245213586686,
+    "open_at_end": 2
+   },
+   "skips": {
+    "coin_open": 44,
+    "cooldown": 28,
+    "cap_skipped": 66,
+    "daily_stop_block": 5
+   },
+   "raw_signals_in_block": 629,
+   "per_coin": {
+    "AAVE": {
+     "n": 32,
+     "win": 0.4375,
+     "net_usd": -28.28323602886717
+    },
+    "ADA": {
+     "n": 15,
+     "win": 0.4,
+     "net_usd": -6.607113188446755
+    },
+    "APT": {
+     "n": 15,
+     "win": 0.5333333333333333,
+     "net_usd": -3.7432455472220334
+    },
+    "ATOM": {
+     "n": 47,
+     "win": 0.40425531914893614,
+     "net_usd": -25.37359336050965
+    },
+    "AVAX": {
+     "n": 18,
+     "win": 0.5,
+     "net_usd": -9.373131325404483
+    },
+    "BCH": {
+     "n": 35,
+     "win": 0.45714285714285713,
+     "net_usd": -32.39496470210764
+    },
+    "BTC": {
+     "n": 18,
+     "win": 0.4444444444444444,
+     "net_usd": -35.74742729626396
+    },
+    "DOGE": {
+     "n": 14,
+     "win": 0.14285714285714285,
+     "net_usd": -35.11180149501074
+    },
+    "DOT": {
+     "n": 10,
+     "win": 0.1,
+     "net_usd": -28.801432748861483
+    },
+    "ETC": {
+     "n": 35,
+     "win": 0.34285714285714286,
+     "net_usd": -59.967023892889614
+    },
+    "ETH": {
+     "n": 18,
+     "win": 0.5,
+     "net_usd": -20.917801210785857
+    },
+    "FIL": {
+     "n": 24,
+     "win": 0.2916666666666667,
+     "net_usd": -36.996598116888514
+    },
+    "HBAR": {
+     "n": 11,
+     "win": 0.36363636363636365,
+     "net_usd": -4.589221752012916
+    },
+    "LINK": {
+     "n": 33,
+     "win": 0.3939393939393939,
+     "net_usd": -27.949698548003205
+    },
+    "LTC": {
+     "n": 22,
+     "win": 0.36363636363636365,
+     "net_usd": -17.004758483143036
+    },
+    "NEAR": {
+     "n": 20,
+     "win": 0.55,
+     "net_usd": 1.312888164216269
+    },
+    "SHIB": {
+     "n": 7,
+     "win": 0.42857142857142855,
+     "net_usd": -8.393133004476624
+    },
+    "SOL": {
+     "n": 19,
+     "win": 0.3684210526315789,
+     "net_usd": -28.080311232330956
+    },
+    "SUI": {
+     "n": 11,
+     "win": 0.36363636363636365,
+     "net_usd": -13.013013652158172
+    },
+    "UNI": {
+     "n": 24,
+     "win": 0.2916666666666667,
+     "net_usd": -53.15437369008188
+    },
+    "XLM": {
+     "n": 44,
+     "win": 0.4090909090909091,
+     "net_usd": -51.262477657934056
+    },
+    "XRP": {
+     "n": 12,
+     "win": 0.5,
+     "net_usd": -14.423395055421484
+    }
+   },
+   "BTC_ETH_SOL": {
+    "n": 63,
+    "mean": -0.002049452612548106,
+    "t": -2.660614913331382,
+    "n_clusters": 53,
+    "trade_t": -2.714459296899398,
+    "win": 0.4126984126984127
+   },
+   "ex_lowerbound8": {
+    "n": 347,
+    "mean": -0.0018448936220627783,
+    "t": -4.501201676642018,
+    "n_clusters": 144,
+    "trade_t": -6.1202564898062795,
+    "win": 0.3919308357348703
+   },
+   "ctrl_ps": {
+    "C1": 0.2517482517482518,
+    "C2": 0.34565434565434566,
+    "C3": 0.3646353646353646
+   },
+   "p_primary": 0.2517482517482518,
+   "ctrl_mean_of_means": {
+    "C1": -0.0017169057731822256,
+    "C2": -0.0016644453130809254,
+    "C3": -0.0016584017466114655
+   },
+   "draws": 1000,
+   "bootstrap": {
+    "ci95": [
+     -0.0022866576481268006,
+     -0.0008142259798789132
+    ],
+    "p_le0": 1.0,
+    "sd": 0.00037492301275884697,
+    "n_clusters": 165
+   },
+   "holm8": 1.0,
+   "dsr8": 6.692894197161178e-13,
+   "dsr219": 1.1965084883910736e-23,
+   "gates": {
+    "G1_n>=100": true,
+    "G2_cluster_t>3": "False",
+    "G3_net>0_pf_and_2x": false,
+    "G4_holm8<0.05": false,
+    "G5_C1_C2_C3_all<=0.05": false,
+    "G6_dsr219>=0.95": false,
+    "G7_set_pbo<0.5": true,
+    "passed": false
+   },
+   "verdict_line": "DV-4h [SCREEN (best possible: candidate, viewed window, forward confirmation required)] FAIL: G2_cluster_t>3, G3_net>0_pf_and_2x, G4_holm8<0.05, G5_C1_C2_C3_all<=0.05, G6_dsr219>=0.95 (net <= 0 at pass/fail cost; not robust to cost doubling). n 484, mean net/trade -0.0015665404400639776, cluster t -4.213865972011293 (165 clusters), Holm8 1.0, DSR219 1.1965084883910736e-23; BTC/ETH/SOL: n 63, mean -0.002049452612548106, t -2.660614913331382 (53 clusters); SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results); Block A mixed: 2022-23 seen, pre-2022 not verified; DV sell volume = total candle volume of the new-low bar (LABELLED CANDLE PROXY)"
+  },
+  "DV-1d": {
+   "variant": "DV-1d",
+   "block": "train",
+   "label": "SCREEN (best possible: candidate, viewed window, forward confirmation required)",
+   "tag": "SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results)",
+   "note": "Block A mixed: 2022-23 seen, pre-2022 not verified",
+   "coins_in_universe": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BONK",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "PEPE",
+    "POL",
+    "SHIB",
+    "SOL",
+    "SUI",
+    "TRUMP",
+    "UNI",
+    "WIF",
+    "XLM",
+    "XRP"
+   ],
+   "proxy_label": "DV sell volume = total candle volume of the new-low bar (LABELLED CANDLE PROXY)",
+   "rows": {
+    "gross": {
+     "n": 150,
+     "mean": -0.0005278364459358365,
+     "t": -0.8723771385620525,
+     "n_clusters": 59,
+     "trade_t": -1.3694331710610408,
+     "win": 0.4066666666666667
+    },
+    "pf": {
+     "n": 150,
+     "mean": -0.0010941338561807458,
+     "t": -1.8163693846442135,
+     "n_clusters": 59,
+     "trade_t": -2.842573371940629,
+     "win": 0.36
+    },
+    "pf2x": {
+     "n": 150,
+     "mean": -0.001660431266425655,
+     "t": -2.764167658391693,
+     "n_clusters": 59,
+     "trade_t": -4.309920322997679,
+     "win": 0.30666666666666664
+    },
+    "maker": {
+     "n": 150,
+     "mean": -0.0008188473563584768,
+     "t": -1.3570820004559674,
+     "n_clusters": 59,
+     "trade_t": -2.1270968376176618,
+     "win": 0.36666666666666664
+    },
+    "ref070": {
+     "n": 150,
+     "mean": -0.0007687121332803218,
+     "t": -1.2728350175736185,
+     "n_clusters": 59,
+     "trade_t": -1.9956463639736672,
+     "win": 0.36666666666666664
+    },
+    "ref140": {
+     "n": 150,
+     "mean": -0.001009587820624807,
+     "t": -1.6742785763382269,
+     "n_clusters": 59,
+     "trade_t": -2.6215926923577832,
+     "win": 0.36
+    },
+    "bus_tt": {
+     "n": 150,
+     "mean": -0.0005573251815273217,
+     "t": -0.9218538804139396,
+     "n_clusters": 59,
+     "trade_t": -1.4468526443405059,
+     "win": 0.4066666666666667
+    },
+    "bus_tt_2x": {
+     "n": 150,
+     "mean": -0.0005868139171188067,
+     "t": -0.9714025674953165,
+     "n_clusters": 59,
+     "trade_t": -1.524348322679776,
+     "win": 0.4
+    }
+   },
+   "book_pf": {
+    "n": 150,
+    "win_rate": 0.36,
+    "net_usd": -155.60498374566964,
+    "net_pct": -15.560498374566967,
+    "max_drawdown_pct": -21.055991214161647,
+    "sharpe_daily": -0.03299807943627607,
+    "sharpe_ann_sqrt365": -0.6304274224414866,
+    "open_at_end": 0
+   },
+   "book_2x": {
+    "n": 150,
+    "win_rate": 0.30666666666666664,
+    "net_usd": -224.6629239443696,
+    "net_pct": -22.46629239443696,
+    "max_drawdown_pct": -26.630005691637095,
+    "sharpe_daily": -0.049042874917647965,
+    "sharpe_ann_sqrt365": -0.9369628097041223,
+    "open_at_end": 0
+   },
+   "skips": {
+    "coin_open": 45,
+    "cap_skipped": 49,
+    "cooldown": 6
+   },
+   "raw_signals_in_block": 250,
+   "per_coin": {
+    "AAVE": {
+     "n": 6,
+     "win": 0.3333333333333333,
+     "net_usd": -5.987750299163275
+    },
+    "ADA": {
+     "n": 5,
+     "win": 0.4,
+     "net_usd": 4.240035682325954
+    },
+    "APT": {
+     "n": 6,
+     "win": 0.5,
+     "net_usd": -12.516715450552294
+    },
+    "ATOM": {
+     "n": 13,
+     "win": 0.38461538461538464,
+     "net_usd": -8.941729280230815
+    },
+    "AVAX": {
+     "n": 11,
+     "win": 0.2727272727272727,
+     "net_usd": -24.404033630253213
+    },
+    "BCH": {
+     "n": 12,
+     "win": 0.6666666666666666,
+     "net_usd": 23.042885286524754
+    },
+    "BTC": {
+     "n": 12,
+     "win": 0.5,
+     "net_usd": -7.694457667118342
+    },
+    "DOGE": {
+     "n": 6,
+     "win": 0.3333333333333333,
+     "net_usd": -4.044556868366526
+    },
+    "DOT": {
+     "n": 8,
+     "win": 0.375,
+     "net_usd": -4.916166343366779
+    },
+    "ETC": {
+     "n": 8,
+     "win": 0.125,
+     "net_usd": -27.648112576551718
+    },
+    "ETH": {
+     "n": 7,
+     "win": 0.42857142857142855,
+     "net_usd": 3.544433017030524
+    },
+    "FIL": {
+     "n": 4,
+     "win": 0.5,
+     "net_usd": -3.8389952016500652
+    },
+    "HBAR": {
+     "n": 3,
+     "win": 0.0,
+     "net_usd": -2.980698672677304
+    },
+    "LINK": {
+     "n": 8,
+     "win": 0.5,
+     "net_usd": 3.5793763557977463
+    },
+    "LTC": {
+     "n": 7,
+     "win": 0.14285714285714285,
+     "net_usd": -16.431447139965446
+    },
+    "NEAR": {
+     "n": 2,
+     "win": 0.0,
+     "net_usd": -10.130857700147654
+    },
+    "SHIB": {
+     "n": 3,
+     "win": 0.0,
+     "net_usd": -7.12056934592696
+    },
+    "SOL": {
+     "n": 6,
+     "win": 0.3333333333333333,
+     "net_usd": -19.266210596793602
+    },
+    "SUI": {
+     "n": 3,
+     "win": 0.3333333333333333,
+     "net_usd": 0.24749016073294072
+    },
+    "UNI": {
+     "n": 6,
+     "win": 0.5,
+     "net_usd": -6.319636464676277
+    },
+    "XLM": {
+     "n": 12,
+     "win": 0.25,
+     "net_usd": -26.356250220800597
+    },
+    "XRP": {
+     "n": 2,
+     "win": 0.0,
+     "net_usd": -1.661016789840362
+    }
+   },
+   "BTC_ETH_SOL": {
+    "n": 30,
+    "mean": -0.0009433191508548664,
+    "t": -0.7962625934662237,
+    "n_clusters": 23,
+    "trade_t": -0.9806841982569295,
+    "win": 0.43333333333333335
+   },
+   "ex_lowerbound8": {
+    "n": 125,
+    "mean": -0.0010780919786840361,
+    "t": -1.622479436508756,
+    "n_clusters": 54,
+    "trade_t": -2.501343557577248,
+    "win": 0.376
+   },
+   "ctrl_ps": {
+    "C1": 0.984015984015984,
+    "C2": 0.997002997002997,
+    "C3": 0.989010989010989
+   },
+   "p_primary": 0.984015984015984,
+   "ctrl_mean_of_means": {
+    "C1": -0.00035546630595525075,
+    "C2": -0.00019934981317594342,
+    "C3": -0.0002375459259388959
+   },
+   "draws": 1000,
+   "bootstrap": {
+    "ci95": [
+     -0.002250227615040572,
+     0.00013886075426755755
+    ],
+    "p_le0": 0.9599040095990401,
+    "sd": 0.0006065903935417113,
+    "n_clusters": 59
+   },
+   "holm8": 1.0,
+   "dsr8": 1.0704238696773634e-06,
+   "dsr219": 2.922788666973899e-14,
+   "gates": {
+    "G1_n>=100": true,
+    "G2_cluster_t>3": "False",
+    "G3_net>0_pf_and_2x": false,
+    "G4_holm8<0.05": false,
+    "G5_C1_C2_C3_all<=0.05": false,
+    "G6_dsr219>=0.95": false,
+    "G7_set_pbo<0.5": true,
+    "passed": false
+   },
+   "verdict_line": "DV-1d [SCREEN (best possible: candidate, viewed window, forward confirmation required)] FAIL: G2_cluster_t>3, G3_net>0_pf_and_2x, G4_holm8<0.05, G5_C1_C2_C3_all<=0.05, G6_dsr219>=0.95 (net <= 0 at pass/fail cost; not robust to cost doubling). n 150, mean net/trade -0.0010941338561807458, cluster t -1.8163693846442135 (59 clusters), Holm8 1.0, DSR219 2.922788666973899e-14; BTC/ETH/SOL: n 30, mean -0.0009433191508548664, t -0.7962625934662237 (23 clusters); SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results); Block A mixed: 2022-23 seen, pre-2022 not verified; DV sell volume = total candle volume of the new-low bar (LABELLED CANDLE PROXY)"
+  },
+  "TK-4h": {
+   "variant": "TK-4h",
+   "block": "train",
+   "label": "SCREEN (best possible: candidate, viewed window, forward confirmation required)",
+   "tag": "SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results)",
+   "note": "Block A mixed: 2022-23 seen, pre-2022 not verified",
+   "coins_in_universe": [],
+   "taker_label": "TKS1000 = sampled taker imbalance of the last 1,000 trades before the bar close (real taker side, sampled, not full-bar); BTC/ETH/SOL only",
+   "status": "NOT MEASURED (taker data absent)",
+   "rows": {
+    "gross": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "pf": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "pf2x": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "maker": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "ref070": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "ref140": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "bus_tt": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "bus_tt_2x": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    }
+   },
+   "ctrl_ps": {
+    "C1": 1.0,
+    "C2": 1.0,
+    "C3": 1.0
+   },
+   "p_primary": 1.0,
+   "holm8": 1.0,
+   "dsr8": null,
+   "dsr219": null,
+   "gates": {
+    "G1_n>=100": false,
+    "G2_cluster_t>3": false,
+    "G3_net>0_pf_and_2x": false,
+    "G4_holm8<0.05": false,
+    "G5_C1_C2_C3_all<=0.05": false,
+    "G6_dsr219>=0.95": false,
+    "G7_set_pbo<0.5": true,
+    "passed": false
+   },
+   "verdict_line": "TK-4h [SCREEN (best possible: candidate, viewed window, forward confirmation required)] NOT MEASURED. n 0, mean net/trade None, cluster t None (None clusters), Holm8 1.0, DSR219 None; BTC/ETH/SOL: n None, mean None, t None (None clusters); SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results); Block A mixed: 2022-23 seen, pre-2022 not verified; TKS1000 = sampled taker imbalance of the last 1,000 trades before the bar close (real taker side, sampled, not full-bar); BTC/ETH/SOL only"
+  },
+  "TK-1d": {
+   "variant": "TK-1d",
+   "block": "train",
+   "label": "SCREEN (best possible: candidate, viewed window, forward confirmation required)",
+   "tag": "SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results)",
+   "note": "Block A mixed: 2022-23 seen, pre-2022 not verified",
+   "coins_in_universe": [],
+   "taker_label": "TKS1000 = sampled taker imbalance of the last 1,000 trades before the bar close (real taker side, sampled, not full-bar); BTC/ETH/SOL only",
+   "status": "NOT MEASURED (taker data absent)",
+   "rows": {
+    "gross": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "pf": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "pf2x": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "maker": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "ref070": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "ref140": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "bus_tt": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    },
+    "bus_tt_2x": {
+     "n": 0,
+     "mean": null,
+     "t": null
+    }
+   },
+   "ctrl_ps": {
+    "C1": 1.0,
+    "C2": 1.0,
+    "C3": 1.0
+   },
+   "p_primary": 1.0,
+   "holm8": 1.0,
+   "dsr8": null,
+   "dsr219": null,
+   "gates": {
+    "G1_n>=100": false,
+    "G2_cluster_t>3": false,
+    "G3_net>0_pf_and_2x": false,
+    "G4_holm8<0.05": false,
+    "G5_C1_C2_C3_all<=0.05": false,
+    "G6_dsr219>=0.95": false,
+    "G7_set_pbo<0.5": true,
+    "passed": false
+   },
+   "verdict_line": "TK-1d [SCREEN (best possible: candidate, viewed window, forward confirmation required)] NOT MEASURED. n 0, mean net/trade None, cluster t None (None clusters), Holm8 1.0, DSR219 None; BTC/ETH/SOL: n None, mean None, t None (None clusters); SURVIVORSHIP: 2026 27-coin list; eligibility point-in-time, membership not (inflates results); Block A mixed: 2022-23 seen, pre-2022 not verified; TKS1000 = sampled taker imbalance of the last 1,000 trades before the bar close (real taker side, sampled, not full-bar); BTC/ETH/SOL only"
+  }
+ }
+}

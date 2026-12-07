@@ -1,0 +1,43 @@
+PASS S2a stop fills at F0 x (1 + s) when the bar trades through it 
+PASS S2b stop gap fills at the open 
+PASS S3 no-gap stop: price move + trading costs = 0.5% of equity x (1 + RT s / (2 (s + RT))) = 0.5013%; margin fees reported separately (REPORTED, not hidden) 
+  S3 gap case REPORTED (not asserted): loss/equity 0.008840740740740751 reason stop
+PASS S4 target fills at F0 x (1 - 1.5 s) = 97 
+PASS S5 liquidation fires at the bar high, charges 2% of notional and no taker fee 
+PASS S5b liquidation threshold: not at 142.0, yes at 143.0 (zero-fee 1x: F0 x 2 / 1.4 = 142.857) 
+PASS S5c conversion fees apply when a deficiency remains 
+PASS S14a HV4: highest-fee-first (SOL 5%) and lowest-fee-first (BTC 2.5%) give different conversion fees and the stated fee ratio 
+PASS S14b conversion fee ratio equals (0.05/0.95)/(0.025/0.975) 
+PASS S14c the two orders leave different final books (units differ) 
+PASS S14d G8 is judged on the worse of the two orders (worse < 0 fails, both > 0 meets) 
+PASS S1 spot + all open hedge notionals <= 1.0 x equity at every hedge open (25 random 3-coin paths) 
+PASS S6 re-entry only after the regime left the set AND >= 24 h passed (stop at h40, regime gap 121-122, re-entry not before h123 and not inside window 1) 
+PASS S7 2% daily book stop: BTC hedge closes with reason daily_stop; ETH entry later the same UTC day is blocked; next day entries are allowed 
+PASS S9 funding slots: entry-hour slot excluded, 3 later slots counted (exit open included) 
+PASS S13a HV1 PAID_ONLY: positive funding credits nothing, negative funding is charged 
+PASS S13b funding NONE is zero both ways, TWO_WAY credits 
+PASS S13c the paid-only charge is identical in PF, 2x and GROSS rows (funding is not a fee) 
+PASS S15 GROSS row: zero trading, margin, liquidation and conversion fees; funding paid kept 
+PASS S5d margin opening once and rollover every 4 h (BTC 0.02% / 0.02%) 
+PASS S8a signal at the close of hour g-1 acts at hour g (mask true only at 51) 
+PASS S8b ATR at hours of day D uses closed days only: the day-40 spike is invisible during day 40 and visible from day 41 00:00 
+PASS S10 random control keeps window count and durations; shift keeps the mask content 
+PASS S12 per-trade record carries every field the report needs 
+PASS S19 DSR N: floor 3474, raise-only, '>= n' requirements and 'DSR N = max' ignored 
+PASS S11a guard refuses with no CODE LOCK row 
+PASS S11b guard refuses when keys exist but come BEFORE the CODE LOCK row 
+PASS S11c guard refuses with one key only 
+PASS S11d guard refuses when both keys are the same row 
+PASS S11e guard refuses a NOT CLEARED row 
+PASS S11f guard accepts two distinct keys after the CODE LOCK row 
+PASS S11g guard refuses a key missing the R2 prefix 
+PASS S11h guard on a copy of the real log refuses (no matching CODE LOCK row exists) 
+PASS S18 compiled kernel equals the pure-python kernel on 40 random 3-coin cases (equity max abs diff, identical segments) 
+PASS S16 venue repricing: unhedged_v + sum(segment net of the same log) equals a full re-run at that spot fee 
+PASS S17 what-if: 5y and 10y NOT APPLICABLE; 1y and 2.5y run from the stated dates 
+PASS S20 report writer runs on the synthetic results and prints every required label 
+PASS S20b the venue table puts Binance.US in the ranked jurisdiction-usable columns with its label, ahead of the unconfirmed venues 
+PASS S20c no gate, Holm, DSR, PBO or selection input references Binance.US (gates keyed on the Kraken PF row only) 
+PASS S12b results JSON has before-fee and after-fee rows, venue rows and what-if for every variant 
+
+40/40 checks passed in 13 s

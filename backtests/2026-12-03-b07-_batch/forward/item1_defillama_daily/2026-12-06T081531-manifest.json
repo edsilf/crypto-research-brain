@@ -1,0 +1,28 @@
+{
+  "fetched_at_utc": "2026-12-06T15:15:31.680403+00:00",
+  "fetched_at_america_denver": "2026-12-06T08:15:31.680403-07:00",
+  "dry_run": false,
+  "files": {
+    "all": {
+      "url": "https://stablecoins.llama.fi/stablecoincharts/all",
+      "bytes": 1387283,
+      "sha256": "1aa15f33ba8d15ff4f40967aa871a2bee2ebbbb19ccaec8881233d622a10eba3",
+      "filename": "2026-12-06T081531-all.json",
+      "http": 200
+    },
+    "usdt": {
+      "url": "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
+      "bytes": 427026,
+      "sha256": "e30626ce5ee4ceba2e25ad9efada13559f5def75e6dca4aa35079c0bc9e43a5d",
+      "filename": "2026-12-06T081531-usdt.json",
+      "http": 200
+    },
+    "usdc": {
+      "url": "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2",
+      "bytes": 361297,
+      "sha256": "e3126d7b619e4d313115171bc94baa32ce1b51f80d94f2fcbd546ffe36e64409",
+      "filename": "2026-12-06T081531-usdc.json",
+      "http": 200
+    }
+  }
+}

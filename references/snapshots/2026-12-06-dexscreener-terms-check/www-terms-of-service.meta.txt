@@ -1,0 +1,7 @@
+url=https://dexscreener.com/terms-of-service
+fetch_utc=2026-12-07T00:42:46Z
+fetch_mst=2026-12-06 17:42:46 MST (America/Denver)
+curl_result=403 https://dexscreener.com/terms-of-service
+size_download=5155
+bytes=5155
+sha256=bd6cb5b0de21332d3540d8284b4a7e8db185e19ea0400025ba845fd996031c73

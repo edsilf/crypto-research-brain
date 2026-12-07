@@ -1,0 +1,25 @@
+{
+  "source": "alternative.me Fear & Greed",
+  "url": "https://api.alternative.me/fng/?limit=2&format=json",
+  "fetched_at_utc": "2026-12-05T21:02:48.097110+00:00",
+  "attribution": "Crypto Fear & Greed Index data from alternative.me (https://alternative.me/crypto/fear-and-greed-index/)",
+  "response": {
+    "name": "Fear and Greed Index",
+    "data": [
+      {
+        "value": "9",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1796428800",
+        "time_until_update": "10632"
+      },
+      {
+        "value": "6",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1796342400"
+      }
+    ],
+    "metadata": {
+      "error": null
+    }
+  }
+}

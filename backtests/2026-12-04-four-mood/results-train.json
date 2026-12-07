@@ -1,0 +1,581 @@
+{
+ "aggregate": {
+  "m": 25,
+  "n_trials": 25,
+  "n_trials_cum_gate": 330,
+  "effective_trials": 41,
+  "var_sr": 0.009403880662391456,
+  "members": {
+   "FM-FULL|BTC": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 2.6332527635631628e-27,
+    "dsr_cum": 6.48129127260934e-42,
+    "s1_label": null,
+    "labels": [
+     "CALM and NERVOUS legs: R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "FM-CALM|BTC": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 1.1653880584497543e-39,
+    "dsr_cum": 1.1686667832269777e-67,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "FM-RANGE|BTC": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 6.763232230283328e-242,
+    "dsr_cum": 0.0,
+    "s1_label": null,
+    "labels": []
+   },
+   "FM-NERV|BTC": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": false,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "INSUFFICIENT SAMPLE",
+    "dsr": 2.935775376094085e-24,
+    "dsr_cum": 8.169690121085156e-48,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "S1+RF|BTC": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 0.0,
+    "dsr_cum": 0.0,
+    "s1_label": "SCREEN (shorts unmeasured)",
+    "labels": []
+   },
+   "RF-HOLD|BTC": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing) / info-only: FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 3.2699637247813455e-71,
+    "dsr_cum": 6.3472068317458e-105,
+    "s1_label": null,
+    "labels": [
+     "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing); info-only; Holm p = 1 forced; never a tradable or paper candidate on this prereg"
+    ]
+   },
+   "FM-FULL|ETH": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 1.1035429945791936e-73,
+    "dsr_cum": 4.9558490375729023e-116,
+    "s1_label": null,
+    "labels": [
+     "CALM and NERVOUS legs: R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "FM-CALM|ETH": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 4.225301124259027e-27,
+    "dsr_cum": 6.36922106385194e-50,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "FM-RANGE|ETH": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 1.299769306825593e-143,
+    "dsr_cum": 4.860726423963521e-226,
+    "s1_label": null,
+    "labels": []
+   },
+   "FM-NERV|ETH": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": false,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "INSUFFICIENT SAMPLE",
+    "dsr": 3.7701216193541133e-25,
+    "dsr_cum": 2.042265868867357e-48,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "S1+RF|ETH": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 1.7813277896178857e-161,
+    "dsr_cum": 2.9192885902374934e-232,
+    "s1_label": "SCREEN (shorts unmeasured)",
+    "labels": []
+   },
+   "RF-HOLD|ETH": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing) / info-only: FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 2.468291839346331e-81,
+    "dsr_cum": 2.1764658463931702e-122,
+    "s1_label": null,
+    "labels": [
+     "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing); info-only; Holm p = 1 forced; never a tradable or paper candidate on this prereg"
+    ]
+   },
+   "FM-FULL|SOL": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": false,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "INSUFFICIENT SAMPLE",
+    "dsr": 1.0371553314050661e-60,
+    "dsr_cum": 3.8569163913519926e-89,
+    "s1_label": null,
+    "labels": [
+     "CALM and NERVOUS legs: R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "FM-CALM|SOL": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": false,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "INSUFFICIENT SAMPLE",
+    "dsr": 1.171813086767151e-18,
+    "dsr_cum": 1.195547088622798e-31,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "FM-RANGE|SOL": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": false,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "INSUFFICIENT SAMPLE",
+    "dsr": 1.2108959906325861e-74,
+    "dsr_cum": 1.5280874939690103e-111,
+    "s1_label": null,
+    "labels": []
+   },
+   "FM-NERV|SOL": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": false,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "INSUFFICIENT SAMPLE",
+    "dsr": 2.7854495644387064e-09,
+    "dsr_cum": 3.2198281782521515e-17,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "S1+RF|SOL": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 1.3845532565775648e-80,
+    "dsr_cum": 1.6902271374514054e-129,
+    "s1_label": "SCREEN (shorts unmeasured)",
+    "labels": []
+   },
+   "RF-HOLD|SOL": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing) / info-only: FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 1.0735334123915738e-23,
+    "dsr_cum": 1.2221087017034937e-35,
+    "s1_label": null,
+    "labels": [
+     "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing); info-only; Holm p = 1 forced; never a tradable or paper candidate on this prereg"
+    ]
+   },
+   "FM-FULL|BASKET": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 1.59196113314401e-75,
+    "dsr_cum": 3.0616901048675505e-113,
+    "s1_label": null,
+    "labels": [
+     "CALM and NERVOUS legs: R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "FM-CALM|BASKET": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 4.261938740327491e-34,
+    "dsr_cum": 6.8625506306018e-59,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "FM-RANGE|BASKET": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 2.0041922989712864e-215,
+    "dsr_cum": 0.0,
+    "s1_label": null,
+    "labels": []
+   },
+   "FM-NERV|BASKET": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": false,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "INSUFFICIENT SAMPLE",
+    "dsr": 8.813707454798562e-28,
+    "dsr_cum": 4.336849505573374e-53,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   },
+   "S1+RF|BASKET": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 2.203634580114979e-261,
+    "dsr_cum": 0.0,
+    "s1_label": "SCREEN (shorts unmeasured)",
+    "labels": []
+   },
+   "RF-HOLD|BASKET": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing) / info-only: FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 1.2359466433105985e-98,
+    "dsr_cum": 3.2633924739035727e-142,
+    "s1_label": null,
+    "labels": [
+     "NON-COMPLIANT SCREEN (no stop, no 2% daily stop, no 0.5% sizing); info-only; Holm p = 1 forced; never a tradable or paper candidate on this prereg"
+    ]
+   },
+   "S2+RF|U27": {
+    "holm_p": 1.0,
+    "p": 1.0,
+    "gates": {
+     "G1": true,
+     "G2": false,
+     "G3": false,
+     "G4": false,
+     "G5": false,
+     "G6": false,
+     "G7": false,
+     "G8": false,
+     "G9": false,
+     "G10": false
+    },
+    "verdict": "FAIL (G2,G3,G4,G5,G6,G7,G8,G9,G10)",
+    "dsr": 4.627505411427224e-26,
+    "dsr_cum": 3.303743359176743e-51,
+    "s1_label": null,
+    "labels": [
+     "R:R NOT ENFORCED AT ENTRY (trailing exit, no target); no path to paper without a new prereg that adds an entry-time R:R rule"
+    ]
+   }
+  }
+ },
+ "survivors": [],
+ "labels": {
+  "survivorship": "universe = 2026 survivors; dead/delisted coins absent; long-only results biased upward",
+  "block_A": "mixed: 2022-01-01..SPLIT seen by five-year work; before 2022 not known to be seen, not verified",
+  "block_B": "INFORMATION-ONLY / SCREEN: seen by earlier work; nothing is called confirmed",
+  "split": "SPLIT 2024-01-01 17:00 UTC was moved at 14:16 MST 2026-12-04, after the ten-year lookback outcomes existed",
+  "sol": "SOL before 2021-06-17 not measured",
+  "interim": "interim until 2027-01-01",
+  "costs": "Coinbase prices, Kraken-cost proxy (one 2026-12-03 depth snapshot)",
+  "risk": "team limits (Amendment 4): 2% daily stop, 0.5% risk sizing, RANGING R:R >= 1.5 at the fill; source-as-written book (3% kill, full equity) is descriptive only"
+ }
+}

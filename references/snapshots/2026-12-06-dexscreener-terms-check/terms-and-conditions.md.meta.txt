@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/privacy/terms-and-conditions.md
+fetch_utc=2026-12-07T00:43:04Z
+fetch_mst=2026-12-06 17:43:04 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/privacy/terms-and-conditions.md
+size_download=41358
+bytes=41358
+sha256=0d7910fb56185916ff843547551ec11c00ed940f6347f9a43a2782e870d4e0a5

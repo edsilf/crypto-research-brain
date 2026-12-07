@@ -1,0 +1,7 @@
+url=https://docs.dexscreener.com/privacy/boosting-terms-and-conditions.md
+fetch_utc=2026-12-07T00:43:05Z
+fetch_mst=2026-12-06 17:43:05 MST (America/Denver)
+curl_result=200 https://docs.dexscreener.com/privacy/boosting-terms-and-conditions.md
+size_download=6780
+bytes=6780
+sha256=d4f2391eb85fa687bd6689049ac8c0be62029e3335ff6f18f93c9d6d201e9035

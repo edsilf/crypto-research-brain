@@ -1,0 +1,184 @@
+{
+ "part": "units",
+ "wall_s": 0.03790163993835449,
+ "checks": [
+  {
+   "part": "units",
+   "name": "null_tables_w2 windows 40..90",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "9-19 d band bins W60 = [4,5,6], W90 = [5..10]",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "TAU = ln(100)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "g_of(200) from the copied winter-cycle table",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "Holm m = 10 pads reserved slots",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "months: Block A 84, Block B 35",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "Fib instants from 2017-01-01 00:00 UTC every 21 days",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "phase_day fallback = day 7 (not qualified)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "phase_day: decision bar of day d-1 -> day 4",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "phase_day: the bar of day 1 itself decides day 2 (closes at 00:00 of day 2)",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "fill skips a zero-volume placeholder to the next hour",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "fill returns None beyond 6 h",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "pair g = ln(P_M1/P_X); day-1 buy g = 0; missing fill dropped",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "month-cluster t matches the locked cluster formula",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "BUS rows: parse + 2 x taker + measured spread; 2x doubles",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "pass/fail = max(1.6% + measured, 0.70%); 2x row",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "top_sets: top N by score, ties by ticker order; < 2N eligible -> none",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "top_sets N=1 tie-break",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "compression 100 -> 61.8 -> 38.2 swings, upside breakout at first close > U",
+   "ok": true,
+   "info": [
+    [
+     55,
+     118.2,
+     100.0
+    ]
+   ]
+  },
+  {
+   "part": "units",
+   "name": "close < L first -> downside breakout counted, not traded",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "ratio 0.84 (outside 0.618 +- 10%) -> no pattern",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "a new pivot confirmed before the breakout cancels it",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "pattern starting before the segment warm-up is ignored",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "no breakout within 30 bars -> none",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "regime label: first 91 days Unlabeled; +20% Rising; 0% Sideways; -16.7% Falling; placeholder day unlabeled",
+   "ok": true,
+   "info": [
+    "Unlabeled",
+    "Rising",
+    "Sideways",
+    "Sideways",
+    "Falling",
+    "Unlabeled"
+   ]
+  },
+  {
+   "part": "units",
+   "name": "regime split: buckets sum to total; n < 30 marked too few to judge",
+   "ok": true,
+   "info": null
+  },
+  {
+   "part": "units",
+   "name": "DCA book: one buy, price doubles, half RT each side",
+   "ok": true,
+   "info": [
+    0.9681280000000001,
+    0.9681279999999999
+   ]
+  }
+ ]
+}
