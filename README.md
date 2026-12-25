@@ -1,4 +1,4 @@
-**Disclaimer:** For informational and entertainment purposes only. Do your own research.
+**Disclaimer:** For informational and entertainment purposes only. Do your own research. Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.
 
 # Crypto research brain
 
