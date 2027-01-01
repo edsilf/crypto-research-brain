@@ -1,9 +1,12 @@
 # Six-agent desk
 
+> **DUMMY / UNVETTED EXAMPLE DATA:** The backtest numbers, rankings, and research summaries in this file are included strictly as example output from early template testing. They were **never tested, audited, or vetted in any real meaningful way beyond face value**. Do not treat them as validated strategies or financial advice.
+
+
 - **Status:** idea
 - **Plan role:** #6 — process pattern, not a signal
-- **Source:** 0x_exit
-- **Reference:** [references/2026-12-03-ref-0x_exit-six-agent-desk-prompt.md](../references/2026-12-03-ref-0x_exit-six-agent-desk-prompt.md)
+- **Source:** @0x_exit
+- **Reference:** `references/2026-12-03-ref-0x_exit-six-agent-desk-prompt.md`
 - **URL:** https://x.com/0x_exit/status/2126984061474193716
 - **Team rating (batch 05):** SHRINK — separation-of-duties pattern only; fill numeric placeholders with our limits; no results.
 
@@ -16,3 +19,6 @@ This is not an entry signal. There is no trader bot until a strategy passes test
 ## Next
 
 Keep the process residue; do not treat the prompt as a strategy that produces P&L.
+
+---
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.

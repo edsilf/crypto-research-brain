@@ -85,7 +85,7 @@ This section is an index of later standing paths. It does not replace the entrie
 - Private material stays outside this brain: `[your key file]` (including `helius.env`) and `[private folder redacted]` are not data sources to copy here
 
 - Chart-strategy code-ready rules: `references/2026-12-06-ta-strategies-code-ready-rules.md`
-- `$1,000` started 1 / 5 / 10 years ago, next to buy-and-hold: see `WHAT-WORKS-WHEN.md` (section added 2026-12-06 15:52 MST) and `RULES.md` (15:50 MST)
+- `$1,000` started 1 / 5 / 10 years ago, next to buy-and-hold: see `WHAT-WORKS-WHEN.md` (section added 2026-12-06 15:52 MST) and `RULES.md` (15:50 MT)
 
 ## Data gap note, 2026-12-06 18:31 MST (Lead Technician, audit SA-02(b); the lines above are unchanged)
 
@@ -94,3 +94,6 @@ Live minute coverage is in `ops/cr9/COVERAGE.md` (UTC days; the file is regenera
 - Dec 5 box-replacement outage: the L1 quote series has a longest gap of 892 minutes on UTC day 2026-12-05. The spread logger and the depth logger were down about 42.5 hours, from 2026-12-04 23:16 MST to 2026-12-06 17:46 MST (`ops/INCIDENTS.csv` row 452, type collector_down, 153,051 seconds). Those files were not backfilled.
 - Dec 6 host VM stalls: 263 stalls from 2026-12-05 14:06 MST to 2026-12-06 14:58 MST (snapshot pauses and memory balloon). Coverage on UTC day 2026-12-06 is below the 95 percent qualifying bar.
 - Coverage by UTC day, from `ops/cr9/COVERAGE.md` at 18:28 MST: 2026-12-05 L1 31.67 percent and depth10 30.83 percent (Lead Brain's rounded figures 31.7 percent and 30.8 percent match); 2026-12-06 L1 81.46 percent and depth10 80.56 percent (rounded 81.5 percent and 80.4 percent); 2026-12-07 (day in progress at that stamp) L1 6.18 percent and depth10 6.04 percent. Qualifying days so far: L1 0, depth10 0. Use `ops/cr9/COVERAGE.md` for the live numbers.
+
+---
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.

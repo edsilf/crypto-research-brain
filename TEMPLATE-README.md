@@ -1,4 +1,4 @@
-**Disclaimer:** For informational and entertainment purposes only. Do your own research.
+**Disclaimer:** For informational and entertainment purposes only. Do your own research. Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.
 
 # Crypto research brain — shareable template
 
@@ -22,7 +22,7 @@ Rules that carry the design: add-only files (never overwrite, move or truncate; 
 | Brain Architect | Top seat across brains ("CEO" style). Owns structure, audits brains, enforces the usage stop. |
 | Lead Brain | Heads this brain ("CFO" style). Collects results, brings questions to the Owner, may audit everything in the brain. |
 | Researcher | Finds and documents strategies; logs sources before any test. |
-| Backup Researcher | Same work, paused unless the Lead Brain needs it. |
+| Secondary Researcher | Same work, paused unless the Lead Brain needs it. |
 | Backtester | Runs preregistered tests. |
 | Lead Technician | Keeps ops healthy, audits when the Lead Brain asks. |
 | Overseer 1–3 | Independent reviewers. Overseer 3 is the routine reviewer; 1 and 2 are reserved for going-live decisions. |
@@ -50,3 +50,10 @@ Seat names are generic. Rename "Lead Brain" (for example "Finance Overlord") and
 - Third-party public people and handles that appear as research citations are kept (for example a cited researcher's name as "D. Winter", and public X handles without the "@").
 
 Starting points: `HOME.md`, then `RULES.md`, `decisions.md`, `parameters.md`, `FINDINGS.md`, `METHODS-CATALOG.md`, `references/SOURCES.md`, `references/repo-rules/INDEX.md`.
+
+
+## Five calibrated speeds & Staying alive (v1.1)
+
+- See `pacing-kit/FIVE-SPEEDS.md` for the five calibrated pacing speeds (Slow, Medium Slow, Medium [default], Medium Fast, Fast), all under the 99% hard stop.
+- See `STAYING-ALIVE.md` and `ops/reliability/` for crash, lag, and restart protection.
+- See `research-archive/README.md` for the scrubbed example research archive (labeled as dummy / unvetted example data).

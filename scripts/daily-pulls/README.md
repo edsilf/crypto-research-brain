@@ -75,3 +75,6 @@ a nohup loop will not. After a fresh box, run:
     <brain-root>/scripts/daily-pulls/ensure-scheduler.sh
 
 The current scheduler mode is recorded in `scheduler-mode.txt`.
+
+---
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.

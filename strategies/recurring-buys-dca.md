@@ -1,16 +1,19 @@
 # Recurring buys (DCA): big three
 
+> **DUMMY / UNVETTED EXAMPLE DATA:** The backtest numbers, rankings, and research summaries in this file are included strictly as example output from early template testing. They were **never tested, audited, or vetted in any real meaningful way beyond face value**. Do not treat them as validated strategies or financial advice.
+
+
 Status: **backtesting** (started 2026-12-04). This is the Owner's standard approach.
 
 - **Assets:** BTC, ETH, SOL, each with $1,000 total spread evenly over the buys.
 - **Schedules:** biweekly and monthly, with 1 to 3 buys per interval. Timing is by weekday or day of month, at 4 times of day.
 - **Popular-timing schedules under test**, from the Researcher's Dec 4 note (`raw/research/2026-12-04-dca-timing-popularity.md`):
-  - Option 1: every other Friday at 1 AM MST.
-  - Option 2: every other week, Sunday at 5 PM MST and Friday at 1 AM MST.
+  - Option 1: every other Friday at 1 AM MT.
+  - Option 2: every other week, Sunday at 5 PM MT and Friday at 1 AM MT.
   - Control: a random-day schedule.
 - **What the market says so far:** across about ten sources, the main advice is that day and time barely matter and consistency matters most. Published best-vs-worst timing edges run under about 1% of cost, and the winning day shifts from period to period.
 - **Benchmark:** buy-and-hold of each coin and an even three-way mix.
-- **Results:** pending from the Backtester (ETA was about 1:30 to 2:00 PM MST on Dec 4). Results go in `backtests/`.
+- **Results:** pending from the Backtester (ETA was about 1:30 to 2:00 PM MT on Dec 4). Results go in `backtests/`.
 
 ## Monthly schedules (added 2026-12-04, per the Owner t123u)
 Popular monthly conventions from the Researcher's note:
@@ -40,3 +43,6 @@ Every other schedule (B1, B2, data-picked timings, random-day) is measured again
 
 ## Dated wording note, 2026-12-06 18:24 MST (Lead Technician, audit SA-14; the lines above are unchanged)
 - What the files show about "Avoid the last 3 days of the month" above: it is the Researcher's summary of River's 2023 data, and the same bullet calls that sample weak. No test in this brain isolates the last three days of the month (searched FINDINGS.md, WHAT-WORKS-WHEN.md and backtests/lookback-2026/ten-year/dca/results.md on this date). The team's own day-of-month results are M-0001 (monthly on the 1st), M-0002 (1st and 15th) and M-0008 (day-and-hour grid); see their pages under methods/.
+
+---
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.

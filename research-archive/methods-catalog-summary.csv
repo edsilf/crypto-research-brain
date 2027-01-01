@@ -1,0 +1,315 @@
+id,name,category,status
+M-0001,Monthly on the 1st,Recurring buys and buy-and-hold,tested
+M-0002,1st and 15th,Recurring buys and buy-and-hold,tested
+M-0003,Lump-sum buy-and-hold,Recurring buys and buy-and-hold,tested
+M-0004,"Popular timing, every other Friday 1 AM MT",Recurring buys and buy-and-hold,tested
+M-0005,"Popular timing, every other Friday 8:00 UTC",Recurring buys and buy-and-hold,tested
+M-0006,Two buys every two weeks (Sun 5 PM + Fri 1 AM MT),Recurring buys and buy-and-hold,tested
+M-0007,Random-day plan,Recurring buys and buy-and-hold,tested
+M-0008,DCA day-and-hour grid,Recurring buys and buy-and-hold,tested
+M-0009,Cycle-phase DCA filter,Recurring buys and buy-and-hold,tested
+M-0010,Fibonacci-gap DCA,Recurring buys and buy-and-hold,tested
+M-0011,"Trend-and-momentum, long and short",Active trading rules,tested
+M-0012,"Cross-section momentum, weekly",Active trading rules,tested
+M-0013,S1 short-only,Active trading rules,tested
+M-0014,"S1, skip small targets",Active trading rules,tested
+M-0015,"S1, wider target, longer hold",Active trading rules,tested
+M-0016,"S1, fee cap",Active trading rules,tested
+M-0017,"S2, ranked every other Sunday",Active trading rules,tested
+M-0018,Short-only plus skip small targets,Active trading rules,tested
+M-0019,Winter phi on 4-hour bars,Golden ratio / D. Winter phi,tested
+M-0020,Winter phi on daily bars,Golden ratio / D. Winter phi,tested
+M-0021,Winter phi on weekly bars,Golden ratio / D. Winter phi,tested
+M-0022,Turns at phi-spaced times,Golden ratio / D. Winter phi,tested
+M-0023,Phi spacing between swings,Golden ratio / D. Winter phi,tested
+M-0024,Phi flag plus 0.618 / 1.618 price levels,Golden ratio / D. Winter phi,tested
+M-0025,Nested phi cycles on several timeframes,Golden ratio / D. Winter phi,tested
+M-0026,Winter cycle rules (FFT cycle forecast family),Golden ratio / D. Winter phi,tested
+M-0027,FractalWave-length cycle windows,Golden ratio / D. Winter phi,tested
+M-0028,Cross-coin harmonic ranking,Golden ratio / D. Winter phi,tested
+M-0029,Shrinking-swing compression,Golden ratio / D. Winter phi,tested
+M-0030,Phi / Fibonacci levels (Dec 3 pre-registered test),Golden ratio / D. Winter phi,tested
+M-0031,D. Winter phi-market claims (Dec 3 review),Golden ratio / D. Winter phi,tested
+M-0032,Fibonacci time cycles,Golden ratio / D. Winter phi,descriptive only
+M-0033,Elliott Wave,Golden ratio / D. Winter phi,descriptive only
+M-0034,Winter FFT phi-coherence,Golden ratio / D. Winter phi,descriptive only
+M-0035,"61.8% retracement bounce, 4-hour",Fibonacci levels,tested
+M-0036,"61.8% retracement bounce, daily",Fibonacci levels,tested
+M-0037,"61.8% retracement bounce, weekly",Fibonacci levels,tested
+M-0038,Fibonacci Kraken alt swings,Fibonacci levels,tested
+M-0039,Round-number levels,Fibonacci levels,tested
+M-0040,"Volume-and-range burst, 4-hour",Pulse / volume buying,tested
+M-0041,"Volume-and-range burst, daily",Pulse / volume buying,tested
+M-0042,Pulse as a skip filter on S1,Pulse / volume buying,tested
+M-0043,Volume spike while price holds,Pulse / volume buying,tested
+M-0044,Quiet then loud,Pulse / volume buying,tested
+M-0045,Volume divergence,Pulse / volume buying,tested
+M-0046,Coinbase taker buy/sell imbalance,Pulse / volume buying,tested (taker data NOT MEASURED)
+M-0047,Gap regularity (clockwork flag),Pulse / volume buying,forward paper
+M-0048,Ragged gaps as 'human',Pulse / volume buying,tested
+M-0049,Lengthening gaps = fading,Pulse / volume buying,forward paper
+M-0050,Hawkes intensity / bursts,Pulse / volume buying,descriptive only
+M-0051,Unique-wallet growth,Pulse / volume buying,tested
+M-0052,Wallet concentration,Pulse / volume buying,descriptive only
+M-0053,8no0x8 Pulse Desk demo,Pulse / volume buying,descriptive only
+M-0054,Rush-order burst veto,Pulse / volume buying,descriptive only
+M-0055,Jittered bot simulation,Pulse / volume buying,tested
+M-0056,Pulse veto baseline (Dec 3 folder),Pulse / volume buying,descriptive only
+M-0057,Kraken taker imbalance on BTC/ETH/SOL,Whale / who's-buying,forward paper
+M-0058,Smart-wallet filter,Whale / who's-buying,forward paper
+M-0059,Exchange net flows,Whale / who's-buying,forward paper
+M-0060,Wallet lineage,Whale / who's-buying,forward paper
+M-0061,Hyperliquid top traders,Whale / who's-buying,forward paper
+M-0062,Whale Alert posts on X,Whale / who's-buying,forward paper
+M-0063,Funding-source tracing,Whale / who's-buying,descriptive only
+M-0064,Mixer / bridge hops,Whale / who's-buying,descriptive only
+M-0065,Smart-money copying,Whale / who's-buying,tested
+M-0066,Rug-dev graveyard,Whale / who's-buying,tested
+M-0067,Launch-bundle screen,Whale / who's-buying,forward paper
+M-0068,Labeled-wallet bait and frontrunning,Whale / who's-buying,descriptive only
+M-0069,3-wallet rule,Whale / who's-buying,descriptive only
+M-0070,Fresh-wallet alerts,Whale / who's-buying,descriptive only
+M-0071,Pump-group copying,Whale / who's-buying,descriptive only
+M-0072,X 'Grok + smart wallets' posts,Whale / who's-buying,descriptive only
+M-0073,Wallet tools comparison,Whale / who's-buying,descriptive only
+M-0074,Clean creator history,Whale / who's-buying,tested
+M-0075,Low-fee 1-minute scalping,Fast scalping / low-fee exchanges,tested
+M-0076,Kraken+ subscription vs fee venues for recurring buys,"Fees, venues and subscriptions",descriptive only
+M-0077,Exchange and swap head-to-head,"Fees, venues and subscriptions",descriptive only
+M-0078,Shorts allowed (existing rules with shorts),"Shorting, futures and bets",tested
+M-0079,Funding carry,"Shorting, futures and bets",descriptive only
+M-0080,Hedging a holding,"Shorting, futures and bets",tested
+M-0081,Prediction markets (crypto forward),"Shorting, futures and bets",descriptive only (on hold)
+M-0082,Four-mood regime switching,Market moods / regime switching,dropped
+M-0083,Hour-of-day / sessions,Timing,descriptive only
+M-0084,Hour-of-day directional entry,Timing,tested
+M-0085,CME weekend gap,Timing,tested
+M-0086,Funding-rate windows,Timing,tested
+M-0087,ETF flow timing,Timing,descriptive only
+M-0088,FOMC / CPI / NFP no-entry window,Timing,forward paper
+M-0089,FOMC / CPI / NFP fade,Timing,tested
+M-0090,Upbit / Bithumb listings,Timing,tested
+M-0091,Token unlocks,Timing,descriptive only
+M-0092,Quiet-vol 4h breakout,Timing,tested
+M-0093,Stablecoin supply growth,Dec 3 screens / Other,tested
+M-0094,Coinbase premium,Dec 3 screens / Other,tested
+M-0095,"Cross-sectional momentum (Batch 07, long only)",Dec 3 screens / Other,tested
+M-0096,Fear & Greed extreme fear,Dec 3 screens / Other,tested
+M-0097,15-minute reversal after taker flow,Dec 3 screens / Other,tested
+M-0098,MSTR Monday purchase filing,Dec 3 screens / Other,tested
+M-0099,ETH/BTC rotation,Dec 3 screens / Other,tested
+M-0100,Liquidation proxy (SOL),Dec 3 screens / Other,dropped
+M-0101,Hash ribbons (miner stress),Dec 3 screens / Other,tested
+M-0102,SOL DEX volume,Dec 3 screens / Other,tested
+M-0103,Order-book depth veto,Filters and vetoes,forward paper
+M-0104,BTC stablecoin-supply filter,Filters and vetoes,descriptive only
+M-0105,Common veto-filter clauses,Filters and vetoes,descriptive only
+M-0106,Paper fleet (12 hourly books),Forward paper / paper fleet,forward paper
+M-0107,Linked-articles claims audit (13 items),Claims we checked,descriptive only
+M-0108,Anchored Fibonacci day counts (descriptive only),Golden ratio / D. Winter phi,descriptive only
+M-0109,Cepstrum-style coherence score,Golden ratio / D. Winter phi,descriptive only
+M-0110,Square-root-of-phi time steps,Golden ratio / D. Winter phi,descriptive only
+M-0111,Google Trends attention shock,Dec 3 screens / Other,descriptive only
+M-0112,US-exchange listing announcements,Dec 3 screens / Other,descriptive only
+M-0113,BTC options risk-reversal,Dec 3 screens / Other,descriptive only
+M-0114,STH cost-basis (Glassnode),Dec 3 screens / Other,descriptive only
+M-0115,Crowd-euphoria veto,Dec 3 screens / Other,descriptive only
+M-0116,Polymarket odds lead-lag,Dec 3 screens / Other,descriptive only
+M-0117,Fear & Greed spread multiplier,Dec 3 screens / Other,descriptive only
+M-0118,Backup pulse sample run (what a pulse looks like on public trades),Pulse / volume buying,descriptive only
+M-0119,"Backup pulse scaled test (rush-order veto, forced-flow pause)",Pulse / volume buying,queued
+M-0120,"Backup phi-Winter harmonic pilot (v1 daily, v2 phi filter, v3 4-hour)",Golden ratio / D. Winter phi,tested
+M-0121,Results by market condition (rising / sideways / falling and calendar eras),Market moods / regime switching,descriptive only
+M-0122,"Venue cost ranking: fees, spreads and subscriptions, cheapest to most expensive","Fees, venues and subscriptions",descriptive only
+M-0123,Weekly recurring buy by weekday (WEEKLY-DOW),Recurring buys and buy-and-hold,tested
+M-0124,Gross-positive six vs recurring controls (GROSS-SIX),Active trading rules,descriptive only
+M-0125,Dow Theory confirmation (crypto analog),Classic chart strategies,descriptive only
+M-0126,Failure swings (price),Classic chart strategies,descriptive only
+M-0127,Support and resistance with role reversal,Classic chart strategies,descriptive only
+M-0128,Trendline bounce and break,Classic chart strategies,descriptive only
+M-0129,Fan principle (third-line break),Classic chart strategies,descriptive only
+M-0130,Trendline slope and 45-degree lines,Classic chart strategies,descriptive only
+M-0131,Trend channels,Classic chart strategies,descriptive only
+M-0132,"Classic percentage retracements (1/3, 1/2, 2/3)",Classic chart strategies,descriptive only
+M-0133,Fibonacci retracement zone (38/50/62),Classic chart strategies,descriptive only
+M-0134,Speed resistance lines,Classic chart strategies,descriptive only
+M-0135,Internal trendlines,Classic chart strategies,descriptive only
+M-0136,Reversal days and selling climaxes,Classic chart strategies,descriptive only
+M-0137,Double tops and double bottoms,Classic chart strategies,descriptive only
+M-0138,Point-and-figure signals,Classic chart strategies,descriptive only
+M-0139,Multi-timeframe and degrees of trend,Classic chart strategies,descriptive only
+M-0140,Volume and open-interest confirmation,Classic chart strategies,descriptive only
+M-0141,Logarithmic-scale trendlines,Classic chart strategies,descriptive only
+M-0142,Four-gate permutation harness (CB-5),Dec 3 screens / Other,dropped
+M-0143,"EMA fast/slow cross, daily (incl. EMA 20/50)",Active trading rules,dropped
+M-0144,"Donchian breakout, daily",Active trading rules,dropped
+M-0145,Time-series momentum with volatility targeting (TSMOM),Active trading rules,dropped
+M-0146,Pulse taker-flow veto and fading set v2 (Kraken BTC/ETH),Pulse / volume buying,tested
+M-0147,Throwaway funding-chain veto v2 (MELT dev wallets),Whale / who's-buying,tested
+M-0148,"Funding-carry train-block fast-check (cross-check, not official)","Shorting, futures and bets",descriptive only
+M-0149,FR-L0382 Fibonacci 0.382 retracement with trend gate (ByStock),Fibonacci levels,descriptive only
+M-0150,FR-GP golden pocket 0.618-0.65 after a 6% impulse (Hedonist),Fibonacci levels,descriptive only
+M-0151,Timing variants of finished buy/sell strategies (Researcher default cells; prereg filed),Timing,queued
+M-0152,"CB-23 widening extension: the seven CB-23 chart rules on 20 Coinbase coins, daily and 4h (separate from the BTC/ETH primaries)",Classic chart strategies,queued
+M-0153,"House-money principal skim (take the starting $1,000 out at 2x)","Profit-saving (take profits, house money, rebalancing)",queued
+M-0154,Doubling-slice ladder: sell 33% of the holding each time the price doubles (the Owner's 33% idea),"Profit-saving (take profits, house money, rebalancing)",queued
+M-0155,Calendar rebalance to a fixed coin/cash mix (50/50 and 67/33),"Profit-saving (take profits, house money, rebalancing)",queued
+M-0156,Threshold-band rebalance to a fixed coin/cash mix (10-point band; 50/50 and 67/33),"Profit-saving (take profits, house money, rebalancing)",queued
+M-0157,High-water-mark skim into cash (33% of each new gain),"Profit-saving (take profits, house money, rebalancing)",queued
+M-0158,"Partial take-profit (a third out at +50%), then trail the rest","Profit-saving (take profits, house money, rebalancing)",queued
+M-0159,"Save 33% of each win into a never-sold bag (the Owner's 33% idea, version a)","Profit-saving (take profits, house money, rebalancing)",queued
+M-0160,"33% core hold, 67% traded (the Owner's 33% idea, version b)","Profit-saving (take profits, house money, rebalancing)",queued
+M-0161,"the Owner's traded-slice sweep (flip of M-0160): trade 33.3%, keep 66.7% safe","Profit-saving (take profits, house money, rebalancing)",queued
+M-0162,"V5 timing and stacked-filter variants, long and short mirror (DRAFT prereg)",Active trading rules,descriptive only (on hold)
+M-0163,"VS-1d timing and stacked-filter variants, long and short mirror (DRAFT prereg)",Pulse / volume buying,queued
+M-0164,"P-1d timing and stacked-filter variants, long and short mirror (DRAFT prereg)",Pulse / volume buying,descriptive only
+M-0165,"BTC steady buying (DCA) after a 50, 60 and 70 percent drawdown, with a short-perp mirror",Recurring buys and buy-and-hold,descriptive only
+M-0166,"BTC split-timing ladder: the same 1,000 USD in 1, 2, 4, 8 ... equally spaced buys",Recurring buys and buy-and-hold,descriptive only
+M-0167,"V5 higher-frequency rebalance variants, long and short mirror (DRAFT prereg)",Active trading rules,descriptive only (on hold)
+M-0168,"VS higher-frequency variants (4h and 1h bars), long and short mirror (DRAFT prereg)",Pulse / volume buying,descriptive only (on hold)
+M-0169,"P higher-frequency variants (4h and 1h bars), long and short mirror (DRAFT prereg)",Pulse / volume buying,dropped
+M-0170,Three intraday and 4h regime cells that were positive only at about 0.10% (DRAFT prereg),Active trading rules,descriptive only (on hold)
+M-0171,"Multi-horizon agreement count (30/90/365), slow as published and fast scaled down (DRAFT prereg)",Active trading rules,descriptive only
+M-0172,"28-day look-back / 5-day hold trend rule, slow as published and fast scaled down (DRAFT prereg)",Active trading rules,descriptive only
+M-0173,"BACKUP phi timing variants V1 FIB-DAYCOUNT, V2 PHI-HOLD-CLOCK, V3 PHI-RETRACE-IN-WINDOW, V4 FIB-LADDER-TREND and V5 bridge (candidate preregs, pending O3+Lead Brain keys, not frozen)",Golden ratio / D. Winter phi,queued
+M-0174,"Close above 200-day average, long/flat (BTC, ETH, SOL)",Active trading rules,descriptive only
+M-0175,"Golden cross and death cross, 50-day over 200-day average (BTC, ETH)",Active trading rules,dropped
+M-0176,"Supertrend (ATR trailing band), daily, long/flat",Active trading rules,dropped
+M-0177,"Keltner channel breakout (20-bar EMA plus or minus 2 ATR), daily or 4h",Active trading rules,queued
+M-0178,"RSI(2) dip buy (Connors), with and without the 200-day filter (BTC, ETH, SOL)",Active trading rules,dropped
+M-0179,"Bollinger band reversion: buy a close below the lower band, exit at the middle band",Active trading rules,dropped
+M-0180,"Bollinger band breakout (trade with the band) with a 2 ATR stop, daily or 4h",Active trading rules,queued
+M-0181,Flush reversion: buy after a large one-day drop (5 to 12 percent),Active trading rules,dropped
+M-0182,"VWAP reversion (1h, session VWAP)",Active trading rules,dropped
+M-0183,"Stochastic oscillator 20/80, daily",Active trading rules,dropped
+M-0184,"Funding extreme as a trim signal on a spot holding (BTC, ETH, SOL)","Shorting, futures and bets",dropped
+M-0185,"Extreme negative funding, conditioned on the same day's direction (BTC, ETH, SOL)",Timing,dropped
+M-0186,"Hold only while Fear and Greed is 50 or above (BTC, ETH, SOL)",Market moods / regime switching,dropped
+M-0187,"Fear and Greed as a momentum gate (two-week momentum in greed, BTC in fear)",Market moods / regime switching,dropped
+M-0188,"Halving-window hold on BTC (in N months before a halving, out M months after)",Timing,dropped
+M-0189,Pi Cycle Top (111-day average over twice the 350-day average) as a sell-to-cash signal,Timing,dropped
+M-0190,"Mayer Multiple (price over 200-day average): buy below 1.0, trim above 2.4",Timing,dropped
+M-0191,"Price-only cycle plan: weekly buys below the 200-week average, exit below the 50-week average once armed (CVDD-lite)",Recurring buys and buy-and-hold,dropped
+M-0192,"Turn-of-month and Monday long (BTC, ETH, SOL)",Timing,dropped
+M-0193,"Value averaging (buy more when behind a target path), buys only",Recurring buys and buy-and-hold,dropped
+M-0194,Volatility-adjusted DCA (buy size times 0.5 to 2.0 by volatility),Recurring buys and buy-and-hold,dropped
+M-0195,"ATR stop and trailing exit module (2 ATR initial, trail to a 10 or 20-bar low, Chandelier variant)",Active trading rules,dropped
+M-0196,"Leader rotation among BTC, ETH and SOL with a 50-day trend gate and 2-point band",Dec 3 screens / Other,descriptive only
+M-0197,"Buy tranches when price is 20% or 30% below its all-time high (BTC, ETH, SOL)",Recurring buys and buy-and-hold,dropped
+M-0198,"Combo K1: 200-day filter + RSI(2) dip entry + ATR trailing stop (BTC, ETH, SOL)",Active trading rules,dropped
+M-0199,"Combo K2: momentum ranking plus Fear and Greed gate (BTC, ETH, SOL)",Market moods / regime switching,dropped
+M-0200,"Combo K3: funding extreme plus trend-down filter for shorts (price-only appendix, NOT EXECUTABLE BY the Owner)","Shorting, futures and bets",dropped
+M-0201,Combo K4: cycle-phase weekly DCA plus dip boost (BTC),Recurring buys and buy-and-hold,dropped
+M-0202,Combo K5: Fear and Greed regime vs a plain 50-day trend (is the index adding anything?),Market moods / regime switching,dropped
+M-0203,"M-0011 variant set: slower bars (4h and 1d) on BTC, ETH and SOL",Active trading rules,descriptive only
+M-0204,M-0099 variant set: other moving-average windows for ETH and SOL against BTC,Dec 3 screens / Other,descriptive only
+M-0205,"M-0017 variant set: longer look-backs, restricted to BTC, ETH and SOL",Dec 3 screens / Other,descriptive only
+M-0206,"DESCRIPTIVE CLAIM TO CHECK: halving window ""$1,000 to $896K"" on 3 trades",Claims we checked,descriptive only
+M-0207,"DESCRIPTIVE CLAIM TO CHECK: Fear and Greed X article ""324 ways"" with a leveraged $2.1M",Claims we checked,descriptive only
+M-0208,"DESCRIPTIVE CLAIM TO CHECK: Pi Cycle Top ""nailed every top to within days""",Claims we checked,descriptive only
+M-0209,"Bull-market support band (20-week SMA / 21-week EMA), long/flat or DCA gate (BTC, ETH, SOL)",Long/flat trend,queued
+M-0210,"Month-of-year seasonality (hold only in pre-declared strong months, e.g. Q4) (BTC, ETH, SOL)",Calendar timing,dropped
+M-0211,Buy-and-hold plus staking yield for ETH and SOL (descriptive add-on to M-0003 / M-0001),Recurring buys and buy-and-hold,dropped
+M-0212,"MVRV / NUPL valuation bands, BTC only (Explore21 MVRV data, CC BY 4.0)",On-chain valuation,dropped
+M-0213,"Nasdaq or DXY risk-off filter as a hold/flat gate (BTC, ETH, SOL) - HELD",Macro filter,dropped
+M-0214,"Inverse-volatility weighting of the BTC/ETH/SOL basket, monthly rebalance",Portfolio weighting,queued
+M-0215,"Weekly RSI oversold accumulation (buy extra, or only buy, when weekly RSI(14) is below 30) (BTC, ETH, SOL)",Accumulation,dropped
+M-0216,"HMM regime gate (K=2 and K=3 states) on BTC, ETH, SOL, long or cash (RetroValix model 8)",Market moods / regime switching,descriptive only
+M-0217,GARCH and HAR-RV volatility forecasts to size or to pause an SMA200 trend rule (RetroValix models 5 and 6),Portfolio weighting,descriptive only
+M-0218,Ornstein-Uhlenbeck mean reversion on the ETH/BTC and SOL/BTC ratios (RetroValix model 10),Active trading rules,descriptive only
+M-0219,DISPLAY ONLY: Kalman filter / state-space model and PCA factor model (RetroValix models 9 and 11),Claims we checked,descriptive only
+M-0220,DISPLAY ONLY: gradient boosting (GBDT) and LSTM prediction models (RetroValix models 14 and 15),Claims we checked,descriptive only
+M-0221,DISPLAY ONLY: Avellaneda-Stoikov market making and Hawkes order-flow processes (RetroValix models 12 and 13),Claims we checked,descriptive only
+M-0222,"DISPLAY ONLY: linear and logistic regression, ARIMA, VAR and quantile regression on returns (RetroValix models 1 to 4 and 7)",Claims we checked,descriptive only
+M-0223,"Decision-tree / gradient-boosting walk-forward screen (LightGBM or scikit-learn, BTC/ETH/SOL) - HELD",Machine learning / tree models,dropped
+M-0224,"Trend-gated overnight hold, US close to US open on the New York clock (BTC, ETH)",Timing,dropped
+M-0225,"Trailing-90-day mood switch between two fixed parents: trend when Rising, RSI(2) reversion when Sideways, cash when Falling (BTC, ETH, SOL)",Market moods / regime switching,dropped
+M-0226,"Combo CX1: R1-M20 leader rotation with volatility-target sizing (RV30 or GARCH(1,1), 40% or 60% target) (BTC, ETH, SOL)",Combos / sizing,descriptive only
+M-0227,"Combo CX2: strategy-equity drawdown throttle (half at 20/30%, cash at 35/50% drawdown of the parent) on R1-M20 and SMA200 (BTC, ETH, SOL)",Combos / risk overlay,descriptive only
+M-0228,"Combo CX3: 55-day breakout entries only above the 200-day average, with a 20-day-low or chandelier exit (BTC, ETH, SOL)",Combos / trend and breakout,descriptive only
+M-0229,"Combo CX4: weekly top-two momentum rotation with a 200-day cash gate and inverse-volatility weights (BTC, ETH, SOL)",Combos / rotation and sizing,descriptive only
+M-0230,"Combo CX5: EMA20 pullback entries in a confirmed uptrend (close above SMA200 and SMA50 above SMA200), 10-day time exit or new 20-day high exit (BTC, ETH, SOL)",Combos / trend plus reversion,descriptive only
+M-0231,"Combo CX6: daily Supertrend (10, 3) gated by the weekly bull-market support band (20-week SMA and 21-week EMA) (BTC, ETH, SOL)",Combos / multi-timeframe trend,descriptive only
+M-0232,"BK-05: upside share of variance, monthly long/cash (BTC, ETH, SOL)",Timing / volatility,queued
+M-0233,"BK-03: nearness to the 365-day high (weekly top-1 and daily per coin) (BTC, ETH, SOL)",Momentum / anchoring,queued
+M-0234,"BK-16: equal-thirds BTC, ETH, SOL rebalancing (drift vs monthly vs 10-point band)",Portfolio / rebalancing,queued
+M-0235,"BK-01: Kaufman adaptive moving average KAMA(10,2,30) long/flat, with and without a 5-bar slope filter (BTC, ETH, SOL)",Trend / moving average,queued
+M-0236,"BK-02: Clenow regression momentum (annualised 90-day slope times R-squared), weekly (BTC, ETH, SOL)",Momentum / rotation,queued
+M-0237,"BK-12: distance from the 1-week high, weekly long/cash (BTC, ETH, SOL)",Momentum / anchoring,queued
+M-0238,"SLR-T1: SMA200 long/flat with a 2 x ATR stop, 0.5% risk sizing and the 2% daily stop (BTC, ETH, SOL)",Stop-loss variants / risk-rule compliance,descriptive only
+M-0239,"SLR-R1-M20: R1 leader rotation (20-day momentum, 50-day trend gate) with a 2 x ATR stop, 0.5% risk sizing and the 2% daily stop (BTC, ETH, SOL)",Stop-loss variants / risk-rule compliance,descriptive only
+M-0240,"SLR-TR: 28-day look-back / 5-day hold trend rule with a 2 x ATR stop, 0.5% risk sizing and the 2% daily stop (BTC and ETH pooled)",Stop-loss variants / risk-rule compliance,descriptive only
+M-0241,"MR-A: weekly market-type switch, trend leg only when Rising (cash when Sideways or Falling), 3 x ATR trailing stop, 0.5% risk (BTC, ETH, SOL)",Regime switching / market type,queued
+M-0242,"MR-B: weekly market-type switch with a trend leg when Rising and a Bollinger (20, 2.0) dip leg with a 2 x ATR stop when Sideways, cash when Falling (BTC, ETH, SOL)",Regime switching / market type,dropped
+M-0243,"MR-C: pooled weekly market-type book with two-week label confirmation, full size when Rising, half size when Sideways above the 200-day average, cash when Falling (BTC+ETH; BTC+ETH+SOL)",Regime switching / market type,queued
+M-0244,"MR-D: BTC's weekly market-type label as the market type for ETH and SOL, trend leg only when BTC is Rising, 3 x ATR trailing stop, 0.5% risk (ETH, SOL)",Regime switching / market type,queued
+M-0245,"BK-09: MAX-day (lottery) ranking, weekly rotation with stop, drawdown brake and 28-day cooldown (BTC, ETH, SOL; three-criteria build)","Lottery demand / rotation (stop-first, three-criteria)",dropped
+M-0246,"BK-15: volume-confirmed slow momentum, weekly, with stop, drawdown brake and 28-day cooldown (BTC, ETH, SOL; three-criteria build)","Momentum + volume (stop-first, three-criteria)",dropped
+M-0247,"BK-10: anchored VWAP from the last confirmed 90-day swing low, daily, with 2 x ATR stop (BTC, ETH, SOL)",Volume-weighted level (stop-first),dropped
+M-0248,"BK-04-B: 60-day realised-skewness regime above SMA200, daily, with 2 x ATR stop (BTC, ETH, SOL)",Higher moments (stop-first),dropped
+M-0249,"BK-06-B: Amihud illiquidity regime (30 vs 90 days, 5% band) above SMA200, daily, with 2 x ATR stop (BTC, ETH, SOL)",Liquidity (stop-first),dropped
+M-0250,"BK-07-B: BTC-state gate for ETH and SOL (alt and BTC both above SMA50), daily, with 2 x ATR stop",Cross-asset gate (stop-first),dropped
+M-0251,"BK-21 WS30: Weinstein Stage 2 breakout on weekly bars with the source's reaction-low stop, drawdown brake and 28-day cooldown (BTC, ETH, SOL one book; three-criteria build)","Weekly trend stage (stop-first, three-criteria)",queued
+M-0252,"BK-22 PSAR-W: weekly Parabolic SAR with the SAR as trailing stop (restarted at fill) plus 2 x ATR floor, drawdown brake and 28-day cooldown (BTC, ETH, SOL one book; three-criteria build)","Trailing-stop trend (stop-first, three-criteria)",queued
+M-0253,"BK-23 COPP-M: Coppock curve on month-end closes with 2 x ATR stop, drawdown brake and 28-day cooldown (BTC, ETH one book; three-criteria build)","Monthly momentum turn (stop-first, three-criteria)",queued
+M-0254,"BK-24 HA-W: weekly Heikin-Ashi colour (two green in, one red out) with 2 x ATR stop (BTC, ETH, SOL)",Smoothed-candle trend (stop-first),queued
+M-0255,"BK-25 AROON-D: Aroon(25) cross above a rising EMA50, daily, with 2 x ATR stop (BTC, ETH, SOL)",Trend recency (stop-first),queued
+M-0256,"LR-MRB: prior-calendar-month high breakout, daily close, 3 x ATR stop ratcheted to the prior-month low, 0.5% risk (BTC, ETH, SOL)",Active trading rules,queued
+M-0257,"LR-SQZ: Bollinger bandwidth squeeze (180-bar low), then a close above the squeeze range and upper band, stop at the squeeze low or 3 x ATR, chandelier trail, 90-bar time stop (BTC, ETH, SOL)",Active trading rules,queued
+M-0258,"LR-ICH: Ichimoku cloud long-only (Tenkan/Kijun cross with the close above the displaced cloud, exit below Kijun, fixed 2.5 x ATR stop daily or 2 x weekly ATR stop), 0.5% risk, daily and weekly (BTC, ETH; three-criteri...",Active trading rules,queued
+M-0259,"LR-DMI: Wilder +DI/-DI cross with ADX at least 25, signal-bar-low stop clamped to 1 to 3 ATR (daily) or 1 to 2 weekly ATR, 0.5% risk, daily and weekly (BTC, ETH; weekly three-criteria build)",Active trading rules,queued
+M-0260,"LR-OBV: on-balance-volume trend filter (OBV crosses above its 20-bar average with the close above SMA50, exit below SMA50), 3 x ATR stop, 0.5% risk, daily (BTC, ETH)",Active trading rules,queued
+M-0261,"BE-R1-SLR: R1 leader rotation on BTC and ETH only (20-day momentum, 2-point band, 50-day trend gate) with a 2 x ATR stop and 0.5% risk sizing (BACKUP)",Active trading rules,queued
+M-0262,"BE-DM-M-SLR: monthly BTC/ETH dual momentum (365-day return, cash when negative) with a 3 x ATR stop and 0.5% risk sizing (BACKUP, THREE-CRITERIA design)",Active trading rules,queued
+M-0263,LAD-R1: SLR-R1-M20 risk-sizing ladder at 1% and 2% risk per trade (0.5% rung = M-0239 comparator) (BACKUP),Active trading rules,queued
+M-0264,"LAD-T1: SLR-T1 (200-day long/flat, 2 x ATR stop) risk-sizing ladder at 1% and 2% risk per trade, BTC and ETH (0.5% rung = M-0238 comparator) (BACKUP)",Active trading rules,queued
+M-0265,"W200-SLR: weekly Sunday-close 200-day SMA long/flat with a 2 x daily ATR(14) stop, 0.5% risk sizing and DS-2 (BTC, ETH, SOL; BACKUP, THREE-CRITERIA design)",Active trading rules,queued
+M-0266,"W200-ROT-SLR: weekly Sunday-close 200-day-gated BTC/ETH/SOL top-1 91-day momentum rotation (2-point band) with a 2 x daily ATR(14) stop, 0.5% risk sizing and DS-2 (BACKUP, THREE-CRITERIA design)",Active trading rules,queued
+M-0267,"ENS-R1-GARCH-FILTER (V-078): daily BTC/ETH/SOL top-1 20d momentum rotation with causal GARCH(1,1) 3-tier risk throttle, >100% cash brake, and 2x ATR(14) stop (STANDARD)",Active trading rules,queued
+M-0268,SLR-R1-BTC-BREADTH (V-007): daily BTC/ETH/SOL top-1 20d momentum rotation gated by >=2 of 3 coins > SMA50 with 2x ATR(14) stop (STANDARD),Active trading rules,queued
+M-0269,"SLR-R1-12H-TWAP3 (V-052): daily BTC/ETH/SOL rotation (4-pt band, 14d min spacing) with 3x 4h post-only maker-TWAP entry and 2x ATR(14) stop (3C-PRIORITY)",Active trading rules,queued
+M-0270,ENS-CX3-T1-CORE (V-073): netted BTC SLR-T1 core + ETH/SOL CX3 55d Donchian breakout ensemble with 2.0x/2.5x ATR(14) stops (3C-PRIORITY),Active trading rules,queued
+M-0271,CX3-PIT-TOP5-BOOK (V-064): quarterly causal PIT Top-5 pooled CX3 55d Donchian breakout book (max 3 slots) with 2.5x ATR(14) stop (3C-PRIORITY),Active trading rules,queued
+M-0272,CX3-12H-DC110 (V-055): native 12h BTC/ETH/SOL 110-bar Donchian breakout / 40-bar low exit with 2x ATR(28) stop and 48h cooldown (3C-PRIORITY),Active trading rules,queued
+M-0273,SLR-T1-PYRAMID-1ADD (V-040): daily BTC/ETH/SOL SMA200 trend with causal next-bar-open single pyramid add at +2.5x ATR and 2x ATR(14) stop (STANDARD),Active trading rules,queued
+M-0274,VFLOW-MFI14-R1 (N-063): daily BTC/ETH/SOL top-1 20d momentum rotation above SMA50 with MFI(14) >= 55 thrust gate and 2.0x ATR(14) stop (3C-PRIORITY),Active trading rules,queued
+M-0275,XSR-MOM-VOLPEN-R1 (N-081): weekly Sunday-close 5-coin (BTC/ETH/SOL/LTC/LINK) vol-spike-penalized 30d momentum rotation with 5% buffer and 2.0x ATR(14) stop (3C-PRIORITY),Active trading rules,queued
+M-0276,"ADAPT-CHAND-ONLY-CX3 (N-077): daily BTC/ETH/SOL pure Chandelier flip (22d Low + 3x ATR22 entry, 22d High - 3x ATR22 exit) above SMA200 with hard stop (3C-PRIORITY)",Active trading rules,queued
+M-0277,ADAPT-HMA55-CX3 (N-073): daily BTC/ETH/SOL Hull Moving Average HMA(55) 2-bar slope turn above SMA200 with 2.0x ATR(14) stop (3C-PRIORITY),Active trading rules,queued
+M-0278,VFLOW-VPT-CX6 (N-068): daily BTC/ETH/SOL Volume-Price Trend 30d breakout above causal Weekly BMSB with 2.5x ATR(14) stop (3C-PRIORITY),Active trading rules,queued
+M-0279,"ADAPT-T3-34-TR28 (N-074): daily BTC/ETH/SOL Tillson T3(34, v=0.7) smooth trend swing with ROC28 > 0 gate and 2.0x ATR(14) stop (3C-PRIORITY)",Active trading rules,queued
+M-0280,"REG-3FACTOR-RORO-COMP (N-049): daily BTC/ETH/SOL 3-factor Risk-On/Risk-Off composite (BTC>SMA150, 27-coin PIT breadth_50>50%, BTC RV20<90th pct) with 2.0x ATR(14) stop (STANDARD)",Active trading rules,queued
+M-0281,"DVRP-SEMI-VOL-GARCH (N-095): daily BTC/ETH/SOL downside-semivolatility (18% target, 30d) weekly-rebalanced sleeve above SMA200 with 15% drift band and 2.0x ATR(14) stop (STANDARD)",Active trading rules,queued
+M-0282,"E3-RORO-T3-VS-CHAND (P-021): Daily BTC/ETH/SOL regime router: 2-bar-confirmed 3-factor RoRo score gives 100% of the book to the N-074 (T3) sleeve at score 3, to the N-077 (Chandelier) sleeve at score 2, else cash (3C-...",Active trading rules,queued
+M-0283,"E5-DD6-10-TWAP-BREADTH (P-049): 1/3-1/3-1/3 rotation book of sleeves V-052, V-007, N-081 over BTC/ETH/SOL/LTC/LINK (maker_mode side-cost adjustment as screened, no 4h tranche timing) wrapped in a book-level drawdown t...",Active trading rules,queued
+M-0284,"DBRB-EDGE-REBAL-4SLV (P-086): 4-sleeve 25% book of N-063, N-073, V-007, V-064 (BTC/ETH/SOL + PIT Top-5) (3C-PRIORITY)",Active trading rules,queued
+M-0285,E2-VOTE3OF5-CROSS-BATCH (P-015): Cross-batch 3-of-5 consensus vote book (3C-PRIORITY),Active trading rules,queued
+M-0286,"E1-EW4-QUAD-ORTHO (P-007): 25% equal-weight blend of sleeves N-063, N-077, N-081, V-078 over BTC/ETH/SOL/LTC/LINK with coin-level netting of opposing sleeve targets before fees (3C-PRIORITY)",Active trading rules,queued
+M-0287,E1-EW2-MFI-CHAND (P-001): 50/50 equal-weight blend of sleeves N-063 and N-077 over BTC/ETH/SOL with coin-level netting (3C-PRIORITY),Active trading rules,queued
+M-0288,X3-AROON25-UP-MFI-R1 (Q-027): N-063 MFI14-R1 rotation over BTC/ETH/SOL gated by Aroon-Up(25) >= 70 and Aroon-Down(25) <= 30 (3C-PRIORITY),Active trading rules,queued
+M-0289,X4-COIN-PEAK-DD-SCALE-R1 (Q-038): SLR-R1-M20 rotation over BTC/ETH/SOL with coin 90d peak-DD risk scaling 0.50%/0.35%/0.25% (3C-PRIORITY),Active trading rules,queued
+M-0290,X3-CHOP14-LOW-R1 (Q-028): SLR-R1-M20 rotation over BTC/ETH/SOL gated by Choppiness Index CHOP(14) <= 50 (3C-PRIORITY),Active trading rules,queued
+M-0291,X2-ATR-TERCILE-STEP-R1 (Q-018): SLR-R1-M20 rotation over BTC/ETH/SOL with ATR(20)/Close 365d tercile risk step 0.50%/0.40%/0.30% (3C-PRIORITY),Active trading rules,queued
+M-0292,X5-PARABOLIC-STEP-TRAIL-R1 (Q-048): SLR-R1-M20 rotation over BTC/ETH/SOL with slow daily Parabolic SAR exit trail (STANDARD),Active trading rules,queued
+M-0293,X2-VOLOFVOL-DAMP-MFI-R1 (Q-017): N-063 MFI14-R1 rotation over BTC/ETH/SOL halving risk when 60d vol-of-RV20 exceeds 365d 80th percentile (3C-PRIORITY),Active trading rules,queued
+M-0294,Y3-YZ20-TGT30-VPT-RR25 (R-026): Yang-Zhang 20d vol-targeted VPT trend over BTC/ETH/SOL with hard initial ATR stop and fixed 2.5R take-profit target (3C-PRIORITY),Active trading rules,queued
+M-0295,Y1-VORTEX-CHOP-VPT-RR25 (R-006): Vortex + Choppiness regime-gated VPT trend over BTC/ETH/SOL with hard initial ATR stop and fixed 2.5R take-profit target (3C-PRIORITY),Active trading rules,queued
+M-0296,Y8-RS-TOP2-VOLADJ-RR20 (R-071): Volatility-adjusted cross-sectional top-2 relative-strength rotation with hard initial ATR stop and fixed 2.0R take-profit target (3C-PRIORITY),Active trading rules,queued
+M-0297,Y2-W-SUPERTREND-MFI-RR20 (R-018): Weekly SuperTrend + daily MFI swing over BTC/ETH/SOL with hard initial ATR stop and fixed 2.0R take-profit target (3C-PRIORITY),Active trading rules,queued
+M-0298,Y10-SLV-MTH-BAND-8C-RR25 (R-098): 8-coin inverse-volatility portfolio sleeve with hard initial ATR stop and fixed 2.5R take-profit target (3C-PRIORITY),Active trading rules,queued
+M-0299,"Y7-SQZ-STD5-30-VPT-RR20 (R-068): 5/30d volatility-compression squeeze breakout with VPT confirmation, hard initial ATR stop, and fixed 2.0R take-profit target (3C-PRIORITY)",Active trading rules,queued
+M-0300,"PV-070: weekly top-2 rotation, BTC/ETH/SOL, 20-day momentum, SMA50 gate, 3 ATR hard stop, 5.25 ATR trail",Active trading rules,queued
+M-0301,"QI-079: PV-070 chassis with BTC SMA50 confirmation for ETH/SOL, 5-point band, 2 ATR hard stop, 5.25 ATR trail, breakeven after +4 ATR",Active trading rules,queued
+M-0302,"QI-050: PV-070 chassis with BTC SMA50 confirmation for ETH/SOL, 2.75 ATR hard stop, 5.25 ATR trail, breakeven after +4 ATR",Active trading rules,queued
+M-0303,"QI-015: PV-064 chassis, breadth and EMA20 slope filters, 2.75 ATR hard stop, 3.75 ATR trail, +5% gain-lock after +15%",Active trading rules,queued
+M-0304,"QJ-477: daily EMA 10/20/50/100 ribbon alignment, BTC/ETH/SOL, BTC SMA100 and volume filters",Active trading rules,queued
+M-0305,"QJ-480: daily ribbon alignment, BTC/ETH/SOL/LTC",Active trading rules,queued
+M-0306,"QJ-353: daily MACD(12,26,9) cross above SMA50 with BTC SMA200 filter, BTC/ETH/SOL/LTC/LINK",Active trading rules,queued
+M-0307,QK-008: QJ-477 ribbon entry with QI-050 stop package,Active trading rules,queued
+M-0308,QK-090: QK-008 with cap of 1 entry per coin per 30 days,Active trading rules,queued
+M-0309,"MLB-TOP2: QI-079 chassis ranked by the average of 20-, 60- and 90-day returns",Active trading rules,queued
+M-0310,"MLT-RIB: QJ-477 ribbon entry confirmed by at least 2 of 3 positive 20/60/90-day returns, QI-050 stops",Active trading rules,queued
+M-0311,"CORE50-QI015: 50% stopped BTC/ETH core (3.0 x ATR(14) hard stop, weekly Sunday-close 200-day exit) plus 50% QI-015 weekly top-2 rotation sleeve with QI-015 stops, fixed sleeves, no cross-sleeve rebalance (BTC, ETH, SO...",Active trading rules,queued
+M-0312,"QI015-FF10: QI-015 weekly top-2 rotation with fixed-fractional sizing of 1.0% of equity to the 2.75 ATR hard stop, fee-inclusive, capped at slot size and gross 1.00 (BTC, ETH, SOL; BACKUP, THREE-CRITERIA design)",Active trading rules,queued
+M-0313,"QI079-FF05: QI-079 weekly top-2 rotation with fixed-fractional sizing of 0.5% of equity to the 2.00 ATR hard stop, fee-inclusive, capped at slot size and gross 1.00 (BTC, ETH, SOL; BACKUP)",Active trading rules,queued
+M-0314,"QI015-VT40: QI-015 weekly top-2 rotation scaled to a 40% annualized 30-day volatility target, cap 1.00, resized only on a change above 10 percentage points, QI-015 stops kept (BTC, ETH, SOL; BACKUP)",Active trading rules,queued

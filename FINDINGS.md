@@ -1,12 +1,15 @@
 # What we've learned so far
 
+> **DUMMY / UNVETTED EXAMPLE DATA:** The backtest numbers, rankings, and research summaries in this file are included strictly as example output from early template testing. They were **never tested, audited, or vetted in any real meaningful way beyond face value**. Do not treat them as validated strategies or financial advice.
+
+
 A scan-friendly findings page for the Owner. Every dollar figure here was read from the team's result files. Nothing was invented. This is research only: no real trades, no moving funds, and no "go live" without the Owner's own approval.
 
 Full list of every method tested: [METHODS-CATALOG.md](METHODS-CATALOG.md).
 
 **As of:** Dec 4, 2026, 9:58 PM MST (America/Denver). The ten-year window is Jan 1, 2017 through Jan 1, 2027, still interim until Jan 1, 2027. Price data in these results runs through Dec 4, 2026. Each test starts with $1,000. The main cost used is Kraken taker fees (about 1.6% round trip, including a spread estimate).
 
-Older five-year and one-year charts are kept, not deleted, in [findings/archive/INDEX.md](findings/archive/INDEX.md). Earlier versions of this page were backed up as `FINDINGS.md.bak-20261204-2138` (short page) and `FINDINGS.md.bak-20261204-2143` (first category rewrite). The short page is also in [Appendix A](#appendix-a-the-previous-findings-page).
+Older five-year and one-year charts are kept, not deleted, in `findings/archive/INDEX.md`. Earlier versions of this page were backed up as `FINDINGS.md.bak-20261204-2138` (short page) and `FINDINGS.md.bak-20261204-2143` (first category rewrite). The short page is also in [Appendix A](#appendix-a-the-previous-findings-page).
 
 ### How to update this page
 
@@ -17,7 +20,7 @@ Lead Brain (CFO) owns this page. Other team bots file evidence in the brain (bac
 - **Retire:** set status to **RETIRED**, keep the text, and note the date and reason (for example, superseded by a later ID, or the test was dropped).
 - Change dollar figures and scoreboard rows only when a result file changes. Never invent a number.
 - Back up this file first as `FINDINGS.md.bak-<YYYYMMDD-HHMM>`.
-- A new strategy idea judged worth testing goes on [`references/SOURCES.md`](references/SOURCES.md) first (original link, who posted it, date, and a plain-words gist) before any prereg, backtest, or paper tracking. (The Owner and Brain Architect, 9:51 PM MST, Dec 4, 2026; see [C-27](#c-27) and `RULES.md`.)
+- A new strategy idea judged worth testing goes on [`references/SOURCES.md`](research-archive/references/SOURCES.md) first (original link, who posted it, date, and a plain-words gist) before any prereg, backtest, or paper tracking. (The Owner and Brain Architect, 9:51 PM MST, Dec 4, 2026; see [C-27](#c-27) and `RULES.md`.)
 - Newest charts go in `findings/<category>/charts/`. Older charts stay in `findings/archive/<category>/<what-it-was>/` with a short README and an index — do not dump everything into one archive folder. (The Owner and Brain Architect, 9:46 PM MST, Dec 4, 2026; see [C-28](#c-28) and `RULES.md`.)
 - The method-by-method ledger stays at [`dashboard/what-works.md`](dashboard/what-works.md) and [[methods]]. This page must stay consistent with that ledger and with the result files. If the ledger has not yet caught up with a later test, say so here instead of inventing a second ledger.
 
@@ -45,7 +48,7 @@ Lead Brain (CFO) owns this page. Other team bots file evidence in the brain (bac
 - [Appendix A](#appendix-a-the-previous-findings-page) — previous short findings page
 - [Appendix B](#appendix-b-extra-numbers-and-notes-that-did-not-fit-above) — extra numbers
 - [Appendix C](#appendix-c-everything-we-know-inventory) — inventory of methods, data, and rules
-- [Where ideas came from](references/SOURCES.md) — original posts, articles, and videos, with a plain-words gist. New ideas go here first ([C-27](#c-27))
+- [Where ideas came from](research-archive/references/SOURCES.md) — original posts, articles, and videos, with a plain-words gist. New ideas go here first ([C-27](#c-27))
 - [Changelog](#changelog)
 
 ---
@@ -59,7 +62,7 @@ Lead Brain (CFO) owns this page. Other team bots file evidence in the brain (bac
 - Day and time of recurring buys did not matter in a way we could measure. Popular calendars, the 1st of the month, the 1st and 15th, and a random-day plan all landed within a tight band.
 - Solana is not a fair ten-year race. Its Coinbase line starts June 17, 2021. We do not invent earlier prices.
 - Round 2 (one way of testing phi, Fibonacci, and pulse) finished at 9:42 PM MST on Dec 4, 2026. Every historical variant failed the official gates on both the training stretch and the holdout. That holdout is information-only, because the stretch had already been seen. Daily pulse (P-1d) made money in training and then lost on the holdout.
-- "My bot made thousands" claims in the 13 articles and X posts the Owner linked did not hold up. Real money we could trace belonged to traders' wallets, not to a bot recipe. Both 8no0x8 posts were judged hype.
+- "My bot made thousands" claims in the 13 articles and X posts the Owner linked did not hold up. Real money we could trace belonged to traders' wallets, not to a bot recipe. Both @8no0x8 posts were judged hype.
 
 ### Overall ranking (finished ten-year tests only)
 
@@ -75,11 +78,11 @@ Among active trading rules, none made money over the ten years after fees. Least
 
 On the holdout stretch (from Jan 1, 2024), even the winners cooled off: lump-sum Bitcoin still made $182, but monthly Bitcoin lost $332 and lump-sum Ethereum lost $339. No rule passed the official holdout gate.
 
-![Lump-sum buy-and-hold versus monthly recurring buys over ten years, after Kraken fees. Data: Jan 1, 2017 through Dec 4, 2026, America/Denver; $1,000 start; Coinbase prices; Kraken taker fees. Solana's line starts June 17, 2021. Chart made Dec 4, 2026, 2:13 PM MST.](findings/recurring-buys/charts/controls_C3_M1_M2_ten_year.png)
+!`Lump-sum buy-and-hold versus monthly recurring buys over ten years, after Kraken fees. Data: Jan 1, 2017 through Dec 4, 2026, America/Denver; $1,000 start; Coinbase prices; Kraken taker fees. Solana's line starts June 17, 2021. Chart made Dec 4, 2026, 2:13 PM MST.`
 
-The same comparison on a log scale (useful because Ethereum's line towers over the others) is [here](findings/recurring-buys/charts/controls_C3_M1_M2_ten_year_log.png).
+The same comparison on a log scale (useful because Ethereum's line towers over the others) is `here`.
 
-![Active trading rules versus lump-sum buy-and-hold, after Kraken fees. Three panels use the same rules on different start dates: continuous from Jan 1, 2017 (log scale); a fresh $1,000 on Jan 1, 2022; and a fresh $1,000 on Jan 1, 2026. Dashed lines are buy-and-hold. Data through Dec 4, 2026. Chart made Dec 4, 2026, 1:33 PM MST.](findings/active-trading/charts/overlay.png)
+!`Active trading rules versus lump-sum buy-and-hold, after Kraken fees. Three panels use the same rules on different start dates: continuous from Jan 1, 2017 (log scale); a fresh $1,000 on Jan 1, 2022; and a fresh $1,000 on Jan 1, 2026. Dashed lines are buy-and-hold. Data through Dec 4, 2026. Chart made Dec 4, 2026, 1:33 PM MST.`
 
 ### Later finished tests (added Dec 6, 2026, afternoon MST)
 
@@ -87,7 +90,7 @@ These results were written after the Dec 5, 2026, 1:05 PM MST update of this pag
 
 #### Weekly-by-weekday controls (WEEKLY-DOW)
 
-This is a recurring-buy timing comparison: one buy per week, always on the same weekday (Monday through Sunday), measured against monthly buys on the 1st (M1). It is an accumulation screen, not a trade-signal test. The holdout is information-only, because that stretch had already been seen (the file also labels the study as contaminated by the earlier M-0008 work). Result file: [backtests/2026-12-05-weekly-dow/results/results.md](backtests/2026-12-05-weekly-dow/results/results.md) (logged in `PREREG-LOG.md` at 1:47 PM MST on Dec 5, 2026). Method page: [M-0123](methods/M-0123-weekly-recurring-buy-by-weekday.md).
+This is a recurring-buy timing comparison: one buy per week, always on the same weekday (Monday through Sunday), measured against monthly buys on the 1st (M1). It is an accumulation screen, not a trade-signal test. The holdout is information-only, because that stretch had already been seen (the file also labels the study as contaminated by the earlier M-0008 work). Result file: `backtests/2026-12-05-weekly-dow/results/results.md` (logged in `PREREG-LOG.md` at 1:47 PM MST on Dec 5, 2026). Method page: `M-0123`.
 
 This hasn't shown a weekday edge so far. All seven weekdays failed the official gates versus M1 in both the training stretch and the holdout (Holm p = 1.0 in both blocks; cluster t about −0.72 to −0.73 in training and about −0.12 to −0.19 in the holdout). The results file states that no weekly variant beat M1 on the pooled Kraken pass/fail row in either block.
 
@@ -102,11 +105,11 @@ Rising / Sideways / Falling (descriptive only; each buy held to the end of that 
 - In training, every weekday's buys were strongly positive in all three moods, both before and after Kraken fees. Example, Monday weekly: Rising mean net +708.56% (gross +721.98%), Sideways +836.75% (gross +852.24%), Falling +677.54% (gross +690.40%).
 - In the holdout, every weekday was negative in all three moods, both before and after fees. Example, Monday weekly: Rising mean net −46.82% (gross −45.93%), Sideways −39.42% (gross −38.41%), Falling −32.84% (gross −31.73%).
 
-Chart: [findings/market-regimes/charts/2026-12-05-weekly-dow-regimes.png](findings/market-regimes/charts/2026-12-05-weekly-dow-regimes.png).
+Chart: `findings/market-regimes/charts/2026-12-05-weekly-dow-regimes.png`.
 
 #### Gross-six vs controls (GROSS-SIX)
 
-This is a descriptive comparison, not an official pass/fail test, of six strategies that had been positive before fees, each with a fewer-trade twin, set against lump-sum (C3) and recurring-buy controls (M1, M2, and the weekly/biweekly days picked from WEEKLY-DOW). The six are S1, S2, V3, Winter PHI-FULL, phi-nest, and four-mood calm. The results file labels S1, V3, and S2 as contaminated, because their earlier studies had already seen 2025–26. Result file: [backtests/2026-12-05-gross-six/results.md](backtests/2026-12-05-gross-six/results.md) (file stamped Dec 5, 2026, 1:54 PM MST). A GROSS-SIX "RUN COMPLETE" row was not found in `PREREG-LOG.md`; see that results file for the numbers. Method page: [M-0124](methods/M-0124-gross-positive-six-vs-recurring-controls.md).
+This is a descriptive comparison, not an official pass/fail test, of six strategies that had been positive before fees, each with a fewer-trade twin, set against lump-sum (C3) and recurring-buy controls (M1, M2, and the weekly/biweekly days picked from WEEKLY-DOW). The six are S1, S2, V3, Winter PHI-FULL, phi-nest, and four-mood calm. The results file labels S1, V3, and S2 as contaminated, because their earlier studies had already seen 2025–26. Result file: `backtests/2026-12-05-gross-six/results.md` (file stamped Dec 5, 2026, 1:54 PM MST). A GROSS-SIX "RUN COMPLETE" row was not found in `PREREG-LOG.md`; see that results file for the numbers. Method page: `M-0124`.
 
 Before fees, some of these $1,000 books look very large. After Kraken taker fees, the same books mostly shrank or turned into large losses. None of the 12 books met the information-only edge bar (n ≥ 100 and t > 3 in both blocks, on the Kraken taker row).
 
@@ -131,7 +134,7 @@ Rising / Sideways / Falling (descriptive only; trades from both blocks pooled; m
 
 #### WINTER-2
 
-The Owner's five follow-up Winter ideas, ten variants. Result file: [backtests/2026-12-05-winter-2/results.md](backtests/2026-12-05-winter-2/results.md). `PREREG-LOG.md` RUN COMPLETE row, 2:22 PM MST on Dec 5, 2026 (results.md sha starting 3909ff20). Overseer 3 accepted the results as filed: [raw/reviews/overseer-3/2026-12-05-winter-2-results-review.md](raw/reviews/overseer-3/2026-12-05-winter-2-results-review.md). Method pages: [M-0009](methods/M-0009-cycle-phase-dca-filter.md) (cycle-phase monthly buy), [M-0010](methods/M-0010-fibonacci-gap-dca.md) (Fibonacci-gap monthly buy), [M-0027](methods/M-0027-fractalwave-length-cycle-windows.md), [M-0028](methods/M-0028-cross-coin-harmonic-ranking.md), [M-0029](methods/M-0029-shrinking-swing-compression.md).
+The Owner's five follow-up Winter ideas, ten variants. Result file: `backtests/2026-12-05-winter-2/results.md`. `PREREG-LOG.md` RUN COMPLETE row, 2:22 PM MST on Dec 5, 2026 (results.md sha starting 3909ff20). Overseer 3 accepted the results as filed: `raw/reviews/overseer-3/2026-12-05-winter-2-results-review.md`. Method pages: `M-0009` (cycle-phase monthly buy), `M-0010` (Fibonacci-gap monthly buy), `M-0027`, `M-0028`, `M-0029`.
 
 0 of 10 passed (0 were candidates). Eight failed the official gates. Two had too few trades for a verdict: FractalWave-phi (0 trades in training, 1 in the holdout) and shrinking-swing compression (12 trades in training, 22 in the holdout).
 
@@ -139,14 +142,14 @@ The top-coins ranking variants were significantly negative in the holdout, on th
 
 The cycle-timed and Fibonacci-gap monthly-buy variants are a timing comparison against M1, not a same-size $1,000 trading book (the marked book is $100 per coin-month). None passed the gates. In training, return on invested was 2.1042 to 2.5122, each behind the matched M1 book (2.2796 to 2.7012). In the holdout, those plans were −0.4432 to −0.4558, close to the matched M1 books (−0.4435 to −0.4625).
 
-Rising / Sideways / Falling (training and holdout together, descriptive only; chart: [findings/market-regimes/charts/winter-2_regime_split.png](findings/market-regimes/charts/winter-2_regime_split.png)):
+Rising / Sideways / Falling (training and holdout together, descriptive only; chart: `findings/market-regimes/charts/winter-2_regime_split.png`):
 
 - For the monthly-buy variants, the file reports the mean of each buy held to the block-end sale, before and after Kraken fees. Cycle-phase DCA: Rising 1.0012 gross / 0.9685 net (530 buys), Sideways 0.7895 / 0.7603 (458), Falling 0.6238 / 0.5973 (663). The Fibonacci-gap variants were also positive in all three moods both before and after fees on that same measure (see the results file).
 - For the ranking variants, the file reports mean return per trade. TOP3 was slightly positive before fees in Rising (+0.0157) and Sideways (+0.0164) and negative after Kraken fees in all three moods (Rising −0.0009, Sideways −0.0002, Falling −0.0240). TOP5 was negative after fees in all three moods (Rising −0.0236, Sideways −0.0083, Falling −0.0255), and already negative before fees in Rising and Falling.
 
 #### Shorts allowed (SA)
 
-The existing strategies were re-tested with shorts allowed, paying the locked funding and margin costs. Result file: [backtests/2026-12-05-shorts-futures-set/results/SA/results.md](backtests/2026-12-05-shorts-futures-set/results/SA/results.md). `PREREG-LOG.md` RUN COMPLETE row dated Dec 6, 2026, 3:03 PM MST, sha starting ea3e154b (the run itself finished Dec 5, 2026, 2:28:40 PM MST). Overseer 3 accepted the results as filed: [raw/reviews/overseer-3/2026-12-06-sa-results-review.md](raw/reviews/overseer-3/2026-12-06-sa-results-review.md). Method page: [M-0078](methods/M-0078-shorts-allowed.md). The results file notes this is research only and not executable by the Owner on Binance.US, where shorts, margin, and perps are unavailable.
+The existing strategies were re-tested with shorts allowed, paying the locked funding and margin costs. Result file: `backtests/2026-12-05-shorts-futures-set/results/SA/results.md`. `PREREG-LOG.md` RUN COMPLETE row dated Dec 6, 2026, 3:03 PM MST, sha starting ea3e154b (the run itself finished Dec 5, 2026, 2:28:40 PM MST). Overseer 3 accepted the results as filed: `raw/reviews/overseer-3/2026-12-06-sa-results-review.md`. Method page: `M-0078`. The results file notes this is research only and not executable by the Owner on Binance.US, where shorts, margin, and perps are unavailable.
 
 0 of 20 passed in either block. Training: 14 failed the gates, and 6 had too few trades for a verdict. Holdout (information-only): 18 failed, and 2 had too few trades.
 
@@ -157,19 +160,19 @@ Rising / Sideways / Falling (descriptive, mean per trade; judged-ok cells only, 
 - Training: 29 of 38 cells were positive before fees, and only 4 of 38 stayed positive after Kraken fees (25 went from positive before fees to negative after).
 - Holdout: 29 of 43 cells were positive before fees, and only 3 of 43 stayed positive after fees (26 went from positive before fees to negative after).
 
-Charts: [findings/market-regimes/charts/shorts-futures-SA_regime_split_train.png](findings/market-regimes/charts/shorts-futures-SA_regime_split_train.png) and [findings/market-regimes/charts/shorts-futures-SA_regime_split_holdout.png](findings/market-regimes/charts/shorts-futures-SA_regime_split_holdout.png).
+Charts: `findings/market-regimes/charts/shorts-futures-SA_regime_split_train.png` and `findings/market-regimes/charts/shorts-futures-SA_regime_split_holdout.png`.
 
 #### Funding carry (FC)
 
-The official funding-carry run is still going. Results are expected around 4:00 AM MST (America/Denver) on Dec 7, 2026. Official folder: [backtests/2026-12-05-shorts-futures-set/](backtests/2026-12-05-shorts-futures-set/) (FC). Method page: [M-0079](methods/M-0079-funding-carry.md). The expected finish time is recorded in `decisions.md` and in `ops/RESUME-CHECKPOINT.md`. A separate descriptive cross-check folder, [backtests/2026-12-06-fc-fastcheck/](backtests/2026-12-06-fc-fastcheck/), is not the official run.
+The official funding-carry run is still going. Results are expected around 4:00 AM MST (America/Denver) on Dec 7, 2026. Official folder: `backtests/2026-12-05-shorts-futures-set/` (FC). Method page: `M-0079`. The expected finish time is recorded in `decisions.md` and in `ops/RESUME-CHECKPOINT.md`. A separate descriptive cross-check folder, `backtests/2026-12-06-fc-fastcheck/`, is not the official run.
 
 #### Pulse taker-flow veto set v2 and throwaway funding-chain veto v2 (CB-1; added Dec 6, 2026, 4:45 PM MST)
 
 Both are backtest-only screens (nothing trades, shorts or opens futures); both ran once after the two-key clearance (Overseer 3 and Lead Brain, Dec 6, 4:32 to 4:34 PM MST, review 52b0e5ffe31b6cf1). Neither can be quoted as a success. The `holdout_pass` key in the taker-flow results.json is a legacy field name; read the verdict string instead.
 
-**Pulse taker-flow (Kraken BTC and ETH, 14 days: Nov 19 to Dec 2, 2026; holdout 4.2 days).** This is a 14-day, 2-coin screen, descriptive only, and a RISK-RULE-NON-COMPLIANT SCREEN (no stop, no sizing). Of 12 S1 veto cells, 7 had fewer than 100 holdout events (INSUFFICIENT SAMPLE) and the other 5 did not meet the gates. The best cell (ETH Hawkes intensity: flagged moments were followed by a 5-minute drop 0.07 points larger than ordinary moments, Welch t -3.12, cluster t -9.72, Holm p 0.006) met gates 1 to 6 and failed the deflated-Sharpe gate (about 0.0001 at N 3,348 plus 126 own configs). Leg A fading had n = 90 and 68: INSUFFICIENT SAMPLE, no verdict. No gross edge covers any venue cost (Leg A gross 15-minute mean about -0.04%; round trip 0.14% at the cheapest sensitivity row, 1.66% at Kraken). S2 and S3 Legs B and C were not run. The "what if $1,000 had started" table is NOT APPLICABLE (no strategy). Every holdout day sat in a Falling 90-day mood for BTC and ETH, so no other mood was tested. Evidence: [backtests/2026-12-06-pulse-taker-flow/results.md](backtests/2026-12-06-pulse-taker-flow/results.md), catalog [M-0146](methods/M-0146-pulse-taker-flow-veto-and-fading-set-v2.md).
+**Pulse taker-flow (Kraken BTC and ETH, 14 days: Nov 19 to Dec 2, 2026; holdout 4.2 days).** This is a 14-day, 2-coin screen, descriptive only, and a RISK-RULE-NON-COMPLIANT SCREEN (no stop, no sizing). Of 12 S1 veto cells, 7 had fewer than 100 holdout events (INSUFFICIENT SAMPLE) and the other 5 did not meet the gates. The best cell (ETH Hawkes intensity: flagged moments were followed by a 5-minute drop 0.07 points larger than ordinary moments, Welch t -3.12, cluster t -9.72, Holm p 0.006) met gates 1 to 6 and failed the deflated-Sharpe gate (about 0.0001 at N 3,348 plus 126 own configs). Leg A fading had n = 90 and 68: INSUFFICIENT SAMPLE, no verdict. No gross edge covers any venue cost (Leg A gross 15-minute mean about -0.04%; round trip 0.14% at the cheapest sensitivity row, 1.66% at Kraken). S2 and S3 Legs B and C were not run. The "what if $1,000 had started" table is NOT APPLICABLE (no strategy). Every holdout day sat in a Falling 90-day mood for BTC and ETH, so no other mood was tested. Evidence: `backtests/2026-12-06-pulse-taker-flow/results.md`, catalog `M-0146`.
 
-**Throwaway funding-chain veto (MELT dev wallets, mints Dec 9, 2024 to Feb 28, 2025).** A classification screen on DEX tokens, money verdict BLOCKED. 565 dev wallets were traced label-blind (85 busy wallets re-traced on the Helius free tier): flagged by F1 147, by F2 at launch 9, by either 152; 22 unknown for F1 and 319 unknown for the combined veto (own row, never counted clean). Result: INSUFFICIENT SAMPLE (holdout flagged 46, needs 100), so no verdict. In the 245 measured tokens, 85.5% of flagged and 90.3% of unflagged tokens were labelled high-risk (risk ratio 0.95, 0.86 to 1.04); the direction flips between the holdout (1.12) and the earlier 70% (0.88). 130 of 214 high-risk tokens were flagged, and so were 22 of 31 not-high tokens. No verdict (INSUFFICIENT SAMPLE); the descriptive risk ratio 0.95 is not a claim either way. The Dec 3 figure of 95 was a hindsight union, not a v2 count. What-if table NOT APPLICABLE. Evidence: [backtests/2026-12-06-throwaway-funding-veto/results.md](backtests/2026-12-06-throwaway-funding-veto/results.md), catalog [M-0147](methods/M-0147-throwaway-funding-chain-veto-v2.md).
+**Throwaway funding-chain veto (MELT dev wallets, mints Dec 9, 2024 to Feb 28, 2025).** A classification screen on DEX tokens, money verdict BLOCKED. 565 dev wallets were traced label-blind (85 busy wallets re-traced on the Helius free tier): flagged by F1 147, by F2 at launch 9, by either 152; 22 unknown for F1 and 319 unknown for the combined veto (own row, never counted clean). Result: INSUFFICIENT SAMPLE (holdout flagged 46, needs 100), so no verdict. In the 245 measured tokens, 85.5% of flagged and 90.3% of unflagged tokens were labelled high-risk (risk ratio 0.95, 0.86 to 1.04); the direction flips between the holdout (1.12) and the earlier 70% (0.88). 130 of 214 high-risk tokens were flagged, and so were 22 of 31 not-high tokens. No verdict (INSUFFICIENT SAMPLE); the descriptive risk ratio 0.95 is not a claim either way. The Dec 3 figure of 95 was a hindsight union, not a v2 count. What-if table NOT APPLICABLE. Evidence: `backtests/2026-12-06-throwaway-funding-veto/results.md`, catalog `M-0147`.
 
 ---
 
@@ -183,8 +186,8 @@ These are the short, consistent answers to "what works and what doesn't," based 
 | [C-02](#c-02) | CURRENT | Dec 4, 2026 | Active trading | The rules never bet the whole $1,000; Kraken fees, not sizing, killed the active rules |
 | [C-03](#c-03) | CURRENT | Dec 4, 2026 | Recurring buys | Recurring buys made money over 5 and 10 years only because the market rose, not timing; they lost to lump-sum over ten years and failed the holdout |
 | [C-04](#c-04) | CURRENT | Dec 4, 2026 | Active trading | Fewer, more spaced-out trades lose less; V5 was the least-bad active rule at −$148 over ten years, and still lost |
-| [C-05](#c-05) | CURRENT | Dec 4, 2026 | Scalping | Tiny trades can only have a chance where fees are tiny; the 8no0x8 174-trades post is hype; Hyperliquid is research only for US users |
-| [C-06](#c-06) | CURRENT | Dec 4, 2026 | Claims | No verified "bot made thousands" claim; only the Dan1ro0 and 0xGull trader wallets checked out (with corrected figures) |
+| [C-05](#c-05) | CURRENT | Dec 4, 2026 | Scalping | Tiny trades can only have a chance where fees are tiny; the @8no0x8 174-trades post is hype; Hyperliquid is research only for US users |
+| [C-06](#c-06) | CURRENT | Dec 4, 2026 | Claims | No verified "bot made thousands" claim; only the @Dan1ro0 and @0xGull trader wallets checked out (with corrected figures) |
 | [C-07](#c-07) | CURRENT | Dec 4, 2026 | Market moods | The "quant prompt" matches our testing and safety bar; that is not an edge. The untested four-mood idea was queued |
 | [C-08](#c-08) | CURRENT | Dec 4, 2026 | Golden ratio / phi | D. Winter phi can be tested several ways; Round 2 tested one, and four more are queued |
 | [C-09](#c-09) | CURRENT | Dec 4, 2026 | Whales | Whale and wallet-lineage backtests would cheat with hindsight labels, so whales are forward-only on paper from Dec 4, 2026 |
@@ -212,7 +215,7 @@ These are the short, consistent answers to "what works and what doesn't," based 
 
 Every number below is per a fresh $1,000, after Kraken taker fees. Calendar-buy figures come from `backtests/lookback-2026/ten-year/dca/results.json`. The weekly and biweekly trading-rule figures come from `backtests/lookback-2026/ten-year/results.md` and `backtests/lookback-2026/five-year/results.md`. A cell would say "not tested" if that figure were missing from those files; every cell in these tables was found.
 
-**Lump-sum versus recurring buys.** If you put $1,000 into Bitcoin all at once on January 1, 2017 and held it, it became $52,091.67 after fees. Ethereum became $180,569.79, and Bitcoin plus Ethereum together became $116,330.73. Spreading that same $1,000 across monthly buys on the 1st (M1) grew much less over those ten years: Bitcoin became $5,463.29 and Ethereum became $6,659.16. That is not because monthly buying is a bad idea by itself. Lump-sum simply got almost all of the money in before the long rise. Buying on the 1st and the 15th (M2) almost matches buying only on the 1st. The other calendars we tested — every other Friday at 1 AM MST (B1), its UTC twin at 8:00 UTC (B1u, 2 AM MST), two buys every two weeks (B2: Sunday 5 PM MST and Friday 1 AM MST), and a random-day plan (C0, every other Wednesday at 13:00 UTC) — all landed in the same tight band as M1 and M2.
+**Lump-sum versus recurring buys.** If you put $1,000 into Bitcoin all at once on January 1, 2017 and held it, it became $52,091.67 after fees. Ethereum became $180,569.79, and Bitcoin plus Ethereum together became $116,330.73. Spreading that same $1,000 across monthly buys on the 1st (M1) grew much less over those ten years: Bitcoin became $5,463.29 and Ethereum became $6,659.16. That is not because monthly buying is a bad idea by itself. Lump-sum simply got almost all of the money in before the long rise. Buying on the 1st and the 15th (M2) almost matches buying only on the 1st. The other calendars we tested — every other Friday at 1 AM MT (B1), its UTC twin at 8:00 UTC (B1u, 2 AM MT), two buys every two weeks (B2: Sunday 5 PM MT and Friday 1 AM MT), and a random-day plan (C0, every other Wednesday at 13:00 UTC) — all landed in the same tight band as M1 and M2.
 
 **Ten years versus five years.** The ten-year window starts January 1, 2017, *before* the 2017 boom, so lump-sum looks very strong. The five-year window starts January 1, 2022, near the late-2021 top, and the picture flips. The same $1,000 lump-sum in Bitcoin became only $1,074.87 (a gain of $74.87). Ethereum lump-sum shrank to $411.72, Solana to $385.84, and the three-coin basket to $624.14. Monthly buys over those five years did better than lump-sum on the basket, because the money was not all put in at the top: M1 became $1,047.79, and M2 became $1,050.06. Popular and random calendars sat in the same tight range (the three-coin basket became about $1,043 to $1,053). In 2026, every plan we measured lost money. On the official holdout (from January 1, 2024, 10:00 AM MST), lump-sum Bitcoin was still up $181.60; monthly Bitcoin was down $331.72. No calendar passed the official gate.
 
@@ -220,19 +223,19 @@ Solana and the three-coin basket in the "ten-year" column start June 17, 2021, n
 
 **Ten-year control charts** (C3, M1, and M2; made Dec 4, 2026, 2:13 PM MST). Linear scale, then log scale so early years stay readable:
 
-![Ten-year controls C3, M1, and M2, linear scale](findings/recurring-buys/charts/controls_C3_M1_M2_ten_year.png)
+!`Ten-year controls C3, M1, and M2, linear scale`
 
-![Ten-year controls C3, M1, and M2, log scale](findings/recurring-buys/charts/controls_C3_M1_M2_ten_year_log.png)
+!`Ten-year controls C3, M1, and M2, log scale`
 
 **Ten-year DCA overlay** (M1, M2, B1, B1u, B2, C0, and C3, all on one chart; made Dec 4, 2026, 1:40 PM MST):
 
-![Ten-year recurring-buy schedules overlay](findings/recurring-buys/charts/dca-schedules-overlay.png)
+!`Ten-year recurring-buy schedules overlay`
 
-**Five-year control charts** (January 1, 2022 through December 4, 2026; made Dec 4, 2026, 12:50–1:11 PM MST). These are current controls, not superseded charts. Copies also remain in [findings/archive/recurring-buys/five-year-dca-2026-12-04/](findings/archive/recurring-buys/five-year-dca-2026-12-04/). There is no five-year line chart that matches the ten-year C3/M1/M2 figure; the five-year overlay is the matching control picture.
+**Five-year control charts** (January 1, 2022 through December 4, 2026; made Dec 4, 2026, 12:50–1:11 PM MST). These are current controls, not superseded charts. Copies also remain in `findings/archive/recurring-buys/five-year-dca-2026-12-04/`. There is no five-year line chart that matches the ten-year C3/M1/M2 figure; the five-year overlay is the matching control picture.
 
-![Five-year recurring-buy control overlay](findings/recurring-buys/charts/five-year-control-dca-overlay.png)
+!`Five-year recurring-buy control overlay`
 
-Five-year day-and-hour heatmaps (training stretch of that window only, not proof of a better day): [Bitcoin](findings/recurring-buys/charts/five-year-control-heatmap_BTC.png), [Ethereum](findings/recurring-buys/charts/five-year-control-heatmap_ETH.png), [Solana](findings/recurring-buys/charts/five-year-control-heatmap_SOL.png), [three-coin basket](findings/recurring-buys/charts/five-year-control-heatmap_basket.png). A five-year Bitcoin-plus-Ethereum heatmap was not tested (no such chart is in the files).
+Five-year day-and-hour heatmaps (training stretch of that window only, not proof of a better day): `Bitcoin`, `Ethereum`, `Solana`, `three-coin basket`. A five-year Bitcoin-plus-Ethereum heatmap was not tested (no such chart is in the files).
 
 **Calendar buys — every tested control and schedule**
 
@@ -253,7 +256,7 @@ Five-year day-and-hour heatmaps (training stretch of that window only, not proof
 |  | Solana* | $1,235.07 | +$235.07 | $1,268.94 | +$268.94 | −$244.96 | −$464.67 |
 |  | Three-coin basket* | $1,029.08 | +$29.08 | $1,050.06 | +$50.06 | −$275.91 | −$402.66 |
 |  | Bitcoin+Ethereum | $5,882.30 | +$4,882.30 | $940.62 | −$59.38 | −$291.39 | −$371.65 |
-| B1 every other Friday, 1 AM MST | Bitcoin | $5,293.33 | +$4,293.33 | $1,177.66 | +$177.66 | −$302.66 | −$330.82 |
+| B1 every other Friday, 1 AM MT | Bitcoin | $5,293.33 | +$4,293.33 | $1,177.66 | +$177.66 | −$302.66 | −$330.82 |
 |  | Ethereum | $5,724.62 | +$4,724.62 | $701.18 | −$298.82 | −$289.07 | −$412.65 |
 |  | Solana* | $1,248.62 | +$248.62 | $1,276.03 | +$276.03 | −$248.39 | −$470.10 |
 |  | Three-coin basket* | $1,036.22 | +$36.22 | $1,051.62 | +$51.62 | −$280.04 | −$404.52 |
@@ -323,9 +326,9 @@ Holdout end values for these two rules were not listed separately in the result 
 ### C-05
 
 - **Status:** CURRENT
-- **Date reached:** Dec 4, 2026 (the Owner approved the low-fee scalping test at 4:22 PM MST; fees verified from Hyperliquid docs at 4:25 PM MST; 8no0x8 audit the same afternoon)
+- **Date reached:** Dec 4, 2026 (the Owner approved the low-fee scalping test at 4:22 PM MST; fees verified from Hyperliquid docs at 4:25 PM MST; @8no0x8 audit the same afternoon)
 - **Category:** Fast scalping / low-fee exchanges
-- **Synopsis:** Lots of tiny trades cannot work at Kraken's cost. They could only have a chance where fees are tiny: Hyperliquid's base tier is 0.045% taker and 0.015% maker per side, or about 0.09% round trip if you take both sides and 0.03% if you make both sides, compared with about 1.6% on Kraken. That is why a 1-minute scalping backtest was queued; it has not been run on real data yet, so this is not a claim that scalping works. The 8no0x8 post claiming 174 trades per hour on Hyperliquid was judged hype (dashboard clock "Nov 30," trade-count mismatch, truncated wallet not found). Hyperliquid's terms restrict US users, so any result is research only.
+- **Synopsis:** Lots of tiny trades cannot work at Kraken's cost. They could only have a chance where fees are tiny: Hyperliquid's base tier is 0.045% taker and 0.015% maker per side, or about 0.09% round trip if you take both sides and 0.03% if you make both sides, compared with about 1.6% on Kraken. That is why a 1-minute scalping backtest was queued; it has not been run on real data yet, so this is not a claim that scalping works. The @8no0x8 post claiming 174 trades per hour on Hyperliquid was judged hype (dashboard clock "Nov 30," trade-count mismatch, truncated wallet not found). Hyperliquid's terms restrict US users, so any result is research only.
 - **Evidence:** `references/2026-12-04-linked-articles-audit.md`; `strategies/low-fee-scalping.md`; `backtests/2026-12-04-lowfee-scalping/`; `decisions.md` (4:22 PM MST, Dec 4, 2026)
 
 ### C-06
@@ -333,7 +336,7 @@ Holdout end values for these two rules were not listed separately in the result 
 - **Status:** CURRENT
 - **Date reached:** Dec 4, 2026, about 4:35 PM MST (audit filed; logged 4:35 PM MST)
 - **Category:** Claims we checked
-- **Synopsis:** Of the 13 articles and X posts the Owner linked, no "bot made thousands" claim held up as a verified bot recipe. Two sets of trader wallets were real. Dan1ro0's Polymarket account exists; the "+$475,961" headline matches gross trade P&L ($475,159 at the post date), but Polymarket's own net economic P&L was $317,649 then, with $349,722 in fees paid, and about 59% of the then-current net came from rebates. The Kalman rule itself is unverified and is in the queued scalping test. 0xGull's four named Hyperliquid traders exist and match the post's size claims; his own bot result is unverified. Both 8no0x8 performance posts were judged hype.
+- **Synopsis:** Of the 13 articles and X posts the Owner linked, no "bot made thousands" claim held up as a verified bot recipe. Two sets of trader wallets were real. @Dan1ro0's Polymarket account exists; the "+$475,961" headline matches gross trade P&L ($475,159 at the post date), but Polymarket's own net economic P&L was $317,649 then, with $349,722 in fees paid, and about 59% of the then-current net came from rebates. The Kalman rule itself is unverified and is in the queued scalping test. @0xGull's four named Hyperliquid traders exist and match the post's size claims; his own bot result is unverified. Both @8no0x8 performance posts were judged hype.
 - **Evidence:** `references/2026-12-04-linked-articles-audit.md`; `decisions.md` (4:35 PM MST, Dec 4, 2026)
 
 ### C-07
@@ -501,7 +504,7 @@ Holdout end values for these two rules were not listed separately in the result 
 - **Status:** CURRENT
 - **Date reached:** Dec 4, 2026, 9:51 PM MST (America/Denver). The Owner told Brain Architect (CEO) at 9:50–9:51 PM MST; Brain Architect logged it immediately.
 - **Category:** Standing rules / Sources
-- **Synopsis:** When a new strategy idea is judged worth testing, it goes on [`references/SOURCES.md`](references/SOURCES.md) first, with the original link, who posted it, the date, and a plain-words gist. Only then does it get a prereg, a backtest, or paper tracking. No idea gets tested without a sources entry. This includes day-trader methods. The Owner also asked that the original articles and videos be easy to pull up with a short gist — including pulse ("heartbeat of the market"), whale ideas, and D. Winter's phi talk. The sources page already uses a template and lists gaps: the exact D. Winter video the Owner remembers is not on file (the closest recorded talk we have is the 2014 FractalWAVE video and the essay at goldenmean.info/stockmkt); the four-mood "quant prompt" is saved only as an image, with no link, author, or date.
+- **Synopsis:** When a new strategy idea is judged worth testing, it goes on [`references/SOURCES.md`](research-archive/references/SOURCES.md) first, with the original link, who posted it, the date, and a plain-words gist. Only then does it get a prereg, a backtest, or paper tracking. No idea gets tested without a sources entry. This includes day-trader methods. The Owner also asked that the original articles and videos be easy to pull up with a short gist — including pulse ("heartbeat of the market"), whale ideas, and D. Winter's phi talk. The sources page already uses a template and lists gaps: the exact D. Winter video the Owner remembers is not on file (the closest recorded talk we have is the 2014 FractalWAVE video and the essay at goldenmean.info/stockmkt); the four-mood "quant prompt" is saved only as an image, with no link, author, or date.
 - **Evidence:** Brain Architect's session (`in=[agent-id]`), 9:50:33–9:51:33 PM MST and 9:55:10–9:55:17 PM MST on Dec 4, 2026; `decisions.md` (9:51 PM MST, Dec 4, 2026, t143u); `RULES.md` (Sources first: "A new strategy idea that's judged worth testing goes on `references/SOURCES.md` first, with its original link, who posted it, and a plain-words gist. Only then does it get a prereg, a backtest or paper tracking. No idea gets tested without a sources entry."); `references/SOURCES.md` (including the Missing sources section)
 
 ### C-28
@@ -510,7 +513,7 @@ Holdout end values for these two rules were not listed separately in the result 
 - **Date reached:** Dec 4, 2026, 9:46–9:47 PM MST (America/Denver). The Owner asked Brain Architect to write down the findings layout he had just worked out with Lead Brain.
 - **Category:** Standing rules / Findings
 - **Synopsis:** The findings page is a living record, sorted by type of strategy, with best-to-worst rankings in plain words, the newest charts in each category, a running conclusions list, and an archive of earlier graphs kept by type — not dumped into one bulk folder — each group with a short note and an index. That is already how this page is organized. It is now a standing rule, not only a one-time cleanup.
-- **Evidence:** Brain Architect's session (`in=[agent-id]`), 9:46:50–9:47:19 PM MST on Dec 4, 2026; `decisions.md` (9:46 PM MST, Dec 4, 2026); `RULES.md` (Findings and chart archive); this page and [`findings/archive/INDEX.md`](findings/archive/INDEX.md)
+- **Evidence:** Brain Architect's session (`in=[agent-id]`), 9:46:50–9:47:19 PM MST on Dec 4, 2026; `decisions.md` (9:46 PM MST, Dec 4, 2026); `RULES.md` (Findings and chart archive); this page and ``findings/archive/INDEX.md``
 
 ### C-29
 
@@ -541,8 +544,8 @@ All dollar figures are net per $1,000 after Kraken fees, unless a cell says othe
 | Recurring buys | Monthly on the 1st (M1) | MIXED | BTC +$4,463.29; ETH +$5,659.16; BTC+ETH +$5,061.22 | BTC −$331.72; ETH −$405.99; BTC+ETH −$368.86 | Control. Made money over ten years because the market rose. Did not pass the holdout gate. |
 | Recurring buys | 1st and 15th (M2) | MIXED | BTC +$4,458.77; ETH +$5,305.83; BTC+ETH +$4,882.30 | BTC −$333.26; ETH −$410.04; BTC+ETH −$371.65 | Control. Almost the same as M1. |
 | Recurring buys | Lump-sum buy-and-hold (C3) | MIXED | BTC +$51,091.67; ETH +$179,569.79; BTC+ETH +$115,330.73 | BTC +$181.60; ETH −$338.69; BTC+ETH −$78.54 | Control. Best long-run dollars if you bought on Jan 1, 2017. Start date matters a lot. |
-| Recurring buys | Popular timing, every other Friday 1 AM MST (B1) | MIXED | BTC +$4,293.33; ETH +$4,724.62; BTC+ETH +$4,508.98 | BTC −$330.82; ETH −$412.65; BTC+ETH −$371.73 | No meaningful edge over M1 or over random days. Holm p = 1.0 on the holdout. |
-| Recurring buys | Popular timing, Sun 5 PM + Fri 1 AM MST (B2) | MIXED | BTC +$4,350.55; ETH +$4,994.66; BTC+ETH +$4,672.60 | BTC −$332.04; ETH −$410.55; BTC+ETH −$371.30 | In 2017–2021, B2 on ETH beat random timing (Holm p = 0.015) but still trailed monthly buys and did not pass the later holdout. |
+| Recurring buys | Popular timing, every other Friday 1 AM MT (B1) | MIXED | BTC +$4,293.33; ETH +$4,724.62; BTC+ETH +$4,508.98 | BTC −$330.82; ETH −$412.65; BTC+ETH −$371.73 | No meaningful edge over M1 or over random days. Holm p = 1.0 on the holdout. |
+| Recurring buys | Popular timing, Sun 5 PM + Fri 1 AM MT (B2) | MIXED | BTC +$4,350.55; ETH +$4,994.66; BTC+ETH +$4,672.60 | BTC −$332.04; ETH −$410.55; BTC+ETH −$371.30 | In 2017–2021, B2 on ETH beat random timing (Holm p = 0.015) but still trailed monthly buys and did not pass the later holdout. |
 | Recurring buys | Random-day plan (C0) | MIXED | BTC +$4,277.54; ETH +$4,896.77; BTC+ETH +$4,587.16 | BTC −$333.67; ETH −$412.62; BTC+ETH −$373.15 | Noise reference. Lands in the same band as M1, B1, and B2. |
 | Active trading | Trend-and-momentum, long and short (S1) | FAILED | −$990.06 (1,414 trades) | −$988.87 (FAIL; Holm p = 1.0) | Almost wiped the $1,000. In 2026 it was −$985.51 after fees, but +$248.42 with fees turned off. |
 | Active trading | Cross-section momentum, weekly (S2) | FAILED | −$318.47 (768 trades) | −$231.94 (FAIL; Holm p = 1.0) | Trades less often than S1, so it lost less. Almost no trades before late 2021. |
@@ -577,11 +580,11 @@ All dollar figures are net per $1,000 after Kraken fees, unless a cell says othe
 | Whales | Whale Alert posts on X | FORWARD-ONLY | Not a backtest | Paper log starting Dec 4, 2026 | Timed against what the price did next, scored later. |
 | Scalping | Low-fee 1-minute scalping (42 variants per coin) | QUEUED | — | — | Data pull finished Dec 4, 2026, 8:58 PM MST. Still needs Overseer 3 and Lead Brain clearance. Research only (US restriction). |
 | Market moods | Four-mood regime switching | QUEUED | — | — | Calm / ranging / nervous / free fall. After scalping. No prereg file found yet. |
-| Recurring buys | Weekly recurring buy by weekday (WEEKLY-DOW, M-0123) | MIXED | Ten-year pooled net, $1,000 per coin (BTC+ETH+SOL): Sunday weekly +$9,605.85, still behind M1 +$10,361.21 (see the Dec 6 addendum). | Pooled weekly plans about −$1,208 to −$1,212; M1 −$1,201.49. All 7 weekdays FAIL vs M1 (Holm p = 1.0). INFO-ONLY holdout. | Added Dec 6, 2026. No weekday beat M1. [results](backtests/2026-12-05-weekly-dow/results/results.md); [M-0123](methods/M-0123-weekly-recurring-buy-by-weekday.md). |
-| Active trading | Gross-positive six vs controls (GROSS-SIX, M-0124) | INFO-ONLY | Descriptive only; no official verdict. After Kraken fees, S1 / V3 full-window about −99%; S2 −31.66% (GROSS +16.55%). None of 12 books met the information-only bar. | After Kraken fees, S1 −98.89%, S2 −22.98%, V3 −98.80% (GROSS rows were often still positive). | Added Dec 6, 2026. [results](backtests/2026-12-05-gross-six/results.md); [M-0124](methods/M-0124-gross-positive-six-vs-recurring-controls.md). |
-| Golden ratio / phi | WINTER-2 (10 variants; M-0009, M-0010, M-0027, M-0028, M-0029) | FAILED | 0 of 10 passed. 8 FAIL; 2 too few trades for a verdict. | RANK-TOP3 −51.05% (t = −3.19); RANK-TOP5 −64.71% (t = −3.49). Monthly-buy variants about −44% to −46%, close to M1. | Added Dec 6, 2026. Overseer 3 accepted the results as filed. [results](backtests/2026-12-05-winter-2/results.md). |
-| Shorting, futures and bets | Shorts allowed (SA, M-0078) | FAILED | 0 of 20 passed. Train: 14 FAIL, 6 too few trades. After Kraken fees, most books lost heavily (S1 −98.87%); daily pulse +3.51% still failed the gates. | 18 FAIL, 2 too few trades. Daily pulse −6.39%; V5 long-short −19.10%. | Added Dec 6, 2026. RUN COMPLETE sha ea3e154b. Overseer 3 accepted the results as filed. [results](backtests/2026-12-05-shorts-futures-set/results/SA/results.md); [M-0078](methods/M-0078-shorts-allowed.md). |
-| Shorting, futures and bets | Funding carry (FC, M-0079) | RUNNING | Official run still going. | Official holdout has not run yet. | Results expected around 4:00 AM MST (America/Denver) on Dec 7, 2026. [M-0079](methods/M-0079-funding-carry.md). |
+| Recurring buys | Weekly recurring buy by weekday (WEEKLY-DOW, M-0123) | MIXED | Ten-year pooled net, $1,000 per coin (BTC+ETH+SOL): Sunday weekly +$9,605.85, still behind M1 +$10,361.21 (see the Dec 6 addendum). | Pooled weekly plans about −$1,208 to −$1,212; M1 −$1,201.49. All 7 weekdays FAIL vs M1 (Holm p = 1.0). INFO-ONLY holdout. | Added Dec 6, 2026. No weekday beat M1. `results`; `M-0123`. |
+| Active trading | Gross-positive six vs controls (GROSS-SIX, M-0124) | INFO-ONLY | Descriptive only; no official verdict. After Kraken fees, S1 / V3 full-window about −99%; S2 −31.66% (GROSS +16.55%). None of 12 books met the information-only bar. | After Kraken fees, S1 −98.89%, S2 −22.98%, V3 −98.80% (GROSS rows were often still positive). | Added Dec 6, 2026. `results`; `M-0124`. |
+| Golden ratio / phi | WINTER-2 (10 variants; M-0009, M-0010, M-0027, M-0028, M-0029) | FAILED | 0 of 10 passed. 8 FAIL; 2 too few trades for a verdict. | RANK-TOP3 −51.05% (t = −3.19); RANK-TOP5 −64.71% (t = −3.49). Monthly-buy variants about −44% to −46%, close to M1. | Added Dec 6, 2026. Overseer 3 accepted the results as filed. `results`. |
+| Shorting, futures and bets | Shorts allowed (SA, M-0078) | FAILED | 0 of 20 passed. Train: 14 FAIL, 6 too few trades. After Kraken fees, most books lost heavily (S1 −98.87%); daily pulse +3.51% still failed the gates. | 18 FAIL, 2 too few trades. Daily pulse −6.39%; V5 long-short −19.10%. | Added Dec 6, 2026. RUN COMPLETE sha ea3e154b. Overseer 3 accepted the results as filed. `results`; `M-0078`. |
+| Shorting, futures and bets | Funding carry (FC, M-0079) | RUNNING | Official run still going. | Official holdout has not run yet. | Results expected around 4:00 AM MST (America/Denver) on Dec 7, 2026. `M-0079`. |
 
 ---
 
@@ -594,7 +597,7 @@ Instead of picking a moment to jump in and out, these plans just buy and hold.
 - **M1:** buy a fixed slice on the 1st of each month.
 - **M2:** buy on the 1st and the 15th.
 - **C3:** buy the whole $1,000 on day one and hold (lump-sum).
-- **B1 / B2:** two popular calendars (every other Friday at 1 AM MST; and every other week Sunday 5 PM MST plus Friday 1 AM MST).
+- **B1 / B2:** two popular calendars (every other Friday at 1 AM MT; and every other week Sunday 5 PM MT plus Friday 1 AM MT).
 - **C0:** a random-day plan (every other Wednesday, 1:00 PM UTC), used as a noise reference.
 
 M1, M2, and C3 are the fixed controls. Everything else is measured against them. Coins tested: Bitcoin, Ethereum, Solana, a Bitcoin-plus-Ethereum mix, and a three-coin basket (the three-coin basket and Solana start June 17, 2021).
@@ -607,15 +610,15 @@ That ranking is almost entirely about when you started. Over five years starting
 
 No timing schedule passed the holdout gate (Holm-adjusted p = 1.0 versus random days and versus the controls). The full set of end values — every tested calendar, plus the weekly and biweekly trading rules, for ten years, five years, 2026, and the holdout — is in [Controls: what $1,000 turned into](#controls-what-1000-turned-into). One older stretch is worth a footnote, not a pass: in 2017–2021, B2 on Ethereum beat random timing (Holm p = 0.015) but still trailed monthly buys, and it did not repeat on the later holdout.
 
-![Lump-sum versus monthly buys, ten-year window after Kraken fees. Same chart as in Big picture. Data: Jan 1, 2017 through Dec 4, 2026; $1,000; Coinbase prices; Kraken taker fees. Chart made Dec 4, 2026, 2:13 PM MST.](findings/recurring-buys/charts/controls_C3_M1_M2_ten_year.png)
+!`Lump-sum versus monthly buys, ten-year window after Kraken fees. Same chart as in Big picture. Data: Jan 1, 2017 through Dec 4, 2026; $1,000; Coinbase prices; Kraken taker fees. Chart made Dec 4, 2026, 2:13 PM MST.`
 
-![Recurring-buy schedules versus the controls. Data: ten-year Bitcoin and Bitcoin-plus-Ethereum from Jan 1, 2017; the three-coin basket from Jan 1, 2022; and 2026 only. Kraken taker fees. The monthly, twice-a-month, popular, and random lines sit almost on top of each other. Chart made Dec 4, 2026, 1:40 PM MST, from the ten-year DCA run.](findings/recurring-buys/charts/dca-schedules-overlay.png)
+!`Recurring-buy schedules versus the controls. Data: ten-year Bitcoin and Bitcoin-plus-Ethereum from Jan 1, 2017; the three-coin basket from Jan 1, 2022; and 2026 only. Kraken taker fees. The monthly, twice-a-month, popular, and random lines sit almost on top of each other. Chart made Dec 4, 2026, 1:40 PM MST, from the ten-year DCA run.`
 
-Timing heatmaps (these were used to pick "best" days on the earlier training stretch only, so they are not proof): [Bitcoin](findings/recurring-buys/charts/heatmap_block_A_BTC.png), [Ethereum](findings/recurring-buys/charts/heatmap_block_A_ETH.png), [Bitcoin-plus-Ethereum](findings/recurring-buys/charts/heatmap_block_A_basket_btceth.png), [Solana](findings/recurring-buys/charts/heatmap_block_A_SOL.png), [three-coin basket](findings/recurring-buys/charts/heatmap_block_A_basket.png). Data: Block A of the ten-year run (Jan 1, 2017 through Jan 1, 2024, 10:00 AM MST).
+Timing heatmaps (these were used to pick "best" days on the earlier training stretch only, so they are not proof): `Bitcoin`, `Ethereum`, `Bitcoin-plus-Ethereum`, `Solana`, `three-coin basket`. Data: Block A of the ten-year run (Jan 1, 2017 through Jan 1, 2024, 10:00 AM MST).
 
 ##### Added Dec 6, 2026, afternoon MST
 
-Weekly-by-weekday controls (WEEKLY-DOW) finished on Dec 5. This hasn't shown a weekday edge so far: all seven weekdays failed the gates versus monthly buys, and none beat M1 on the pooled Kraken row. Details and the Rising / Sideways / Falling split are in [Later finished tests](#later-finished-tests-added-dec-6-2026-afternoon-mst). Result file: [backtests/2026-12-05-weekly-dow/results/results.md](backtests/2026-12-05-weekly-dow/results/results.md). Method page: [M-0123](methods/M-0123-weekly-recurring-buy-by-weekday.md).
+Weekly-by-weekday controls (WEEKLY-DOW) finished on Dec 5. This hasn't shown a weekday edge so far: all seven weekdays failed the gates versus monthly buys, and none beat M1 on the pooled Kraken row. Details and the Rising / Sideways / Falling split are in [Later finished tests](#later-finished-tests-added-dec-6-2026-afternoon-mst). Result file: `backtests/2026-12-05-weekly-dow/results/results.md`. Method page: `M-0123`.
 
 ### Still testing / ideas
 
@@ -628,8 +631,8 @@ No new recurring-buy designs are in the queue. These three controls stay the ben
 - `backtests/lookback-2026/dca/results.md` (five-year numbers)
 - `strategies/recurring-buys-dca.md`
 - Current charts: `findings/recurring-buys/charts/`
-- Older five-year charts: [archive/recurring-buys/five-year-dca-2026-12-04](findings/archive/recurring-buys/five-year-dca-2026-12-04/README.md)
-- [backtests/2026-12-05-weekly-dow/results/results.md](backtests/2026-12-05-weekly-dow/results/results.md) (weekly-by-weekday controls, added Dec 6, 2026)
+- Older five-year charts: `archive/recurring-buys/five-year-dca-2026-12-04`
+- `backtests/2026-12-05-weekly-dow/results/results.md` (weekly-by-weekday controls, added Dec 6, 2026)
 
 ---
 
@@ -655,11 +658,11 @@ S2 and V5 barely traded before late 2021, because the rule only ranks when enoug
 
 All eight failed the holdout gate (Holm-adjusted p = 1.0). The holdout stretch had already been seen in the five-year run, so those holdout numbers are contaminated and cannot count as a clean pass anyway.
 
-![All eight active rules versus buy-and-hold, three start dates, Kraken taker fees, data through Dec 4, 2026. Chart made Dec 4, 2026, 1:33 PM MST.](findings/active-trading/charts/overlay.png)
+!`All eight active rules versus buy-and-hold, three start dates, Kraken taker fees, data through Dec 4, 2026. Chart made Dec 4, 2026, 1:33 PM MST.`
 
-![V5 (biweekly S2), the least-bad active rule. The main line is after Kraken taker fees; the upper dotted line is the same rule with fees turned off. Data: ten-year window, $1,000 start, through Dec 4, 2026. Chart made Dec 4, 2026, 1:33 PM MST.](findings/active-trading/charts/V5_S2_biweekly.png)
+!`V5 (biweekly S2), the least-bad active rule. The main line is after Kraken taker fees; the upper dotted line is the same rule with fees turned off. Data: ten-year window, $1,000 start, through Dec 4, 2026. Chart made Dec 4, 2026, 1:33 PM MST.`
 
-Individual ten-year charts for the other rules: [S1](findings/active-trading/charts/S1_combined.png), [S2](findings/active-trading/charts/S2_J1K1_stop2ATR.png), [V1](findings/active-trading/charts/V1_S1_short_only.png), [V2](findings/active-trading/charts/V2_S1_min_move_3x.png), [V3](findings/active-trading/charts/V3_S1_wide_slow.png), [V4](findings/active-trading/charts/V4_S1_fee_cap_0.1pct.png), [V6](findings/active-trading/charts/V6_S1_short_only_min_move_3x.png).
+Individual ten-year charts for the other rules: `S1`, `S2`, `V1`, `V2`, `V3`, `V4`, `V6`.
 
 ### Still testing / ideas
 
@@ -671,7 +674,7 @@ These eight are finished for this window (interim until Jan 1, 2027). Later test
 - `backtests/lookback-2026/five-year/results.md`
 - `backtests/lookback-2026/results.md` (one-year / 2026 slice)
 - Current charts: `findings/active-trading/charts/`
-- Older charts: [five-year-S1-S2](findings/archive/active-trading/five-year-S1-S2/README.md), [fee-aware five-year](findings/archive/active-trading/fee-aware-five-year-2026-12-04/README.md), [one-year S1/S2](findings/archive/active-trading/one-year-S1-S2-2026-12-04/README.md)
+- Older charts: `five-year-S1-S2`, `fee-aware five-year`, `one-year S1/S2`
 
 ---
 
@@ -696,13 +699,13 @@ Round 2 finished at 9:42 PM MST on Dec 4, 2026. Every W variant failed the offic
 
 Worked best, if you only look at dollars and ignore the gates: weekly phi (W-1w), which made $20 per $1,000 in training (17 trades) and $31 in the holdout (15 trades). That is far too few trades to trust, and it still failed the gates. Second: daily phi (W-1d), which lost $35 in training and $51 in the holdout, also underpowered. Worst: 4-hour phi (W-4h), which lost $447 in training and $421 in the holdout. A descriptive full-span add-up (training plus holdout trades, no p-value) is W-1w +$51, W-1d −$86, and W-4h −$868.
 
-![Round 2 training stretch only, $1,000 per variant, after Kraken pass/fail fees. Data: Block A through Jan 1, 2024, 5:00 PM UTC. The green line is weekly phi (W-1w); orange is daily (W-1d); blue is 4-hour (W-4h). This is not a pass. Chart made Dec 4, 2026, 6:04 PM MST.](findings/golden-ratio-phi/charts/equity-train.png)
+!`Round 2 training stretch only, $1,000 per variant, after Kraken pass/fail fees. Data: Block A through Jan 1, 2024, 5:00 PM UTC. The green line is weekly phi (W-1w); orange is daily (W-1d); blue is 4-hour (W-4h). This is not a pass. Chart made Dec 4, 2026, 6:04 PM MST.`
 
-![Round 2 holdout stretch only, $1,000 per variant, after Kraken pass/fail fees. Data: Block B from Jan 1, 2024, 5:00 PM UTC through the frozen end (Dec 4, 2026, 7:00 AM UTC). Information-only. Chart made Dec 4, 2026, 9:42 PM MST.](findings/golden-ratio-phi/charts/equity-holdout.png)
+!`Round 2 holdout stretch only, $1,000 per variant, after Kraken pass/fail fees. Data: Block B from Jan 1, 2024, 5:00 PM UTC through the frozen end (Dec 4, 2026, 7:00 AM UTC). Information-only. Chart made Dec 4, 2026, 9:42 PM MST.`
 
 ##### Added Dec 6, 2026, afternoon MST
 
-WINTER-2 (ten variants) finished on Dec 5. 0 of 10 passed. RANK-TOP3 and RANK-TOP5 were significantly negative in the holdout (t = −3.19 and −3.49). Overseer 3 accepted the results as filed. Details and the Rising / Sideways / Falling split are in [Later finished tests](#later-finished-tests-added-dec-6-2026-afternoon-mst). Result file: [backtests/2026-12-05-winter-2/results.md](backtests/2026-12-05-winter-2/results.md).
+WINTER-2 (ten variants) finished on Dec 5. 0 of 10 passed. RANK-TOP3 and RANK-TOP5 were significantly negative in the holdout (t = −3.19 and −3.49). Overseer 3 accepted the results as filed. Details and the Rising / Sideways / Falling split are in [Later finished tests](#later-finished-tests-added-dec-6-2026-afternoon-mst). Result file: `backtests/2026-12-05-winter-2/results.md`.
 
 ### Still testing / ideas
 
@@ -717,7 +720,7 @@ WINTER-2 (ten variants) finished on Dec 5. 0 of 10 passed. RANK-TOP3 and RANK-TO
 - `backtests/round2-2026-12/PREREG-round2-2026-12-04.md`
 - `decisions.md` (Dec 4, 2026, 9:30 PM MST entry)
 - Charts: `findings/golden-ratio-phi/charts/equity-train.png`, `equity-holdout.png`
-- [backtests/2026-12-05-winter-2/results.md](backtests/2026-12-05-winter-2/results.md) (WINTER-2, added Dec 6, 2026)
+- `backtests/2026-12-05-winter-2/results.md` (WINTER-2, added Dec 6, 2026)
 
 ---
 
@@ -733,9 +736,9 @@ Round 2 finished at 9:42 PM MST on Dec 4, 2026. None of the three Fibonacci vari
 
 Worked best (least bad): weekly Fibonacci (F-1w), which lost $10 in training (12 trades) and $2 in the holdout (20 trades) — still too few trades to trust. Second: daily (F-1d), which lost $123 in training and $114 in the holdout. Worst: 4-hour (F-4h), which lost $796 in training and $893 in the holdout. A descriptive full-span add-up is F-1w −$12, F-1d −$237, and F-4h −$1,689.
 
-![Same Round 2 training chart as in the phi section. Pink is 4-hour Fibonacci (F-4h); purple is daily (F-1d); brown is weekly (F-1w). Data: Block A through Jan 1, 2024, 5:00 PM UTC, $1,000 per variant, Kraken pass/fail fees. Chart made Dec 4, 2026, 6:04 PM MST.](findings/fibonacci/charts/equity-train.png)
+!`Same Round 2 training chart as in the phi section. Pink is 4-hour Fibonacci (F-4h); purple is daily (F-1d); brown is weekly (F-1w). Data: Block A through Jan 1, 2024, 5:00 PM UTC, $1,000 per variant, Kraken pass/fail fees. Chart made Dec 4, 2026, 6:04 PM MST.`
 
-![Same Round 2 holdout chart. Data: Block B from Jan 1, 2024, 5:00 PM UTC through Dec 4, 2026, 7:00 AM UTC, $1,000 per variant, Kraken pass/fail fees. Information-only. Chart made Dec 4, 2026, 9:42 PM MST.](findings/fibonacci/charts/equity-holdout.png)
+!`Same Round 2 holdout chart. Data: Block B from Jan 1, 2024, 5:00 PM UTC through Dec 4, 2026, 7:00 AM UTC, $1,000 per variant, Kraken pass/fail fees. Information-only. Chart made Dec 4, 2026, 9:42 PM MST.`
 
 ### Still testing / ideas
 
@@ -772,9 +775,9 @@ Round 2 finished at 9:42 PM MST on Dec 4, 2026. All three pulse tests failed the
 
 Worked best on the training stretch only: daily pulse (P-1d), which made $194 per $1,000 on 334 trades. That profit did not repeat: the holdout lost $137 on 221 trades, and the rule already failed when fees were doubled. A descriptive full-span add-up is still slightly positive (+$57) only because of that training stretch. Worst: 4-hour pulse (P-4h), which lost $902 in training and $889 in the holdout. P-veto, a skip filter rather than a buy plan, failed as a filter on both stretches: it did not remove the worse S1 trades.
 
-![Same Round 2 training chart. Gray is daily pulse (P-1d), which ends above $1,000; magenta is 4-hour pulse (P-4h); yellow is the P-veto filter on S1. Data: Block A through Jan 1, 2024, 5:00 PM UTC, $1,000 per variant, Kraken pass/fail fees. Chart made Dec 4, 2026, 6:04 PM MST.](findings/pulse/charts/equity-train.png)
+!`Same Round 2 training chart. Gray is daily pulse (P-1d), which ends above $1,000; magenta is 4-hour pulse (P-4h); yellow is the P-veto filter on S1. Data: Block A through Jan 1, 2024, 5:00 PM UTC, $1,000 per variant, Kraken pass/fail fees. Chart made Dec 4, 2026, 6:04 PM MST.`
 
-![Same Round 2 holdout chart. Daily pulse (P-1d) does not stay above $1,000 on this stretch. Data: Block B from Jan 1, 2024, 5:00 PM UTC through Dec 4, 2026, 7:00 AM UTC. Information-only. Chart made Dec 4, 2026, 9:42 PM MST.](findings/pulse/charts/equity-holdout.png)
+!`Same Round 2 holdout chart. Daily pulse (P-1d) does not stay above $1,000 on this stretch. Data: Block B from Jan 1, 2024, 5:00 PM UTC through Dec 4, 2026, 7:00 AM UTC. Information-only. Chart made Dec 4, 2026, 9:42 PM MST.`
 
 ### Still testing / ideas
 
@@ -812,7 +815,7 @@ No real trades. The log is scored later against what the price actually did, aft
 
 There is no honest historical ranking to give. Old wallet labels are mostly applied after the fact, once it is already known who turned out to be "smart." A backtest that used those labels would be cheating — like taking a test after seeing the answer key. That is why these are forward-only from Dec 4, 2026.
 
-The article audit did find real wallets in the present, not a bot recipe: Dan1ro0's Polymarket account and four Hyperliquid traders named by 0xGull (see [Claims we checked](#claims-we-checked)). Those checks are about whether the wallets exist, not a trading rule we have scored.
+The article audit did find real wallets in the present, not a bot recipe: @Dan1ro0's Polymarket account and four Hyperliquid traders named by @0xGull (see [Claims we checked](#claims-we-checked)). Those checks are about whether the wallets exist, not a trading rule we have scored.
 
 I did not find a daily whale-paper log file in the crypto brain yet, even though the plan was approved at 9:33 PM MST. If that log has since been started elsewhere, it is not in the files I read for this page.
 
@@ -832,9 +835,9 @@ Start and keep the daily paper log (exchange flows, wallet lineage, Hyperliquid 
 
 ### What it is
 
-Scalping here means many tiny trades, held for 1, 3, 5, or 15 minutes, to see whether they can make money when fees are much smaller than Kraken's. The trigger was an 8no0x8 post claiming 174 trades per hour on Hyperliquid (the audit judged that post hype) and the Owner's question about whether tiny trades can profit after fees.
+Scalping here means many tiny trades, held for 1, 3, 5, or 15 minutes, to see whether they can make money when fees are much smaller than Kraken's. The trigger was an @8no0x8 post claiming 174 trades per hour on Hyperliquid (the audit judged that post hype) and the Owner's question about whether tiny trades can profit after fees.
 
-Data is free Coinbase 1-minute candles for Bitcoin, Ethereum, and Solana, used as a stand-in for Hyperliquid perpetual futures. Fees used for the test: Hyperliquid base tier 0.045% taker and 0.015% maker per side (read from Hyperliquid docs on Dec 4, 2026, 4:25 PM MST), compared with Kraken spot, plus a 2×-fee row. There are 42 variants per coin (126 tests after a statistics correction), including a Kalman reversal rule from the Dan1ro0 post.
+Data is free Coinbase 1-minute candles for Bitcoin, Ethereum, and Solana, used as a stand-in for Hyperliquid perpetual futures. Fees used for the test: Hyperliquid base tier 0.045% taker and 0.015% maker per side (read from Hyperliquid docs on Dec 4, 2026, 4:25 PM MST), compared with Kraken spot, plus a 2×-fee row. There are 42 variants per coin (126 tests after a statistics correction), including a Kalman reversal rule from the @Dan1ro0 post.
 
 **Important:** Hyperliquid's terms restrict US users, so any result is research only. This is not a plan to trade on Hyperliquid.
 
@@ -880,14 +883,14 @@ After those come Coinbase Advanced 0.91%, Robinhood 0.96%, Webull 1.00%, Gemini 
 
 **Cheapest across several coins:** Binance.US Advanced, 0.067% for Bitcoin and 0.078% for Ethereum (measured). For Solana, Schwab at 0.75% is the lowest published figure; OKX US (≥0.35%) and Crypto.com Exchange (≥0.50%) are lower bounds. Cash App, Strike, River and Swan are Bitcoin only. Easiest built-in recurring buys: Cash App and Strike (Bitcoin only), Robinhood (many coins, about 0.96%).
 
-![Ranked bars, $500 a month](findings/fees-venues-subscriptions/charts/b_ranked_bars_500_per_month.png)
-![Monthly cost by budget](findings/fees-venues-subscriptions/charts/a_monthly_cost_by_budget.png)
+!`Ranked bars, $500 a month`
+!`Monthly cost by budget`
 
 ### Do subscriptions pay off?
 
 Against the same venue without the subscription, each one breaks even at roughly: Kraken+ about $499 a month of buys ($417 on the annual plan); Coinbase One Basic about $335 a month for one monthly buy ($280 annual), or about $45 a month when buying weekly, with the saving staying near $2.46 a month above $500; Coinbase One Preferred about $2,015 a month (about $2,180 against Basic); Coinbase One Premium about $20,130; Preferred with Advanced trading about $16,000; SoFi Plus about $1,000–$1,025 if the 1% match stays in the account; eToro Club about $9,980 (US applicability unconfirmed); Robinhood Gold has none (no crypto fee change found); Crypto.com Level Up can't be computed (the US app fee without it isn't published). Against the cheapest option without any subscription, none of them wins at any size from $10 to $60,000 a month: Cash App Auto Buy (0%) and Binance.US Advanced (0.067%) cost less than every plan with a monthly charge. No subscription was found for Gemini, Uphold, Webull, Public, Cash App, Strike, River, Swan or Binance.US (Kraken Pro and Binance.US state theirs are free).
 
-![Subscription break-even](findings/fees-venues-subscriptions/charts/c_subscription_break_even.png)
+!`Subscription break-even`
 
 Gaps: Crypto.com's US app fee and spread, and the spreads at River, Swan, OKX US, eToro, Public, PayPal, Venmo, Fidelity and every Solana order book; the Owner's jurisdiction still unconfirmed for Cash App, PayPal, Coinbase's official list and Webull. Older detail follows.
 
@@ -917,7 +920,7 @@ Not measured: the app spread at larger sizes or for Kraken+ members, the Binance
 #### Where to buy: exchange catalog (Dec 4, 2026, 11:53 PM MST)
 
 **Cheapest for small buys ($25–$500), counting the fee plus the spread:**
-1. Cash App Auto Buy: 0%. Bitcoin only; jurisdiction availability not confirmed.
+1. Cash App Auto Buy: 0%. Bitcoin only; the Owner's jurisdiction availability not confirmed.
 2. Strike or River recurring buys: 0% after the first week. Bitcoin only; spread not measured.
 3. Binance.US Advanced: about 0.05–0.07%.
 4. Bitstamp: 0.30% maker, about 0.42% taker. the Owner's jurisdiction not confirmed.
@@ -933,7 +936,7 @@ Not measured: the app spread at larger sizes or for Kraken+ members, the Binance
 
 **Swap sites:** Uniswap charges no interface fee but has pool fees of 0.01–1%. 1inch charges 0–0.30%, CoW Swap 0.02% plus a surplus fee, Matcha/0x 0.25%, and Changelly 0.25% but excludes the US. Jupiter's official Terms bar US persons, the Owner's jurisdiction included; the Dec 3 Jupiter cost numbers are research observations. Gas, slippage and front-running costs are not measured.
 
-Caveats: most app spreads aren't measured, the spreads that were measured come from one 70-second Friday-night window, and official jurisdiction lists for 11 venues weren't found. Cash App and Bitstamp USA are still unconfirmed for the Owner's jurisdiction, since neither publishes an official state list (`references/2026-12-exchange-catalog-addendum-20261204.md`). Report: `references/2026-12-exchange-catalog.md` (sha fe9518f9…).
+Caveats: most app spreads aren't measured, the spreads that were measured come from one 70-second Friday-night window, and official the Owner's jurisdiction lists for 11 venues weren't found. Cash App and Bitstamp USA are still unconfirmed for the Owner's jurisdiction, since neither publishes an official state list (`references/2026-12-exchange-catalog-addendum-20261204.md`). Report: `references/2026-12-exchange-catalog.md` (sha fe9518f9…).
 
 #### Head-to-head, all venues (Dec 5, 2026, 12:16 AM MST)
 
@@ -947,7 +950,7 @@ All-in cost per buy means fee plus spread plus deposit, using instant (taker) or
 - **Withdrawing Bitcoin to your own wallet:** Cash App and Swan publish $0 for standard withdrawals. The network minimum is about $0.06.
 - **Swaps on Ethereum:** ParaSwap and CoW quotes came to $0.10–$1.22 in gas and fees for $100–$10,000, with price impact within ±0.04%. Six other swap sites weren't measured, since they need a key or an account.
 
-**Cash App, PayPal, Coinbase and Webull side by side** (Bitcoin, all-in cost per buy at $25 / $100 / $500 / $1k / $5k / $10k; these stay in every comparison whatever their jurisdiction status turns out to be):
+**Cash App, PayPal, Coinbase and Webull side by side** (Bitcoin, all-in cost per buy at $25 / $100 / $500 / $1k / $5k / $10k; these stay in every comparison whatever their the Owner's jurisdiction status turns out to be):
 - **Cash App:** market buys 2.75% / 2.75% / 2.25% / 1.65% / 0% / 0%. Auto Buy recurring is 0% at every size. Its terms say any US resident and give no state list, so the Owner's jurisdiction is still unconfirmed.
 - **PayPal:** at least 2.20% / 2.00% / 1.80% / 1.80% / 1.50% / 1.50%, the same for one-time and recurring. That's the fee only; a third-party claim puts the spread at about 1% more. Its terms say any US resident and give no state list, so the Owner's jurisdiction is still unconfirmed.
 - **Coinbase:** Advanced (instant order) is 0.91% at every size, dropping to 0.76% for $10k monthly recurring. Simple buy or recurring, based on third-party claims, comes to 6.46% / 3.49% / 1.99% from $500 up. Coinbase One Basic ($4.99 a month) recurring is 20.46% / 5.49% / 1.50% up to $500. The Owner already holds an account, but Coinbase publishes no official state list.
@@ -983,11 +986,11 @@ The track also checks which of these a US person in the Owner's jurisdiction can
 
 ### What we found
 
-No proper test has run yet. The only data so far is a handful of paper shorts from Dec 3: XRP and UNI made about +$5 each, while Bitcoin and Solana lost about −$10 each. That's far too few trades to mean anything. The Polymarket wallet audit (Dan1ro0) is in Claims we checked.
+No proper test has run yet. The only data so far is a handful of paper shorts from Dec 3: XRP and UNI made about +$5 each, while Bitcoin and Solana lost about −$10 each. That's far too few trades to mean anything. The Polymarket wallet audit (@Dan1ro0) is in Claims we checked.
 
 ##### Added Dec 6, 2026, afternoon MST
 
-The shorts-allowed test (SA) has now run. 0 of 20 passed. In most Rising / Sideways / Falling cells the trades were positive before fees, and Kraken costs turned those cells negative. Overseer 3 accepted the results as filed (RUN COMPLETE sha ea3e154b). The official funding-carry (FC) run is still going; results are expected around 4:00 AM MST (America/Denver) on Dec 7, 2026. Details are in [Later finished tests](#later-finished-tests-added-dec-6-2026-afternoon-mst). Result file: [backtests/2026-12-05-shorts-futures-set/results/SA/results.md](backtests/2026-12-05-shorts-futures-set/results/SA/results.md). Method pages: [M-0078](methods/M-0078-shorts-allowed.md), [M-0079](methods/M-0079-funding-carry.md).
+The shorts-allowed test (SA) has now run. 0 of 20 passed. In most Rising / Sideways / Falling cells the trades were positive before fees, and Kraken costs turned those cells negative. Overseer 3 accepted the results as filed (RUN COMPLETE sha ea3e154b). The official funding-carry (FC) run is still going; results are expected around 4:00 AM MST (America/Denver) on Dec 7, 2026. Details are in [Later finished tests](#later-finished-tests-added-dec-6-2026-afternoon-mst). Result file: `backtests/2026-12-05-shorts-futures-set/results/SA/results.md`. Method pages: `M-0078`, `M-0079`.
 
 ### Still testing / ideas
 
@@ -997,7 +1000,7 @@ Approved by the Owner on Dec 4, 2026, at 11:56 PM MST. Research and backtests on
 
 - `decisions.md` (Dec 4, 2026, 11:56 PM MST)
 - `dashboard/what-works.md` (the Dec 3 paper shorts)
-- [backtests/2026-12-05-shorts-futures-set/results/SA/results.md](backtests/2026-12-05-shorts-futures-set/results/SA/results.md) (shorts allowed, added Dec 6, 2026)
+- `backtests/2026-12-05-shorts-futures-set/results/SA/results.md` (shorts allowed, added Dec 6, 2026)
 - Official FC run: `backtests/2026-12-05-shorts-futures-set/` (still going as of Dec 6, 2026, afternoon MST)
 
 ---
@@ -1045,17 +1048,17 @@ This breaks every finished backtest that had trade-by-trade data into rising, si
 - **Positive before fees, then sunk by costs:** the S1 family (V3 +0.63% per trade, S1 +0.35%), the four-mood calm leg +0.40%, S2 +0.49%, Winter PHI-FULL +0.55%, phi-nest +0.49%. Each would be roughly +0.03% to +0.5% per trade at a ~0.10% fee.
 - Phi swing designs, pulse divergence, Fear & Greed and the 15-minute reversal were flat or negative even before fees, in every mood.
 
-![Where the money went: market result in each mood (before fees) vs fees paid, per strategy family](findings/market-regimes/charts/12_fees_vs_market_by_family.png)
+!`Where the money went: market result in each mood (before fees) vs fees paid, per strategy family`
 
-![Fee drag per strategy: before fees, at ~0.10% round trip, and at Kraken's ~1.6%](findings/market-regimes/charts/11_fee_drag_all_strategies.png)
+!`Fee drag per strategy: before fees, at ~0.10% round trip, and at Kraken's ~1.6%`
 
-![Average % per trade before fees, strategies × calendar eras](findings/market-regimes/charts/10_heatmap_gross_by_era.png)
+!`Average % per trade before fees, strategies × calendar eras`
 
-![Bitcoin price shaded by market mood (trailing 90-day change)](findings/market-regimes/charts/01_regime_timeline_btc.png)
+!`Bitcoin price shaded by market mood (trailing 90-day change)`
 
 ### Files
 
-- Full report: [findings/market-regimes/REPORT.md](findings/market-regimes/REPORT.md). It has the tables for every strategy in every mood and era, the sets with no per-trade data, and the method.
+- Full report: `findings/market-regimes/REPORT.md`. It has the tables for every strategy in every mood and era, the sets with no per-trade data, and the method.
 - Rule written before results: `findings/market-regimes/REGIME-RULE.md`. Charts (16): `findings/market-regimes/charts/`. Tables and code: `findings/market-regimes/tables/`, `findings/market-regimes/code/`.
 
 ---
@@ -1068,21 +1071,21 @@ None of the "my bot made thousands" claims held up as a verified bot recipe. Rea
 
 | # | Item | Verdict | One-line takeaway |
 |---|---|---|---|
-| 1 | Dan1ro0 Kalman, Polymarket BTC 5-minute (Nov 22, 2026) | REAL account; strategy UNVERIFIED | Wallet found. The "+$475,961" figure matches gross trade P&L ($475,159 at the post date). Polymarket's own net economic P&L was $317,649 then, with $349,722 in fees paid. The Kalman rule is in the queued scalping test. |
-| 2 | x_insider4 "$120 → $2,945" on Hyperliquid (Nov 25, 2026) | HYPE / UNVERIFIED | No wallet or transaction hash; blurred screenshot; mismatched numbers in the companion video. |
-| 3 | RetroChainer GrokTrading NVDA desk (Nov 26, 2026) | UNVERIFIED (P&L) | A stock desk, not crypto. Figures are screen visualizations. No wallet. |
-| 4 | RohOnChain desk rules (Nov 26, 2026; post later deleted) | N/A, no result claimed | Process rules (70/30 split, t>3, 100+ trades, coded risk limits). The "leaked prompt" framing is hype. |
-| 5 | 51bodila 20-resource reading list (Nov 28, 2026) | REAL list; HYPE framing | The repos and papers exist. "Gemini 4 Neon #1 trading model" is unsupported. No trading result claimed. |
-| 6 | 0x_exit six-agent desk prompt (Nov 29, 2026) | N/A, no result claimed | A workflow prompt only. No P&L, no backtest. |
-| 7 | mikoggez Night Desk Solana sniper (Nov 29, 2026) | HYPE | Self-labelled "illustrative build, numbers are simulated." Three inconsistent figure sets. |
-| 8 | 8no0x8 Pulse Desk, "+$82,738 → +$161,798 in 4 hours" (Dec 3, 2026) | HYPE | Dashboard dated "NOV 30" on a Dec 3 post. No wallet or hash. |
-| 9 | 0xGull "4 insider wallets" (Dec 4, 2026) | Wallets REAL; bot result UNVERIFIED/HYPE | Four Hyperliquid wallets exist and match the post's size claims. The poster's own bot has no wallet. |
-| 10 | 0xGull "How to Connect Grok Bot…" article (Nov 9, 2026) | UNVERIFIED | "$100 → $12,418.63 in 7 days" has no named wallet. |
-| 11 | 8no0x8 "174 trades an hour on Hyperliquid" (Dec 4, 2026) | HYPE | Dashboard clock "Nov 30." The "174.5 trades/hr" gauge does not match the footer trade count. Wallet truncated and not found. "Share the address?" was unanswered. |
-| 12 | 8no0x8 article "Every AI trading tutorial…" (Oct 14, 2026) | REAL (essay) | No performance claims. It argues an AI agent should not sit in the trading path, which contradicts the post that quotes it. |
+| 1 | @Dan1ro0 Kalman, Polymarket BTC 5-minute (Nov 22, 2026) | REAL account; strategy UNVERIFIED | Wallet found. The "+$475,961" figure matches gross trade P&L ($475,159 at the post date). Polymarket's own net economic P&L was $317,649 then, with $349,722 in fees paid. The Kalman rule is in the queued scalping test. |
+| 2 | @x_insider4 "$120 → $2,945" on Hyperliquid (Nov 25, 2026) | HYPE / UNVERIFIED | No wallet or transaction hash; blurred screenshot; mismatched numbers in the companion video. |
+| 3 | @RetroChainer GrokTrading NVDA desk (Nov 26, 2026) | UNVERIFIED (P&L) | A stock desk, not crypto. Figures are screen visualizations. No wallet. |
+| 4 | @RohOnChain desk rules (Nov 26, 2026; post later deleted) | N/A, no result claimed | Process rules (70/30 split, t>3, 100+ trades, coded risk limits). The "leaked prompt" framing is hype. |
+| 5 | @51bodila 20-resource reading list (Nov 28, 2026) | REAL list; HYPE framing | The repos and papers exist. "Gemini 4 Neon #1 trading model" is unsupported. No trading result claimed. |
+| 6 | @0x_exit six-agent desk prompt (Nov 29, 2026) | N/A, no result claimed | A workflow prompt only. No P&L, no backtest. |
+| 7 | @mikoggez Night Desk Solana sniper (Nov 29, 2026) | HYPE | Self-labelled "illustrative build, numbers are simulated." Three inconsistent figure sets. |
+| 8 | @8no0x8 Pulse Desk, "+$82,738 → +$161,798 in 4 hours" (Dec 3, 2026) | HYPE | Dashboard dated "NOV 30" on a Dec 3 post. No wallet or hash. |
+| 9 | @0xGull "4 insider wallets" (Dec 4, 2026) | Wallets REAL; bot result UNVERIFIED/HYPE | Four Hyperliquid wallets exist and match the post's size claims. The poster's own bot has no wallet. |
+| 10 | @0xGull "How to Connect Grok Bot…" article (Nov 9, 2026) | UNVERIFIED | "$100 → $12,418.63 in 7 days" has no named wallet. |
+| 11 | @8no0x8 "174 trades an hour on Hyperliquid" (Dec 4, 2026) | HYPE | Dashboard clock "Nov 30." The "174.5 trades/hr" gauge does not match the footer trade count. Wallet truncated and not found. "Share the address?" was unanswered. |
+| 12 | @8no0x8 article "Every AI trading tutorial…" (Oct 14, 2026) | REAL (essay) | No performance claims. It argues an AI agent should not sit in the trading path, which contradicts the post that quotes it. |
 | 13 | GitHub tools from #10 (tradememory-protocol, Vibe-Trading) | REAL software; no performance audited | tradememory's own README says 14 trades is too small to conclude anything. |
 
-Two knowledge-base posts (tsukiema_, plusxbt) were marked out of scope (no trading claim).
+Two knowledge-base posts (@tsukiema_, @plusxbt) were marked out of scope (no trading claim).
 
 ### Still testing / ideas
 
@@ -1140,9 +1143,9 @@ Options backtesting is on hold: Deribit's terms bar US residents, and we have no
 
 On December 6, 2026 the Researcher wrote down how published sources describe running methods the team has already tested, and a separate study of classic chart strategies. These notes are research only. They do not change any test result.
 
-- Recurring buys and active trading rules (M-0001 to M-0008, M-0011 to M-0018, and M-0123): [method variants, block 1](references/2026-12-06-method-variants-block1.md), with later corrections in [block 1 errata](references/2026-12-06-method-variants-block1-errata.md).
-- Golden ratio / D. Winter phi and Fibonacci levels (M-0019 to M-0026, M-0030, M-0031, M-0035 to M-0039, and M-0120): [method variants, block 2](references/2026-12-06-method-variants-block2.md).
-- Classic chart strategies (catalog entries M-0125 to M-0141, with notes on related catalog methods including M-0001, M-0010, M-0011, M-0023, M-0024, M-0027, M-0030, M-0035 to M-0037, M-0039, M-0092, M-0114, M-0121 and M-0123): [classic chart strategies](references/2026-12-06-technical-analysis-strategies.md).
+- Recurring buys and active trading rules (M-0001 to M-0008, M-0011 to M-0018, and M-0123): `method variants, block 1`, with later corrections in `block 1 errata`.
+- Golden ratio / D. Winter phi and Fibonacci levels (M-0019 to M-0026, M-0030, M-0031, M-0035 to M-0039, and M-0120): `method variants, block 2`.
+- Classic chart strategies (catalog entries M-0125 to M-0141, with notes on related catalog methods including M-0001, M-0010, M-0011, M-0023, M-0024, M-0027, M-0030, M-0035 to M-0037, M-0039, M-0092, M-0114, M-0121 and M-0123): `classic chart strategies`.
 
 Each of those methods' catalog page lists the matching file or files in its Research trail.
 
@@ -1281,7 +1284,7 @@ Already on this page (scoreboard and category sections):
 - Hyperliquid fee snapshot (research only): 0.045% taker / 0.015% maker per side, from HL docs on Dec 4, 2026, 4:25 PM MST
 - Coin Metrics: quarantined, not used in verdicts (`quarantine/2026-12-04-coinmetrics/`)
 - Venues: primary Kraken Pro. Logger also covers Gemini, Bitstamp, OKX US. Skipped: Crypto.com (terms forbid automated collection). Off-limits: Deribit, data.binance.vision
-- Gaps and stale quotes: ALERTS (not included in template); `raw/quotes/GAP-DISCLOSURE-2026-12-04.md`; rulings R1–R2
+- Gaps and stale quotes: [[ALERTS]]; `raw/quotes/GAP-DISCLOSURE-2026-12-04.md`; rulings R1–R2
 - Usage pace (operational, not a market edge): `usage-pace-log.csv`, `usage-pace-notes.md`
 
 ### C5. Standing rules, safety, and reviews
@@ -1297,7 +1300,7 @@ Already on this page (scoreboard and category sections):
 - Research backlogs: `raw/research/ideas-backlog.md`, `raw/research/researcher-backlog.md`
 - Seed plan: `raw/seed-plan.md`
 - Claims audit: `references/2026-12-04-linked-articles-audit.md`
-- Ops and incidents (do not edit `ops/` from the wiki layer): ALERTS (not included in template), `ops/INCIDENTS.csv`
+- Ops and incidents (do not edit `ops/` from the wiki layer): [[ALERTS]], `ops/INCIDENTS.csv`
 
 ### C6. Dec 3 backtest folders (left in place)
 
@@ -1313,7 +1316,7 @@ Strategy stubs from linked posts also remain under `strategies/` (pulse-trade-ga
 - 2026-12-06 4:45 PM MST — Add-only: pulse taker-flow v2 (M-0146) and throwaway funding-chain veto v2 (M-0147) results added under Later finished tests (both screens, no verdict that clears; figures from their results.md and results.json). No scoreboard row or conclusion was changed. Backup: `FINDINGS.md.bak-20261206-1645`.
 - 2026-12-06 4:07 PM MST — Add-only: later finished tests (weekly-by-weekday controls, gross-six vs controls, WINTER-2, shorts allowed, and a line that the official FC run is still going). Figures taken from the result files, `decisions.md`, and `PREREG-LOG.md`. Scoreboard rows and short category notes were appended; earlier text was left in place. Backup: `FINDINGS.md.bak-20261206-audit`.
 - 2026-12-06 3:40 PM MST — Added "Other ways to run tested methods", pointing to the December 6 research notes (block 1, block 1 errata, block 2, and the classic chart strategies study). Descriptive only; no test result was changed. Backup: `FINDINGS.md.bak-20261206`.
-- 2026-12-04 10:00 PM MST — Added a sources page: [references/SOURCES.md](references/SOURCES.md) traces every unusual strategy idea (pulse, whales, D. Winter phi, four-mood, scalping and more) to its original post, article or video, with a plain-words gist and how we test it. New ideas go there first.
+- 2026-12-04 10:00 PM MST — Added a sources page: [references/SOURCES.md](research-archive/references/SOURCES.md) traces every unusual strategy idea (pulse, whales, D. Winter phi, four-mood, scalping and more) to its original post, article or video, with a plain-words gist and how we test it. New ideas go there first.
 - 2026-12-04 9:58 PM MST — Added a “Controls: what $1,000 turned into” block in Conclusions, with plain-words 10-year vs 5-year and lump-sum vs recurring, a table of every tested calendar (C3, M1, M2, B1, B1u, B2, C0) and the weekly/biweekly trading rules (S2, V5), plus the ten-year control charts, the DCA overlay, and the five-year control charts. Copied the five-year control charts into `findings/recurring-buys/charts/` as `five-year-control-*` (archive copies kept). Added [C-27](#c-27) (sources-first rule) and [C-28](#c-28) (findings layout and chart archive) from the Owner's 9:46–9:55 PM MST talk with Brain Architect. Backup: `FINDINGS.md.bak-20261204-2155`. (Requested by the Owner, t269u.)
 - 2026-12-04 9:45 PM MST — Added a living conclusions section (C-01 through C-26), a short "How to update this page" note, and Appendix C so everything we know is listed or pointed to. Updated Round 2 from "holdout still running" to the finished information-only results in `backtests/round2-2026-12/results.md` (chain done 9:42 PM MST) and added the holdout charts. Backup: `FINDINGS.md.bak-20261204-2143`. (Requested by the Owner, t265u.)
 - 2026-12-04 9:38 PM MST — Rewrote this page by category so it is easier to scan. Added a scoreboard, plain-language rankings, ten-year charts, and an archive of older five-year and one-year charts. Previous page kept in Appendix A and in `FINDINGS.md.bak-20261204-2138`. (Requested by the Owner, t261u.)
@@ -1326,7 +1329,7 @@ Strategy stubs from linked posts also remain under `strategies/` (pulse-trade-ga
 - Dec 5, 2026, 12:00 AM MST: Jupiter marked unusable (US barred); River confirmed for the Owner's jurisdiction; Cash App and Bitstamp still unconfirmed.
 - Dec 5, 2026, 12:13 AM MST: Reworded the Jupiter line as a plain fact, per the Owner's rule of no prefer/avoid lists in the brain.
 - Dec 5, 2026, 12:17 AM MST: Added the head-to-head venue comparison.
-- Dec 5, 2026, 12:25 AM MST: Added a side-by-side of Cash App, PayPal, Coinbase and Webull to the head-to-head. They stay in every comparison whatever their jurisdiction status (the Owner).
+- Dec 5, 2026, 12:25 AM MST: Added a side-by-side of Cash App, PayPal, Coinbase and Webull to the head-to-head. They stay in every comparison whatever their the Owner's jurisdiction status (the Owner).
 - Dec 5, 2026, 12:55 PM MST: Added "How results change with market conditions". Finished backtests are split into rising, sideways and falling stretches and calendar eras, before and after fees, with 16 charts and findings/market-regimes/REPORT.md. Backup: `FINDINGS.md.bak-20261205-1252`. (The Owner, t333u.)
 
 ## Correction 2026-12-06 18:42 MST (SA-15) — "V5 long-short" at line 153 is SA-V5-LS (M-0078), not M-0017
@@ -1338,3 +1341,24 @@ Line 153 (in the Shorts allowed (SA) subsection of Later finished tests) says th
 The figures match `backtests/2026-12-05-shorts-futures-set/results/SA/results.md`: SA-V5-LS training, 211 trades, +0.91%, t = 0.14 (line 24); SA-V5-LS holdout, 316 trades, −19.10% (line 77). The same "V5 long-short −19.10%" wording also appears in the scoreboard row at line 583, which already points at M-0078; that row is the same SA-V5-LS result, not M-0017.
 
 M-0017 V5 (no shorts-allowed overlay) is a different book. Its fixed-window and trailing $1,000 figures, and the contaminated-holdout note, are recorded in the 2026-12-06 18:42 MST correction on `WHAT-WORKS-WHEN.md`.
+
+
+## Block A Stage 1 Leaders Snapshot (Batches 118-124, as of 2026-12-30 19:45 MST)
+
+Add-only summary appended during the Dec 30 weekly reset audit. All figures are copied from sealed Block A (2017-2023) Stage 1 descriptive screens after Kraken Pro fees starting from $1,000. **Stage 1 descriptive screen only - none of these rows have cleared Stage 2 holdout (2024+) or the full team works bar.**
+
+| Role | Strategy | Batch | Before fees | Kraken Pro ($1k ->) | Worst drop | Trades | Notes |
+|---|---|---|---:|---:|---:|---:|---|
+| Top earner | **QI-079** | Batch 122 | $3,427,233.43 | $1,566,695.15 | -72.41% | 79 | Current raw-growth leader |
+| Middle leader | **QI-050** | Batch 122 | $1,466,906.57 | $801,806.90 | -52.59% | - | Stops (2.75 ATR hard, 5.25 ATR trail, BE +4 ATR) fit 7 of top 10 Batch 124 rows |
+| Best balance | **QI-015** | Batch 122 | $1,187,385.96 | $562,586.29 | -39.66% | - | Best growth-to-drawdown balance among QI leaders |
+| Batch 124 top | **QK-039** | Batch 124 | $728,037.16 | $564,643.86 | -63.85% | 54 | Slightly above QI-015 in dollars, much deeper drop (-63.85% vs -39.66%) |
+| Promising new | **QK-090** | Batch 124 | $497,774.27 | $385,648.15 | -48.57% | 31 | MA ribbon + QI-050 stops; candidate for formal prereg with holdout (not ready for promotion) |
+| Batch 123 top | **QJ-480** | Batch 123 | $437,351.16 | $333,060.21 | -57.04% | 56 | Best of 500 new-family ideas (MA ribbon); median of 500 was $2,145.83 |
+
+- **Process of elimination (Batches 118-124):** Slow trend-following setups (QI chassis, MA ribbon alignment, MACD cross above 50d) survived Kraken Pro fees. Faster setups (breakouts, pullbacks, inside bars, squeezes, RSI/Bollinger bounces, volume climaxes, RS pullbacks) mostly failed after fees (family medians ~$960-$3,100) and can be dropped.
+- **Buy-and-hold reference (2017-2023 after Kraken Pro fees):** BTC $43,094.26; ETH $277,281.39.
+- **Sources:** backtests/2026-12-27-stage1-batch118-untested-screen/, backtests/2026-12-28-stage1-batch119-untested-screen/, backtests/2026-12-29-stage1-batch120-untested-screen/ through batch123-untested-screen/, backtests/2026-12-30-stage1-batch124-untested-screen/, and backtests/PREREG-LOG.md (rows 1168-1189).
+
+---
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.

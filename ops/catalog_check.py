@@ -17,8 +17,9 @@ Run:  python3 <brain-root>/ops/catalog_check.py            (appends gaps to ALER
 Never edits anything under backtests/. Fix a gap by editing ops/methods_entries.json / ops/methods_config.py, then run ops/methods_build.py.
 """
 import os, re, sys, csv, glob, time, fnmatch, argparse
+sys.dont_write_bytecode = True  # 2026-12-09: never leave __pycache__ behind (ops/ or backtests/_harness via imports)
 
-BRAIN = "<brain-root>"
+BRAIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(BRAIN, "ops"))
 P = lambda *a: os.path.join(BRAIN, *a)
 
@@ -64,6 +65,17 @@ def log_key(pathcol):
     if seg[0] == "lookback-2026" and len(seg) > 1: return ("dir", "backtests/lookback-2026/" + seg[1])
     return ("dir", "backtests/" + seg[0])
 
+def rejoin_pipe_row(c):
+    """Tolerant parse for rows whose description or note holds an unescaped pipe (2026-12-07, backtests/mu gap: O3 review row 463 writes E|mu|).
+    Only called for rows whose field count is not 5. Uses a 64-hex sha256 field to locate the path column. Returns fixed [_, ts, desc, path, sha, note, _] or None.
+    Rows with fewer than 7 fields (rows that end without a trailing pipe) are left as parsed."""
+    if len(c) < 7: return None
+    for j in range(3, len(c)):
+        if re.fullmatch(r"[0-9a-fA-F]{64}", c[j]):
+            path = c[j - 1]; ts = c[1]; desc = " | ".join(c[2:j - 1]); note = " | ".join(c[j + 1:-1] if c[-1] == "" else c[j + 1:])
+            return ["", ts, desc, path, c[j], note, ""]
+    return None
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="print gaps; do not write ALERTS.md")
@@ -73,6 +85,8 @@ def main():
         import repeat_checks as RC
         r = list(RC.selftest())
         r.extend(selftest_alerts_dedupe())
+        r.extend(selftest_onhold())
+        r.extend(selftest_report_only())
         for n, v, d in r: print(f"{v}  {n}")
         return 0 if all(v == "PASS" for _, v, _ in r) else 1
     gaps = []
@@ -112,19 +126,28 @@ def main():
         seen.add((kind, u))
         ok = covered_dir(u, spaths) if kind == "dir" else (covered_file(u, spaths) or u in tfiles)
         if not ok and kind == "dir": ok = covered_dir(u, [t for t in tfiles]) and False
+        if not ok and onhold_reason(u): continue  # ON HOLD, not a study set (see ONHOLD_EXCLUDE)
+        if not ok and report_only_reason(u): continue  # sprint / report-only folder, not a study (see REPORT_ONLY_DIRS)
         if not ok: G(f"no catalog entry covers {kind} {u}")
     # PREREG-LOG set names
     logrows = []
     for line in open(P("backtests", "PREREG-LOG.md"), errors="replace"):
         if re.match(r"\|\s*20\d\d-\d\d-\d\d", line):
             c = [x.strip() for x in line.split("|")]
-            if len(c) >= 5: logrows.append((c[1], c[2], c[3]))
+            ncols = len(c) - (1 if c[0] == "" else 0) - (1 if c[-1] == "" else 0)
+            if ncols >= 4:  # require at least 4 data cols (ts, desc, path, sha); skip malformed <=3-col rows (e.g. superseded row 739)
+                if not (c[0] == "" and len(c) == 7 and c[-1] == ""):
+                    fx = rejoin_pipe_row(c)
+                    if fx is not None: c = fx
+                logrows.append((c[1], c[2], c[3]))
     bad = set()
     for ts, text, pathcol in logrows:
         k = log_key(pathcol)
         if not k: continue
         kind, u = k
+        u = PREREG_LOG_PATH_ALIASES.get(u, u)
         if u.endswith("PREREG-HASH-STATUS.md"): continue  # report-only index file (SA-13), not a study
+        if onhold_reason(u): continue  # ON HOLD files are not a study set
         ok = covered_dir(u, spaths) if kind == "dir" else (covered_file(u, spaths) or u in tfiles)
         if not ok: bad.add((kind, u, ts, text[:70]))
     for kind, u, ts, text in sorted(bad):
@@ -174,6 +197,90 @@ def main():
     return finish(gaps, args)
 
 
+
+# 2026-12-08 (Lead Technician): unreviewed, ON HOLD logger files (Lead Brain hold, Overseer 3 SPLIT review 55e69e20).
+# They are not a study set and must never be required to have a catalog entry, and never scheduled.
+ONHOLD_EXCLUDE = {
+    "scripts/predmarkets/pm_us_snapshot_v2.py": "v2 logger, unreviewed, ON HOLD (scripts/predmarkets/V2-ONHOLD.md)",
+    "forward/predmarkets/dry-run-not-counted": "dry-run folders, not counted, ON HOLD (forward/predmarkets/dry-run-not-counted/ONHOLD.md)",
+}
+ONHOLD_MARKERS = ("ONHOLD.md", "V2-ONHOLD.md")
+
+def onhold_reason(u, root=None):
+    """Reason string when path u (relative to the brain) is an ON HOLD file or sits in a folder with an ONHOLD marker; else None."""
+    u = (u or "").strip().strip("`").lstrip("./").rstrip("/")
+    for k, why in ONHOLD_EXCLUDE.items():
+        if u == k or u.startswith(k + "/"): return why
+    root = root or BRAIN
+    d = os.path.join(root, u)
+    d = d if os.path.isdir(d) else os.path.dirname(d)
+    rootn = os.path.normpath(root)
+    while d and os.path.normpath(d).startswith(rootn) and os.path.normpath(d) != rootn:
+        for m in ONHOLD_MARKERS:
+            if os.path.isfile(os.path.join(d, m)): return f"folder has {m} (ON HOLD)"
+        d = os.path.dirname(d)
+    return None
+
+# 2026-12-09 (Lead Technician, TECH-FIX-QUEUE item 7): sprint / report-only folders under backtests/ hold eligibility
+# lists and job tables, not a study, so they never need a catalog entry. EXPLICIT list only (no wildcard), so real
+# studies stay strictly checked; add a new sprint folder here by name when one is created.
+
+# 2026-12-11 (Lead Researcher, Lead Brain 8:10 AM check-in): explicit alias for add-only PREREG-LOG row 604
+# typo path ("backup-phi-timing/CANDIDATE-SHAS.sha256"), corrected by O3 add-only row 635 to
+# backtests/2026-12-08-backup-phi-timing/CANDIDATE-SHAS.sha256 (M-0173).
+PREREG_LOG_PATH_ALIASES = {
+    "backtests/backup-phi-timing": "backtests/2026-12-08-backup-phi-timing",
+}
+
+REPORT_ONLY_DIRS = {
+    "backtests/SPRINT-2026-12-09": "sprint report-only folder (ELIGIBILITY.md, jobs.csv); not a study",
+}
+
+def report_only_reason(u):
+    u = (u or "").strip().strip("`").lstrip("./").rstrip("/")
+    for k, why in REPORT_ONLY_DIRS.items():
+        if u == k or u.startswith(k + "/"): return why
+    return None
+
+def selftest_report_only():
+    rows = []
+    r1 = report_only_reason("backtests/SPRINT-2026-12-09")
+    rows.append(("report-only: listed sprint folder is skipped", "PASS" if r1 and "report-only" in r1 else "FAIL", repr(r1)))
+    r2 = report_only_reason("backtests/SPRINT-2026-12-09/jobs.csv")
+    rows.append(("report-only: file inside the sprint folder is skipped", "PASS" if r2 else "FAIL", repr(r2)))
+    r3 = report_only_reason("backtests/2026-12-08-btc-drawdown-dca")
+    rows.append(("report-only: real study folder is NOT skipped", "PASS" if r3 is None else "FAIL", repr(r3)))
+    r4 = report_only_reason("backtests/SPRINT-2026-12-10")
+    rows.append(("report-only: unlisted sprint-looking folder is NOT skipped (explicit list)", "PASS" if r4 is None else "FAIL", repr(r4)))
+    r5 = report_only_reason("backtests/SPRINT-2026-12-09-extra")
+    rows.append(("report-only: prefix lookalike is NOT skipped", "PASS" if r5 is None else "FAIL", repr(r5)))
+    return rows
+
+def selftest_onhold():
+    import tempfile
+    rows = []
+    t = tempfile.mkdtemp(prefix="onhold-")
+    os.makedirs(os.path.join(t, "scripts/predmarkets"), exist_ok=True)
+    os.makedirs(os.path.join(t, "forward/x/dry"), exist_ok=True)
+    open(os.path.join(t, "forward/x/ONHOLD.md"), "w").write("on hold")
+    os.makedirs(os.path.join(t, "backtests/live-study"), exist_ok=True)
+    r1 = onhold_reason("scripts/predmarkets/pm_us_snapshot_v2.py", t)
+    rows.append(("onhold: listed v2 logger is excluded with a reason", "PASS" if r1 and "ON HOLD" in r1 else "FAIL", repr(r1)))
+    r2 = onhold_reason("forward/x/dry", t)
+    rows.append(("onhold: folder under an ONHOLD.md marker is excluded", "PASS" if r2 and "ONHOLD.md" in r2 else "FAIL", repr(r2)))
+    r3 = onhold_reason("backtests/live-study", t)
+    rows.append(("onhold: ordinary study is not excluded", "PASS" if r3 is None else "FAIL", repr(r3)))
+    try:
+        import methods_build as MB
+        k1 = MB.log_row_kind("btc-x M-ID NOTE (add-only, REPORT ONLY, NOT a key, NOT a CODE LOCK): ...")
+        k2 = MB.log_row_kind("btc-x CODE LOCK (BACKTEST ONLY, NOT RUN)")
+        k3 = MB.log_row_kind("phi-y PENDING KEYS (V1 ...; NOT FROZEN, NOT a key, NOT a CODE LOCK)")
+        rows.append(("builder: report-only row is not labelled CODE LOCK", "PASS" if k1 == "PREREG-LOG: note (report only)" else "FAIL", k1))
+        rows.append(("builder: real CODE LOCK row still labelled CODE LOCK", "PASS" if k2 == "PREREG-LOG: CODE LOCK" else "FAIL", k2))
+        rows.append(("builder: pending-keys row labelled not frozen", "PASS" if k3.startswith("PREREG-LOG: pending keys") else "FAIL", k3))
+    except Exception as ex:
+        rows.append(("builder: log_row_kind import", "FAIL", repr(ex)))
+    return rows
 
 def alerts_existing_text():
     """ALERTS.md plus any ALERTS-archive-*.md in the brain root, for dedupe after an archive move."""

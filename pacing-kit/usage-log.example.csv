@@ -1,0 +1,5 @@
+timestamp_iso,percent,reset_iso,plan,round,event,tier
+2026-01-07T19:04-07:00,0.5,2026-01-14T19:04-07:00,ExampleTier
+2026-01-08T07:04-07:00,7.5,2026-01-14T19:04-07:00,ExampleTier
+2026-01-08T19:04-07:00,15.0,2026-01-14T19:04-07:00,ExampleTier
+2026-01-09T19:04-07:00,27.0,2026-01-14T19:04-07:00,ExampleTier

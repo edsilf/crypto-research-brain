@@ -128,8 +128,8 @@ start_loop() {
 # --- Technician 2026-12-04 (added; existing behavior above/below is unchanged) ---
 # On every exit path, also (1) make sure the box-watchdog cron line exists and (2) catch up today's daily pull if
 # the 06:00 slot was missed (box pause/replacement). Both are idempotent, best-effort, and never change the exit code.
-WATCHDOG_ENSURE="<brain-root>/ops/box-watchdog/ensure-watchdog.sh"
-WATCHDOG_CATCHUP="<brain-root>/ops/box-watchdog/catchup-daily-pull.sh"
+WATCHDOG_ENSURE="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)/ops/box-watchdog/ensure-watchdog.sh"
+WATCHDOG_CATCHUP="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)/ops/box-watchdog/catchup-daily-pull.sh"
 post_hooks() {
   local rc=$?
   set +e

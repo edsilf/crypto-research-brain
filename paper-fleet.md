@@ -11,4 +11,7 @@ Pointer page only. Files stay where they are; nothing is copied here.
 
 Lead Brain keeps the central copy of collected data and the graphs, and updates the money graphs at each check-in. Graphs show account $ over time, with one point per trade, or periodic snapshots for fast methods.
 
-Seed plan: [`raw/seed-plan.md`](raw/seed-plan.md).
+Seed plan: [`raw/seed-plan.md`](research-archive/seed-plan.md).
+
+---
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.

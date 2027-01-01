@@ -1,17 +1,18 @@
-# Left out of this template copy
+# Left out of this v1.1 template copy
 
-Raw data and bulky material were not copied. Rebuild raw data with the fetch scripts and `scripts/daily-pulls/`.
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.
 
-Files over 20 MB, listed rather than copied (paths are inside the original brain):
+This v1.1 release is built from an explicit allow-list (`allowlist-v1.1.txt`) and scanned for privacy, size, and held-back data rules before staging.
 
-- `backtests/2026-12-03-round-number-levels/results.json` (about 314 MB, full per-trade results)
-- `raw/quotes/coinbase/trades/2026-12-04.csv.gz` (about 51 MB)
-- `raw/quotes/coinbase/trades/2026-12-05.csv.gz` (about 30 MB)
-- `raw/quotes/coinbase/trades/2026-12-06.csv.gz` (about 44 MB)
-- (virtual-environment libraries over 20 MB — pyarrow, scipy, numpy — were also left out with their virtual environments)
+## What was intentionally left out
 
-Folders left out: `backups/`, virtual environments (`.venv`, `.venv-phi`, `venv`), `tools-review/` (cloned third-party repos), `quarantine/`, every backtest `data/`, `data-binance/`, `data-kraken/` and `logs/` folder, every `__pycache__`, every `*bak*`/`backups-*` snapshot folder.
+- **Raw market data & bulky dumps:** No raw OHLCV, trade, quote, or order-book dumps (`data/`, `data-binance/`, `data-kraken/`, `data-coinbase/`, `raw/`). Rebuild raw data with `scripts/daily-pulls/` and your own data fetchers.
+- **Raw 2024+ exchange data:** Never included. Only a short, clearly labeled summary of held-back results appears in `HELD-BACK-RESULTS.md` as a showcase (never for research input).
+- **Large bulk file types & files over 1 MB:** No `.parquet`, `.zip`, `.gz`, `.tar`, `.jsonl`, `.pkl`, virtual environments (`.venv`, `venv`), `__pycache__`, `backups/`, `quarantine/`, `tools-review/`, or `*.bak*` files.
+- **Live operational state & private logs:** No real `decisions.md`, `CORRECTIONS-INDEX.md`, `COHERENCE-LOG.md`, `usage-log.csv`, `controller-state.json`, `ALERTS.md`, or `team-wakes.csv`. Empty templates are shipped instead.
+- **Private study materials & unrelated projects:** Private books/PDFs, personal notebooks, personal identifiers, email addresses, account balances/status, and all unrelated projects are strictly excluded.
+- **Per-method individual dossiers:** The 300+ individual files under `methods/` (~8.6 MB) are summarized in `METHODS-CATALOG.md` and `research-archive/methods-catalog-summary.csv` so the template stays compact and fast to clone.
 
-File types left out: parquet, zip, gz, tar, jsonl, html/htm page dumps, logs, pid/lock files, mp4, ttf, pkl, `*.bak*`, `*.copy`, ALERTS files, usage and team-wake logs, `raw.json` third-party dumps, csv/json/txt over 1 MB (over 300 KB inside `backtests/`), and images and PDFs other than generated result charts.
+## Note on included research archive data
 
-Also removed because they point at the original Owner's location or name a third-party person in an image: `raw/research/sources/<state>/` (a location-specific state regulator report and note) and one result chart whose title named a third-party researcher (`findings/market-regimes/charts/02_bars_*.png`).
+All backtest summaries, findings, and ranking tables that *are* included in v1.1 are prominently labeled as **dummy / unvetted example data** — generated during early template testing and never vetted beyond face value.
