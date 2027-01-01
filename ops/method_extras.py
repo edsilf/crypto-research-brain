@@ -16,7 +16,7 @@ Used by ops/methods_build.py (render) and ops/catalog_check.py (R-BLOCKS rule). 
 """
 import os, re, glob
 
-BRAIN = "<brain-root>"
+BRAIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(BRAIN, *a)
 
 H_VENUES = "Fees: before and after, five cheapest venues"

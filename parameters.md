@@ -1,6 +1,6 @@
 # Parameters
 
-Single place for this brain's tunable settings. Lead Brain (CFO) may adjust these from its data and must log every change here and in [[decisions]].
+Single place for this brain's tunable settings. Lead Brain (CFO) may adjust these from her data and must log every change here and in [[decisions]].
 
 Safety limits can be tightened by Lead Brain at any time. Loosening them needs the Owner's OK.
 
@@ -69,11 +69,11 @@ Canonical wiki page: [[safety/risk-limits]]. Current values:
 
 ## Updates — Folded from the seed plan (2026-12-04)
 
-The values below come from [`raw/seed-plan.md`](raw/seed-plan.md) and supersede the earlier "not set" or partial lines where they differ. Who can change a setting is unchanged: Lead Brain, from its data, with every change logged here and in [[decisions]]. Safety limits may be tightened anytime; loosening them needs the Owner's OK.
+The values below come from [`raw/seed-plan.md`](research-archive/seed-plan.md) and supersede the earlier "not set" or partial lines where they differ. Who can change a setting is unchanged: Lead Brain, from her data, with every change logged here and in [[decisions]]. Safety limits may be tightened anytime; loosening them needs the Owner's OK.
 
 ### Research cadence (updated)
 
-- **Current value:** usage-saving check-in mode. The routine wakes only the Researcher, the Backtester, and Overseer 3, about every 3 hours (six check-ins a day). Overseers 1 and 2 stay reserved for money decisions. The Backup Researcher stays paused unless Lead Brain says it is absolutely needed. The Lead Technician works on request (and on the 90% audit). Repetitive work runs as box scripts; scripts flag issues in ALERTS (not included in template) instead of waking a bot. Lead Brain runs the weekday morning crypto trend watch without Firecrawl and asks the Owner before using it.
+- **Current value:** usage-saving check-in mode. The routine wakes only the Researcher, the Backtester, and Overseer 3, about every 3 hours (six check-ins a day). Overseers 1 and 2 stay reserved for money decisions. The Secondary Researcher stays paused unless Lead Brain says it is absolutely needed. The Lead Technician works on request (and on the 90% audit). Repetitive work runs as box scripts; scripts flag issues in [[ALERTS]] instead of waking a bot. Lead Brain runs the weekday morning crypto trend watch without Firecrawl and asks the Owner before using it.
 - **Change log:**
   - 2026-12-04 (America/Denver): set from the seed plan §8. Reason: Lead Brain's seed plan is now the written cadence.
 
@@ -111,7 +111,7 @@ The values below come from [`raw/seed-plan.md`](raw/seed-plan.md) and supersede 
 ## Box uptime and keep-awake ping (added 2026-12-04, Brain Architect, per the Owner t101u)
 - **Why:** the box froze 13 times on 2026-12-04, about 86% of the time since midnight (see `ops/box-watchdog/PAUSE-COUNT-2026-12-04.md`). The loggers that sample every 2 to 5 minutes lost most of the day's data. Lead Brain is designing the most efficient keep-awake ping, aiming for the most data captured per unit of usage.
 - **Current value:** being set by Lead Brain. This supersedes the earlier "overnight keep-awake ping stays off" line, because freezes are now a consistent issue. Record the chosen interval, hours and estimated usage cost here once it's set.
-- **Set by Lead Brain 2026-12-04 11:35 MST (the Owner t200u, "smallest possible usage while still effective"):** a one-day test. The routine `box-keep-awake-test-dec-4` pings every 5 minutes from 11:30 to 22:55 MST on Dec 4 only. Each ping runs one `date >> ops/keepawake-pings.log` Shell command and sends no message. The usage cost and pause count will be measured at 23:05 MST by `keep-awake-test-results-dec-4`, then reported to the Owner, who decides whether to keep it on, run it daytime only, or turn it off. The cost per week will be recorded here after that. The R1 gap rule applies to any pauses that remain.
+- **Set by Lead Brain 2026-12-04 11:35 MT (the Owner t200u, "smallest possible usage while still effective"):** a one-day test. The routine `box-keep-awake-test-dec-4` pings every 5 minutes from 11:30 to 22:55 MT on Dec 4 only. Each ping runs one `date >> ops/keepawake-pings.log` Shell command and sends no message. The usage cost and pause count will be measured at 23:05 MT by `keep-awake-test-results-dec-4`, then reported to the Owner, who decides whether to keep it on, run it daytime only, or turn it off. The cost per week will be recorded here after that. The R1 gap rule applies to any pauses that remain.
 - **Who changes it:** Lead Brain, from `ops/INCIDENTS.csv`, `ops/GAP-INTERVALS.md`, `heartbeat.log` and `usage-pace-log.csv`. Trade the ping interval off against weekly usage pace, and tighten or loosen it as the freeze data and usage numbers change.
 - **Data rule (R1):** every INCIDENTS window counts as missing data in backtests and forward tests (helper `ops/gap_intervals.py`), and stale-quote keepalive rows are excluded. Sample counts and forward windows should be read with gap time removed.
 - **Change log:**
@@ -122,11 +122,14 @@ The values below come from [`raw/seed-plan.md`](raw/seed-plan.md) and supersede 
 - **Who changes it:** The Owner only (standing backtesting rule, t110u).
 - **Change log:**
   - 2026-12-04: set by the Owner.
-  - 2026-12-04 11:50: Lead Brain reports the Owner clarified that the Owner wants at least a full year of history, and a bit more is fine. Runs now start Dec 1, 2025. Jan 1, 2026 to Jan 1, 2027 stays the headline year. A five-year backtest may come later. (Recorded by Brain Architect from Lead Brain's note. The standing rule in RULES.md is unchanged.)
+  - 2026-12-04 11:50: Lead Brain reports the Owner clarified in her chat that he wants at least a full year of history, and a bit more is fine. Runs now start Dec 1, 2025. Jan 1, 2026 to Jan 1, 2027 stays the headline year. A five-year backtest may come later. (Recorded by Brain Architect from Lead Brain's note. The standing rule in RULES.md is unchanged.)
   - 2026-12-04 11:53: The Owner extended the standing lookback window to Jan 1, 2022 through Jan 1, 2027 (five years). Current value updated. (t115u)
 
 ## Recurring buy schedule (added 2026-12-04, per the Owner in Lead Brain's chat)
-- **Current value:** biweekly and monthly, 1 to 3 buys per interval, on BTC, ETH and SOL. Monthly candidates: the 1st of each month, and the 1st plus the 15th. The popular-timing candidates are every other Friday at 1 AM MST, or Sunday at 5 PM plus Friday at 1 AM MST. The final timing gets set from the backtest.
+- **Current value:** biweekly and monthly, 1 to 3 buys per interval, on BTC, ETH and SOL. Monthly candidates: the 1st of each month, and the 1st plus the 15th. The popular-timing candidates are every other Friday at 1 AM MT, or Sunday at 5 PM plus Friday at 1 AM MT. The final timing gets set from the backtest.
 - **Fees:** the tests so far assumed about 1.6% per round trip (Kraken taker fees). They'll be rerun at the Owner's actual Kraken fee tier once he provides it, and Kraken Pro maker fees are far lower.
 - **Who changes it:** The Owner; Lead Brain can tune the timing from data, with a logged reason.
   - 2026-12-04 13:22: The Owner extended the standing lookback window to ten years, Jan 1, 2017 through Jan 1, 2027, in Lead Brain's chat (t240u). Usage isn't a constraint for this; the Owner may buy extra.
+
+---
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.

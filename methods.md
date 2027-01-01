@@ -16,4 +16,7 @@ Also in place:
 - research backlog: `raw/research/ideas-backlog.md`, `raw/research/researcher-backlog.md`
 - paper results: `backtests/paper-fleet/results/` (see [[paper-fleet]])
 
-Seed plan: [`raw/seed-plan.md`](raw/seed-plan.md).
+Seed plan: [`raw/seed-plan.md`](research-archive/seed-plan.md).
+
+---
+Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.

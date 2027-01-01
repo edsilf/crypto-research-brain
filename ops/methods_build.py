@@ -5,7 +5,14 @@ Writes: methods/<ID>-<slug>.md (one per method, with a CFO's note, Research trai
 Reads only. Never touches backtests/. Run: python3 <brain-root>/ops/methods_build.py
 """
 import os, re, sys, json, csv, glob, time, fnmatch, datetime, shutil
-BRAIN = "<brain-root>"
+# 2026-12-16 (Lead Technician, TEC-27): -h/--help prints usage and exits before any work (before this, --help ran the build).
+if __name__ == "__main__" and any(a in ("-h", "--help") for a in sys.argv[1:]):
+    print("usage: python3 <brain-root>/ops/methods_build.py [-h | --help]\n"
+          "Builds the method catalog from ops/methods_entries.json + ops/methods_config.py.\n"
+          "Writes methods/<ID>-<slug>.md, METHODS-CATALOG.md, methods-catalog.csv, ops/current-counts.md.\n"
+          "Takes no arguments; -h/--help prints this message and exits without building.")
+    sys.exit(0)
+BRAIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(BRAIN, "ops"))
 import methods_config as CFG
 import method_extras as MX
@@ -94,6 +101,10 @@ def kind_of(r):
 
 def log_row_kind(t):
     h = t[:95].upper()
+    # 2026-12-08 (Lead Technician): report-only and pending-key rows say "NOT a CODE LOCK" / "NOT a key";
+    # without this they were labelled "PREREG-LOG: CODE LOCK" on the method page (M-0165, M-0166 M-ID notes).
+    if "PENDING KEYS" in h or "NOT FROZEN" in h: return "PREREG-LOG: pending keys (not frozen)"
+    if "REPORT ONLY" in h or "NOT A CODE LOCK" in h: return "PREREG-LOG: note (report only)"
     if "RUN COMPLETE" in h: return "PREREG-LOG: run complete"
     if "CLEAR" in h: return "PREREG-LOG: clearance"
     if "APPENDIX" in h: return "PREREG-LOG: Appendix A"
@@ -369,9 +380,19 @@ def result_flags(sp):
         b = P(fo)
         if not os.path.isdir(b): continue
         names = os.listdir(b)
-        f.append((fo, {"results.md": "results.md" in names, "results-train": any(n.startswith("results-train") for n in names),
-                       "results-holdout": any(n.startswith("results-holdout") and n.endswith((".json", ".md")) for n in names),
-                       "holdout LOCK": any(n.endswith(".LOCK") for n in names)}))
+        # 2026-12-09 (Lead Technician, TECH-FIX-QUEUE item 3): also look in results/ and results/results-*
+        # (hedge-v2 keeps results-train/holdout and the holdout LOCK under results/; the ladder keeps REPORT-stage*.md there).
+        sub = []
+        rb = os.path.join(b, "results")
+        if os.path.isdir(rb):
+            sub = os.listdir(rb)
+            for d in sub:
+                if d.startswith("results-") and os.path.isdir(os.path.join(rb, d)): sub = sub + os.listdir(os.path.join(rb, d))
+        allx = names + sub
+        f.append((fo, {"results.md": "results.md" in allx or any(n.startswith("REPORT") and n.endswith(".md") for n in sub),
+                       "results-train": any(n.startswith("results-train") for n in allx),
+                       "results-holdout": any(n.startswith("results-holdout") and n.endswith((".json", ".md")) for n in allx),
+                       "holdout LOCK": any(n.endswith(".LOCK") for n in allx)}))
     return f
 
 def fmt_date(d, mt):
@@ -473,7 +494,7 @@ def build_method(e, meta):
     A("")
     # ---- results
     A("## Results at a glance"); A("")
-    A(f"- **Status:** {e['status']} (statuses: tested, running, queued, forward paper, descriptive only).")
+    A(f"- **Status:** {e['status']} (statuses: tested, running, queued, forward paper, descriptive only, dropped).")
     A(f"- **Power label:** {e.get('power_label') or 'not in files'}")
     A(f"- **In plain words:** {e['outcome']}")
     fl = result_flags(sp)
@@ -585,6 +606,15 @@ def main():
         e["_tcount"] = len(order)
     for f in os.listdir(P("methods")):
         if f.endswith(".md") and f not in keep: os.remove(P("methods", f))  # only our own generated files live here
+    # 2026-12-09 (Lead Technician, TECH-FIX-QUEUE item 7): importing backtests/_harness/hx_guard without
+    # PYTHONDONTWRITEBYTECODE=1 leaves backtests/_harness/__pycache__, which R-PYC flags every time. Clean it as part
+    # of every build with the approved tool (pretrain_clean.py --include-harness: harness only, never study code).
+    try:
+        import subprocess
+        subprocess.run([sys.executable, P("ops", "pretrain_clean.py"), "--include-harness"], check=False,
+                       env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except Exception as ex:
+        print(f"note: harness pycache clean skipped ({ex})")
     # ---- index
     cats = []
     for e in ENTRIES:

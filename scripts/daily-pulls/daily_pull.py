@@ -32,7 +32,7 @@ from zoneinfo import ZoneInfo
 DENVER = ZoneInfo("America/Denver")
 UTC = timezone.utc
 
-ROOT = Path("<brain-root>")
+ROOT = Path(__file__).resolve().parents[2]
 OUT_ROOT = ROOT / "raw" / "research" / "daily"
 BACKLOG = ROOT / "raw" / "research" / "researcher-backlog.md"
 SCRIPT_DIR = Path(__file__).resolve().parent
